@@ -5,7 +5,7 @@ Nestle 1904 Greek New Testament: MACULA Greek (TSV, one word per row) -> one JSO
   convert_n1904.py macula-greek-Nestle1904.tsv OUT
 
 Source: https://github.com/Clear-Bible/macula-greek, Nestle1904/tsv (the text is in the public domain; the analysis,
-CC BY 4.0, is not taken). The table leaves out the space after a punctuation mark: it is put back here.
+CC BY 4.0, is not taken). The table leaves out the space after a punctuation mark or an elision (δι’ αὐτοῦ): it is put back here.
 """
 import csv
 import json
@@ -39,7 +39,7 @@ def main():
             if c != last:
                 units.append({"id": f"{book}.{c}", "type": "chapter", "text": f"Chapter {c}"})
                 last = c
-            text = re.sub(r"([,.;:\u00b7\u0387])(?=[^\s\W])", r"\1 ", "".join(words)).strip()
+            text = re.sub(r"([,.;:\u00b7\u0387\u2019])(?=[^\s\W])", r"\1 ", "".join(words)).strip()
             units.append({"id": f"{book}.{c}.{v}", "type": "verse", "num": v, "text": text})
         doc = {"docId": book, "version": "n1904", "source": SOURCE, "units": units}
         (out / f"{book}.n1904.json").write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -13,7 +13,7 @@ there, inside the verse before. In Ezechiel 23, verse 2 is inside verse 1.
 Vulgate Project (public domain). æ and œ are written ae and oe. John 11:57, 2 Corinthians 1:24 and 3 John 15 were cut from the verse before.
 
 **n1904**: words of [MACULA Greek](https://github.com/Clear-Bible/macula-greek), Nestle1904 (Clear Bible, Biblica). The text is in the public
-domain; the linguistic analysis (CC BY 4.0) is not included. Spaces after punctuation were put back.
+domain; the linguistic analysis (CC BY 4.0) is not included. Spaces after punctuation and elisions were put back.
 
 **wlc**: [Open Scriptures Hebrew Bible](https://github.com/openscriptures/morphhb), commit db6c5c9. The text is in the public domain; the
 lemmas and the morphology (CC BY 4.0) are not included. Vowel points and accents are kept; the qere is given where it differs from
