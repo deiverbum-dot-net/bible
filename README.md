@@ -43,7 +43,26 @@ Python 3, no dependency: [`tools`](tools).
 | `convert_dr.py`, `convert_n1904.py`, `convert_wlc.py` | rebuild these versions from their sources |
 | `convert_aelf.py`, `convert_nabre.py` | put your own copy of these two Bibles in the same format |
 
-The AELF Bible and the NABRE are under copyright. **Their texts are not here**; please do not add them.
+## AELF and NABRE
+
+These two Bibles are under copyright. **Their texts are not here**; please do not add them. The scripts put a copy of your own in
+the same format, for your personal use. Run them from the root of this repository; git ignores the folders `aelf` and `nabre`.
+
+**AELF** (French liturgical translation, © AELF). The app [AELF - Lectures du jour](https://github.com/HackMyChurch/aelf-dailyreadings)
+includes the text with AELF's permission; that permission is the app's, and does not extend to republishing the text:
+
+```sh
+curl -fL -o aelf.db https://raw.githubusercontent.com/HackMyChurch/aelf-dailyreadings/master/app/src/main/assets/bible.db
+python3 tools/convert_aelf.py aelf.db aelf
+```
+
+**NABRE** (© Confraternity of Christian Doctrine). We know of no freely licensed download; ask the
+[CCD](https://www.usccb.org/offices/new-american-bible/permissions) for permission. With one JSON file per book
+(`Genesis.json`: `{"chapters": [{"verses": [{"verse": 1, "text": "..."}]}]}`) in a folder `nabre-src`:
+
+```sh
+python3 tools/convert_nabre.py nabre-src nabre
+```
 
 ## Licence
 
