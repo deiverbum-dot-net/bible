@@ -1,0 +1,1380 @@
+{
+  "docId": "gal",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "gal.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PRÉAMBULE. [I, 1 — 10.]"
+    },
+    {
+      "type": "heading",
+      "text": "Adresse et salutation (1-5). Exorde : Vifs reproches à cause de leur inconstance (6-10)."
+    },
+    {
+      "id": "gal.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paul, apôtre, non de la part des hommes, ni par l’intermédiaire d’un homme, mais par Jésus-Christ et Dieu le Père, qui l’a ressuscité d’entre les morts,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 1. Paul affirme deux choses : 1. Sa mission ne vient pas des hommes, mais de Dieu le Père, source première de toute mission légitime. 2. Elle ne lui a pas été conférée par un homme : il la tient directement de J.-C. ressuscité."
+        }
+      ]
+    },
+    {
+      "id": "gal.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "ainsi que tous les frères qui sont avec moi, aux Églises de Galatie ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Les Églises de Galatie</em>, pour les uns, la Galatie proprement dite, mais, pour les autres, la province romaine de ce nom."
+        }
+      ]
+    },
+    {
+      "id": "gal.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "à tous grâce et paix de la part de Dieu le Père et de notre Seigneur Jésus-Christ,"
+    },
+    {
+      "id": "gal.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "qui s’est donné lui-même pour nos péchés, afin de nous arracher à la corruption du siècle présent, selon la volonté de notre Dieu et Père,"
+    },
+    {
+      "id": "gal.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "à qui soit la gloire aux siècles des siècles ! Amen ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Vulg. <em>à qui est la gloire</em>. Le texte grec n’a pas le verbe."
+        }
+      ]
+    },
+    {
+      "id": "gal.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Je m’étonne que si vite vous vous laissiez détourner de celui qui vous a appelés en la grâce de Jésus-Christ, pour passer à un autre Évangile :[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Un autre Évangile</em>, la doctrine des judaïsants."
+        }
+      ]
+    },
+    {
+      "id": "gal.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "non certes qu’il y en ait un autre ; seulement il y a des gens qui vous troublent et qui veulent changer l’Évangile du Christ."
+    },
+    {
+      "id": "gal.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais quand nous-mêmes, quand un ange venu du ciel vous annoncerait un autre Évangile que celui que nous vous avons annoncé, qu’il soit anathème !"
+    },
+    {
+      "id": "gal.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Nous l’avons dit précédemment, et je le répète à cette heure, si quelqu’un vous annonce un autre Évangile que celui que vous avez reçu, qu’il soit anathème !"
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. [I, 11 — II, 21.] APOLOGIE DE SON APOSTOLAT ET DE SA DOCTRINE."
+    },
+    {
+      "type": "heading",
+      "text": "Chap. i, 11 — ii, 21. — Origine de son Évangile (11-12). Ni avant ni après sa conversion aucun homme ne le lui a enseigné (13-24). Sa doctrine est conforme à celle des autres Apôtres : elle a été approuvée dans une conférence avec eux à Jérusalem (ii, 1-10) ; il n’a pas craint de reprendre Pierre lui-même (11-14) et d’enseigner en sa présence l’abrogation des observances rituelles (15-21)."
+    },
+    {
+      "id": "gal.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "En ce moment, est-ce la faveur des hommes, ou celle de Dieu que je recherche ? Mon dessein est-il de complaire aux hommes ? Si je plaisais encore aux hommes, je ne serais pas serviteur du Christ."
+    },
+    {
+      "id": "gal.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Je vous le déclare, en effet, frères, l’Évangile que j’ai prêché n’est pas de l’homme ;"
+    },
+    {
+      "id": "gal.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "car ce n’est pas d’un homme que je l’ai reçu ni appris, mais par une révélation de Jésus-Christ."
+    },
+    {
+      "id": "gal.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Vous avez, en effet, entendu parler de ma conduite, quand j’étais dans le judaïsme ; comment je persécutais à outrance et ravageais l’Église de Dieu,"
+    },
+    {
+      "id": "gal.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et comment je surpassais dans le judaïsme beaucoup de ceux de mon âge et de ma nation, étant à l’excès partisan jaloux des traditions de mes pères."
+    },
+    {
+      "id": "gal.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mais, lorsqu’il plut à celui qui m’avait mis à part dès le sein de ma mère, et qui m’a appelé par sa grâce,"
+    },
+    {
+      "id": "gal.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "de révéler en moi son Fils, afin que je l’annonce parmi les Gentils, sur-le-champ, sans consulter ni la chair ni le sang,"
+    },
+    {
+      "id": "gal.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "sans monter à Jérusalem vers ceux qui étaient apôtres avant moi, je partis pour l’Arabie ;[fn:1] puis je revins encore à Damas.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16-17. <em>Pour l’Arabie</em>, non pour y prêcher l’Évangile, mais pour se préparer dans la retraite à cette prédication. Comp. <a class=\"xr\" href=\"/bible/act-9-19\">Act. ix, 19</a>, 3. Voilà pourquoi les Actes se taisent sur ce voyage."
+        }
+      ]
+    },
+    {
+      "id": "gal.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Trois ans plus tard,[fn:1] je montai à Jérusalem pour faire la connaissance de Céphas, et je demeurai quinze jours auprès de lui.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. Ce voyage paraît être le même qui est raconté <a class=\"xr\" href=\"/bible/act-9-27\">Act. ix, 27 sv.</a>, et rappelé <a class=\"xr\" href=\"/bible/act-22-17\">Act. xxii, 17</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Mais je ne vis aucun des autres Apôtres, si ce n’est Jacques, le frère du Seigneur."
+    },
+    {
+      "id": "gal.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "En tout ce que je vous écris là, je l’atteste devant Dieu, je ne mens pas."
+    },
+    {
+      "id": "gal.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "J’allai ensuite dans les contrées de la Syrie et de la Cilicie."
+    },
+    {
+      "id": "gal.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Or, j’étais inconnu de visage aux Églises de Judée qui sont dans le Christ ;"
+    },
+    {
+      "id": "gal.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "seulement elles avaient entendu dire que celui qui les persécutait autrefois annonçait maintenant la foi qu’il s’efforçait alors de détruire."
+    },
+    {
+      "id": "gal.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et elles glorifiaient Dieu à mon sujet."
+    },
+    {
+      "id": "gal.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "gal.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ensuite, quatorze ans[fn:1] plus tard, je montai à nouveau à Jérusalem avec Barnabé ayant aussi pris Tite avec moi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>Quatorze ans</em> après sa conversion. C’est le voyage auquel les Actes font allusion <a class=\"xr\" href=\"/bible/act-11-30\">xi, 30</a> et <a class=\"xr\" href=\"/bible/act-12-25\">xii, 25</a>. Les conférences particulières qu’il eut alors avec les chefs de l’Église de Jérusalem ne doivent pas se confondre avec le Concile de Jérusalem. Ce Concile n’eut lieu qu’après la composition de l’Épître aux Galates vers l’an 51. L’argumentation de S. Paul exige qu’il ne passe pas sous silence ce second voyage fait à Jérusalem. D’autre part on ne s’explique pas qu’il ne fasse aucune mention dans cette Épître du Concile de Jérusalem qui résolvait la question débattue, sinon parce qu’il n’avait pas encore eu lieu."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ce fut d’après une révélation que j’y montai, et je leur exposai l’Évangile que je prêche parmi les Gentils ; je l’exposai en particulier à ceux qui étaient les plus considérés, de peur de courir ou d’avoir couru en vain."
+    },
+    {
+      "id": "gal.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Or on n’obligea même pas Tite qui m’accompagnait, et qui était Grec, à se faire circoncire."
+    },
+    {
+      "id": "gal.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et cela, à cause des faux frères[fn:1] intrus, qui s’étaient glissés parmi nous pour épier la liberté que nous avons dans le Christ Jésus, afin de nous réduire en servitude.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Faux frères</em>, judéo-chrétiens de Judée, venus à Antioche (<a class=\"xr\" href=\"/bible/act-15-1\">Act. xv, 1, 2</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Nous n’avons pas consenti, même pour un instant, à nous soumettre à eux, afin que la vérité de l’Évangile fût maintenue parmi vous."
+    },
+    {
+      "id": "gal.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quant à ceux qu’on tient en si haute estime, — ce qu’ils ont été autrefois ne m’importe pas : Dieu ne fait point acception des personnes, — ces hommes si considérés ne m’imposèrent rien de plus."
+    },
+    {
+      "id": "gal.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Au contraire, voyant que l’Évangile m’avait été confié pour les incirconcis, comme à Pierre pour les circoncis,"
+    },
+    {
+      "id": "gal.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "— car celui qui a fait de Pierre l’apôtre des circoncis a aussi fait de moi l’apôtre des Gentils, —"
+    },
+    {
+      "id": "gal.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et ayant reconnu la grâce qui m’avait été accordée, Jacques, Céphas et Jean, qui sont regardés comme des colonnes, nous donnèrent la main, à Barnabé et à moi, en signe de communion, pour aller, nous aux païens, eux aux circoncis."
+    },
+    {
+      "id": "gal.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Seulement nous devions nous souvenir des pauvres, ce que j’ai eu bien soin de faire.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <a class=\"xr\" href=\"/bible/rom-15-27\">Rom. xv, 27</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mais lorsque Céphas vint à Antioche, je lui résistai en face, parce qu’il était digne de blâme.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. L’incident d’Antioche eut lieu peu après le retour de S. Paul de sa première mission, (<a class=\"xr\" href=\"/bible/act-15-30\">Act. xv, 30</a>) et avant que S. Paul écrivit son Épître aux Galates (vers l’an 50). La condescendance de Céphas était dangereuse dans les circonstances où elle se produisait. Par sa conduite, l’Apôtre pouvait laisser croire que les observances de la loi conservaient toute leur efficacité au point de vue du salut. De plus, contrairement à son intention, il semblait par là vouloir porter les chrétiens de la Gentilité à se les imposer, éloignant ainsi les païens de l’Évangile et jetant dans l’Église des germes funestes de division."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "En effet, avant l’arrivée de certaines gens de l’entourage de Jacques, il mangeait avec les païens ; mais après leur arrivée, il s’esquiva, et se tint à l’écart, par crainte des partisans de la circoncision."
+    },
+    {
+      "id": "gal.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Avec lui, les autres Juifs usèrent aussi de dissimulation, en sorte que Barnabé lui-même s’y laissa entraîner."
+    },
+    {
+      "id": "gal.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Pour moi, voyant qu’ils ne marchaient pas droit selon la vérité de l’Évangile, je dis à Céphas en présence de tous : « Si toi qui es Juif, tu vis à la manière des Gentils et non à la manière des Juifs, comment peux-tu forcer les Gentils à judaïser ? »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Paul, dans les vers. 15-21, continue selon la plupart des exégètes, son discours à Pierre, dont il ne donne plus que les idées principales, sans le reproduire textuellement."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Pour nous, nous sommes Juifs de naissance, et non pécheurs d’entre les Gentils."
+    },
+    {
+      "id": "gal.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Cependant sachant que l’homme est justifié, non par les œuvres de la Loi, mais par la foi dans le Christ Jésus, nous aussi nous avons cru au Christ Jésus, afin d’être justifiés par la foi en lui et non par les œuvres de la Loi ; car nul homme[fn:1] ne sera justifié par les œuvres de la Loi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Nul homme</em> : litt. nulle chair."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Or si, tandis que nous cherchons à être justifiés par le Christ, nous étions nous-mêmes trouvés pécheurs…, le Christ serait-il donc un ministre du péché ? Loin de là ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. Sens : si la foi en J.-C. nous laisse encore <em>pécheurs</em>, c’est-à-dire semblables aux païens ; si elle n’a pas par elle-même, et sans les œuvres de la Loi, la vertu de nous conduire à la justice, il s’ensuit que J.-C. nous aurait entraînés à un abandon coupable de la loi ; il serait comme la cause et comme le ministre de cet état de péché dans lequel les fidèles se trouveraient encore."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car si ce que j’ai détruit, je le rebâtis, je me constitue moi-même prévaricateur,"
+    },
+    {
+      "id": "gal.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "puisque c’est par la Loi que je suis mort à la Loi, afin de vivre pour Dieu. J’ai été crucifié avec le Christ,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. La Loi fait vivre le péché, en donne la conscience, et par suite du péché, toute l’humanité est sujette à la malédiction et à la mort. Le Christ, en montant sur la croix, a pris sur lui cette malédiction ; il est donc mort par, ou à cause de la <em>Loi</em> (Comp. iii, 10 sv.). Or les fidèles lui étant unis par la foi et le baptême, sont entrés en communion de sa mort et de sa résurrection (<a class=\"xr\" href=\"/bible/rom-6-3\">Rom. vi, 3 sv.</a>) ; par conséquent eux aussi sont morts par la Loi, et sont morts à la Loi ; le lien qui les attachait à elle est rompu ; ils vivent de la vie divine, la Loi ne peut plus ni les accuser, ni les convaincre de péché (<a class=\"xr\" href=\"/bible/rom-7-1\">Rom. vii, 1-11</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "et si je vis, ce n’est plus moi qui vis, c’est le Christ qui vit en moi. Ce que je vis maintenant dans la chair, je le vis dans la foi au Fils de Dieu, qui m’a aimé et qui s’est livré lui-même pour moi.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Comp. <a class=\"xr\" href=\"/bible/rom-6-11\">Rom. vi, 11</a> ; <a class=\"xr\" href=\"/bible/rom-8-9\">viii, 9 sv.</a> ; <a class=\"xr\" href=\"/bible/rom-3-17\">Eph. iii, 17</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Je ne rejette pas la grâce de Dieu ; car si la justice s’obtient par la Loi, le Christ est donc mort pour rien."
+    },
+    {
+      "id": "gal.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE. [III, 1 — IV, 31.] DOCTRINE DU SALUT PAR LA FOI."
+    },
+    {
+      "type": "heading",
+      "text": "Chap. iii, 1-18. — Impuissance de la Loi. Appel à leur expérience personnelle (1-7) ; la promesse antérieure à la Loi, son accomplissement dépend de la foi seule (8-14). La promulgation n’a pas changé cette condition (15-18)."
+    },
+    {
+      "id": "gal.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ô Galates insensés ! qui vous a fascinés, vous aux yeux de qui a été tracée l’image de Jésus-Christ crucifié.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 1. Après <em>fascinés</em>, la Vulg. ajoute, pour ne pas obéir à la vérité : ces mots manquent dans les manuscrits grecs, dans l’ancienne italique et dans plusieurs manuscrits de la Vulg. elle-même. Cf. v. 7. Quelques manuscrits ont, comme la Vulgate, in vobis crucifixus, c’est-à-dire « comme s’il eût été crucifié parmi vous »."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Voici seulement ce que je voudrais savoir de vous : Est-ce par les œuvres de la Loi que vous avez reçu l’Esprit, ou par la soumission de la foi ?"
+    },
+    {
+      "id": "gal.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Avez-vous si peu de sens, qu’après avoir commencé par l’esprit, vous finissiez par la chair ?"
+    },
+    {
+      "id": "gal.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Avez-vous fait une telle expérience en vain ? si toutefois c’est en vain."
+    },
+    {
+      "id": "gal.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Celui qui vous confère l’Esprit et qui opère parmi vous des miracles, le fait-il donc par les œuvres de la Loi, ou par la soumission de la foi ?"
+    },
+    {
+      "id": "gal.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "comme il est écrit : « Abraham crut à Dieu, et cela lui fut imputé à justice. »"
+    },
+    {
+      "id": "gal.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Reconnaissez[fn:1] donc que ceux-là sont fils d’Abraham, qui sont de la foi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Reconnaissez</em>, ou bien avec quelques bons manuscrits de la Vulgate, vous reconnaissez."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Aussi l’Écriture, prévoyant que Dieu justifierait les nations par la foi, annonça d’avance à Abraham cette bonne nouvelle : « Toutes les nations seront bénies en toi. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>L’Écriture</em> personnifiée, l’Esprit-Saint parlant par elle (<a class=\"xr\" href=\"/bible/gen-12-3\">Gen. xii, 3</a> ; comp. <a class=\"xr\" href=\"/bible/gen-18-18\">xviii, 18</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "De sorte que ceux qui sont de la foi sont bénis avec le fidèle Abraham."
+    },
+    {
+      "id": "gal.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "En effet tous ceux qui s’appuient sur les œuvres de la Loi sont sous la malédiction ; car il est écrit : « Maudit quiconque n’est pas constant à observer tout ce qui est écrit dans le livre de la Loi. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Citation libre, d’après les Septante, de <a class=\"xr\" href=\"/bible/deu-27-26\">Deut. xxvii, 26</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Or que par la Loi nul ne soit justifié devant Dieu, cela est manifeste, puisque le « juste vivra par la foi. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <a class=\"xr\" href=\"/bible/hab-2-4\">Hab. ii, 4</a>. Comp. <a class=\"xr\" href=\"/bible/rom-1-17\">Rom. i, 17</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Or la Loi ne procède pas de la foi ; mais elle dit : « Celui qui accomplira ces commandements vivra en eux. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <a class=\"xr\" href=\"/bible/lev-18-5\">Lév. xviii, 5</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Le Christ nous a rachetés de la malédiction de la Loi, en se faisant malédiction pour nous, — car il est écrit : « Maudit[fn:1] quiconque est pendu au bois, » —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Maudit…</em> : citation libre, d’après les Septante, de <a class=\"xr\" href=\"/bible/deu-21-23\">Deut. xxi, 23</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "afin que la bénédiction promise à Abraham s’étendît aux nations dans le Christ Jésus, afin que nous pussions recevoir par la foi l’Esprit promis."
+    },
+    {
+      "id": "gal.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Frères, — je parle selon les usages des hommes, — un contrat en bonne forme, bien que l’engagement soit pris par un homme, n’est annulé par personne, et personne n’y ajoute."
+    },
+    {
+      "id": "gal.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Or les promesses[fn:1] ont été faites à Abraham et à sa descendance. On ne dit pas : « Et à ses descendants », comme s’il s’agissait de plusieurs ; mais il dit : « À ta descendance », comme ne parlant que d’un seul, savoir le Christ.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <a class=\"xr\" href=\"/bible/gen-13-15\">Gen. xiii, 15</a> ; xvii, 8. — <em>À ses descendants</em>, litt. à ses descendances. L’Esprit de Dieu, en choisissant un mot qui désigne une unité collective, de préférence à un pluriel, enfants ou descendants, par exemple, indiquait un objet de la promesse collectivement un, savoir le Christ uni à tous ceux qui ne forment avec lui qu’un seul corps, le Christ personnel et le Christ mystique, Jésus-Christ et son Église, dit S. Augustin."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Voici ce que je veux dire : Dieu ayant conclu une alliance en bonne forme, la loi qui est venue quatre cent trente ans après ne la rend pas nulle, de manière à rendre vaine la promesse.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. Le texte reçu ajoute : <em>en vue du Christ</em>. — S. Paul compte les 400 ans à partir du dernier renouvellement de la promesse."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. iii, 19 — iv, 7. Le rôle de la Loi dans l’économie du salut. — Elle a été donnée aux Hébreux comme un pédagogue chargé de les conduire à Jésus-Christ (19-24). La foi nous a affranchis de la tutelle de la Loi (25-29), dont par conséquent le temps est passé (iv, 1-7)."
+    },
+    {
+      "id": "gal.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car si l’héritage s’obtenait par la Loi, il ne viendrait plus d’une promesse ; or, c’est par une promesse que Dieu a fait à Abraham ce don de sa grâce."
+    },
+    {
+      "id": "gal.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Pourquoi donc la Loi ? Elle a été ajoutée à cause des transgressions, jusqu’à ce que vînt « la descendance » à qui la promesse avait été faite ; elle a été promulguée par les anges, par l’entremise d’un médiateur.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <a class=\"xr\" href=\"/bible/rom-5-20\">Rom. v, 20</a> ; <a class=\"xr\" href=\"/bible/rom-7-13\">vii, 7-13</a>. — <em>Les anges</em>, selon une tradition juive, dont la première trace se trouve, <a class=\"xr\" href=\"/bible/deu-33-2\">Deut. xxxiii, 2</a> (LXX) et qui est clairement affirmée dans le N. T. Comp. <a class=\"xr\" href=\"/bible/act-7-53\">Act. vii, 53</a> ; <a class=\"xr\" href=\"/bible/heb-2-2\">Hébr. ii, 2</a>. — D’un médiateur entre Dieu et le peuple, Moïse (<a class=\"xr\" href=\"/bible/deu-5-5\">Deut. v, 5 sv.</a> Comp. <a class=\"xr\" href=\"/bible/deu-9-9\">ix, 9 sv.</a>). S. Paul fait ressortir par là le caractère intermédiaire et subordonné de la Loi."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Or le médiateur n’est pas médiateur d’un seul ; et Dieu est un.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. L’entremise d’un médiateur prouve que l’alliance conclue au pied du Sinaï avait le caractère d’un véritable contrat. Dieu s’obligeait vis-à-vis du peuple hébreu à le bénir sous la condition qu’il observât sa Loi (comp. <a class=\"xr\" href=\"/bible/gal-5-12\">v, 12</a>) ; et c’est en effet à quoi les fils d’Israël s’engagèrent (<a class=\"xr\" href=\"/bible/exo-19-5\">Exod. xix, 5-8</a> ; <a class=\"xr\" href=\"/bible/deu-5-24\">Deut. v, 24 sv.</a>). Au contraire, dans la promesse, Dieu est seul ; il ne contracte aucune dette vis-à-vis de l’homme à qui il promet. La Loi n’a donc pas pu se substituer à la promesse et l’abolir."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "La Loi va-t-elle donc contre les promesses de Dieu ? Loin de là ! S’il eût été donné une loi capable de procurer la vie, la justice viendrait réellement de la loi."
+    },
+    {
+      "id": "gal.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Mais l’Écriture[fn:1] a tout enfermé sous le péché, afin que, par la foi en Jésus-Christ, ce qui avait été promis fût donné à ceux qui croient.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>L’Écriture</em> personnifiée, comme au <a class=\"xr\" href=\"/bible/gal-4-8\">v. 8</a>. (<a class=\"xr\" href=\"/bible/rom-3-10\">Rom. iii, 10 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Avant que vînt la foi, nous étions enfermés sous la garde de la Loi, en vue de la foi qui devait être révélée."
+    },
+    {
+      "id": "gal.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Ainsi la Loi a été notre pédagogue[fn:1] pour nous conduire au Christ, afin que nous fussions justifiés par la foi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "24. Les <em>pédagogues</em>, chez les Grecs et les Romains, étaient ordinairement des esclaves qui accompagnaient partout les enfants confiés à leurs soins, veillaient sur eux et leur apprenaient les premiers éléments des connaissances, jusqu’à ce que l’enfant pût entendre plus tard les leçons de quelque maître renommé. Tel fut exactement le rôle de la loi auprès du peuple juif."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Mais la foi étant venue, nous ne sommes plus sous un pédagogue."
+    },
+    {
+      "id": "gal.3.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Car vous êtes tous fils de Dieu par la foi dans le Christ Jésus.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "26. <em>Dans le Christ Jésus</em>, peut, dans le grec, se joindre à fils de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Vous tous, en effet, qui avez été baptisés dans le Christ,[fn:1] vous avez revêtu le Christ.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "27. <em>Dans le Christ</em> (in Christum), de manière à sortir de la race pécheresse du premier Adam, pour devenir membre du corps mystique de J.-C. — <em>Revêtu le Christ</em> : cette image, familière à S. Paul (<a class=\"xr\" href=\"/bible/rom-13-14\">Rom. xiii, 14</a> ; <a class=\"xr\" href=\"/bible/eph-4-24\">Eph. iv, 24</a> ; <a class=\"xr\" href=\"/bible/col-3-9\">Col. iii, 9 sv.</a>), signifie l’intime communauté de vie et d’esprit dans laquelle l’homme entre avec J.-C. par le baptême."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Il n’y a plus ni Juif ni Grec ; il n’y a plus ni esclave ni homme libre ; il n’y a plus ni homme ni femme : car vous n’êtes tous qu’une personne dans le Christ Jésus.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "28. Comp. <a class=\"xr\" href=\"/bible/col-3-18\">Col. iii, 18</a>. — Une personne (en gr. εἷς, <em>unus</em>, selon les meilleurs manuscrits). La Vulg. a lu in unum. Sens : J.-C. appelle tous les hommes à devenir enfants de Dieu, et il a mérité cette grâce à tous, sans distinction."
+        }
+      ]
+    },
+    {
+      "id": "gal.3.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Et si vous êtes au Christ,[fn:1] vous êtes donc « descendance » d’Abraham, héritiers selon la promesse.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "29. <em>Au Christ</em>, membres de son corps mystique. — <em>Vous êtes</em>, comme lui et en lui, descendance, etc. Comp. ix, 18."
+        }
+      ]
+    },
+    {
+      "id": "gal.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "gal.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Or je dis ceci : Aussi longtemps que l’héritier est enfant, il ne diffère en rien d’un esclave, quoiqu’il soit le maître de tout ;"
+    },
+    {
+      "id": "gal.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "mais il est soumis à des tuteurs et à des curateurs jusqu’au temps marqué par le père."
+    },
+    {
+      "id": "gal.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "De même, nous aussi, quand nous étions enfants, nous étions sous l’esclavage des rudiments du monde."
+    },
+    {
+      "id": "gal.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mais lorsque est venue la plénitude des temps, Dieu a envoyé son Fils, formé d’une femme,[fn:1] né sous la Loi,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 4. <em>Formé d’une femme</em>. Quelques Pères et de bons manuscrits de la Vulgate lisent natum ex muliere au lieu de factum. Quelques manuscrits du texte original portent en effet γεννώμενον au lieu de γενόμενον. La leçon γενόμενον, mieux recommandée par le nombre comme par l’autorité des témoignages, doit être retenue de préférence."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "pour affranchir ceux qui sont sous la Loi, afin de nous conférer l’adoption."
+    },
+    {
+      "id": "gal.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et parce que vous êtes fils,[fn:1] Dieu a envoyé dans vos cœurs l’Esprit de son Fils, lequel crie : Abba ! Père !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <a class=\"xr\" href=\"/bible/rom-8-15\">Rom. viii, 15</a>."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iv, 8-13. — Exhortation et conseils. Ne pas retourner au premier état de servitude (8-11). Souvenir de leur première affection pour l’Apôtre (12-20). L’inutilité de la Loi prouvée par l’histoire figurative des deux fils d’Abraham (21-31)."
+    },
+    {
+      "id": "gal.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ainsi tu n’es plus esclave, tu es fils ; et si tu es fils, tu es aussi héritier, grâce à Dieu."
+    },
+    {
+      "id": "gal.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Autrefois, il est vrai, ne connaissant pas Dieu, vous serviez ceux qui par leur nature ne sont pas dieux ;"
+    },
+    {
+      "id": "gal.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "mais à présent que vous avez connu Dieu, ou plutôt que vous avez été connus de Dieu, comment retournez-vous à ces pauvres et faibles rudiments, auxquels de nouveau vous voulez vous asservir encore ?"
+    },
+    {
+      "id": "gal.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Vous observez les jours, les mois, les temps et les années !"
+    },
+    {
+      "id": "gal.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "J’ai peur pour vous d’avoir travaillé en vain parmi vous."
+    },
+    {
+      "id": "gal.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Devenez comme moi, puisque moi-même je suis comme vous, frères, je vous en supplie. Vous ne m’avez blessé en rien."
+    },
+    {
+      "id": "gal.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quand je vous ai pour la première fois annoncé l’Évangile, vous savez quelle était l’infirmité de ma chair ; et cependant ce qui dans ma chair était une épreuve pour vous,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. Allusion aux persécutions qui affligèrent l’Apôtre et entravèrent son apostolat lors de sa première mission aux Galates (<a class=\"xr\" href=\"/bible/act-13-14\">Act. xiii, 14</a> ; <a class=\"xr\" href=\"/bible/act-19-22\">xix, 22</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "vous ne l’avez ni méprisé ni repoussé ; mais vous m’avez reçu comme un ange de Dieu, comme le Christ Jésus."
+    },
+    {
+      "id": "gal.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Que sont devenus ces heureux sentiments ? Car je vous rends ce témoignage que, s’il eût été possible, vous vous seriez arraché les yeux pour me les donner."
+    },
+    {
+      "id": "gal.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Je serais donc devenu votre ennemi, parce que je vous ai dit la vérité ?"
+    },
+    {
+      "id": "gal.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "L’affection dont ces gens font étalage pour vous, n’est pas bonne, ils veulent vous détacher de nous, afin que vous vous attachiez à eux."
+    },
+    {
+      "id": "gal.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Il est beau d’être l’objet d’une vive affection, quand c’est dans le bien, toujours, et non pas seulement quand je suis présent parmi vous."
+    },
+    {
+      "id": "gal.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Mes petits enfants, pour qui j’éprouve de nouveau les douleurs de l’enfantement, jusqu’à ce que le Christ soit formé en vous ;"
+    },
+    {
+      "id": "gal.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "combien je voudrais être auprès de vous à cette heure et changer de langage, car je suis dans une grande perplexité à votre sujet !"
+    },
+    {
+      "id": "gal.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Dites-moi, vous qui voulez être sous la Loi, n’entendez-vous pas la Loi ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. Vulg., <em>n’avez-vous pas lu</em>, etc. L’usage de lire les livres de l’A. T., la Loi et les Prophètes, avait passé de la Synagogue dans les assemblées chrétiennes. Comp. <a class=\"xr\" href=\"/bible/act-15-21\">Act. xv, 21</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Car il est écrit[fn:1] qu’Abraham eut deux fils, l’un de la servante, l’autre de la femme libre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>Il est écrit</em>, <a class=\"xr\" href=\"/bible/gen-16-15\">Gen. xvi, 15</a> ; <a class=\"xr\" href=\"/bible/gen-21-2\">xxi, 2 sv.</a> — <em>Deux fils</em> : Ismaël, né d’Agar, et Isaac, né de Sara."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Mais le fils de la servante naquit selon la chair, et celui de la femme libre en vertu de la promesse."
+    },
+    {
+      "id": "gal.4.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Ces choses ont un sens allégorique ; car ces femmes sont deux alliances. L’une, du mont Sinaï, enfantant pour la servitude : c’est Agar,"
+    },
+    {
+      "id": "gal.4.25",
+      "type": "verse",
+      "num": 25,
+      "text": "— car Sinaï est une montagne en Arabie — elle correspond à la Jérusalem actuelle, laquelle est esclave, elle et ses enfants.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. D’après d’autres manuscrits : <em>Cette Agar, c’est le mont Sinaï en Arabie ; elle correspond à</em>, ressemble, va de pair avec la Jérusalem actuelle (avant la venue du Messie) centre du mosaïsme, dont les fils sont assujettis à la Loi. — Descendants d’Ismaël, le fils d’Agar et d’Abraham (<a class=\"xr\" href=\"/bible/gen-21-12\">Gen. xxi, 12 sv</a>.), et exclus dans la personne de leur père de l’héritage promis à Abraham, les Arabes habitaient la région où se trouve le Sinaï (<a class=\"xr\" href=\"/bible/gen-21-21\">Gen. xxi, 21</a> ; <a class=\"xr\" href=\"/bible/gen-25-18\">xxv, 18</a>). Dans le dessein de la Providence l’alliance mosaïque devait enseigner aux fils d’Israël, par son origine même, qu’elle était une alliance de servitude, ne donnant pas droit par elle-même à l’héritage des promesses."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Mais la Jérusalem d’en haut est libre : c’est elle qui est notre mère ;"
+    },
+    {
+      "id": "gal.4.27",
+      "type": "verse",
+      "num": 27,
+      "text": "car il est écrit : « Réjouis-toi, stérile, toi qui n’enfantais point ! Éclate en cris de joie et d’allégresse, toi qui ne connaissais pas les douleurs de l’enfantement ! Car les enfants de la délaissée seront plus nombreux que les enfants de celle qui avait l’époux. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "27. <a class=\"xr\" href=\"/bible/isa-54-1\">Is. liv, 1</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Pour vous,[fn:1] frères, vous êtes, à la manière d’Isaac, enfants de la promesse.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "28. <em>Pour vous</em>, autrefois païens, aujourd’hui membres de J.-C. par la foi et le baptême, vous êtes (Vulg. et qq. mss. pour nous… nous sommes) enfants d’Abraham."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Mais de même qu’alors celui qui était né selon la chair persécutait celui qui était né selon l’Esprit, ainsi en est-il encore maintenant.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "29. <a class=\"xr\" href=\"/bible/gen-21-9\">Gen. xxi, 9</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Mais que dit l’Écriture ?[fn:1] « Chasse l’esclave et son fils, car le fils de l’esclave ne saurait hériter avec le fils de la femme libre. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "30. <em>L’Écriture</em>, <a class=\"xr\" href=\"/bible/gen-21-10\">Gen. xxi, 10</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.4.31",
+      "type": "verse",
+      "num": 31,
+      "text": "C’est pourquoi, frères, nous ne sommes pas enfants de la servante, mais de la femme libre.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "31. Les vers. iv, 31 et v, 1, offrent de nombreuses variantes. Dans la Vulgate, le premier membre de phrase de v, 1, est rattaché à iv, 31, avec ce sens : <em>Cette liberté, c’est du Christ que nous l’avons reçue</em>."
+        }
+      ]
+    },
+    {
+      "id": "gal.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "TROISIÈME PARTIE. [V — VI.] LIBERTÉ CHRÉTIENNE : USAGE ET ABUS."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. v. — Inutilité et danger du judaïsme : la foi (1-6). Paroles sévères contre les prédicateurs judaïsants (7-12). Pratiquer la charité (13-15). La chair et l’esprit (16-25)."
+    },
+    {
+      "id": "gal.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Dans la liberté par laquelle le Christ nous a affranchis, tenez ferme, et ne vous laissez pas mettre de nouveau sous le joug de la servitude."
+    },
+    {
+      "id": "gal.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "C’est moi, Paul, qui vous le dis : Si vous vous faites circoncire, le Christ ne vous servira de rien."
+    },
+    {
+      "id": "gal.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Au contraire, je déclare encore une fois à tout homme qui se fait circoncire, qu’il est tenu d’accomplir la Loi tout entière."
+    },
+    {
+      "id": "gal.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Vous n’avez plus rien de commun avec le Christ, vous tous qui cherchez la justification dans la Loi ; vous êtes déchus de la grâce."
+    },
+    {
+      "id": "gal.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Nous, c’est de la foi, par l’Esprit, que nous attendons l’espérance de la justice."
+    },
+    {
+      "id": "gal.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car dans le Christ Jésus ni circoncision ni incirconcision n’ont de valeur, mais la foi qui est agissante par la charité."
+    },
+    {
+      "id": "gal.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vous couriez si bien : qui vous a arrêtés, pour vous empêcher d’obéir à la vérité ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 7. Image familière à S. Paul (<a class=\"xr\" href=\"/bible/1co-9-24\">I Cor. ix, 24</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cette persuasion ne vient pas de celui qui vous appelle."
+    },
+    {
+      "id": "gal.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Un peu de levain fait fermenter toute la pâte.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. Proverbe également familier à S. Paul (<a class=\"xr\" href=\"/bible/2co-5-6\">II Cor. v, 6</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "J’ai cette confiance en vous dans le Seigneur, que vous ne penserez pas autrement ; mais celui qui met le trouble parmi vous, en portera la peine, quel qu’il soit."
+    },
+    {
+      "id": "gal.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Pour moi, mes frères, s’il est vrai que je prêche encore la circoncision, pourquoi suis-je encore persécuté ? Le scandale de la croix a donc été levé !"
+    },
+    {
+      "id": "gal.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ah ! qu’ils se fassent plutôt mutiler complètement ceux qui vous troublent !"
+    },
+    {
+      "id": "gal.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Pour vous, mes frères, vous avez été appelés à la liberté ; seulement ne faites pas de cette liberté un prétexte pour vivre selon la chair ; mais, rendez-vous, par la charité, serviteurs les uns des autres."
+    },
+    {
+      "id": "gal.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car toute la Loi est contenue dans un seul mot : « Tu aimeras ton prochain comme toi-même. »"
+    },
+    {
+      "id": "gal.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mais si vous vous mordez et vous dévorez les uns les autres, prenez garde que vous ne soyez détruits les uns par les autres."
+    },
+    {
+      "id": "gal.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Je dis donc : « Marchez selon l’esprit ; et vous n’accomplirez pas les convoitises de la chair.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>L’esprit</em> désigne souvent dans S. Paul l’esprit de l’homme nouveau éclairé et fortifié par l’Esprit-Saint (<a class=\"xr\" href=\"/bible/rom-8-4\">Rom. viii, 4</a>). La chair, le principe de toute concupiscence (voy. <a class=\"xr\" href=\"/bible/1co-15-44\">I Cor. xv, 44</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Car la chair a des désirs contraires à ceux de l’esprit, et l’esprit en a de contraires à ceux de la chair ; ils sont opposés l’un à l’autre, de telle sorte que vous ne faites pas ce que vous voulez."
+    },
+    {
+      "id": "gal.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mais si vous êtes conduits par l’esprit, vous n’êtes plus sous la Loi."
+    },
+    {
+      "id": "gal.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Or les œuvres de la chair sont manifestes : ce sont l’impudicité, l’impureté, le libertinage,"
+    },
+    {
+      "id": "gal.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "l’idolâtrie, les maléfices, les inimitiés, les contentions, les jalousies, les emportements, les disputes, les dissensions, les sectes,"
+    },
+    {
+      "id": "gal.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "l’envie, [les meurtres], l’ivrognerie, les excès de table, et autres choses semblables. Je vous préviens, comme je l’ai déjà fait, que ceux qui commettent de telles choses n’hériteront pas du royaume de Dieu."
+    },
+    {
+      "id": "gal.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Le fruit de l’Esprit, au contraire, c’est la charité, la joie, la paix, la patience, la mansuétude, la bonté, la fidélité,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22-23. La Vulgate ajoute <em>la longanimité</em> et la modestie, et met chasteté au lieu de tempérance."
+        }
+      ]
+    },
+    {
+      "id": "gal.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "la douceur, la tempérance. Contre de pareils fruits, il n’y a pas de loi."
+    },
+    {
+      "id": "gal.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Ceux qui sont à Jésus-Christ ont crucifié la chair avec ses passions et ses convoitises."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. v, 26 — vi, 10. Avis pratiques. Support mutuel (v, 26 — vi, 1-6). Semer pour recueillir (7-10)."
+    },
+    {
+      "id": "gal.5.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Si nous vivons par l’esprit, marchons aussi par l’esprit."
+    },
+    {
+      "id": "gal.5.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Ne cherchons pas une vaine gloire en nous provoquant les uns les autres, en nous portant mutuellement envie.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "26. Nous rattachons ce verset à la série d’exhortations particulières qui commencent le chapitre suivant."
+        }
+      ]
+    },
+    {
+      "id": "gal.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "gal.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Frères, lors même qu’un homme se serait laissé surprendre à quelque faute, vous qui êtes spirituels, redressez-le avec un esprit de douceur, prenant garde à vous-mêmes, de peur que vous ne tombiez aussi en tentation.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VI, 1. Comp. <a class=\"xr\" href=\"/bible/mat-18-15\">Matth. xviii, 15</a> ; <a class=\"xr\" href=\"/bible/1co-10-12\">I Cor. x, 12</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Portez les fardeaux les uns des autres, et vous accomplirez ainsi la parole du Christ ;"
+    },
+    {
+      "id": "gal.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "car si quelqu’un croit être quelque chose, alors qu’il n’est rien, il s’abuse lui-même."
+    },
+    {
+      "id": "gal.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Que chacun examine ses propres œuvres, et alors il aura sujet de se glorifier pour lui seul, et non en se comparant à autrui ;"
+    },
+    {
+      "id": "gal.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "car chacun aura son propre fardeau à porter."
+    },
+    {
+      "id": "gal.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Que celui à qui on enseigne la parole fasse part de tous ses biens à celui qui l’enseigne."
+    },
+    {
+      "id": "gal.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ne vous y trompez pas : on ne se rit pas de Dieu."
+    },
+    {
+      "id": "gal.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ce qu’on aura semé,[fn:1] on le moissonnera. Celui qui sème dans sa chair moissonnera, de la chair, la corruption ; celui qui sème dans l’esprit moissonnera, de l’esprit, la vie éternelle.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Ce qu’on aura semé</em> : proverbe. Comp. <a class=\"xr\" href=\"/bible/job-4-8\">Job, iv, 8</a> ; <a class=\"xr\" href=\"/bible/pro-22-8\">Prov. xxii, 8</a> ; <a class=\"xr\" href=\"/bible/hos-8-7\">Osée, viii, 7</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ne nous lassons point de faire le bien ; car nous moissonnerons en son temps, si nous ne nous relâchons pas.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. Comp. <a class=\"xr\" href=\"/bible/jam-5-7\">Jac. v, 7</a>."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "ÉPILOGUE."
+    },
+    {
+      "type": "heading",
+      "text": "Conclusion et salut final, (vi, 11-18)."
+    },
+    {
+      "id": "gal.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ainsi donc, pendant que nous en avons le temps, faisons le bien envers tous, et surtout envers les frères dans la foi."
+    },
+    {
+      "id": "gal.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Voyez quelles lettres j’ai tracées pour vous de ma propre main ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>De ma propre main</em>. Il avait dicté, comme à l’ordinaire, le reste de l’épître. Ce serait, d’après plusieurs exégètes, une allusion aux grands caractères que l’obligent à tracer la faiblesse de sa vue et sa maladie."
+        }
+      ]
+    },
+    {
+      "id": "gal.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Tous ceux qui veulent gagner les bonnes grâces des hommes, ce sont ceux-là qui vous contraignent à vous faire circoncire, à l’unique fin de n’être pas persécutés pour la croix du Christ."
+    },
+    {
+      "id": "gal.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car ces circoncis, n’observent pas eux-mêmes la Loi ; mais ils veulent que vous receviez la circoncision, afin de se glorifier en votre chair. —"
+    },
+    {
+      "id": "gal.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Pour moi, Dieu me garde de me glorifier, si ce n’est dans la croix de Notre Seigneur Jésus-Christ, par qui le monde est crucifié pour moi, comme je le suis pour le monde !"
+    },
+    {
+      "id": "gal.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car [en Jésus-Christ] la circoncision n’est rien, l’incirconcision n’est rien ; ce qui est, tout, c’est d’être une nouvelle créature.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. Comp. <a class=\"xr\" href=\"/bible/2co-5-17\">II Cor. v, 17</a> ; <a class=\"xr\" href=\"/bible/eph-2-15\">Eph. ii, 15</a>."
+        }
+      ]
+    },
+    {
+      "id": "gal.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Paix et miséricorde sur tous ceux qui suivront cette règle,[fn:1] et sur l’Israël de Dieu !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Cette règle</em>, le principe de conduite énoncé au vers. 15. — <em>L’Israël de Dieu</em>, les chrétiens de Galatie, par opposition à l’Israël selon la chair (comp. <a class=\"xr\" href=\"/bible/psa-124-5\">Ps. cxxv (124), 5</a> ; <a class=\"xr\" href=\"/bible/1co-10-18\">I Cor. x, 18</a>)."
+        }
+      ]
+    },
+    {
+      "id": "gal.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Au reste, que personne désormais ne me suscite plus d’embarras ; car je porte[fn:1] sur mon corps les stigmates de Jésus.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Je porte</em>, dans les cicatrices des coups de fouet et de bâton que j’ai reçus pour la cause de l’Évangile, les stigmates, ou marques de Jésus : allusion aux caractères que portaient imprimés sur leurs corps les esclaves. L’Apôtre témoigne par là qu’il est à Jésus et que nul autre n’a droit sur lui."
+        }
+      ]
+    },
+    {
+      "id": "gal.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Frères, que la grâce de notre Seigneur Jésus-Christ soit avec votre esprit ! Amen !"
+    }
+  ]
+}

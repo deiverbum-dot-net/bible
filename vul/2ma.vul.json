@@ -1,0 +1,3435 @@
+{
+  "docId": "2ma",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "2ma.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "2ma.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fratribus qui sunt per Aegyptum Judaeis, salutem dicunt fratres qui sunt in Jerosolymis Judaei, et qui in regione Judaeae, et pacem bonam."
+    },
+    {
+      "id": "2ma.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Benefaciat vobis Deus, et meminerit testamenti sui, quod locutus est ad Abraham, et Isaac, et Jacob servorum suorum fidelium:"
+    },
+    {
+      "id": "2ma.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et det vobis cor omnibus ut colatis eum, et faciatis ejus voluntatem, corde magno et animo volenti."
+    },
+    {
+      "id": "2ma.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Adaperiat cor vestrum in lege sua, et in praeceptis suis, et faciat pacem."
+    },
+    {
+      "id": "2ma.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Exaudiat orationes vestras, et reconcilietur vobis, nec vos deserat in tempore malo."
+    },
+    {
+      "id": "2ma.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et nunc hic sumus orantes pro vobis."
+    },
+    {
+      "id": "2ma.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Regnante Demetrio, anno centesimo sexagesimo nono, nos Judaei scripsimus vobis in tribulatione et impetu qui supervenit nobis in istis annis, ex quo recessit Jason a sancta terra, et a regno."
+    },
+    {
+      "id": "2ma.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Portam succenderunt, et effuderunt sanguinem innocentem: et oravimus ad Dominum, et exauditi sumus, et obtulimus sacrificium et similaginem, et accendimus lucernas, et proposuimus panes."
+    },
+    {
+      "id": "2ma.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et nunc frequentate dies scenopegiae mensis Casleu."
+    },
+    {
+      "id": "2ma.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Anno centesimo octogesimo octavo, populus qui est Jerosolymis et in Judaea, senatusque et Judas, Aristobolo magistro Ptolemaei regis, qui est de genere christorum sacerdotum, et his qui in Aegypto sunt Judaeis, salutem et sanitatem."
+    },
+    {
+      "id": "2ma.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "De magnis periculis a Deo liberati, magnifice gratias agimus ipsi, utpote qui adversus talem regem dimicavimus."
+    },
+    {
+      "id": "2ma.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ipse enim ebullire fecit de Perside eos qui pugnaverunt contra nos et sanctam civitatem."
+    },
+    {
+      "id": "2ma.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Nam cum in Perside esset dux ipse, et cum ipso immensus exercitus, cecidit in templo Naneae, consilio deceptus sacerdotum Naneae."
+    },
+    {
+      "id": "2ma.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Etenim cum ea habitaturus venit ad locum Antiochus et amici ejus, et ut acciperet pecunias multas dotis nomine."
+    },
+    {
+      "id": "2ma.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Cumque proposuissent eas sacerdotes Naneae, et ipse cum paucis ingressus esset intra ambitum fani, clauserunt templum,"
+    },
+    {
+      "id": "2ma.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "cum intrasset Antiochus: apertoque occulto aditu templi, mittentes lapides percusserunt ducem et eos qui cum eo erant: et diviserunt membratim, et capitibus amputatis foras projecerunt."
+    },
+    {
+      "id": "2ma.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Per omnia benedictus Deus, qui tradidit impios."
+    },
+    {
+      "id": "2ma.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Facturi igitur quinta et vigesima die mensis Casleu purificationem templi, necessarium duximus significare vobis: ut et vos quoque agatis diem scenopegiae, et diem ignis, qui datus est quando Nehemias aedificato templo et altari obtulit sacrificia."
+    },
+    {
+      "id": "2ma.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Nam cum in Persidem ducerentur patres nostri, sacerdotes qui tunc cultores Dei erant, acceptum ignem de altari occulte absconderunt in valle, ubi erat puteus altus et siccus, et in eo contutati sunt eum, ita ut omnibus ignotus esset locus."
+    },
+    {
+      "id": "2ma.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Cum autem praeterissent anni multi, et placuit Deo ut mitteretur Nehemias a rege Persidis, nepotes sacerdotum illorum qui absconderant, misit ad requirendum ignem: et sicut narraverunt nobis, non invenerunt ignem, sed aquam crassam."
+    },
+    {
+      "id": "2ma.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et jussit eos haurire, et afferre sibi: et sacrificia quae imposita erant, jussit sacerdos Nehemias aspergi ipsa aqua: et ligna, et quae erant superposita."
+    },
+    {
+      "id": "2ma.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Utque hoc factum est, et tempus affuit quo sol refulsit, qui prius erat in nubilo, accensus est ignis magnus, ita ut omnes mirarentur."
+    },
+    {
+      "id": "2ma.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Orationem autem faciebant omnes sacerdotes, dum consummaretur sacrificium, Jonatha inchoante, ceteris autem respondentibus."
+    },
+    {
+      "id": "2ma.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et Nehemiae erat oratio hunc habens modum: Domine Deus omnium creator, terribilis et fortis, justus et misericors, qui solus est bonus rex,"
+    },
+    {
+      "id": "2ma.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "solus praestans, solus justus et omnipotens et aeternus, qui liberas Israël de omni malo; qui fecisti patres electos, et sanctificasti eos:"
+    },
+    {
+      "id": "2ma.1.26",
+      "type": "verse",
+      "num": 26,
+      "text": "accipe sacrificium pro universo populo tuo Israël, et custodi partem tuam, et sanctifica."
+    },
+    {
+      "id": "2ma.1.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Congrega dispersionem nostram, libera eos qui serviunt gentibus, et contemptos et abominatos respice, ut sciant gentes quia tu es Deus noster."
+    },
+    {
+      "id": "2ma.1.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Afflige opprimentes nos, et contumeliam facientes in superbia."
+    },
+    {
+      "id": "2ma.1.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Constitue populum tuum in loco sancto tuo, sicut dixit Moyses."
+    },
+    {
+      "id": "2ma.1.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Sacerdotes autem psallebant hymnos usquequo consumptum esset sacrificium."
+    },
+    {
+      "id": "2ma.1.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Cum autem consumptum esset sacrificium, ex residua aqua Nehemias jussit lapides majores perfundi."
+    },
+    {
+      "id": "2ma.1.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Quod ut factum est, ex eis flamma accensa est: sed ex lumine quod refulsit ab altari, consumpta est."
+    },
+    {
+      "id": "2ma.1.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Ut vero manifestata est res, renuntiatum est regi Persarum quod in loco in quo ignem absconderent hi qui translati fuerant sacerdotes, aqua apparuit, de qua Nehemias, et qui cum eo erant, purificaverunt sacrificia."
+    },
+    {
+      "id": "2ma.1.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Considerans autem rex, et rem diligenter examinans, fecit ei templum, ut probaret quod factum erat:"
+    },
+    {
+      "id": "2ma.1.35",
+      "type": "verse",
+      "num": 35,
+      "text": "et cum probasset, sacerdotibus donavit multa bona, et alia atque alia munera: et accipiens manu sua, tribuebat eis."
+    },
+    {
+      "id": "2ma.1.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Appellavit autem Nehemias hunc locum Nephthar, quod interpretatur Purificatio: vocatur autem apud plures Nephi."
+    },
+    {
+      "id": "2ma.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "2ma.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Invenitur autem in descriptionibus Jeremiae prophetae, quod jussit eos ignem accipere qui transmigrabant, ut significatum est, et ut mandavit transmigratis."
+    },
+    {
+      "id": "2ma.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et dedit illis legem, ne obliviscerentur praecepta Domini, et non exerrarent mentibus, videntes simulacra aurea et argentea, et ornamenta eorum."
+    },
+    {
+      "id": "2ma.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et alia hujusmodi dicens, hortabatur ne legem amoverent a corde suo."
+    },
+    {
+      "id": "2ma.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Erat autem in ipsa scriptura, quomodo tabernaculum et arcam jussit propheta divino responso ad se facto comitari secum, usquequo exiit in montem in quo Moyses ascendit, et vidit Dei haereditatem."
+    },
+    {
+      "id": "2ma.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et veniens ibi Jeremias, invenit locum speluncae: et tabernaculum, et arcam, et altare incensi intulit illuc, et ostium obstruxit."
+    },
+    {
+      "id": "2ma.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et accesserunt quidam simul, qui sequebantur, ut notarent sibi locum: et non potuerunt invenire."
+    },
+    {
+      "id": "2ma.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ut autem cognovit Jeremias, culpans illos dixit: Quod ignotus erit locus donec congreget Deus congregationem populi, et propitius fiat:"
+    },
+    {
+      "id": "2ma.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et tunc Dominus ostendet haec, et apparebit majestas Domini, et nubes erit, sicut et Moysi manifestabatur, et sicut cum Salomon petiit ut locus sanctificaretur magno Deo, manifestabat haec."
+    },
+    {
+      "id": "2ma.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Magnifice etenim sapientiam tractabat: et ut sapientiam habens, obtulit sacrificium dedicationis et consummationis templi."
+    },
+    {
+      "id": "2ma.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Sicut et Moyses orabat ad Dominum, et descendit ignis de caelo et consumpsit holocaustum, sic et Salomon oravit, et descendit ignis de caelo et consumpsit holocaustum."
+    },
+    {
+      "id": "2ma.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et dixit Moyses: Eo quod non sit comestum quod erat pro peccato, consumptum est."
+    },
+    {
+      "id": "2ma.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Similiter et Salomon octo diebus celebravit dedicationem."
+    },
+    {
+      "id": "2ma.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Inferebantur autem in descriptionibus et commentariis Nehemiae haec eadem: et ut construens bibliothecam congregavit de regionibus libros et prophetarum et David, et epistolas regum, et de donariis."
+    },
+    {
+      "id": "2ma.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Similiter autem et Judas ea quae deciderant per bellum quod nobis acciderat, congregavit omnia, et sunt apud nos."
+    },
+    {
+      "id": "2ma.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Si ergo desideratis haec, mittite qui perferant vobis."
+    },
+    {
+      "id": "2ma.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Acturi itaque purificationem scripsimus vobis: bene ergo facietis, si egeritis hos dies."
+    },
+    {
+      "id": "2ma.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Deus autem, qui liberavit populum suum, et reddidit haereditatem omnibus, et regnum, et sacerdotium, et sanctificationem,"
+    },
+    {
+      "id": "2ma.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "sicut promisit in lege, speramus quod cito nostri miserebitur, et congregavit de sub caelo in locum sanctum."
+    },
+    {
+      "id": "2ma.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Eripuit enim nos de magnis periculis, et locum purgavit."
+    },
+    {
+      "id": "2ma.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "De Juda vero Machabaeo, et fratribus ejus, et de templi magni purificatione, et de arae dedicatione,"
+    },
+    {
+      "id": "2ma.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "sed et de praeliis quae pertinent ad Antiochum Nobilem et filium ejus Eupatorem,"
+    },
+    {
+      "id": "2ma.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "et de illuminationibus quae de caelo factae sunt ad eos qui pro Judaeis fortiter fecerunt, ita ut universam regionem, cum pauci essent, vindicarent, et barbaram multitudinem fugarent,"
+    },
+    {
+      "id": "2ma.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "et famosissimum in toto orbe templum recuperarent, et civitatem liberarent, et leges quae abolitae erant, restituerentur, Domino cum omni tranquillitate propitio facto illis."
+    },
+    {
+      "id": "2ma.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Itemque ab Jasone Cyrenaeo quinque libris comprehensa tentavimus nos uno volumine breviare."
+    },
+    {
+      "id": "2ma.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Considerantes enim multitudinem librorum, et difficultatem volentibus aggredi narrationes historiarum propter multitudinem rerum,"
+    },
+    {
+      "id": "2ma.2.26",
+      "type": "verse",
+      "num": 26,
+      "text": "curavimus volentibus quidem legere, ut esset animi oblectatio: studiosis vero, ut facilius possint memoriae commendare: omnibus autem legentibus utilitas conferatur."
+    },
+    {
+      "id": "2ma.2.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et nobis quidem ipsis, qui hoc opus breviandi causa suscepimus, non facilem laborem, immo vero negotium plenum vigiliarum et sudoris assumpsimus."
+    },
+    {
+      "id": "2ma.2.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Sicut hi qui praeparant convivium, et quaerunt aliorum voluntati parere propter multorum gratiam, libenter laborem sustinemus."
+    },
+    {
+      "id": "2ma.2.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Veritatem quidem de singulis auctoribus concedentes, ipsi autem secundum datam formam brevitati studentes."
+    },
+    {
+      "id": "2ma.2.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Sicut enim novae domus architecto de universa structura curandum est; ei vero qui pingere curat, quae apta sunt ad ornatum exquirenda sunt: ita aestimandum est et in nobis."
+    },
+    {
+      "id": "2ma.2.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Etenim intellectum colligere, et ordinare sermonem, et curiosius partes singulas quasque disquirere, historiae congruit auctori:"
+    },
+    {
+      "id": "2ma.2.32",
+      "type": "verse",
+      "num": 32,
+      "text": "brevitatem vero dictionis sectari, et executiones rerum vitare, brevianti concedendum est."
+    },
+    {
+      "id": "2ma.2.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Hinc ergo narrationem incipiemus: de praefatione tantum dixisse sufficiat. Stultum etenim est ante historiam effluere, in ipsa autem historia succingi."
+    },
+    {
+      "id": "2ma.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "2ma.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Igitur cum sancta civitas habitaretur in omni pace, leges etiam adhuc optime custodirentur, propter Oniae pontificis pietatem, et animos odio habentes mala,"
+    },
+    {
+      "id": "2ma.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "fiebat ut et ipsi reges et principes locum summo honore dignum ducerent, et templum maximis muneribus illustrarent:"
+    },
+    {
+      "id": "2ma.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "ita ut Seleucus Asiae rex de redditibus suis praestaret omnes sumptus ad ministerium sacrificiorum pertinentes."
+    },
+    {
+      "id": "2ma.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Simon autem de tribu Benjamin, praepositus templi constitutus, contendebat, obsistente sibi principe sacerdotum, iniquum aliquid in civitate moliri."
+    },
+    {
+      "id": "2ma.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Sed cum vincere Oniam non posset, venit ad Apollonium Tharsaeae filium, qui eo tempore erat dux Coelesyriae et Phoenicis:"
+    },
+    {
+      "id": "2ma.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et nuntiavit ei pecuniis innumerabilibus plenum esse aerarium Jerosolymis, et communes copias immensas esse, quae non pertinent ad rationem sacrificiorum: esse autem possibile sub potestate regis cadere universa."
+    },
+    {
+      "id": "2ma.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Cumque retulisset ad regem Apollonius de pecuniis quae delatae erant, illae accitum Heliodorum, qui erat super negotia ejus, misit, cum mandatis ut praedictam pecuniam transportaret."
+    },
+    {
+      "id": "2ma.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Statimque Heliodorus iter est agressus, specie quidem quasi per Coelesyriam et Phoenicen civitates esset peragraturus, re vera autem regis propositum perfecturus."
+    },
+    {
+      "id": "2ma.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Sed cum venisset Jerosolymam, et benigne a summo sacerdote in civitate esset exceptus, narravit de dato indicio pecuniarum, et cujus rei gratia adesset, aperuit: interrogabat autem si vere haec ita essent."
+    },
+    {
+      "id": "2ma.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tunc summus sacerdos ostendit deposita esse haec, et victualia viduarum et pupillorum:"
+    },
+    {
+      "id": "2ma.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "quaedam vero esse Hircani Tobiae viri valde eminentis, in his quae detulerat impius Simon: universa autem argenti talenta esse quadringenta, et auri ducenta:"
+    },
+    {
+      "id": "2ma.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "decipi vero eos qui credidissent loco et templo quod per universum mundum honoratur pro sui veneratione et sanctitate, omnino impossibile esse."
+    },
+    {
+      "id": "2ma.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "At ille pro his quae habebat in mandatis a rege, dicebat omni genere regi ea esse deferenda."
+    },
+    {
+      "id": "2ma.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Constituta autem die, intrabat de his Heliodorus ordinaturus. Non modica vero per universam civitatem erat trepidatio."
+    },
+    {
+      "id": "2ma.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Sacerdotes autem ante altare cum stolis sacerdotalibus jactaverunt se, et invocabant de caelo eum qui de depositis legem posuit, ut his qui deposuerant ea salva custodiret."
+    },
+    {
+      "id": "2ma.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Jam vero qui videbat summi sacerdotis vultum, mente vulnerabatur: facies enim et color immutatus declarabat internum animi dolorem:"
+    },
+    {
+      "id": "2ma.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "circumfusa enim erat moestitia quaedam viro, et horror corporis, per quem manifestus aspicientibus dolor cordis ejus efficiebatur."
+    },
+    {
+      "id": "2ma.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Alii etiam gregatim de domibus confluebant, publica supplicatione obsecrantes, pro eo quod in contemptum locus esset venturus."
+    },
+    {
+      "id": "2ma.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Accinctaeque mulieres ciliciis pectus, per plateas confluebant: sed et virgines quae conclusae erant, procurrebant ad Oniam, aliae autem ad muros, quaedam vero per fenestras aspiciebant:"
+    },
+    {
+      "id": "2ma.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "universae autem protendentes manus in caelum, deprecabantur:"
+    },
+    {
+      "id": "2ma.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "erat enim misera commistae multitudinis, et magni sacerdotis in agone constituti exspectatio."
+    },
+    {
+      "id": "2ma.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et hi quidem invocabant omnipotentem Deum, ut credita sibi his qui crediderant, cum omni integritate conservarentur."
+    },
+    {
+      "id": "2ma.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Heliodorus autem, quod decreverat, perficiebat eodem loco ipse cum satellitibus circa aerarium praesens."
+    },
+    {
+      "id": "2ma.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Sed spiritus omnipotentis Dei magnam fecit suae ostensionis evidentiam, ita ut omnes qui ausi fuerant parere ei, ruentes Dei virtute, in dissolutionem et formidinem converterentur."
+    },
+    {
+      "id": "2ma.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Apparuit enim illis quidam equus terribilem habens sessorem, optimis operimentis adornatus: isque cum impetu Heliodoro priores calces elisit: qui autem ei sedebat, videbatur arma habere aurea."
+    },
+    {
+      "id": "2ma.3.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Alii etiam apparuerunt duo juvenes virtute decori, optimi gloria, speciosique amictu: qui circumsteterunt eum, et ex utraque parte flagellabant, sine intermissione multis plagis verberantes."
+    },
+    {
+      "id": "2ma.3.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Subito autem Heliodorus concidit in terram, eumque multa caligine circumfusum rapuerunt, atque in sella gestatoria positum ejecerunt."
+    },
+    {
+      "id": "2ma.3.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Et is, qui cum multis cursoribus et satellitibus praedictum ingressus est aerarium, portabatur nullo sibi auxilium ferente, manifesta Dei cognita virtute:"
+    },
+    {
+      "id": "2ma.3.29",
+      "type": "verse",
+      "num": 29,
+      "text": "et ille quidem per divinam virtutem jacebat mutus, atque omni spe et salute privatus."
+    },
+    {
+      "id": "2ma.3.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Hi autem Dominum benedicebant, quia magnificabat locum suum: et templum, quod paulo ante timore ac tumultu erat plenum, apparente omnipotente Domino, gaudio et laetitia impletum est."
+    },
+    {
+      "id": "2ma.3.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Tunc vero ex amicis Heliodori quidam rogabant confestim Oniam, ut invocaret Altissimum ut vitam donaret ei qui in supremo spiritu erat constitutus."
+    },
+    {
+      "id": "2ma.3.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Considerans autem summus sacerdos ne forte rex suspicaretur malitiam aliquam ex Judaeis circa Heliodorum consummatum, obtulit pro salute viri hostiam salutarem."
+    },
+    {
+      "id": "2ma.3.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Cumque summus sacerdos exoraret, iidem juvenes eisdem vestibus amicti astantes Heliodoro, dixerunt: Oniae sacerdoti gratias age: nam propter eum Dominus tibi vitam donavit."
+    },
+    {
+      "id": "2ma.3.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Tu autem a Deo flagellatus, nuntia omnibus magnalia Dei, et potestatem. Et his dictis, non comparuerunt."
+    },
+    {
+      "id": "2ma.3.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Heliodorus autem, hostia Deo oblata, et votis magnis promissis ei qui vivere illi concessit, et Oniae gratias agens, recepto exercitu, repedabat ad regem."
+    },
+    {
+      "id": "2ma.3.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Testabatur autem omnibus ea quae sub oculis suis viderat opera magni Dei."
+    },
+    {
+      "id": "2ma.3.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Cum autem rex interrogasset Heliodorum, quis esset aptus adhuc semel Jerosolymam mitti, ait:"
+    },
+    {
+      "id": "2ma.3.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Si quem habes hostem, aut regni tui insidiatorem, mitte illuc, et flagellatum eum recipies, si tamen evaserit: eo quod in loco sit vere Dei quaedam virtus."
+    },
+    {
+      "id": "2ma.3.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Nam ipse, qui habet in caelis habitationem, visitator et adjutor est loci illius, et venientes ad malefaciendum percutit ac perdit."
+    },
+    {
+      "id": "2ma.3.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Igitur de Heliodoro et aerarii custodia ita res se habet."
+    },
+    {
+      "id": "2ma.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "2ma.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Simon autem praedictus, pecuniarum et patriae delator, male loquebatur de Onia, tamquam ipse Heliodorum instigasset ad haec, et ipse fuisset incentor malorum:"
+    },
+    {
+      "id": "2ma.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "provisoremque civitatis, ac defensorem gentis suae, et aemulatorem legis Dei, audebat insidiatorem regni dicere."
+    },
+    {
+      "id": "2ma.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sed cum inimicitiae in tantum procederent ut etiam per quosdam Simonis necessarios homicidia fierent,"
+    },
+    {
+      "id": "2ma.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "considerans Onias periculum contentionis, et Apollonium insanire, utpote ducem Coelesyriae et Phoenicis, ad augendam malitiam Simonis ad regem se contulit,"
+    },
+    {
+      "id": "2ma.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "non ut civium accusator, sed communem utilitatem apud semetipsum universae multitudinis considerans."
+    },
+    {
+      "id": "2ma.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Videbat enim sine regali providentia impossibile esse pacem rebus dari, nec Simonem posse cessare a stultitia sua."
+    },
+    {
+      "id": "2ma.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Sed post Seleuci vitae excessum, cum suscepisset regnum Antiochus, qui Nobilis appellabatur, ambiebat Jason frater Oniae summum sacerdotium:"
+    },
+    {
+      "id": "2ma.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "adito rege, promittens ei argenti talenta trecenta sexaginta, et ex redditibus aliis talenta octoginta,"
+    },
+    {
+      "id": "2ma.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "super haec promittebat et alia centum quinquaginta, si potestati ejus concederetur, gymnasium et ephebiam sibi constituere, et eos qui in Jerosolymis erant, Antiochenos scribere."
+    },
+    {
+      "id": "2ma.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quod cum rex annuisset, et obtinuisset principatum, statim ad gentilem ritum contribules suos transferre coepit,"
+    },
+    {
+      "id": "2ma.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et amotis his quae humanitatis causa Judaeis a regibus fuerant constituta per Joannem patrem Eupolemi, qui apud Romanos de amicitia et societate functus est legatione legitima, civium jura destituens, prava instituta sanciebat."
+    },
+    {
+      "id": "2ma.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Etenim ausus est sub ipsa arce gymnasium constituere, et optimos quosque epheborum in lupanaribus ponere."
+    },
+    {
+      "id": "2ma.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Erat autem hoc non initium, sed incrementum quoddam, et profectus gentilis et alienigenae conversationis, propter impii et non sacerdotis Jasonis nefarium, et inauditum scelus:"
+    },
+    {
+      "id": "2ma.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "ita ut sacerdotes jam non circa altaris officia dediti essent, sed contempto templo et sacrificiis neglectis, festinarent participes fieri palaestrae et praebitionis ejus injustae, et in exercitiis disci."
+    },
+    {
+      "id": "2ma.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et patrios quidem honores nihil habentes, graecas glorias optimas arbitrabantur:"
+    },
+    {
+      "id": "2ma.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "quarum gratia periculosa eos contentio habebat, et eorum instituta aemulabantur, ac per omnia his consimiles esse cupiebant, quos hostes et peremptores habuerant."
+    },
+    {
+      "id": "2ma.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "In leges enim divinas impie agere impune non cedit: sed hoc tempus sequens declarabit."
+    },
+    {
+      "id": "2ma.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Cum autem quinquennalis agon Tyri celebraretur, et rex praesens esset,"
+    },
+    {
+      "id": "2ma.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "misit Jason facinorosus ab Jerosolymis viros peccatores, portantes argenti didrachmas trecentas in sacrificum Herculis: quas postulaverunt hi qui asportaverant ne in sacrificiis erogarentur, quia non oporteret, sed in alios sumptus eas deputari."
+    },
+    {
+      "id": "2ma.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Sed hae oblatae sunt quidem ab eo qui miserat in sacrificium Herculis: propter praesentes autem datae sunt in fabricam navium triremium."
+    },
+    {
+      "id": "2ma.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Misso autem in Aegyptum Apollonio Mnesthei filio propter primates Ptolemaei Philometoris regis, cum cognovisset Antiochus alienum se a negotiis regni effectum, propriis utilitatibus consulens, profectus inde venit Joppen, et inde Jerosolymam."
+    },
+    {
+      "id": "2ma.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et magnifice ab Jasone et civitate susceptus, cum facularum luminibus et laudibus ingressus est: et inde in Phoenicen exercitum convertit."
+    },
+    {
+      "id": "2ma.4.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et post triennii tempus, misit Jason Menelaum supradicti Simonis fratrem portantem pecunias regi, et de negotiis necessariis responsa perlaturum."
+    },
+    {
+      "id": "2ma.4.24",
+      "type": "verse",
+      "num": 24,
+      "text": "At ille commendatus regi, cum magnificasset faciem potestatis ejus, in semetipsum retorsit summum sacerdotium, superponens Jasoni talenta argenti trecenta."
+    },
+    {
+      "id": "2ma.4.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Acceptisque a rege mandatis, venit, nihil quidem habens dignum sacerdotio: animos vero crudelis tyranni, et ferae beluae iram gerens."
+    },
+    {
+      "id": "2ma.4.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Et Jason quidem, qui proprium fratrem captivaverat, ipse deceptus profugus in Ammanitem expulsus est regionem."
+    },
+    {
+      "id": "2ma.4.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Menelaus autem principatum quidem obtinuit: de pecuniis vero regi promissis, nihil agebat, cum exactionem faceret Sostratus, qui arci erat praepositus,"
+    },
+    {
+      "id": "2ma.4.28",
+      "type": "verse",
+      "num": 28,
+      "text": "nam ad hunc exactio vectigalium pertinebant: quam ob causam utrique ad regem sunt evocati."
+    },
+    {
+      "id": "2ma.4.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Et Menelaus amotus est a sacerdotio, succedente Lysimacho fratre suo: Sostratus autem praelatus est Cypriis."
+    },
+    {
+      "id": "2ma.4.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Et cum haec agerentur, contigit Tharsenses et Mallotas seditionem movere, eo quod Antiochidi regis concubinae dono essent dati."
+    },
+    {
+      "id": "2ma.4.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Festinanter itaque rex venit sedare illos, relicto suffecto uno ex comitibus suis Andronico."
+    },
+    {
+      "id": "2ma.4.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Ratus autem Menelaus accepisse se tempus opportunum, aurea quaedam vasa e templo furatus donavit Andronico, et alia vendiderat Tyri, et per vicinas civitates."
+    },
+    {
+      "id": "2ma.4.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Quod cum certissime cognovisset Onias, arguebat eum, ipse in loco tuto se continens Antiochiae secus Daphnem."
+    },
+    {
+      "id": "2ma.4.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Unde Menelaus accedens ad Andronicum, rogabat ut Oniam interficeret. Qui cum venisset ad Oniam, et datis dextris cum jurejurando (quamvis esset ei suspectus) suasisset de asylo procedere, statim eum peremit, non veritus justitiam."
+    },
+    {
+      "id": "2ma.4.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Ob quam causam non solum Judaei, sed aliae quoque nationes indignabantur, et moleste ferebant de nece tanti viri injusta."
+    },
+    {
+      "id": "2ma.4.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Sed regressum regem de Ciliciae locis adierunt Judaei apud Antiochiam, simul et Graeci, conquerentes de iniqua nece Oniae."
+    },
+    {
+      "id": "2ma.4.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Contristatus itaque animo Antiochus propter Oniam, et flexus ad misericordiam, lacrimas fudit, recordatus defuncti sobrietatem et modestiam:"
+    },
+    {
+      "id": "2ma.4.38",
+      "type": "verse",
+      "num": 38,
+      "text": "accensisque animis Andronicum purpura exutum, per totam civitatem jubet circumduci: et in eodem loco in quo in Oniam impietatem commiserat, sacrilegum vita privari, Domino illi condignam retribuente poenam."
+    },
+    {
+      "id": "2ma.4.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Multis autem sacrilegiis in templo a Lysimacho commissis Menelai consilio, et divulgata fama, congregata est multitudo adversum Lysimachum multo jam auro exportato."
+    },
+    {
+      "id": "2ma.4.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Turbis autem insurgentibus, et animis ira repletis, Lysimachus armatis fere tribus millibus iniquis manibus uti coepit, duce quodam tyranno, aetate pariter et dementia provecto."
+    },
+    {
+      "id": "2ma.4.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Sed ut intellexerunt conatum Lysimachi, alii lapides, alii fustes validos arripuere: quidam vero cinerem in Lysimachum jecere."
+    },
+    {
+      "id": "2ma.4.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Et multi quidem vulnerati, quidam autem et prostrati, omnes vero in fugam conversi sunt: ipsum etiam sacrilegum secus aerarium interfecerunt."
+    },
+    {
+      "id": "2ma.4.43",
+      "type": "verse",
+      "num": 43,
+      "text": "De his ergo coepit judicium adversus Menelaum agitari."
+    },
+    {
+      "id": "2ma.4.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Et cum venisset rex Tyrum, ad ipsum negotium detulerunt missi tres viri a senioribus."
+    },
+    {
+      "id": "2ma.4.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Et cum superaretur Menelaus, promisit Ptolemaeo multas pecunias dare ad suadendum regi."
+    },
+    {
+      "id": "2ma.4.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Itaque Ptolemaeus in quodam atrio positum quasi refrigerandi gratia regem adiit, et deduxit a sententia:"
+    },
+    {
+      "id": "2ma.4.47",
+      "type": "verse",
+      "num": 47,
+      "text": "et Menelaum quidem universae malitiae reum criminibus absolvit: miseros autem qui, etiamsi apud Scythas causam dixissent, innocentes judicarentur, hos morte damnavit."
+    },
+    {
+      "id": "2ma.4.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Cito ergo injustam poenam dederunt, qui pro civitate, et populo, et sacris vasis causam prosecuti sunt."
+    },
+    {
+      "id": "2ma.4.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Quam ob rem Tyrii quoque indignati, erga sepulturam eorum liberalissimi extiterunt."
+    },
+    {
+      "id": "2ma.4.50",
+      "type": "verse",
+      "num": 50,
+      "text": "Menelaus autem, propter eorum qui in potentia erant avaritiam, permanebat in potestate, crescens in malitia ad insidias civium."
+    },
+    {
+      "id": "2ma.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "2ma.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Eodem tempore, Antiochus secundam profectionem paravit in Aegyptum."
+    },
+    {
+      "id": "2ma.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Contigit autem per universam Jerosolymorum civitatem videri diebus quadraginta per aëra equites discurrentes, auratas stolas habentes et hastis, quasi cohortes armatos:"
+    },
+    {
+      "id": "2ma.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et cursus equorum per ordines digestos, et congressiones fieri cominus, et scutorum motus, et galeatorum multitudinem gladiis districtis, et telorum jactus, et aureorum armorum splendorem, omnisque generis loricarum."
+    },
+    {
+      "id": "2ma.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quapropter omnes rogabant in bonum monstra converti."
+    },
+    {
+      "id": "2ma.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Sed cum falsus rumor exisset, tamquam vita excessisset Antiochus, assumptis Jason non minus mille viris, repente agressus est civitatem: et civibus ad murum convolantibus ad ultimum apprehensa civitate, Menelaus fugit in arcem:"
+    },
+    {
+      "id": "2ma.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Jason vero non parcebat in caede civibus suis, nec cogitabat prosperitatem adversum cognatos malum esse maximum, arbitrans hostium et non civium se trophaea capturum."
+    },
+    {
+      "id": "2ma.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et principatum quidem non obtinuit, finem vero insidiarum suarum confusionem accepit, et profugus iterum abiit in Ammanitem."
+    },
+    {
+      "id": "2ma.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ad ultimum, in exitium sui conclusus ab Areta Arabum tyranno fugiens de civitate in civitatem, omnibus odiosus, ut refuga legum et execrabilis, ut patriae et civium hostis, in Aegyptum extrusus est:"
+    },
+    {
+      "id": "2ma.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et qui multos de patria sua expulerat, peregre periit, Lacedaemonas profectus, quasi pro cognatione ibi refugium habiturus:"
+    },
+    {
+      "id": "2ma.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et qui insepultos multos abjecerat, ipse et illamentatus et insepultus abjicitur, sepultura neque peregrina usus, neque patrio sepulchro participans."
+    },
+    {
+      "id": "2ma.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "His itaque gestis, suspicatus est rex societatem deserturos Judaeos: et ob hoc profectus ex Aegypto efferatis animis, civitatem quidem armis cepit."
+    },
+    {
+      "id": "2ma.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Jussit autem militibus interficere, nec parcere occursantibus, et per domos ascendentes trucidare."
+    },
+    {
+      "id": "2ma.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Fiebant ergo caedes juvenum ac seniorum, et mulierum et natorum exterminia, virginumque et parvulorum neces."
+    },
+    {
+      "id": "2ma.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Erant autem toto triduo octoginta millia interfecti, quadraginta millia vincti, non minus autem venundati."
+    },
+    {
+      "id": "2ma.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Sed nec ista sufficiunt: ausus est etiam intrare templum universa terra sanctius, Menelao ductore, qui legum et patriae fuit proditor:"
+    },
+    {
+      "id": "2ma.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et scelestis manibus sumens sancta vasa, quae ab aliis regibus et civitatibus erant posita ad ornatum loci, et gloriam, contrectabat indigne, et contaminabat."
+    },
+    {
+      "id": "2ma.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ita alienatus mente Antiochus, non considerabat quod propter peccata habitantium civitatem, modicum Deus fuerat iratus: propter quod et accidit circa locum despectio:"
+    },
+    {
+      "id": "2ma.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "alioquin nisi contigisset eos multis peccatis esse involutos, sicut Heliodorus, qui missus est a Seleuco rege ad expoliandum aerarium, etiam hic statim adveniens flagellatus, et repulsus utique fuisset ab audacia."
+    },
+    {
+      "id": "2ma.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Verum non propter locum, gentem: sed propter gentem, locum Deus elegit."
+    },
+    {
+      "id": "2ma.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ideoque et ipse locus particeps factus est populi malorum: postea autem fiet socius bonorum, et qui derelictus in ira Dei omnipotentis est, iterum in magni Domini reconciliatione cum summa gloria exaltabitur."
+    },
+    {
+      "id": "2ma.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Igitur Antiochus mille et octingentis ablatis de templo talentis, velociter Antiochiam regressus est, existimans se prae superbia terram ad navigandum, pelagus vero ad iter agendum deducturum propter mentis elationem."
+    },
+    {
+      "id": "2ma.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Reliquit autem et praepositos ad affligendam gentem: Jerosolymis quidem Philippum genere Phrygem, moribus crudeliorem eo ipso a quo constitutus est:"
+    },
+    {
+      "id": "2ma.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "in Garizim autem Andronicum et Menelaum, qui gravius quam ceteri imminebant civibus."
+    },
+    {
+      "id": "2ma.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Cumque appositus esset contra Judaeos, misit odiosum principem Apollonium cum exercitu viginti et duobus millibus, praecipiens ei omnes perfectae aetatis interficere, mulieres ac juvenes vendere."
+    },
+    {
+      "id": "2ma.5.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Qui cum venisset Jerosolymam, pacem simulans, quievit usque ad diem sanctum sabbati: et tunc feriatis Judaeis arma capere suis praecepit."
+    },
+    {
+      "id": "2ma.5.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Omnesque qui ad spectaculum processerant, trucidavit: et civitatem cum armatis discurrens, ingentem multitudinem peremit."
+    },
+    {
+      "id": "2ma.5.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Judas autem Machabaeus, qui decimus fuerat, secesserat in desertum locum, ibique inter feras vitam in montibus cum suis agebat: et foeni cibo vescentes, demorabantur, ne participes essent coinquinationis."
+    },
+    {
+      "id": "2ma.6",
+      "type": "chapter",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "2ma.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sed non post multum temporis, misit rex senem quemdam Antiochenum, qui compelleret Judaeos ut se transferrent a patriis et Dei legibus:"
+    },
+    {
+      "id": "2ma.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "contaminare etiam quod in Jerosolymis erat templum, et cognominare Jovis Olympii: et in Garizim, prout erant hi qui locum inhabitabant, Jovis hospitalis."
+    },
+    {
+      "id": "2ma.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Pessima autem et universis gravis erat malorum incursio:"
+    },
+    {
+      "id": "2ma.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "nam templum luxuria et comessationibus gentium erat plenum, et scortantium cum meretricibus: sacratisque aedibus mulieres se ultro ingerebant, intro ferentes ea quae non licebat."
+    },
+    {
+      "id": "2ma.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Altare etiam plenum erat illicitis, quae legibus prohibebantur."
+    },
+    {
+      "id": "2ma.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Neque autem sabbata custodiebantur, neque dies solemnes patrii servabantur, nec simpliciter Judaeum se esse quisquam confitebatur."
+    },
+    {
+      "id": "2ma.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ducebantur autem cum amara necessitate in die natalis regis ad sacrificia: et cum Liberi sacra celebrarentur, cogebantur hedera coronati Libero circuire."
+    },
+    {
+      "id": "2ma.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Decretum autem exiit in proximas gentilium civitates, suggerentibus Ptolemaeis, ut pari modo et ipsi adversus Judaeos agerent, ut sacrificarent:"
+    },
+    {
+      "id": "2ma.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "eos autem qui nollent transire ad instituta gentium, interficerent: erat ergo videre miseriam."
+    },
+    {
+      "id": "2ma.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Duae enim mulieres delatae sunt natos suos circumcidisse: quas, infantibus ad ubera suspensis, cum publice per civitatem circumduxissent, per muros praecipitaverunt."
+    },
+    {
+      "id": "2ma.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Alii vero, ad proximas coëuntes speluncas, et latenter sabbati diem celebrantes, cum indicati essent Philippo, flammis succensi sunt, eo quod verebantur propter religionem et observantiam manu sibimet auxilium ferre."
+    },
+    {
+      "id": "2ma.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Obsecro autem eos qui hunc librum lecturi sunt, ne abhorrescant propter adversos casus: sed reputent ea quae acciderunt, non ad interitum, sed ad correptionem esse generis nostri."
+    },
+    {
+      "id": "2ma.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Etenim multo tempore non sinere peccatoribus ex sententia agere, sed statim ultiones adhibere, magni beneficii est indicium."
+    },
+    {
+      "id": "2ma.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Non enim, sicut in aliis nationibus, Dominus patienter exspectat, ut eas cum judicii dies advenerit, in plenitudine peccatorum puniat:"
+    },
+    {
+      "id": "2ma.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "ita et in nobis statuit ut, peccatis nostris in finem devolutis, ita demum in nos vindicet."
+    },
+    {
+      "id": "2ma.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Propter quod numquam quidem a nobis misericordiam suam amovet: corripiens vero in adversis, populum suum non dereliquit."
+    },
+    {
+      "id": "2ma.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Sed haec nobis ad commonitionem legentium dicta sint paucis. Jam enim veniendum est ad narrationem."
+    },
+    {
+      "id": "2ma.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Igitur Eleazarus, unus de primoribus scribarum, vir aetate provectus, et vultu decorus, aperto ore hians compellebatur carnem porcinam manducare."
+    },
+    {
+      "id": "2ma.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "At ille gloriosissimam mortem magis quam odibilem vitam complectens, voluntarie praeibat ad supplicium."
+    },
+    {
+      "id": "2ma.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Intuens autem quemadmodum oporteret accedere, patienter sustinens, destinavit non admittere illicita propter vitae amorem."
+    },
+    {
+      "id": "2ma.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Hi autem qui astabant, iniqua miseratione commoti propter antiquam viri amicitiam, tollentes eum secreto rogabant afferri carnes quibus vesci ei licebat, ut simularetur manducasse sicut rex imperaverat de sacrificii carnibus,"
+    },
+    {
+      "id": "2ma.6.22",
+      "type": "verse",
+      "num": 22,
+      "text": "ut hoc facto, a morte liberaretur: et propter veterem viri amicitiam, hanc in eo faciebant humanitatem."
+    },
+    {
+      "id": "2ma.6.23",
+      "type": "verse",
+      "num": 23,
+      "text": "At ille cogitare coepit aetatis ac senectutis suae eminentiam dignam, et ingenitae nobilitatis canitiem, atque a puero optimae conversationis actus: et secundum sanctae et a Deo conditae legis constituta, respondit cito, dicens praemitti se velle in infernum."
+    },
+    {
+      "id": "2ma.6.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Non enim aetati nostrae dignum est, inquit, fingere: ut multi adolescentium, arbitrantes Eleazarum nonaginta annorum transisse ad vitam alienigenarum,"
+    },
+    {
+      "id": "2ma.6.25",
+      "type": "verse",
+      "num": 25,
+      "text": "et ipsi propter meam simulationem, et propter modicum corruptibilis vitae tempus decipiantur, et per hoc maculam atque execrationem meae senectuti conquiram."
+    },
+    {
+      "id": "2ma.6.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Nam etsi in praesenti tempore suppliciis hominum eripiar, sed manum Omnipotentis nec vivus, nec defunctus, effugiam."
+    },
+    {
+      "id": "2ma.6.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Quam ob rem fortiter vita excedendo, senectute quidem dignus apparebo:"
+    },
+    {
+      "id": "2ma.6.28",
+      "type": "verse",
+      "num": 28,
+      "text": "adolescentibus autem exemplum forte relinquam, si prompto animo ac fortiter pro gravissimis ac sanctissimis legibus honesta morte perfungar. His dictis, confestim ad supplicium trahebatur."
+    },
+    {
+      "id": "2ma.6.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Hi autem qui eum ducebant, et paulo ante fuerant mitiores, in iram conversi sunt propter sermones ab eo dictos, quos illi per arrogantiam prolatos arbitrabantur."
+    },
+    {
+      "id": "2ma.6.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Sed cum plagis perimeretur, ingemuit, et dixit: Domine, qui habes sanctam scientiam, manifeste tu scis quia cum a morte possem liberari, duros corporis sustineo dolores: secundum animam vero propter timorem tuum libenter haec patior."
+    },
+    {
+      "id": "2ma.6.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Et iste quidem hoc modo vita decessit, non solum juvenibus, sed et universae genti memoriam mortis suae ad exemplum virtutis et fortitudinis derelinquens."
+    },
+    {
+      "id": "2ma.7",
+      "type": "chapter",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "2ma.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Contigit autem et septem fratres una cum matre sua apprehensos compelli a rege edere contra fas carnes porcinas, flagris et taureis cruciatos."
+    },
+    {
+      "id": "2ma.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Unus autem ex illis, qui erat primus, sic ait: Quid quaeris, et quid vis discere a nobis? parati sumus mori, magis quam patrias Dei leges praevaricari."
+    },
+    {
+      "id": "2ma.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Iratus itaque rex, jussit sartagines et ollas aeneas succendi: quibus statim succensis,"
+    },
+    {
+      "id": "2ma.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "jussit ei qui prior fuerat locutus amputari linguam, et cute capitis abstracta, summas quoque manus et pedes ei praescindi, ceteris ejus fratribus et matre inspicientibus."
+    },
+    {
+      "id": "2ma.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et cum jam per omnia inutilis factus esset, jussit ignem admoveri, et adhuc spirantem torreri in sartagine: in qua cum diu cruciaretur, ceteri una cum matre invicem se hortabantur mori fortiter,"
+    },
+    {
+      "id": "2ma.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "dicentes: Dominus Deus aspiciet veritatem, et consolabitur in nobis, quemadmodum in protestatione cantici declaravit Moyses: Et in servis suis consolabitur."
+    },
+    {
+      "id": "2ma.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mortuo itaque illo primo hoc modo, sequentem deducebant ad illudendum: et cute capitis ejus cum capillis abstracta, interrogabant si manducaret, priusquam toto corpore per membra singula puniretur."
+    },
+    {
+      "id": "2ma.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "At ille respondens patria voce, dixit: Non faciam. Propter quod et iste, sequenti loco, primi tormenta suscepit:"
+    },
+    {
+      "id": "2ma.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et in ultimo spiritu constitutus, sic ait: Tu quidem scelestissime in praesenti vita nos perdis: sed Rex mundi defunctos nos pro suis legibus in aeternae vitae resurrectione suscitabit."
+    },
+    {
+      "id": "2ma.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Post hunc tertius illuditur, et linguam postulatus cito protulit, et manus constanter extendit:"
+    },
+    {
+      "id": "2ma.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et cum fiducia ait: E caelo ista possideo, sed propter Dei leges nunc haec ipsa despicio, quoniam ab ipso me ea recepturum spero:"
+    },
+    {
+      "id": "2ma.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "ita ut rex, et qui cum ipso erant, mirarentur adolescentis animum, quod tamquam nihilum duceret cruciatus."
+    },
+    {
+      "id": "2ma.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et hoc ita defuncto, quartum vexabant similiter torquentes."
+    },
+    {
+      "id": "2ma.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et cum jam esset ad mortem, sic ait: Potius est ab hominibus morti datos spem exspectare a Deo, iterum ab ipso resuscitandos: tibi enim resurrectio ad vitam non erit."
+    },
+    {
+      "id": "2ma.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et cum admovissent quintum, vexabant eum. At ille respiciens in eum,"
+    },
+    {
+      "id": "2ma.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "dixit: Potestatem inter homines habens, cum sis corruptibilis, facis quod vis: noli autem putare genus nostrum a Deo esse derelictum:"
+    },
+    {
+      "id": "2ma.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "tu autem patienter sustine, et videbis magnam potestatem ipsius, qualiter te et semen tuum torquebit."
+    },
+    {
+      "id": "2ma.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Post hunc ducebant sextum, et is, mori incipiens, sic ait: Noli frustra errare: nos enim propter nosmetipsos haec patimur, peccantes in Deum nostrum, et digna admiratione facta sunt in nobis:"
+    },
+    {
+      "id": "2ma.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "tu autem ne existimes tibi impune futurum, quod contra Deum pugnare tentaveris."
+    },
+    {
+      "id": "2ma.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Supra modum autem mater mirabilis, et bonorum memoria digna, quae pereuntes septem filios sub unius diei tempore conspiciens, bono animo ferebat propter spem quam in Deum habebat:"
+    },
+    {
+      "id": "2ma.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "singulos illorum hortabatur voce patria fortiter, repleta sapientia: et, femineae cogitationi masculinum animum inserens,"
+    },
+    {
+      "id": "2ma.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "dixit ad eos: Nescio qualiter in utero meo apparuistis, neque enim ego spiritum et animam donavi vobis et vitam, et singulorum membra non ego ipsa compegi:"
+    },
+    {
+      "id": "2ma.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "sed enim mundi Creator, qui formavit hominis nativitatem, quique omnium invenit originem, et spiritum vobis iterum cum misericordia reddet et vitam, sicut nunc vosmetipsos despicitis propter leges ejus."
+    },
+    {
+      "id": "2ma.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Antiochus autem, contemni se arbitratus, simul et exprobrantis voce despecta, cum adhuc adolescentior superesset, non solum verbis hortabatur, sed et cum juramento affirmabat se divitem et beatum facturum, et translatum a patriis legibus amicum habiturum, et res necessarias ei praebiturum."
+    },
+    {
+      "id": "2ma.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Sed ad haec cum adolescens nequaquam inclinaretur, vocavit rex matrem, et suadebat ei ut adolescenti fieret in salutem."
+    },
+    {
+      "id": "2ma.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Cum autem multis eam verbis esset hortatus, promisit suasurum se filio suo."
+    },
+    {
+      "id": "2ma.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Itaque inclinata ad illum, irridens crudelem tyrannum, ait patria voce: Fili mi, miserere mei, quae te in utero novem mensibus portavi, et lac triennio dedi et alui, et in aetatem istam perduxi."
+    },
+    {
+      "id": "2ma.7.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Peto, nate, ut aspicias ad caelum et terram, et ad omnia quae in eis sunt, et intelligas quia ex nihilo fecit illa Deus, et hominum genus:"
+    },
+    {
+      "id": "2ma.7.29",
+      "type": "verse",
+      "num": 29,
+      "text": "ita fiet, ut non timeas carnificem istum, sed dignus fratribus tuis effectus particeps, suscipe mortem, ut in illa miseratione cum fratribus tuis te recipiam."
+    },
+    {
+      "id": "2ma.7.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Cum haec illa adhuc diceret, ait adolescens: Quem sustinetis? non obedio praecepto regis, sed praecepto legis, quae data est nobis per Moysen."
+    },
+    {
+      "id": "2ma.7.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Tu vero, qui inventor omnis malitiae factus es in Hebraeos, non effugies manum Dei."
+    },
+    {
+      "id": "2ma.7.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Nos enim pro peccatis nostris haec patimur."
+    },
+    {
+      "id": "2ma.7.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Et si nobis propter increpationem et correptionem Dominus Deus noster modicum iratus est: sed iterum reconciliabitur servis suis."
+    },
+    {
+      "id": "2ma.7.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Tu autem, o sceleste, et omnium hominum flagitiosissime, noli frustra extolli vanis spebus in servos ejus inflammatus:"
+    },
+    {
+      "id": "2ma.7.35",
+      "type": "verse",
+      "num": 35,
+      "text": "nondum enim omnipotentis Dei, et omnia inspicientis, judicium effugisti."
+    },
+    {
+      "id": "2ma.7.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Nam fratres mei, modico nunc dolore sustentato, sub testamento aeternae vitae effecti sunt: tu vero judicio Dei justas superbiae tuae poenas exsolves."
+    },
+    {
+      "id": "2ma.7.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Ego autem, sicut fratres mei, animam et corpus meum trado pro patriis legibus, invocans Deum maturius genti nostrae propitium fieri, teque cum tormentis et verberibus confiteri quod ipse est Deus solus."
+    },
+    {
+      "id": "2ma.7.38",
+      "type": "verse",
+      "num": 38,
+      "text": "In me vero et in fratribus meis desinet Omnipotentis ira, quae super omne genus nostrum juste superducta est."
+    },
+    {
+      "id": "2ma.7.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Tunc rex accensus ira in hunc, super omnes crudelius desaevit, indigne ferens se derisum."
+    },
+    {
+      "id": "2ma.7.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Et hic itaque mundus obiit, per omnia in Domino confidens."
+    },
+    {
+      "id": "2ma.7.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Novissime autem post filios, et mater consumpta est."
+    },
+    {
+      "id": "2ma.7.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Igitur de sacrificiis et de nimiis crudelitatibus satis dictum est."
+    },
+    {
+      "id": "2ma.8",
+      "type": "chapter",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "2ma.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Judas vero Machabaeus, et qui cum illo erant, introibant latenter in castella: et convocantes cognatos et amicos, et eos qui permanserunt in Judaismo assumentes, eduxerunt ad se sex millia virorum."
+    },
+    {
+      "id": "2ma.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et invocabant Dominum, ut respiceret in populum qui ab omnibus calcabatur, et misereretur templo quod contaminabatur ab impiis:"
+    },
+    {
+      "id": "2ma.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "misereretur etiam exterminio civitatis, quae esset illico complananda, et vocem sanguinis ad se clamantis audiret:"
+    },
+    {
+      "id": "2ma.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "memoraretur quoque iniquissimas mortes parvulorum innocentum, et blasphemias nomini suo illatas, et indignaretur super his."
+    },
+    {
+      "id": "2ma.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "At Machabaeus, congregata multitudine, intolerabilis gentibus efficiebatur: ira enim Domini in misericordiam conversa est."
+    },
+    {
+      "id": "2ma.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et superveniens castellis et civitatibus improvisus, succendebat eas: et opportuna loca occupans, non paucas hostium strages dabat:"
+    },
+    {
+      "id": "2ma.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "maxime autem noctibus ad hujuscemodi excursus ferebatur, et fama virtutis ejus ubique diffundebatur."
+    },
+    {
+      "id": "2ma.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Videns autem Philippus paulatim virum ad profectum venire, ac frequentius res ei cedere propere, ad Ptolemaeum ducem Coelesyriae et Phoenicis scripsit ut auxilium ferret regis negotiis."
+    },
+    {
+      "id": "2ma.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "At ille velociter misit Nicanorem Patrocli de primoribus amicum, datis ei de permistis gentibus, armatis non minus viginti millibus, ut universum Judaeorum genus deleret, adjuncto ei Gorgia viro militari, et in bellicis rebus experientissimo."
+    },
+    {
+      "id": "2ma.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Constituit autem Nicanor, ut regi tributum, quod Romanis erat dandum, duo millia talentorum de captivitate Judaeorum suppleret:"
+    },
+    {
+      "id": "2ma.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "statimque ad maritimas civitates misit, convocans ad coëmptionem Judaicorum mancipiorum, promittens se nonaginta mancipia talento distracturum, non respiciens ad vindictam quae eum ab Omnipotente esset consecutura."
+    },
+    {
+      "id": "2ma.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Judas autem ubi comperit, indicavit his qui secum erant Judaeis Nicanoris adventum."
+    },
+    {
+      "id": "2ma.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ex quibus quidam formidantes, et non credentes Dei justitiae, in fugam vertebantur:"
+    },
+    {
+      "id": "2ma.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "alii vero si quid eis supererat vendebant, simulque Dominum deprecabantur ut eriperet eos ab impio Nicanore, qui eos priusquam cominus veniret, vendiderat:"
+    },
+    {
+      "id": "2ma.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "etsi non propter eos, propter testamentum tamen quod erat ad patres eorum, et propter invocationem sancti et magnifici nominis ejus super ipsos."
+    },
+    {
+      "id": "2ma.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Convocatis autem Machabaeus septem millibus qui cum ipso erant, rogabat ne hostibus reconciliarentur, neque metuerent inique venientium adversum se hostium multitudinem: sed fortiter contenderent,"
+    },
+    {
+      "id": "2ma.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "ante oculos habentes contumeliam quae loco sancto ab his injuste esset illata, itemque et ludibrio habitae civitatis injuriam, adhuc etiam veterum instituta convulsa."
+    },
+    {
+      "id": "2ma.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Nam illi quidem armis confidunt, ait, simul et audacia: nos autem in omnipotente Domino, qui potest et venientes adversum nos, et universum mundum, uno nutu delere, confidimus."
+    },
+    {
+      "id": "2ma.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Admonuit autem eos et de auxiliis Dei, quae facta sunt erga parentes: et quod sub Sennacherib centum octoginta quinque millia perierunt:"
+    },
+    {
+      "id": "2ma.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "et de praelio quod eis adversus Galatas fuit in Babylonia, ut omnes, ubi ad rem ventum est, Macedonibus sociis haesitantibus, ipsi sex millia soli peremerunt centum viginti millia, propter auxilium illis datum de caelo, et beneficia pro his plurima consecuti sunt."
+    },
+    {
+      "id": "2ma.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "His verbis constantes effecti sunt, et pro legibus et patria mori parati."
+    },
+    {
+      "id": "2ma.8.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Constituit itaque fratres suos duces utrique ordini, Simonem, et Josephum, et Jonathan, subjectis unicuique millenis et quingentenis."
+    },
+    {
+      "id": "2ma.8.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ad hoc etiam ab Esdra lecto illis sancto libro, et dato signo adjutorii Dei, in prima acie ipse dux commisit cum Nicanore."
+    },
+    {
+      "id": "2ma.8.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et facto sibi adjutore Omnipotente, interfecerunt super novem millia hominum: majorem autem partem exercitus Nicanoris vulneribus debilem factam fugere compulerunt."
+    },
+    {
+      "id": "2ma.8.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Pecuniis vero eorum, qui ad emptionem ipsorum venerant, sublatis, ipsos usquequaque persecuti sunt:"
+    },
+    {
+      "id": "2ma.8.26",
+      "type": "verse",
+      "num": 26,
+      "text": "sed reversi sunt hora conclusi, nam erat ante sabbatum: quam ob causam non perseveraverunt insequentes."
+    },
+    {
+      "id": "2ma.8.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Arma autem ipsorum, et spolia congregantes, sabbatum agebant, benedicentes Dominum, qui liberavit eos in isto die, misericordiae initium stillans in eos."
+    },
+    {
+      "id": "2ma.8.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Post sabbatum vero debilibus, et orphanis, et viduis diviserunt spolia: et residua ipsi cum suis habuere."
+    },
+    {
+      "id": "2ma.8.29",
+      "type": "verse",
+      "num": 29,
+      "text": "His itaque gestis, et communiter ab omnibus facta obsecratione, misericordem Dominum postulabant ut in finem servis suis reconciliaretur."
+    },
+    {
+      "id": "2ma.8.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Et ex his qui cum Timotheo et Bacchide erant contra se contendentes, super viginti millia interfecerunt, et munitiones excelsas obtinuerunt: et plures praedas diviserunt, aequam portionem debilibus, pupillis, et viduis, sed et senioribus facientes."
+    },
+    {
+      "id": "2ma.8.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Et cum arma eorum diligenter collegissent, omnia composuerunt in locis opportunis: residua vero spolia Jerosolymam detulerunt:"
+    },
+    {
+      "id": "2ma.8.32",
+      "type": "verse",
+      "num": 32,
+      "text": "et Philarchen, qui cum Timotheo erat, interfecerunt, virum scelestum, qui in multis Judaeos afflixerat."
+    },
+    {
+      "id": "2ma.8.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Et cum epinicia agerent Jerosolymis, eum qui sacras januas incenderat, id est, Callisthenem, cum in quoddam domicilium refugisset, incenderunt, digna ei mercede pro impietatibus suis reddita."
+    },
+    {
+      "id": "2ma.8.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Facinorosissimus autem Nicanor, qui mille negotiantes ad Judaeorum venditionem adduxerat,"
+    },
+    {
+      "id": "2ma.8.35",
+      "type": "verse",
+      "num": 35,
+      "text": "humiliatus auxilio Domini ab his quos nullos existimaverat, deposita veste gloriae, per mediterranea fugiens, solus venit Antiochiam, summam infelicitatem de interitu sui exercitus consecutus."
+    },
+    {
+      "id": "2ma.8.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Et qui promiserat Romanis se tributum restituere de captivitate Jerosolymorum, praedicabat nunc protectorem Deum habere Judaeos, et ob ipsum invulnerabiles esse, eo quod sequerentur leges ab ipso constitutas."
+    },
+    {
+      "id": "2ma.9",
+      "type": "chapter",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "2ma.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Eodem tempore, Antiochus inhoneste revertebatur de Perside."
+    },
+    {
+      "id": "2ma.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Intraverat enim in eam quae dicitur Persepolis, et tentavit expoliare templum, et civitatem opprimere: sed multitudine ad arma concurrente, in fugam versi sunt: et ita contigit ut Antiochus post fugam turpiter rediret."
+    },
+    {
+      "id": "2ma.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et cum venisset circa Ecbatanam, recognovit quae erga Nicanorem et Timotheum gesta sunt."
+    },
+    {
+      "id": "2ma.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Elatus autem in ira, arbitrabatur se injuriam illorum qui se fugaverant posse in Judaeos retorquere: ideoque jussit agitari currum suum sine intermissione agens iter, caelesti eum judicio perurgente, eo quod ita superbe locutus est se venturum Jerosolymam, et congeriem sepulchri Judaeorum eam facturum."
+    },
+    {
+      "id": "2ma.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Sed qui universa conspicit Dominus Deus Israël, percussit eum insanabili et invisibili plaga. Ut enim finivit hunc ipsum sermonem, apprehendit eum dolor dirus viscerum, et amara internorum tormenta:"
+    },
+    {
+      "id": "2ma.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et quidem satis juste, quippe qui multis et novis cruciatibus aliorum torserat viscera, licet ille nullo modo a sua malitia cessaret."
+    },
+    {
+      "id": "2ma.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Super hoc autem superbia repletus, ignem spirans animo in Judaeos, et praecipiens accelerari negotium, contigit illum impetu euntem de curru cadere, et gravi corporis collisione membra vexari."
+    },
+    {
+      "id": "2ma.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Isque qui sibi videbatur etiam fluctibus maris imperare, supra humanum modum superbia repletus, et montium altitudines in statera appendere, nunc humiliatus ad terram in gestatorio portabatur, manifestam Dei virtutem in semetipso contestans:"
+    },
+    {
+      "id": "2ma.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "ita ut de corpore impii vermes scaturirent, ac viventis in doloribus carnes ejus effluerent, odore etiam illius et foetore exercitus gravaretur:"
+    },
+    {
+      "id": "2ma.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et qui paulo ante sidera caeli contingere se arbitrabatur, eum nemo poterat propter intolerantiam foetoris portare."
+    },
+    {
+      "id": "2ma.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Hinc igitur coepit ex gravi superbia deductus ad agnitionem sui venire, divina admonitus plaga, per momenta singula doloribus suis augmenta capientibus."
+    },
+    {
+      "id": "2ma.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et cum nec ipse jam foetorem suum ferre posset, ita ait: Justum est subditum esse Deo, et mortalem non paria Deo sentire."
+    },
+    {
+      "id": "2ma.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Orabat autem hic scelestus Dominum, a quo non esset misericordiam consecuturus."
+    },
+    {
+      "id": "2ma.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et civitatem, ad quam festinans veniebat ut eam ad solum deduceret ac sepulchrum congestorum faceret, nunc optat liberam reddere:"
+    },
+    {
+      "id": "2ma.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et Judaeos, quos nec sepultura quidem se dignos habiturum, sed avibus ac feris diripiendos traditurum, et cum parvulis exterminaturum dixerat, aequales nunc Atheniensibus facturum pollicetur:"
+    },
+    {
+      "id": "2ma.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "templum etiam sanctum, quod prius expoliaverat, optimis donis ornaturum, et sancta vasa multiplicaturum, et pertinentes ad sacrificia sumptus de redditibus suis praestaturum:"
+    },
+    {
+      "id": "2ma.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "super haec, et Judaeum se futurum, et omnem locum terrae perambulaturum, et praedicaturum Dei potestatem."
+    },
+    {
+      "id": "2ma.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sed non cessantibus doloribus (supervenerat enim in eum justum Dei judicium), desperans scripsit ad Judaeos in modum deprecationis epistolam haec continentem:"
+    },
+    {
+      "id": "2ma.9.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Optimis civibus Judaeis plurimam salutem, et bene valere, et esse felices, rex et principes Antiochus."
+    },
+    {
+      "id": "2ma.9.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Si bene valetis, et filii vestri, et ex sententia vobis cuncta sunt, maximas agimus gratias."
+    },
+    {
+      "id": "2ma.9.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et ego in infirmitate constitutus, vestri autem memor benigne reversus de Persidis locis, et infirmitate gravi apprehensus, necessarium duxi pro communi utilitate curam habere:"
+    },
+    {
+      "id": "2ma.9.22",
+      "type": "verse",
+      "num": 22,
+      "text": "non desperans memetipsum, sed spem multam habens effugiendi infirmitatem."
+    },
+    {
+      "id": "2ma.9.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Respiciens autem quod et pater meus, quibus temporibus in locis superioribus ducebat exercitum, ostendit qui post se susciperet principatum:"
+    },
+    {
+      "id": "2ma.9.24",
+      "type": "verse",
+      "num": 24,
+      "text": "ut si quid contrarium accideret, aut difficile nuntiaretur, scientes hi qui in regionibus erant, cui esset rerum summa derelicta, non turbarentur."
+    },
+    {
+      "id": "2ma.9.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ad haec, considerans de proximo potentes quosque et vicinos temporibus insidiantes, et eventum exspectantes, designavi filium meum Antiochum regem, quem saepe recurrens in superiora regna multis vestrum commendabam: et scripsi ad eum quae subjecta sunt."
+    },
+    {
+      "id": "2ma.9.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Ora itaque vos, et peto memores beneficiorum publice et privatim, ut unusquisque conservet fidem ad me et ad filium meum."
+    },
+    {
+      "id": "2ma.9.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Confido enim eum modeste et humane acturum, et sequentem propositum meum, et communem vobis fore."
+    },
+    {
+      "id": "2ma.9.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Igitur homicida et blasphemus pessime percussus, et ut ipse alios tractaverat, peregre in montibus miserabili obitu vita functus est."
+    },
+    {
+      "id": "2ma.9.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Transferebat autem corpus Philippus collactaneus ejus: qui, metuens filium Antiochi, ad Ptolemaeum Philometorem in Aegyptum abiit."
+    },
+    {
+      "id": "2ma.10",
+      "type": "chapter",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "2ma.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Machabaeus autem, et qui cum eo erant, Domino se protegente, templum quidem et civitatem recepit:"
+    },
+    {
+      "id": "2ma.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "aras autem quas alienigenae per plateas exstruxerant, itemque delubra demolitus est:"
+    },
+    {
+      "id": "2ma.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et purgato templo, aliud altare fecerunt, et de ignitis lapidibus igne concepto sacrificia obtulerunt post biennium, et incensum, et lucernas, et panes propositionis posuerunt."
+    },
+    {
+      "id": "2ma.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quibus gestis, rogabant Dominum prostrati in terram, ne amplius talibus malis inciderent: sed et, siquando peccassent, ut ab ipso mitius corriperentur, et non barbaris ac blasphemis hominibus traderentur."
+    },
+    {
+      "id": "2ma.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Qua die autem templum ab alienigenis pollutum fuerat, contigit eadem die purificationem fieri, vigesima quinta mensis qui fuit Casleu."
+    },
+    {
+      "id": "2ma.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et cum laetitia diebus octo egerunt in modum tabernaculorum, recordantes quod ante modicum temporis diem solemnem tabernaculorum in montibus et in speluncis more bestiarum egerant."
+    },
+    {
+      "id": "2ma.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Propter quod thyrsos, et ramos virides, et palmas praeferebant ei qui prosperavit mundari locum suum."
+    },
+    {
+      "id": "2ma.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et decreverunt communi praecepto et decreto universae genti Judaeorum omnibus annis agere dies istos."
+    },
+    {
+      "id": "2ma.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et Antiochi quidem, qui appellatus est Nobilis, vitae excessus ita se habuit."
+    },
+    {
+      "id": "2ma.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Nunc autem de Eupatore Antiochi impii filio quae gesta sunt narrabimus, breviantes mala quae in bellis gesta sunt."
+    },
+    {
+      "id": "2ma.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Hic enim suscepto regno, constituit super negotia regni Lysiam quemdam, Phoenicis et Syriae militiae principem."
+    },
+    {
+      "id": "2ma.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Nam Ptolemaeus, qui dicebatur Macer, justi tenax erga Judaeos esse constituit, et praecipue propter iniquitatem quae facta erat in eos, et pacifice agere cum eis."
+    },
+    {
+      "id": "2ma.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Sed ob hoc accusatus ab amicis apud Eupatorem, cum frequenter proditor audiret, eo quod Cyprum creditam sibi a Philometore deseruisset, et ad Antiochum Nobilem translatus etiam ab eo recessisset, veneno vitam finivit."
+    },
+    {
+      "id": "2ma.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Gorgias autem cum esset dux locorum, assumptis advenis, frequenter Judaeos debellabat."
+    },
+    {
+      "id": "2ma.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Judaei vero qui tenebant opportunas munitiones, fugatos ab Jerosolymis suscipiebant, et bellare tentabant."
+    },
+    {
+      "id": "2ma.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Hi vero qui erant cum Machabaeo, per orationes Dominum rogantes ut esset sibi adjutor, impetum fecerunt in munitiones Idumaeorum:"
+    },
+    {
+      "id": "2ma.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "multaque vi insistentes, loca obtinuerunt, occurrentes interemerunt, et omnes simul non minus viginti millibus trucidaverunt."
+    },
+    {
+      "id": "2ma.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Quidam autem cum confugissent in duas turres valde munitas, omnem apparatum ad repugnandum habentes,"
+    },
+    {
+      "id": "2ma.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Machabaeus ad eorum expugnationem relicto Simone, et Josepho, itemque Zachaeo, eisque qui cum ipsis erant satis multis, ipse ad eas quae amplius perurgebant pugnas conversus est."
+    },
+    {
+      "id": "2ma.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Hi vero qui cum Simone erant, cupiditate ducti, a quibusdam qui in turribus erant, suasi sunt pecunia: et septuaginta millibus didrachmis acceptis, dimiserunt quosdam effugere."
+    },
+    {
+      "id": "2ma.10.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Cum autem Machabaeo nuntiatum esset quod factum est, principibus populi congregatis accusavit quod pecunia fratres vendidissent, adversariis eorum dimissis."
+    },
+    {
+      "id": "2ma.10.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Hos igitur proditores factos interfecit, et confestim duas turres occupavit."
+    },
+    {
+      "id": "2ma.10.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Armis autem ac manibus omnia prospere agendo in duabus munitionibus plus quam viginti millia peremit."
+    },
+    {
+      "id": "2ma.10.24",
+      "type": "verse",
+      "num": 24,
+      "text": "At Timotheus, qui prius a Judaeis fuerat superatus, convocato exercitu peregrinae multitudinis, et congregato equitatu Asiano, advenit quasi armis Judaeam capturus."
+    },
+    {
+      "id": "2ma.10.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Machabaeus autem et qui cum ipso erant, appropinquante illo, deprecabantur Dominum, caput terra aspergentes, lumbosque ciliciis praecincti,"
+    },
+    {
+      "id": "2ma.10.26",
+      "type": "verse",
+      "num": 26,
+      "text": "ad altaris crepidinem provoluti, ut sibi propitius, inimicis autem eorum esset inimicus, et adversariis adversaretur, sicut lex dicit."
+    },
+    {
+      "id": "2ma.10.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et ita post orationem, sumptis armis, longius de civitate procedentes, et proximi hostibus effecti, resederunt."
+    },
+    {
+      "id": "2ma.10.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Primo autem solis ortu utrique commiserunt: isti quidem victoriae et prosperitatis sponsorem cum virtute Dominum habentes: illi autem ducem belli animum habebant."
+    },
+    {
+      "id": "2ma.10.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Sed cum vehemens pugna esset, apparuerunt adversariis de caelo viri quinque in equis, frenis aureis decori, ducatum Judaeis praestantes:"
+    },
+    {
+      "id": "2ma.10.30",
+      "type": "verse",
+      "num": 30,
+      "text": "ex quibus duo Machabaeum medium habentes, armis suis circumseptum incolumem conservabant: in adversarios autem tela et fulmina jaciebant, ex quo et caecitate confusi et repleti perturbatione, cadebant."
+    },
+    {
+      "id": "2ma.10.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Interfecti sunt autem viginti millia quingenti, et equites sexcenti."
+    },
+    {
+      "id": "2ma.10.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Timotheus vero confugit in Gazaram praesidium munitum, cui praeerat Chaereas."
+    },
+    {
+      "id": "2ma.10.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Machabaeus autem et qui cum eo erant, laetantes obsederunt praesidium diebus quatuor."
+    },
+    {
+      "id": "2ma.10.34",
+      "type": "verse",
+      "num": 34,
+      "text": "At hi qui intus erant, loci firmitate confisi, supra modum maledicebant, et sermones nefandos jactabant."
+    },
+    {
+      "id": "2ma.10.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Sed cum dies quinta illucesceret, viginti juvenes ex his qui cum Machabaeo erant, accensi animis propter blasphemiam, viriliter accesserunt ad murum, et feroci animo incedentes ascendebant:"
+    },
+    {
+      "id": "2ma.10.36",
+      "type": "verse",
+      "num": 36,
+      "text": "sed et alii similiter ascendentes, turres portasque succendere aggressi sunt, atque ipsos maledicos vivos concremare."
+    },
+    {
+      "id": "2ma.10.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Per continuum autem biduum praesidio vastato, Timotheum occultantem se in quodam repertum loco peremerunt: et fratrem illius Chaeream et Apollophanem occiderunt."
+    },
+    {
+      "id": "2ma.10.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Quibus gestis, in hymnis et confessionibus benedicebant Dominum, qui magna fecit in Israël, et victoriam dedit illis."
+    },
+    {
+      "id": "2ma.11",
+      "type": "chapter",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "2ma.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sed parvo post tempore, Lysias procurator regis et propinquus, ac negotiorum praepositus, graviter ferens de his quae acciderant,"
+    },
+    {
+      "id": "2ma.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "congregatis octoginta millibus, et equitatu universo, veniebat adversus Judaeos, existimans se civitatem quidem captam gentibus habitaculum facturum,"
+    },
+    {
+      "id": "2ma.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "templum vero in pecuniae quaestum, sicut cetera delubra gentium, habiturum, et per singulos annos venale sacerdotium:"
+    },
+    {
+      "id": "2ma.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "nusquam recogitans Dei potestatem, sed mente effrenatus in multitudine peditum, et in millibus equitum, et in octoginta elephantis confidebat."
+    },
+    {
+      "id": "2ma.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ingressus autem Judaeam, et appropians Bethsurae, quae erat in angusto loco, ab Jerosolyma intervallo quinque stadiorum, illud praesidium expugnabat."
+    },
+    {
+      "id": "2ma.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ut autem Machabaeus et qui cum eo erant cognoverunt expugnari praesidia, cum fletu et lacrimis rogabant Dominum, et omnis turba simul, ut bonum angelum mitteret ad salutem Israël."
+    },
+    {
+      "id": "2ma.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et ipse primus Machabaeus, sumptis armis, ceteros adhortatus est simul secum periculum subire, et ferre auxilium fratribus suis."
+    },
+    {
+      "id": "2ma.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cumque pariter prompto animo procederent, Jerosolymis apparuit praecedens eos eques in veste candida, armis aureis hastam vibrans."
+    },
+    {
+      "id": "2ma.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Tunc omnes simul benedixerunt misericordem Dominum, et convaluerunt animis: non solum homines, sed et bestias ferocissimas, et muros ferreos parati penetrare."
+    },
+    {
+      "id": "2ma.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ibant igitur prompti, de caelo habentes adjutorem et miserantem super eos Dominum."
+    },
+    {
+      "id": "2ma.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Leonum autem more impetu irruentes in hostes, prostraverunt ex eis undecim millia peditum, et equitum mille sexcentos:"
+    },
+    {
+      "id": "2ma.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "universos autem in fugam verterunt, plures autem ex eis vulnerati nudi evaserunt. Sed et ipse Lysias turpiter fugiens evasit."
+    },
+    {
+      "id": "2ma.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et quia non insensatus erat, secum ipse reputans factam erga se diminutionem, et intelligens invictos esse Hebraeos, omnipotentis Dei auxilio innitentes, misit ad eos:"
+    },
+    {
+      "id": "2ma.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "promisitque se consensurum omnibus quae justa sunt, et regem compulsurum amicum fieri."
+    },
+    {
+      "id": "2ma.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Annuit autem Machabaeus precibus Lysiae, in omnibus utilitati consulens: et quaecumque Machabaeus scripsit Lysiae de Judaeis, ea rex concessit."
+    },
+    {
+      "id": "2ma.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Nam erant scriptae Judaeis epistolae a Lysia quidem hunc modum continentes: Lysias populo Judaeorum salutem."
+    },
+    {
+      "id": "2ma.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Joannes et Abesalom, qui missi fuerant a vobis, tradentes scripta, postulabant ut ea quae per illos significabantur, implerem."
+    },
+    {
+      "id": "2ma.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Quaecumque igitur regi potuerunt perferri, exposui: et quae res permittebat, concessit."
+    },
+    {
+      "id": "2ma.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Si igitur in negotiis fidem conservaveritis, et deinceps bonorum vobis causa esset, tentabo."
+    },
+    {
+      "id": "2ma.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "De ceteris autem per singula verbo mandavi et istis, et his, qui a me missi sunt, colloqui vobiscum."
+    },
+    {
+      "id": "2ma.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Bene valete. Anno centesimo, quadragesimo octavo mensis Dioscori, die vigesima et quarta."
+    },
+    {
+      "id": "2ma.11.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Regis autem epistola ista continebat: Rex Antiochus Lysiae fratri salutem."
+    },
+    {
+      "id": "2ma.11.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Patre nostro inter deos translato, nos volentes eos qui sunt in regno nostro sine tumultu agere, et rebus suis adhibere diligentiam,"
+    },
+    {
+      "id": "2ma.11.24",
+      "type": "verse",
+      "num": 24,
+      "text": "audivimus Judaeos non consensisse patri meo ut transferrentur ad ritum Graecorum, sed tenere velle suum institutum, ac propterea postulare a nobis concedi sibi legitima sua."
+    },
+    {
+      "id": "2ma.11.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Volentes igitur hanc quoque gentem quietam esse, statuentes judicavimus templum restitui illis, ut agerent secundum suorum majorum consuetudinem."
+    },
+    {
+      "id": "2ma.11.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Bene igitur feceris, si miseris ad eos et dexteram dederis: ut cognita nostra voluntate, bono animo sint, et utilitatibus propriis deserviant."
+    },
+    {
+      "id": "2ma.11.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Ad Judaeos vero regis epistola talis erat: Rex Antiochus senatui Judaeorum, et ceteris Judaeis salutem."
+    },
+    {
+      "id": "2ma.11.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Si valetis, sic estis ut volumus: sed et ipsi bene valemus."
+    },
+    {
+      "id": "2ma.11.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Adiit nos Menelaus, dicens velle vos descendere ad vestros, qui sunt apud nos."
+    },
+    {
+      "id": "2ma.11.30",
+      "type": "verse",
+      "num": 30,
+      "text": "His igitur qui commeant usque ad diem trigesimum mensis Xanthici, damus dextras securitatis,"
+    },
+    {
+      "id": "2ma.11.31",
+      "type": "verse",
+      "num": 31,
+      "text": "ut Judaei utantur cibis et legibus suis, sicut et prius: et nemo eorum ullo modo molestiam patiatur de his quae per ignorantiam gesta sunt."
+    },
+    {
+      "id": "2ma.11.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Misimus autem et Menelaum, qui vos alloquatur."
+    },
+    {
+      "id": "2ma.11.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Valete. Anno centesimo quadragesimo octavo, Xanthici mensis quintadecima die."
+    },
+    {
+      "id": "2ma.11.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Miserunt autem etiam Romani epistolam, ita se habentem: Quintus Memmius et Titus Manilius legati Romanorum, populo Judaeorum salutem."
+    },
+    {
+      "id": "2ma.11.35",
+      "type": "verse",
+      "num": 35,
+      "text": "De his quae Lysias cognatus regis concessit vobis, et nos concessimus."
+    },
+    {
+      "id": "2ma.11.36",
+      "type": "verse",
+      "num": 36,
+      "text": "De quibus autem ad regem judicavit referendum, confestim aliquem mittere, diligentius inter vos conferentes, ut decernamus, sicut congruit vobis: nos enim Antiochiam accedimus."
+    },
+    {
+      "id": "2ma.11.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Ideoque festinate rescribere, ut nos quoque sciamus cujus estis voluntatis."
+    },
+    {
+      "id": "2ma.11.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Bene valete. Anno centesimo quadragesimo octavo, quintadecima die mensis Xanthici."
+    },
+    {
+      "id": "2ma.12",
+      "type": "chapter",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "2ma.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "His factis pactionibus, Lysias pergebat ad regem, Judaei autem agriculturae operam dabant."
+    },
+    {
+      "id": "2ma.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Sed hi qui resederant, Timotheus, et Apollonius Gennaei filius, sed et Hieronymus, et Demophon super hos, et Nicanor Cypriarches, non sinebant eos in silentio agere et quiete."
+    },
+    {
+      "id": "2ma.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Joppitae vero tale quoddam flagitium perpetrarunt: rogaverunt Judaeos cum quibus habitabant, ascendere scaphas quas paraverant, cum uxoribus et filiis, quasi nullis inimicitiis inter eos subjacentibus."
+    },
+    {
+      "id": "2ma.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Secundum commune itaque decretum civitatis, et ipsis acquiescentibus, pacisque causa nihil suspectum habentibus: cum in altum processissent, submerserunt non minus ducentos."
+    },
+    {
+      "id": "2ma.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quam crudelitatem Judas in suae gentis homines factam ut cognovit, praecepit viris qui erant cum ipso: et invocato justo judice Deo,"
+    },
+    {
+      "id": "2ma.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "venit adversus interfectores fratrum, et portum quidem noctu succendit, scaphas exussit, eos autem qui ab igne refugerant, gladio peremit."
+    },
+    {
+      "id": "2ma.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et cum haec ita egisset, discessit quasi iterum reversurus, et universos Joppitas eradicaturus."
+    },
+    {
+      "id": "2ma.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sed cum cognovisset et eos qui erant Jamniae, velle pari modo facere habitantibus secum Judaeis,"
+    },
+    {
+      "id": "2ma.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Jamnitis quoque nocte supervenit, et portum cum navibus succendit: ita ut lumen ignis appareret Jerosolymis a stadiis ducentis quadraginta."
+    },
+    {
+      "id": "2ma.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Inde cum jam abiissent novem stadiis, et iter facerent ad Timotheum, commiserunt cum eo Arabes quinque millia viri, et equites quingenti."
+    },
+    {
+      "id": "2ma.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Cumque pugna valida fieret, et auxilio Dei prospere cessisset, residui Arabes victi petebant a Juda dextram sibi dari, promittentes se pascua daturos, et in ceteris profuturos."
+    },
+    {
+      "id": "2ma.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Judas autem arbitratus vere in multis eos utiles, promisit pacem: dextrisque acceptis, discessere ad tabernacula sua."
+    },
+    {
+      "id": "2ma.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Aggressus est autem et civitatem quamdam firmam pontibus murisque circumseptam, quae a turbis habitabatur gentium promiscuarum: cui nomen Casphin."
+    },
+    {
+      "id": "2ma.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Hi vero qui intus erant, confidentes in stabilitate murorum et apparatu alimoniarum, remissius agebant, maledictis lacessentes Judam et blasphemantes, ac loquentes quae fas non est."
+    },
+    {
+      "id": "2ma.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Machabaeus autem, invocato magno mundi Principe, qui sine arietibus et machinis temporibus Jesu praecipitavit Jericho, irruit ferociter muris:"
+    },
+    {
+      "id": "2ma.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et capta civitate per Domini voluntatem, innumerabiles caedes fecit, ita ut adjacens stagnum stadiorum duorum latitudinis sanguine interfectorum fluere videretur."
+    },
+    {
+      "id": "2ma.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Inde discesserunt stadia septingenta quinquaginta, et venerunt in Characa ad eos, qui dicuntur Tubianaei, Judaeos:"
+    },
+    {
+      "id": "2ma.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et Timotheum quidem in illis locis non comprehenderunt, nulloque negotio perfecto regressus est, relicto in quodam loco firmissimo praesidio."
+    },
+    {
+      "id": "2ma.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Dositheus autem et Sosipater, qui erant duces cum Machabaeo, peremerunt a Timotheo relictos in praesidio, decem millia viros."
+    },
+    {
+      "id": "2ma.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "At Machabaeus, ordinatis circum se sex millibus, et constitutis per cohortes, adversus Timotheum processit, habentem secum centum viginti millia peditum, equitumque duo millia quingentos."
+    },
+    {
+      "id": "2ma.12.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Cognito autem Judae adventu, Timotheus praemisit mulieres et filios, et reliquum apparatum, in praesidium quod Carnion dicitur: erat enim inexpugnabile, et accessu difficile propter locorum angustias."
+    },
+    {
+      "id": "2ma.12.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Cumque cohors Judae prima apparuisset, timor hostibus incussus est ex praesentia Dei, qui universa conspicit: et in fugam versi sunt alius ab alio, ita ut magis a suis dejicerentur, et gladiorum suorum ictibus debilitarentur."
+    },
+    {
+      "id": "2ma.12.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Judas autem vehementer instabat puniens profanos, et prostravit ex eis triginta millia virorum."
+    },
+    {
+      "id": "2ma.12.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Ipse vero Timotheus incidit in partes Dosithei et Sosipatris: et multis precibus postulabat ut vivus dimitteretur, eo quod multorum ex Judaeis parentes haberet ac fratres, quos morte ejus decipi eveniret."
+    },
+    {
+      "id": "2ma.12.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Et cum fidem dedisset restituturum se eos secundum constitutum, illaesum eum dimiserunt propter fratrum salutem."
+    },
+    {
+      "id": "2ma.12.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Judas autem egressus est ad Carnion, interfectis viginti quinque millibus."
+    },
+    {
+      "id": "2ma.12.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Post horum fugam et necem, movit exercitum ad Ephron civitatem munitam, in qua multitudo diversarum gentium habitabat: et robusti juvenes pro muris consistentes fortiter repugnabant: in hac autem machinae multae et telorum erat apparatus."
+    },
+    {
+      "id": "2ma.12.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Sed cum Omnipotentem invocassent, qui potestate sua vires hostium confringit, ceperunt civitatem: et ex eis qui intus erant, viginti quinque millia prostraverunt."
+    },
+    {
+      "id": "2ma.12.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Inde ad civitatem Scytharum abierunt, quae ab Jerosolymis sexcentis stadiis aberat."
+    },
+    {
+      "id": "2ma.12.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Contestantibus autem his, qui apud Scythopolitas erant, Judaeis, quod benigne ab eis haberentur, etiam temporibus infelicitatis quod modeste secum egerint:"
+    },
+    {
+      "id": "2ma.12.31",
+      "type": "verse",
+      "num": 31,
+      "text": "gratias agentes eis, et exhortati etiam de cetero erga genus suum benignos esse, venerunt Jerosolymam die solemni septimanarum instante."
+    },
+    {
+      "id": "2ma.12.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et post Pentecosten abierunt contra Gorgiam praepositum Idumaeae."
+    },
+    {
+      "id": "2ma.12.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Exivit autem cum peditibus tribus millibus, et equitibus quadringentis."
+    },
+    {
+      "id": "2ma.12.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Quibus congressis, contigit paucos ruere Judaeorum."
+    },
+    {
+      "id": "2ma.12.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Dositheus vero quidam de Bacenoris eques, vir fortis, Gorgiam tenebat: et, cum vellet illum capere vivum, eques quidam de Thracibus irruit in eum, humerumque ejus amputavit: atque ita Gorgias effugit in Maresa."
+    },
+    {
+      "id": "2ma.12.36",
+      "type": "verse",
+      "num": 36,
+      "text": "At illis qui cum Esdrim erant diutius pugnantibus et fatigatis, invocavit Judas Dominum adjutorem et ducem belli fieri:"
+    },
+    {
+      "id": "2ma.12.37",
+      "type": "verse",
+      "num": 37,
+      "text": "incipiens voce patria, et cum hymnis clamorem extollens, fugam Gorgiae militibus incussit."
+    },
+    {
+      "id": "2ma.12.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Judas autem collecto exercitu venit in civitatem Odollam: et cum septima dies superveniret, secundum consuetudinem purificati, in eodem loco sabbatum egerunt."
+    },
+    {
+      "id": "2ma.12.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Et sequenti die venit cum suis Judas, ut corpora prostratorum tolleret, et cum parentibus poneret in sepulchris paternis."
+    },
+    {
+      "id": "2ma.12.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Invenerunt autem sub tunicis interfectorum de donariis idolorum quae apud Jamniam fuerunt, a quibus lex prohibet Judaeos: omnibus ergo manifestum factum est, ob hanc causam eos corruisse."
+    },
+    {
+      "id": "2ma.12.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Omnes itaque benedixerunt justum judicium Domini, qui occulta fecerat manifesta:"
+    },
+    {
+      "id": "2ma.12.42",
+      "type": "verse",
+      "num": 42,
+      "text": "atque ita ad preces conversi, rogaverunt ut id quod factum erat delictum oblivioni traderetur. At vero fortissimus Judas hortabatur populum conservare se sine peccato, sub oculis videntes quae facta sunt pro peccatis eorum qui prostrati sunt."
+    },
+    {
+      "id": "2ma.12.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Et facta collatione, duodecim millia drachmas argenti misit Jerosolymam offerri pro peccatis mortuorum sacrificium, bene et religiose de resurrectione cogitans"
+    },
+    {
+      "id": "2ma.12.44",
+      "type": "verse",
+      "num": 44,
+      "text": "(nisi enim eos qui ceciderant resurrecturos speraret, superfluum videretur et vanum orare pro mortuis),"
+    },
+    {
+      "id": "2ma.12.45",
+      "type": "verse",
+      "num": 45,
+      "text": "et quia considerabat quod hi qui cum pietate dormitionem acceperant, optimam haberent repositam gratiam."
+    },
+    {
+      "id": "2ma.12.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Sancta ergo et salubris est cogitatio pro defunctis exorare, ut a peccatis solvantur."
+    },
+    {
+      "id": "2ma.13",
+      "type": "chapter",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "2ma.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Anno centesimo quadragesimo nono, cognovit Judas Antiochum Eupatorem venire cum multitudine adversus Judaeam,"
+    },
+    {
+      "id": "2ma.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et cum eo Lysiam procuratorem et praepositum negotiorum, secum habentem peditum centum decem millia, et equitum quinque millia, et elephantos viginti duos, currus cum falcibus trecentos."
+    },
+    {
+      "id": "2ma.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Commiscuit autem se illis et Menelaus: et cum multa fallacia deprecabatur Antiochum, non pro patriae salute, sed sperans se constitui in principatum."
+    },
+    {
+      "id": "2ma.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Sed Rex regum suscitavit animos Antiochi in peccatorem: et suggerente Lysia hunc esse causam omnium malorum, jussit (ut eis est consuetudo) apprehensum in eodem loco necari."
+    },
+    {
+      "id": "2ma.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Erat autem in eodem loco turris quinquaginta cubitorum, aggestum undique habens cineris: haec prospectum habebat in praeceps."
+    },
+    {
+      "id": "2ma.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Inde in cinerem dejici jussit sacrilegum, omnibus eum propellentibus ad interitum."
+    },
+    {
+      "id": "2ma.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et tali lege praevaricatorem legis contigit mori, nec terrae dari Menelaum."
+    },
+    {
+      "id": "2ma.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et quidem satis juste: nam quia multa erga aram Dei delicta commisit, cujus ignis et cinis erat sanctus: ipse in cineris morte damnatus est."
+    },
+    {
+      "id": "2ma.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Sed rex mente effrenatus veniebat, nequiorem se patre suo Judaeis ostensurus."
+    },
+    {
+      "id": "2ma.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quibus Judas cognitis, praecepit populo ut die ac nocte Dominum invocarent, quo, sicut semper, et nunc adjuvaret eos,"
+    },
+    {
+      "id": "2ma.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "quippe qui lege, et patria, sanctoque templo privari vererentur: ac populum, qui nuper paululum respirasset, ne sineret blasphemis rursus nationibus subdi."
+    },
+    {
+      "id": "2ma.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Omnibus itaque simul id facientibus, et petentibus a Domino misericordiam cum fletu et jejuniis, per triduum continuum prostratis, hortatus est eos Judas ut se praepararent."
+    },
+    {
+      "id": "2ma.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ipse vero cum senioribus cogitavit priusquam rex admoveret exercitum ad Judaeam et obtineret civitatem, exire, et Domini judicio committere exitum rei."
+    },
+    {
+      "id": "2ma.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Dans itaque potestatem omnium Deo mundi creatori, et exhortatus suos ut fortiter dimicarent, et usque ad mortem pro legibus, templo, civitate, patria, et civibus starent, circa Modin exercitum constituit."
+    },
+    {
+      "id": "2ma.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et dato signo suis Dei victoriae, juvenibus fortissimis electis nocte aggressus aulam regiam, in castris interfecit viros quatuor millia, et maximum elephantorum cum his qui superpositi fuerant:"
+    },
+    {
+      "id": "2ma.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "summoque metu ac perturbatione hostium castra replentes, rebus prospere gestis, abierunt."
+    },
+    {
+      "id": "2ma.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Hoc autem factum est die illucescente, adjuvante eum Domini protectione."
+    },
+    {
+      "id": "2ma.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sed rex, accepto gustu audaciae Judaeorum, arte difficultatem locorum tentabat:"
+    },
+    {
+      "id": "2ma.13.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et Bethsurae, quae erat Judaeorum praesidium munitum, castra admovebat: sed fugabatur, impingebat, minorabatur."
+    },
+    {
+      "id": "2ma.13.20",
+      "type": "verse",
+      "num": 20,
+      "text": "His autem qui intus erant, Judas necessaria mittebat."
+    },
+    {
+      "id": "2ma.13.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Enuntiavit autem mysteria hostibus Rhodocus quidam de judaico exercitu, qui requisitus comprehensus est, et conclusus."
+    },
+    {
+      "id": "2ma.13.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Iterum rex sermonem habuit ad eos qui erant in Bethsuris: dextram dedit, accepit, abiit:"
+    },
+    {
+      "id": "2ma.13.23",
+      "type": "verse",
+      "num": 23,
+      "text": "commisit cum Juda, superatus est. Ut autem cognovit rebellasse Philippum Antiochiae, qui relictus erat super negotia, mente consternatus, Judaeos deprecans, subditusque eis, jurat de omnibus quibus justum visum est: et reconciliatus obtulit sacrificium, honoravit templum, et munera posuit."
+    },
+    {
+      "id": "2ma.13.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Machabaeum amplexatus est, et fecit eum a Ptolemaide usque ad Gerrenos ducem et principem."
+    },
+    {
+      "id": "2ma.13.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ut autem venit Ptolemaidam, graviter ferebant Ptolemenses amicitiae conventionem, indignantes ne forte foedus irrumperent."
+    },
+    {
+      "id": "2ma.13.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Tunc ascendit Lysias tribunal, et exposuit rationem, et populum sedavit, regressusque est Antiochiam: et hoc modo regis profectio et reditus processit."
+    },
+    {
+      "id": "2ma.14",
+      "type": "chapter",
+      "text": "Chapitre 14"
+    },
+    {
+      "id": "2ma.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sed post triennii tempus, cognovit Judas et qui cum eo erant Demetrium Seleuci cum multitudine valida et navibus per portam Tripolis ascendisse ad loca opportuna,"
+    },
+    {
+      "id": "2ma.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et tenuisse regiones adversus Antiochum, et ducem ejus Lysiam."
+    },
+    {
+      "id": "2ma.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Alcimus autem quidam, qui summus sacerdos fuerat, sed voluntarie coinquinatus est temporibus commistionis, considerans nullo modo sibi esse salutem neque accessum ad altare,"
+    },
+    {
+      "id": "2ma.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "venit ad regem Demetrium centesimo quinquagesimo anno, offerens ei coronam auream et palmam, super haec et thallos, qui templi esse videbantur. Et ipsa quidem die siluit."
+    },
+    {
+      "id": "2ma.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Tempus autem opportunum dementiae suae nactus, convocatus a Demetrio ad consilium, et interrogatus quibus rebus et consiliis Judaei niterentur,"
+    },
+    {
+      "id": "2ma.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "respondit: Ipsi qui dicuntur Assidaei Judaeorum, quibus praeest Judas Machabaeus, bella nutriunt, et seditiones movent, nec patiuntur regnum esse quietum:"
+    },
+    {
+      "id": "2ma.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "nam et ego defraudatus parentum gloria (dico autem summo sacerdotio) huc veni:"
+    },
+    {
+      "id": "2ma.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "primo quidem utilitatibus regis fidem servans, secundo autem etiam civibus consulens: nam illorum pravitate universum genus nostrum non minime vexatur."
+    },
+    {
+      "id": "2ma.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Sed oro his singulis, o rex, cognitis, et regioni et generi, secundum humanitatem tuam pervulgatam omnibus, prospice:"
+    },
+    {
+      "id": "2ma.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "nam, quamdiu superest Judas, impossibile est pacem esse negotiis."
+    },
+    {
+      "id": "2ma.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Talibus autem ab hoc dictis, et ceteri amici hostiliter se habentes adversus Judam, inflammaverunt Demetrium."
+    },
+    {
+      "id": "2ma.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Qui statim Nicanorem praepositum elephantorum ducem misit in Judaeam:"
+    },
+    {
+      "id": "2ma.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "datis mandatis ut ipsum quidem Judam caperet: eos vero qui cum illo erant, dispergeret, et constitueret Alcimum maximi templi summum sacerdotem."
+    },
+    {
+      "id": "2ma.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tunc gentes quae de Judaea fugerant Judam, gregatim se Nicanori miscebant, miserias et clades Judaeorum prosperitates rerum suarum existimantes."
+    },
+    {
+      "id": "2ma.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Audito itaque Judaei Nicanoris adventu, et conventu nationum, conspersi terra rogabant eum qui populum suum constituit, ut in aeternum custodiret, quique suam portionem signis evidentibus protegit."
+    },
+    {
+      "id": "2ma.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Imperante autem duce, statim inde moverunt, conveneruntque ad castellum Dessau."
+    },
+    {
+      "id": "2ma.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Simon vero frater Judae commiserat cum Nicanore: sed conterritus est repentino adventu adversariorum."
+    },
+    {
+      "id": "2ma.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Nicanor tamen, audiens virtutem comitum Judae, et animi magnitudinem quam pro patriae certaminibus habebant, sanguine judicium facere metuebat."
+    },
+    {
+      "id": "2ma.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Quam ob rem praemisit Posidonium, et Theodotium, et Matthiam, ut darent dextras atque acciperent."
+    },
+    {
+      "id": "2ma.14.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et cum diu de his consilium ageretur, et ipse dux ad multitudinem retulisset, omnium una fuit sententia amicitiis annuere."
+    },
+    {
+      "id": "2ma.14.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Itaque diem constituerunt, qua secreto inter se agerent: et singulis sellae prolatae sunt, et positae."
+    },
+    {
+      "id": "2ma.14.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Praecepit autem Judas armatos esse locis opportunis, ne forte ab hostibus repente mali aliquid oriretur: et congruum colloquium fecerunt."
+    },
+    {
+      "id": "2ma.14.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Morabatur autem Nicanor Jerosolymis, nihilque inique agebat: gregesque turbarum quae congregatae fuerant, dimisit."
+    },
+    {
+      "id": "2ma.14.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Habebat autem Judam semper carum ex animo, et erat viro inclinatus."
+    },
+    {
+      "id": "2ma.14.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Rogavitque eum ducere uxorem, filiosque procreare. Nuptias fecit: quiete egit, communiterque vivebant."
+    },
+    {
+      "id": "2ma.14.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Alcimus autem, videns caritatem illorum ad invicem et conventiones, venit ad Demetrium, et dicebat Nicanorem rebus alienis assentire, Judamque regni insidiatorem successorem sibi destinasse."
+    },
+    {
+      "id": "2ma.14.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Itaque rex exasperatus, et pessimis hujus criminationibus irritatus, scripsit Nicanori, dicens graviter quidem se ferre de amicitiae conventione, jubere tamen Machabaeum citius vinctum mittere Antiochiam."
+    },
+    {
+      "id": "2ma.14.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Quibus cognitis, Nicanor consternabatur, et graviter ferebat, si ea quae convenerant irrita faceret, nihil laesus a viro:"
+    },
+    {
+      "id": "2ma.14.29",
+      "type": "verse",
+      "num": 29,
+      "text": "sed quia regi resistere non poterat, opportunitatem observabat qua praeceptum perficeret."
+    },
+    {
+      "id": "2ma.14.30",
+      "type": "verse",
+      "num": 30,
+      "text": "At Machabaeus, videns secum austerius agere Nicanorem, et consuetum occursum ferocius exhibentem, intelligens non ex bono esse austeritatem istam, paucis suorum congregatis, occultavit se a Nicanore."
+    },
+    {
+      "id": "2ma.14.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Quod cum ille cognovit, fortiter se a viro praeventum, venit ad maximum et sanctissimum templum: et sacerdotibus solitas hostias offerentibus, jussit sibi tradi virum."
+    },
+    {
+      "id": "2ma.14.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Quibus cum juramento dicentibus nescire se ubi esset qui quaerebatur, extendens manum ad templum,"
+    },
+    {
+      "id": "2ma.14.33",
+      "type": "verse",
+      "num": 33,
+      "text": "juravit, dicens: Nisi Judam mihi vinctum tradideritis, istud Dei fanum in planitiem deducam, et altare effodiam, et templum hoc Libero patri consecrabo."
+    },
+    {
+      "id": "2ma.14.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Et his dictis abiit. Sacerdotes autem protendentes manus in caelum, invocabant eum qui semper propugnator esset gentis ipsorum, haec dicentes:"
+    },
+    {
+      "id": "2ma.14.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Tu, Domine universorum, qui nullius indiges, voluisti templum habitationis tuae fieri in nobis."
+    },
+    {
+      "id": "2ma.14.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Et nunc, Sancte sanctorum, omnium Domine, conserva in aeternum impollutam domum istam, quae nuper mundata est."
+    },
+    {
+      "id": "2ma.14.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Razias autem quidam de senioribus ab Jerosolymis delatus est Nicanori, vir amator civitatis, et bene audiens: qui pro affectu pater Judaeorum appellabatur."
+    },
+    {
+      "id": "2ma.14.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Hic multis temporibus continentiae propositum tenuit in Judaismo, corpusque et animam tradere contentus pro perseverantia."
+    },
+    {
+      "id": "2ma.14.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Volens autem Nicanor manifestare odium quod habebat in Judaeos, misit milites quingentos ut eum comprehenderent."
+    },
+    {
+      "id": "2ma.14.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Putabat enim, si illum decepisset, se cladem Judaeis maximam illaturum."
+    },
+    {
+      "id": "2ma.14.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Turbis autem irruere in domum ejus, et januam dirumpere: atque ignem admovere cupientibus, cum jam comprehenderetur, gladio se petiit,"
+    },
+    {
+      "id": "2ma.14.42",
+      "type": "verse",
+      "num": 42,
+      "text": "eligens nobiliter mori potius quam subditus fieri peccatoribus, et contra natales suos indignis injuriis agi."
+    },
+    {
+      "id": "2ma.14.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Sed cum per festinationem non certo ictu plagam dedisset, et turbae intra ostia irrumperent, recurrens audacter ad murum praecipitavit semetipsum viriliter in turbas:"
+    },
+    {
+      "id": "2ma.14.44",
+      "type": "verse",
+      "num": 44,
+      "text": "quibus velociter locum dantibus casui ejus, venit per mediam cervicem."
+    },
+    {
+      "id": "2ma.14.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Et cum adhuc spiraret, accensus animo, surrexit, et cum sanguis ejus magno fluxu deflueret, et gravissimis vulneribus esset saucius, cursu turbam pertransiit:"
+    },
+    {
+      "id": "2ma.14.46",
+      "type": "verse",
+      "num": 46,
+      "text": "et stans supra quamdam petram praeruptam, et jam exsanguis effectus, complexus intestina sua, utrisque manibus projecit super turbas, invocans dominatorem vitae ac spiritus ut haec illi iterum redderet: atque ita vita defunctus est."
+    },
+    {
+      "id": "2ma.15",
+      "type": "chapter",
+      "text": "Chapitre 15"
+    },
+    {
+      "id": "2ma.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Nicanor autem, ut comperit Judam esse in locis Samariae, cogitavit cum omni impetu die sabbati committere bellum."
+    },
+    {
+      "id": "2ma.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Judaeis vero qui illum per necessitatem sequebantur, dicentibus: Ne ita ferociter et barbare feceris, sed honorem tribue diei sanctificationis, et honora eum qui universa conspicit:"
+    },
+    {
+      "id": "2ma.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "ille infelix interrogavit si est potens in caelo, qui imperavit agi diem sabbatorum."
+    },
+    {
+      "id": "2ma.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et respondentibus illis: Est Dominus vivus ipse in caelo potens, qui jussit agi septimam diem:"
+    },
+    {
+      "id": "2ma.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "at ille ait: Et ego potens sum super terram qui impero sumi arma, et negotia regis impleri. Tamen non obtinuit ut consilium perficeret."
+    },
+    {
+      "id": "2ma.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et Nicanor quidem cum summa superbia erectus, cogitaverat commune trophaeum statuere de Juda."
+    },
+    {
+      "id": "2ma.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Machabaeus autem semper confidebat cum omni spe auxilium sibi a Deo affuturum:"
+    },
+    {
+      "id": "2ma.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et hortabatur suos ne formidarent ad adventum nationum, sed in mente haberent adjutoria sibi facta de caelo, et nunc sperarent ab Omnipotente sibi affuturam victoriam."
+    },
+    {
+      "id": "2ma.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et allocutus eos de lege et prophetis, admonens etiam certamina quae fecerant prius, promptiores constituit eos:"
+    },
+    {
+      "id": "2ma.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et ita animis eorum erectis simul ostendebat gentium fallaciam, et juramentorum praevaricationem."
+    },
+    {
+      "id": "2ma.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Singulos autem illorum armavit, non clypei et hastae munitione, sed sermonibus optimis et exhortationibus, exposito digno fide somnio, per quod universos laetificavit."
+    },
+    {
+      "id": "2ma.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Erat autem hujuscemodi visus: Oniam, qui fuerat summus sacerdos, virum bonum et benignum, verecundum visu, modestum moribus, et eloquio decorum, et qui a puero in virtutibus exercitatus sit, manus protendentem orare pro omni populo Judaeorum."
+    },
+    {
+      "id": "2ma.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Post hoc apparuisse et alium virum aetate et gloria mirabilem, et magni decoris habitudine circa illum."
+    },
+    {
+      "id": "2ma.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Respondentem vero Oniam dixisse: Hic est fratrum amator, et populi Israël: hic est qui multum orat pro populo et universa sancta civitate, Jeremias propheta Dei."
+    },
+    {
+      "id": "2ma.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Extendisse autem Jeremiam dextram, et dedisse Judae gladium aureum, dicentem:"
+    },
+    {
+      "id": "2ma.15.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Accipe sanctum gladium munus a Deo, in quo dejicies adversarios populi mei Israël."
+    },
+    {
+      "id": "2ma.15.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Exhortati itaque Judae sermonibus bonis valde, de quibus extolli posset impetus, et animi juvenum confortari, statuerunt dimicare et confligere fortiter: ut virtus de negotiis judicaret, eo quod civitas sancta et templum periclitarentur."
+    },
+    {
+      "id": "2ma.15.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Erat enim pro uxoribus et filiis, itemque pro fratribus et cognatis, minor sollicitudo: maximus vero et primus pro sanctitate timor erat templi."
+    },
+    {
+      "id": "2ma.15.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Sed et eos qui in civitate erant, non minima sollicitudo habebat pro his qui congressuri erant."
+    },
+    {
+      "id": "2ma.15.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et cum jam omnes sperarent judicium futurum, hostesque adessent atque exercitus esset ordinatus, bestiae equitesque opportuno in loco compositi,"
+    },
+    {
+      "id": "2ma.15.21",
+      "type": "verse",
+      "num": 21,
+      "text": "considerans Machabaeus adventum multitudinis, et apparatum varium armorum, et ferocitatem bestiarum, extendens manus in caelum, prodigia facientem Dominum invocavit, qui non secundum armorum potentiam, sed prout ipsi placet, dat dignis victoriam."
+    },
+    {
+      "id": "2ma.15.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dixit autem invocans hoc modo: Tu Domine, qui misisti angelum tuum sub Ezechia rege Juda, et interfecisti de castris Sennacherib centum octoginta quinque millia:"
+    },
+    {
+      "id": "2ma.15.23",
+      "type": "verse",
+      "num": 23,
+      "text": "et nunc, dominator caelorum, mitte angelum tuum bonum ante nos in timore et tremore magnitudinis brachii tui,"
+    },
+    {
+      "id": "2ma.15.24",
+      "type": "verse",
+      "num": 24,
+      "text": "ut metuant qui cum blasphemia veniunt adversus sanctum populum tuum. Et hic quidem ita peroravit."
+    },
+    {
+      "id": "2ma.15.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Nicanor autem et qui cum ipso erant, cum tubis et canticis admovebant."
+    },
+    {
+      "id": "2ma.15.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Judas vero et qui cum eo erant, invocato Deo, per orationes congressi sunt:"
+    },
+    {
+      "id": "2ma.15.27",
+      "type": "verse",
+      "num": 27,
+      "text": "manu quidem pugnantes, sed Dominum cordibus orantes, prostraverunt non minus triginta quinque millia, praesentia Dei magnifice delectati."
+    },
+    {
+      "id": "2ma.15.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Cumque cessassent, et cum gaudio redirent, cognoverunt Nicanorem ruisse cum armis suis."
+    },
+    {
+      "id": "2ma.15.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Facto itaque clamore, et perturbatione excitata, patria voce omnipotentem Dominum benedicebant."
+    },
+    {
+      "id": "2ma.15.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Praecepit autem Judas, qui per omnia corpore et animo mori pro civibus paratus erat, caput Nicanoris, et manum cum humero abscissam, Jerosolymam perferri."
+    },
+    {
+      "id": "2ma.15.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Quo cum pervenisset, convocatis contribulibus et sacerdotibus ad altare, accersiit et eos qui in arce erant."
+    },
+    {
+      "id": "2ma.15.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et ostenso capite Nicanoris, et manu nefaria quam extendens contra domum sanctam omnipotentis Dei magnifice gloriatus est."
+    },
+    {
+      "id": "2ma.15.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Linguam etiam impii Nicanoris praecisam jussit particulatim avibus dari: manum autem dementis contra templum suspendi."
+    },
+    {
+      "id": "2ma.15.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Omnes igitur caeli benedixerunt Dominum, dicentes: Benedictus qui locum suum incontaminatum servavit."
+    },
+    {
+      "id": "2ma.15.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Suspendit autem Nicanoris caput in summa arce, ut evidens esset, et manifestum signum auxilii Dei."
+    },
+    {
+      "id": "2ma.15.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Itaque omnes communi consilio decreverunt nullo modo diem istum absque celebritate praeterire:"
+    },
+    {
+      "id": "2ma.15.37",
+      "type": "verse",
+      "num": 37,
+      "text": "habere autem celebritatem tertiadecima die mensis Adar, quod dicitur voce syriaca, pridie Mardochaei diei."
+    },
+    {
+      "id": "2ma.15.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Igitur his erga Nicanorem gestis, et ex illis temporibus ab Hebraeis civitate possessa, ego quoque in his faciam finem sermonis."
+    },
+    {
+      "id": "2ma.15.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Et si quidem bene, et ut historiae competit, hoc et ipse velim: sin autem minus digne, concedendum est mihi."
+    },
+    {
+      "id": "2ma.15.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Sicut enim vinum semper bibere, aut semper aquam, contrarium est; alternis autem uti, delectabile: ita legentibus si semper exactus sit sermo, non erit gratus. Hic ergo erit consummatus."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "crampon": {
+    "name": "La Bible, traduction Augustin Crampon",
+    "lang": "fr",
+    "edition": "1923",
+    "license": "public domain",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "psalms": "Hebrew",
+    "books": 73,
+    "chapters": 1334,
+    "verses": 35589
+  },
+  "dr": {
+    "name": "Douay-Rheims Bible, Challoner revision",
+    "lang": "en",
+    "edition": "1749-1752",
+    "license": "public domain",
+    "source": "https://github.com/xxruyle/Bible-DouayRheims",
+    "psalms": "Vulgate",
+    "books": 73,
+    "chapters": 1334,
+    "verses": 35805
+  },
+  "n1904": {
+    "name": "Nestle, Novum Testamentum Graece",
+    "lang": "grc",
+    "edition": "1904",
+    "license": "public domain",
+    "source": "https://github.com/Clear-Bible/macula-greek",
+    "psalms": null,
+    "books": 27,
+    "chapters": 260,
+    "verses": 7943
+  },
+  "vul": {
+    "name": "Clementine Vulgate",
+    "lang": "la",
+    "edition": "1592",
+    "license": "public domain",
+    "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "psalms": "Vulgate",
+    "books": 73,
+    "chapters": 1334,
+    "verses": 35812
+  },
+  "wlc": {
+    "name": "Westminster Leningrad Codex",
+    "lang": "hbo",
+    "edition": "c. 1008",
+    "license": "public domain",
+    "source": "https://github.com/openscriptures/morphhb",
+    "psalms": "Hebrew",
+    "books": 39,
+    "chapters": 929,
+    "verses": 23213
+  }
+}

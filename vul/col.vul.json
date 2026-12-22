@@ -1,0 +1,602 @@
+{
+  "docId": "col",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "col.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "col.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paulus Apostolus Jesu Christi per voluntatem Dei, et Timotheus frater:"
+    },
+    {
+      "id": "col.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "eis, qui sunt Colossis, sanctis, et fidelibus fratribus in Christo Jesu."
+    },
+    {
+      "id": "col.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Gratia vobis, et pax a Deo Patre nostro, et Domino Jesu Christo. Gratias agimus Deo, et Patri Domini nostri Jesu Christi semper pro vobis orantes:"
+    },
+    {
+      "id": "col.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "audientes fidem vestram in Christo Jesu, et dilectionem quam habetis in sanctos omnes"
+    },
+    {
+      "id": "col.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "propter spem, quae reposita est vobis in caelis: quam audistis in verbo veritatis Evangelii:"
+    },
+    {
+      "id": "col.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "quod pervenit ad vos, sicut et in universo mundo est, et fructificat, et crescit sicut in vobis, ex ea die, qua audistis, et cognovistis gratiam Dei in veritate,"
+    },
+    {
+      "id": "col.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "sicut didicistis ab Epaphra carissimo conservo nostro, qui est fidelis pro vobis minister Christi Jesu,"
+    },
+    {
+      "id": "col.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "qui etiam manifestavit nobis dilectionem vestram in spiritu."
+    },
+    {
+      "id": "col.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ideo et nos ex qua die audivimus, non cessamus pro vobis orantes, et postulantes ut impleamini agnitione voluntatis ejus, in omni sapientia et intellectu spiritali:"
+    },
+    {
+      "id": "col.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "ut ambuletis digne Deo per omnia placentes: in omni opere bono fructificantes, et crescentes in scientia Dei:"
+    },
+    {
+      "id": "col.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "in omni virtute confortati secundum potentiam claritatis ejus, in omni patientia et longanimitate cum gaudio,"
+    },
+    {
+      "id": "col.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "gratias agentes Deo Patri, qui dignos nos fecit in partem sortis sanctorum in lumine:"
+    },
+    {
+      "id": "col.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "qui eripuit nos de potestate tenebrarum, et transtulit in regnum filii dilectionis suae,"
+    },
+    {
+      "id": "col.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "in quo habemus redemptionem per sanguinem ejus, remissionem peccatorum:"
+    },
+    {
+      "id": "col.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "qui est imago Dei invisibilis, primogenitus omnis creaturae:"
+    },
+    {
+      "id": "col.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "quoniam in ipso condita sunt universa in caelis, et in terra, visibilia, et invisibilia, sive throni, sive dominationes, sive principatus, sive potestates: omnia per ipsum et in ipso creata sunt:"
+    },
+    {
+      "id": "col.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "et ipse est ante omnes, et omnia in ipso constant."
+    },
+    {
+      "id": "col.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et ipse est caput corporis Ecclesiae, qui est principium, primogenitus ex mortuis: ut sit in omnibus ipse primatum tenens:"
+    },
+    {
+      "id": "col.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "quia in ipso complacuit, omnem plenitudinem inhabitare:"
+    },
+    {
+      "id": "col.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "et per eum reconciliare omnia in ipsum, pacificans per sanguinem crucis ejus, sive quae in terris, sive quae in caelis sunt."
+    },
+    {
+      "id": "col.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et vos cum essetis aliquando alienati, et inimici sensu in operibus malis:"
+    },
+    {
+      "id": "col.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "nunc autem reconciliavit in corpore carnis ejus per mortem, exhibere vos sanctos, et immaculatos, et irreprehensibiles coram ipso:"
+    },
+    {
+      "id": "col.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "si tamen permanetis in fide fundati, et stabiles, et immobiles a spe Evangelii, quod audistis, quod praedicatum est in universa creatura, quae sub caelo est, cujus factus sum ego Paulus minister."
+    },
+    {
+      "id": "col.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Qui nunc gaudeo in passionibus pro vobis, et adimpleo ea quae desunt passionum Christi, in carne mea pro corpore ejus, quod est Ecclesia:"
+    },
+    {
+      "id": "col.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "cujus factus sum ego minister secundum dispensationem Dei, quae data est mihi in vos, ut impleam verbum Dei:"
+    },
+    {
+      "id": "col.1.26",
+      "type": "verse",
+      "num": 26,
+      "text": "mysterium, quod absconditum fuit a saeculis, et generationibus, nunc autem manifestatum est sanctis ejus,"
+    },
+    {
+      "id": "col.1.27",
+      "type": "verse",
+      "num": 27,
+      "text": "quibus voluit Deus notas facere divitias gloriae sacramenti hujus in gentibus, quod est Christus, in vobis spes gloriae,"
+    },
+    {
+      "id": "col.1.28",
+      "type": "verse",
+      "num": 28,
+      "text": "quem nos annuntiamus, corripientes omnem hominem, et docentes omnem hominem, in omni sapientia, ut exhibeamus omnem hominem perfectum in Christo Jesu:"
+    },
+    {
+      "id": "col.1.29",
+      "type": "verse",
+      "num": 29,
+      "text": "in quo et laboro, certando secundum operationem ejus, quam operatur in me in virtute."
+    },
+    {
+      "id": "col.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "col.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Volo enim vos scire qualem sollicitudinem habeam pro vobis, et pro iis qui sunt Laodiciae, et quicumque non viderunt faciem meam in carne:"
+    },
+    {
+      "id": "col.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "ut consolentur corda ipsorum, instructi in caritate, et in omnes divitias plenitudinis intellectus, in agnitionem mysterii Dei Patris et Christi Jesu:"
+    },
+    {
+      "id": "col.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "in quo sunt omnes thesauri sapientiae et scientiae absconditi."
+    },
+    {
+      "id": "col.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Hoc autem dico, ut nemo vos decipiat in sublimitate sermonum."
+    },
+    {
+      "id": "col.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Nam etsi corpore absens sum, sed spiritu vobiscum sum: gaudens, et videns ordinem vestrum, et firmamentum ejus, quae in Christo est, fidei vestrae."
+    },
+    {
+      "id": "col.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Sicut ergo accepistis Jesum Christum Dominum, in ipso ambulate,"
+    },
+    {
+      "id": "col.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "radicati, et superaedificati in ipso, et confirmati fide, sicut et didicistis, abundantes in illo in gratiarum actione."
+    },
+    {
+      "id": "col.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Videte ne quis vos decipiat per philosophiam, et inanem fallaciam secundum traditionem hominum, secundum elementa mundi, et non secundum Christum:"
+    },
+    {
+      "id": "col.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "quia in ipso inhabitat omnis plenitudo divinitatis corporaliter:"
+    },
+    {
+      "id": "col.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et estis in illo repleti, qui est caput omnis principatus et potestatis:"
+    },
+    {
+      "id": "col.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "in quo et circumcisi estis circumcisione non manu facta in expoliatione corporis carnis, sed in circumcisione Christi:"
+    },
+    {
+      "id": "col.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "consepulti ei in baptismo, in quo et resurrexistis per fidem operationis Dei, qui suscitavit illum a mortuis."
+    },
+    {
+      "id": "col.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et vos cum mortui essetis in delictis, et praeputio carnis vestrae, convivificavit cum illo, donans vobis omnia delicta:"
+    },
+    {
+      "id": "col.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "delens quod adversus nos erat chirographum decreti, quod erat contrarium nobis, et ipsum tulit de medio, affigens illud cruci:"
+    },
+    {
+      "id": "col.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et expolians principatus, et potestates traduxit confidenter, palam triumphans illos in semetipso."
+    },
+    {
+      "id": "col.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Nemo ergo vos judicet in cibo, aut in potu, aut in parte diei festi, aut neomeniae, aut sabbatorum:"
+    },
+    {
+      "id": "col.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "quae sunt umbra futurorum: corpus autem Christi."
+    },
+    {
+      "id": "col.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Nemo vos seducat, volens in humilitate, et religione angelorum, quae non vidit ambulans, frustra inflatus sensu carnis suae,"
+    },
+    {
+      "id": "col.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et non tenens caput, ex quo totum corpus per nexus, et conjunctiones subministratum, et constructum crescit in augmentum Dei."
+    },
+    {
+      "id": "col.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Si ergo mortui estis cum Christo ab elementis hujus mundi: quid adhuc tamquam viventes in mundo decernitis?"
+    },
+    {
+      "id": "col.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Ne tetigeritis, neque gustaveritis, neque contrectaveritis:"
+    },
+    {
+      "id": "col.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "quae sunt omnia in interitum ipso usu, secundum praecepta et doctrinas hominum:"
+    },
+    {
+      "id": "col.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "quae sunt rationem quidem habentia sapientiae in superstitione, et humilitate, et non ad parcendum corpori, non in honore aliquo ad saturitatem carnis."
+    },
+    {
+      "id": "col.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "col.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Igitur, si consurrexistis cum Christo: quae sursum sunt quaerite, ubi Christus est in dextera Dei sedens:"
+    },
+    {
+      "id": "col.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "quae sursum sunt sapite, non quae super terram."
+    },
+    {
+      "id": "col.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Mortui enim estis, et vita vestra est abscondita cum Christo in Deo."
+    },
+    {
+      "id": "col.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Cum Christus apparuerit, vita vestra: tunc et vos apparebitis cum ipso in gloria."
+    },
+    {
+      "id": "col.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Mortificate ergo membra vestra, quae sunt super terram: fornicationem, immunditiam, libidinem, concupiscentiam malam, et avaritiam, quae est simulacrorum servitus:"
+    },
+    {
+      "id": "col.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "propter quae venit ira Dei super filios incredulitatis:"
+    },
+    {
+      "id": "col.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "in quibus et vos ambulastis aliquando, cum viveretis in illis."
+    },
+    {
+      "id": "col.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Nunc autem deponite et vos omnia: iram, indignationem, malitiam, blasphemiam, turpem sermonem de ore vestro."
+    },
+    {
+      "id": "col.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Nolite mentiri invicem, expoliantes vos veterem hominem cum actibus suis,"
+    },
+    {
+      "id": "col.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et induentes novum eum, qui renovatur in agnitionem secundum imaginem ejus qui creavit illum:"
+    },
+    {
+      "id": "col.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "ubi non est gentilis et Judaeus, circumcisio et praeputium, Barbarus et Scytha, servus et liber: sed omnia, et in omnibus Christus."
+    },
+    {
+      "id": "col.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Induite vos ergo, sicut electi Dei, sancti, et dilecti, viscera misericordiae, benignitatem, humilitatem, modestiam, patientiam:"
+    },
+    {
+      "id": "col.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "supportantes invicem, et donantes vobismetipsis si quis adversus aliquem habet querelam: sicut et Dominus donavit vobis, ita et vos."
+    },
+    {
+      "id": "col.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Super omnia autem haec, caritatem habete, quod est vinculum perfectionis:"
+    },
+    {
+      "id": "col.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et pax Christi exsultet in cordibus vestris, in qua et vocati estis in uno corpore: et grati estote."
+    },
+    {
+      "id": "col.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Verbum Christi habitet in vobis abundanter, in omni sapientia, docentes, et commonentes vosmetipsos, psalmis, hymnis, et canticis spiritualibus, in gratia cantantes in cordibus vestris Deo."
+    },
+    {
+      "id": "col.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Omne, quodcumque facitis in verbo aut in opere, omnia in nomine Domini Jesu Christi, gratias agentes Deo et Patri per ipsum."
+    },
+    {
+      "id": "col.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mulieres, subditae estote viris, sicut oportet, in Domino."
+    },
+    {
+      "id": "col.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Viri, diligite uxores vestras, et nolite amari esse ad illas."
+    },
+    {
+      "id": "col.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Filii, obedite parentibus per omnia: hoc enim placitum est in Domino."
+    },
+    {
+      "id": "col.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Patres, nolite ad indignationem provocare filios vestros, ut non pusillo animo fiant."
+    },
+    {
+      "id": "col.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Servi, obedite per omnia dominis carnalibus, non ad oculum servientes, quasi hominibus placentes, sed in simplicitate cordis, timentes Deum."
+    },
+    {
+      "id": "col.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quodcumque facitis, ex animo operamini sicut Domino, et non hominibus:"
+    },
+    {
+      "id": "col.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "scientes quod a Domino accipietis retributionem haereditatis. Domino Christo servite."
+    },
+    {
+      "id": "col.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Qui enim injuriam facit, recipiet id quod inique gessit: et non est personarum acceptio apud Deum."
+    },
+    {
+      "id": "col.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "col.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Domini, quod justum est et aequum, servis praestate: scientes quod et vos Dominum habetis in caelo."
+    },
+    {
+      "id": "col.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Orationi instate, vigilantes in ea in gratiarum actione:"
+    },
+    {
+      "id": "col.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "orantes simul et pro nobis, ut Deus aperiat nobis ostium sermonis ad loquendum mysterium Christi (propter quod etiam vinctus sum),"
+    },
+    {
+      "id": "col.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "ut manifestem illud ita ut oportet me loqui."
+    },
+    {
+      "id": "col.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "In sapientia ambulate ad eos, qui foris sunt: tempus redimentes."
+    },
+    {
+      "id": "col.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Sermo vester semper in gratia sale sit conditus, ut sciatis quomodo oporteat vos unicuique respondere."
+    },
+    {
+      "id": "col.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quae circa me sunt, omnia vobis nota faciet Tychicus, carissimus frater, et fidelis minister, et conservus in Domino:"
+    },
+    {
+      "id": "col.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "quem misi ad vos ad hoc ipsum, ut cognoscat quae circa vos sunt, et consoletur corda vestra,"
+    },
+    {
+      "id": "col.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "cum Onesimo carissimo, et fideli fratre, qui ex vobis est. Omnia, quae hic aguntur, nota facient vobis."
+    },
+    {
+      "id": "col.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Salutat vos Aristarchus concaptivus meus, et Marcus consobrinus Barnabae, de quo accepistis mandata: si venerit ad vos, excipite illum:"
+    },
+    {
+      "id": "col.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et Jesus, qui dicitur Justus: qui sunt ex circumcisione: hi soli sunt adjutores mei in regno Dei, qui mihi fuerunt solatio."
+    },
+    {
+      "id": "col.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Salutat vos Epaphras, qui ex vobis est, servus Christi Jesu, semper sollicitus pro vobis in orationibus, ut stetis perfecti, et pleni in omni voluntate Dei."
+    },
+    {
+      "id": "col.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Testimonium enim illi perhibeo quod habet multum laborem pro vobis, et pro iis qui sunt Laodiciae, et qui Hierapoli."
+    },
+    {
+      "id": "col.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Salutat vos Lucas, medicus carissimus, et Demas."
+    },
+    {
+      "id": "col.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Salutate fratres, qui sunt Laodiciae, et Nympham, et quae in domo ejus est, ecclesiam."
+    },
+    {
+      "id": "col.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et cum lecta fuerit apud vos epistola haec, facite ut et in Laodicensium ecclesia legatur: et eam, quae Laodicensium est, vos legatis."
+    },
+    {
+      "id": "col.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et dicite Archippo: Vide ministerium, quod accepisti in Domino, ut illud impleas."
+    },
+    {
+      "id": "col.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Salutatio, mea manu Pauli. Memores estote vinculorum meorum. Gratia vobiscum. Amen."
+    }
+  ]
+}

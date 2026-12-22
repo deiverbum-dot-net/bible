@@ -1,0 +1,667 @@
+{
+  "docId": "1pe",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "1pe.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "1pe.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Petrus Apostolus Jesu Christi, electis advenis dispersionis Ponti, Galatiae, Cappadociae, Asiae, et Bithyniae,"
+    },
+    {
+      "id": "1pe.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "secundum praescientiam Dei Patris, in sanctificationem Spiritus, in obedientiam, et aspersionem sanguinis Jesu Christi. Gratia vobis, et pax multiplicetur."
+    },
+    {
+      "id": "1pe.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Benedictus Deus et Pater Domini nostri Jesu Christi, qui secundum misericordiam suam magnam regeneravit nos in spem vivam, per resurrectionem Jesu Christi ex mortuis,"
+    },
+    {
+      "id": "1pe.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "in haereditatem incorruptibilem, et incontaminatam, et immarcescibilem, conservatam in caelis in vobis,"
+    },
+    {
+      "id": "1pe.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "qui in virtute Dei custodimini per fidem in salutem, paratam revelari in tempore novissimo."
+    },
+    {
+      "id": "1pe.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "In quo exsultabis, modicum nunc si oportet contristari in variis tentationibus:"
+    },
+    {
+      "id": "1pe.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "ut probatio vestrae fidei multo pretiosior auro (quod per ignem probatur) inveniatur in laudem, et gloriam, et honorem in revelatione Jesu Christi:"
+    },
+    {
+      "id": "1pe.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "quem cum non videritis, diligitis: in quem nunc quoque non videntes creditis: credentes autem exsultabitis laetitia inenarrabili, et glorificata:"
+    },
+    {
+      "id": "1pe.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "reportantes finem fidei vestrae, salutem animarum."
+    },
+    {
+      "id": "1pe.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "De qua salute exquisierunt, atque scrutati sunt prophetae, qui de futura in vobis gratia prophetaverunt:"
+    },
+    {
+      "id": "1pe.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "scrutantes in quod vel quale tempus significaret in eis Spiritus Christi: praenuntians eas quae in Christo sunt passiones, et posteriores glorias:"
+    },
+    {
+      "id": "1pe.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "quibus revelatum est quia non sibimetipsis, vobis autem ministrabant ea quae nunc nuntiata sunt vobis per eos qui evangelizaverunt vobis, Spiritu Sancto misso de caelo, in quem desiderant angeli prospicere."
+    },
+    {
+      "id": "1pe.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Propter quod succincti lumbos mentis vestrae, sobrii, perfecte sperate in eam, quae offertur vobis, gratiam, in revelationem Jesu Christi:"
+    },
+    {
+      "id": "1pe.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "quasi filii obedientiae, non configurati prioribus ignorantiae vestrae desideriis:"
+    },
+    {
+      "id": "1pe.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "sed secundum eum qui vocavit vos, Sanctum: et ipsi in omni conversatione sancti sitis:"
+    },
+    {
+      "id": "1pe.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "quoniam scriptum est: Sancti eritis, quoniam ego sanctus sum."
+    },
+    {
+      "id": "1pe.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et si patrem invocatis eum, qui sine acceptione personarum judicat secundum uniuscujusque opus, in timore incolatus vestri tempore conversamini."
+    },
+    {
+      "id": "1pe.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Scientes quod non corruptibilibus, auro vel argento, redempti estis de vana vestra conversatione paternae traditionis:"
+    },
+    {
+      "id": "1pe.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "sed pretioso sanguine quasi agni immaculati Christi, et incontaminati:"
+    },
+    {
+      "id": "1pe.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "praecogniti quidem ante mundi constitutionem, manifestati autem novissimis temporibus propter vos,"
+    },
+    {
+      "id": "1pe.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "qui per ipsum fideles estis in Deo, qui suscitavit eum a mortuis, et dedit ei gloriam, ut fides vestra et spes esset in Deo:"
+    },
+    {
+      "id": "1pe.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "animas vestras castificantes in obedientia caritatis, in fraternitatis amore, simplici ex corde invicem diligite attentius:"
+    },
+    {
+      "id": "1pe.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "renati non ex semine corruptibili, sed incorruptibili per verbum Dei vivi, et permanentis in aeternum:"
+    },
+    {
+      "id": "1pe.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "quia omnis caro ut foenum: et omnis gloria ejus tamquam flos foeni: exaruit foenum, et flos ejus decidit."
+    },
+    {
+      "id": "1pe.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Verbum autem Domini manet in aeternum: hoc est autem verbum, quod evangelizatum est in vos."
+    },
+    {
+      "id": "1pe.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "1pe.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Deponentes igitur omnem malitiam, et omnem dolum, et simulationes, et invidias, et omnes detractiones,"
+    },
+    {
+      "id": "1pe.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "sicut modo geniti infantes, rationabile, sine dolo lac concupiscite: ut in eo crescatis in salutem:"
+    },
+    {
+      "id": "1pe.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "si tamen gustastis quoniam dulcis est Dominus."
+    },
+    {
+      "id": "1pe.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ad quem accedentes lapidem vivum, ab hominibus quidem reprobatum, a Deo autem electum, et honorificatum:"
+    },
+    {
+      "id": "1pe.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et ipsi tamquam lapides vivi superaedificamini, domus spiritualis, sacerdotium sanctum, offerre spirituales hostias, acceptabiles Deo per Jesum Christum."
+    },
+    {
+      "id": "1pe.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Propter quod continet Scriptura: Ecce pono in Sion lapidem summum angularem, electum, pretiosum: et qui crediderit in eum, non confundetur."
+    },
+    {
+      "id": "1pe.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vobis igitur honor credentibus: non credentibus autem lapis, quem reprobaverunt aedificantes: hic factus est in caput anguli,"
+    },
+    {
+      "id": "1pe.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et lapis offensionis, et petra scandali, his qui offendunt verbo, nec credunt in quo et positi sunt."
+    },
+    {
+      "id": "1pe.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Vos autem genus electum, regale sacerdotium, gens sancta, populus acquisitionis: ut virtutes annuntietis ejus qui de tenebris vos vocavit in admirabile lumen suum."
+    },
+    {
+      "id": "1pe.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Qui aliquando non populus, nunc autem populus Dei: qui non consecuti misericordiam, nunc autem misericordiam consecuti."
+    },
+    {
+      "id": "1pe.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Carissimi, obsecro vos tamquam advenas et peregrinos abstinere vos a carnalibus desideriis, quae militant adversus animam,"
+    },
+    {
+      "id": "1pe.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "conversationem vestram inter gentes habentes bonam: ut in eo quod detrectant de vobis tamquam de malefactoribus, ex bonis operibus vos considerantes, glorificent Deum in die visitationis."
+    },
+    {
+      "id": "1pe.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Subjecti igitur estote omni humanae creaturae propter Deum: sive regi quasi praecellenti:"
+    },
+    {
+      "id": "1pe.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "sive ducibus tamquam ab eo missis ad vindictam malefactorum, laudem vero bonorum:"
+    },
+    {
+      "id": "1pe.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "quia sic est voluntas Dei, ut benefacientes obmutescere faciatis imprudentium hominum ignorantiam:"
+    },
+    {
+      "id": "1pe.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "quasi liberi, et non quasi velamen habentes malitiae libertatem, sed sicut servi Dei."
+    },
+    {
+      "id": "1pe.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Omnes honorate: fraternitatem diligite: Deum timete: regem honorificate."
+    },
+    {
+      "id": "1pe.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Servi, subditi estote in omni timore dominis, non tantum bonis et modestis, sed etiam dyscolis."
+    },
+    {
+      "id": "1pe.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Haec est enim gratia, si propter Dei conscientiam sustinet quis tristitias, patiens injuste."
+    },
+    {
+      "id": "1pe.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Quae enim est gloria, si peccantes, et colaphizati suffertis? sed si bene facientes patienter sustinetis, haec est gratia apud Deum."
+    },
+    {
+      "id": "1pe.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "In hoc enim vocati estis: quia et Christus passus est pro nobis, vobis relinquens exemplum ut sequamini vestigia ejus:"
+    },
+    {
+      "id": "1pe.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "qui peccatum non fecit, nec inventus est dolus in ore ejus:"
+    },
+    {
+      "id": "1pe.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "qui cum malediceretur, non maledicebat: cum pateretur, non comminabatur: tradebat autem judicanti se injuste:"
+    },
+    {
+      "id": "1pe.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "qui peccata nostra ipse pertulit in corpore suo super lignum; ut peccatis mortui, justitiae vivamus: cujus livore sanati estis."
+    },
+    {
+      "id": "1pe.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Eratis enim sicut oves errantes, sed conversi estis nunc ad pastorem, et episcopum animarum vestrarum."
+    },
+    {
+      "id": "1pe.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "1pe.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Similiter et mulieres subditae sint viris suis: ut etsi qui non credunt verbo, per mulierem conversationem sine verbo lucrifiant:"
+    },
+    {
+      "id": "1pe.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "considerantes in timore castam conversationem vestram."
+    },
+    {
+      "id": "1pe.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quarum non sit extrinsecus capillatura, aut circumdatio auri, aut indumenti vestimentorum cultus:"
+    },
+    {
+      "id": "1pe.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "sed qui absconditus est cordis homo, in incorruptibilitate quieti, et modesti spiritus, qui est in conspectu Dei locuples."
+    },
+    {
+      "id": "1pe.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Sic enim aliquando et sanctae mulieres, sperantes in Deo, ornabant se, subjectae propriis viris."
+    },
+    {
+      "id": "1pe.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Sicut Sara obediebat Abrahae, dominum eum vocans: cujus estis filiae benefacientes, et non pertimentes ullam perturbationem."
+    },
+    {
+      "id": "1pe.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Viri similiter cohabitantes secundum scientiam, quasi infirmiori vasculo muliebri impartientes honorem, tamquam et cohaeredibus gratiae vitae: ut non impediantur orationes vestrae."
+    },
+    {
+      "id": "1pe.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "In fine autem omnes unanimes, compatientes fraternitatis amatores, misericordes, modesti, humiles:"
+    },
+    {
+      "id": "1pe.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "non reddentes malum pro malo, nec maledictum pro maledicto, sed e contrario benedicentes: quia in hoc vocati estis, ut benedictionem haereditate possideatis."
+    },
+    {
+      "id": "1pe.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Qui enim vult vitam diligere, et dies videre bonos, coërceat linguam suam a malo, et labia ejus ne loquantur dolum."
+    },
+    {
+      "id": "1pe.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Declinet a malo, et faciat bonum: inquirat pacem, et sequatur eam:"
+    },
+    {
+      "id": "1pe.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "quia oculi Domini super justos, et aures ejus in preces eorum: vultus autem Domini super facientes mala."
+    },
+    {
+      "id": "1pe.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et quis est qui vobis noceat, si boni aemulatores fueritis?"
+    },
+    {
+      "id": "1pe.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Sed et si quid patimini propter justitiam, beati. Timorem autem eorum ne timueritis, et non conturbemini."
+    },
+    {
+      "id": "1pe.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Dominum autem Christum sanctificate in cordibus vestris, parati semper ad satisfactionem omni poscenti vos rationem de ea, quae in vobis est, spe."
+    },
+    {
+      "id": "1pe.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Sed cum modestia, et timore, conscientiam habentes bonam: ut in eo, quod detrahunt vobis, confundantur, qui calumniantur vestram bonam in Christo conversationem."
+    },
+    {
+      "id": "1pe.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Melius est enim benefacientes (si voluntas Dei velit) pati, quam malefacientes."
+    },
+    {
+      "id": "1pe.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Quia et Christus semel pro peccatis nostris mortuus est, justus pro injustis, ut nos offerret Deo, mortificatus quidem carne, vivificatus autem spiritu."
+    },
+    {
+      "id": "1pe.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "In quo et his, qui in carcere erant, spiritibus veniens praedicavit:"
+    },
+    {
+      "id": "1pe.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "qui increduli fuerant aliquando, quando exspectabant Dei patientiam in diebus Noë, cum fabricaretur arca: in qua pauci, id est octo animae, salvae factae sunt per aquam."
+    },
+    {
+      "id": "1pe.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Quod et vos nunc similis formae salvos fecit baptisma: non carnis depositio sordium, sed conscientiae bonae interrogatio in Deum per resurrectionem Jesu Christi."
+    },
+    {
+      "id": "1pe.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Qui est in dextera Dei, deglutiens mortem ut vitae aeternae haeredes efficeremur: profectus in caelum subjectis sibi angelis, et potestatibus, et virtutibus."
+    },
+    {
+      "id": "1pe.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "1pe.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Christo igitur passo in carne, et vos eadem cogitatione armamini: quia qui passus est in carne, desiit a peccatis:"
+    },
+    {
+      "id": "1pe.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "ut jam non desideriis hominum, sed voluntati Dei, quod reliquum est in carne vivat temporis."
+    },
+    {
+      "id": "1pe.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sufficit enim praeteritum tempus ad voluntatem gentium consummandam his qui ambulaverunt in luxuriis, desideriis, vinolentiis, comessationibus, potationibus, et illicitis idolorum cultibus."
+    },
+    {
+      "id": "1pe.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "In quo admirantur non concurrentibus vobis in eamdem luxuriae confusionem, blasphemantes."
+    },
+    {
+      "id": "1pe.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Qui reddent rationem ei qui paratus est judicare vivos et mortuos."
+    },
+    {
+      "id": "1pe.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Propter hoc enim et mortuis evangelizatum est: ut judicentur quidem secundum homines in carne, vivant autem secundum Deum in spiritu."
+    },
+    {
+      "id": "1pe.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Omnium autem finis appropinquavit. Estote itaque prudentes, et vigilate in orationibus."
+    },
+    {
+      "id": "1pe.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ante omnia autem, mutuam in vobismetipsis caritatem continuam habentes: quia caritas operit multitudinem peccatorum."
+    },
+    {
+      "id": "1pe.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Hospitales invicem sine murmuratione."
+    },
+    {
+      "id": "1pe.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Unusquisque, sicut accepit gratiam, in alterutrum illam administrantes, sicut boni dispensatores multiformis gratiae Dei."
+    },
+    {
+      "id": "1pe.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Si quis loquitur, quasi sermones Dei: si quis ministrat, tamquam ex virtute, quam administrat Deus: ut in omnibus honorificetur Deus per Jesum Christum: cui est gloria et imperium in saecula saeculorum. Amen."
+    },
+    {
+      "id": "1pe.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Carissimi, nolite peregrinari in fervore, qui ad tentationem vobis fit, quasi novi aliquid vobis contingat:"
+    },
+    {
+      "id": "1pe.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "sed communicantes Christi passionibus gaudete, ut et in revelatione gloriae ejus gaudeatis exsultantes."
+    },
+    {
+      "id": "1pe.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Si exprobramini in nomine Christi, beati eritis: quoniam quod est honoris, gloriae, et virtutis Dei, et qui est ejus Spiritus, super vos requiescit."
+    },
+    {
+      "id": "1pe.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Nemo autem vestrum patiatur ut homicida, aut fur, aut maledicus, aut alienorum appetitor."
+    },
+    {
+      "id": "1pe.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Si autem ut christianus, non erubescat: glorificet autem Deum in isto nomine:"
+    },
+    {
+      "id": "1pe.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "quoniam tempus est ut incipiat judicium a domo Dei. Si autem primum a nobis, quis finis eorum, qui non credunt Dei Evangelio?"
+    },
+    {
+      "id": "1pe.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et si justus vix salvabitur, impius et peccator ubi parebunt?"
+    },
+    {
+      "id": "1pe.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Itaque et hi, qui patiuntur secundum voluntatem Dei, fideli Creatori commendent animas suas in benefactis."
+    },
+    {
+      "id": "1pe.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "1pe.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Seniores ergo, qui in vobis sunt, obsecro, consenior et testis Christi passionum: qui et ejus, quae in futuro revelanda est, gloriae communicator:"
+    },
+    {
+      "id": "1pe.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "pascite qui in vobis est gregem Dei, providentes non coacte, sed spontanee secundum Deum: neque turpis lucri gratia, sed voluntarie:"
+    },
+    {
+      "id": "1pe.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "neque ut dominantes in cleris, sed forma facti gregis ex animo."
+    },
+    {
+      "id": "1pe.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et cum apparuerit princeps pastorum, percipietis immarcescibilem gloriae coronam."
+    },
+    {
+      "id": "1pe.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Similiter adolescentes subditi estote senioribus. Omnes autem invicem humilitatem insinuate, quia Deus superbis resistit, humilibus autem dat gratiam."
+    },
+    {
+      "id": "1pe.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Humiliamini igitur sub potenti manu Dei, ut vos exaltet in tempore visitationis:"
+    },
+    {
+      "id": "1pe.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "omnem sollicitudinem vestram projicientes in eum, quoniam ipsi cura est de vobis."
+    },
+    {
+      "id": "1pe.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sobrii estote, et vigilate: quia adversarius vester diabolus tamquam leo rugiens circuit, quaerens quem devoret:"
+    },
+    {
+      "id": "1pe.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "cui resistite fortes in fide: scientes eamdem passionem ei quae in mundo est vestrae fraternitati fieri."
+    },
+    {
+      "id": "1pe.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Deus autem omnis gratiae, qui vocavit nos in aeternam suam gloriam in Christo Jesu, modicum passos ipse perficiet, confirmabit, solidabitque."
+    },
+    {
+      "id": "1pe.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ipsi gloria, et imperium in saecula saeculorum. Amen."
+    },
+    {
+      "id": "1pe.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Per Silvanum fidelem fratrem vobis, ut arbitror, breviter scripsi: obsecrans et contestans, hanc esse veram gratiam Dei, in qua statis."
+    },
+    {
+      "id": "1pe.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Salutat vos ecclesia quae est in Babylone coëlecta, et Marcus filius meus."
+    },
+    {
+      "id": "1pe.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Salutate invicem in osculo sancto. Gratia vobis omnibus qui estis in Christo Jesu. Amen."
+    }
+  ]
+}

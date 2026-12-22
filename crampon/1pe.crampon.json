@@ -1,0 +1,1093 @@
+{
+  "docId": "1pe",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "1pe.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PRÉAMBULE. [I, 1 — 12.]"
+    },
+    {
+      "type": "heading",
+      "text": "Adresse et salutation (1-2). Exorde : Le bienfait du salut assuré au chrétien par la grâce de la régénération : certitude de l’héritage céleste (3-9) ; grandeur et prix de ce bienfait (10-12)."
+    },
+    {
+      "id": "1pe.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Pierre apôtre de Jésus-Christ, aux élus, étrangers et dispersés dans le Pont, la Galatie, la Cappadoce, l’Asie et la Bithynie,"
+    },
+    {
+      "id": "1pe.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "choisis selon la prescience de Dieu le Père, par la sanctification de l’Esprit, pour obéir à la foi et pour avoir part à l’aspersion du sang de Jésus-Christ : à vous grâce et paix de plus en plus."
+    },
+    {
+      "id": "1pe.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Béni soit Dieu, le Père de Notre Seigneur Jésus-Christ, qui selon sa grande miséricorde nous a régénérés par la résurrection de Jésus-Christ d’entre les morts pour une vivante espérance ;"
+    },
+    {
+      "id": "1pe.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "pour un héritage incorruptible, sans souillure et inflétrissable, qui vous est réservé dans les cieux,"
+    },
+    {
+      "id": "1pe.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "à vous que la puissance de Dieu garde par la foi pour le salut, qui est prêt à se manifester au dernier moment."
+    },
+    {
+      "id": "1pe.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dans cette pensée, vous tressaillez de joie, bien qu’il vous faille encore pour un peu de temps être affligés par diverses épreuves,"
+    },
+    {
+      "id": "1pe.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "afin que l’épreuve de votre foi beaucoup plus précieuse que l’or périssable que l’on ne laisse pourtant pas d’éprouver par le feu, vous soit un sujet de louange, de gloire et d’honneur lorsque se manifestera Jésus-Christ."
+    },
+    {
+      "id": "1pe.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Vous l’aimez sans l’avoir jamais vu ; vous croyez en lui, bien que maintenant encore vous ne le voyiez pas ; et vous tressaillez d’une joie ineffable, et pleine de gloire,"
+    },
+    {
+      "id": "1pe.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "sûrs que vous êtes de remporter le prix de votre foi, le salut de vos âmes.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 9. <em>Le prix</em>, litt, la fin de notre foi, ce vers quoi elle tend, savoir le salut, etc."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ce salut a été l’objet des recherches et des méditations de ceux d’entre les prophètes dont les prédictions annoncent la grâce qui vous était destinée ;"
+    },
+    {
+      "id": "1pe.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "ils cherchaient à découvrir quel temps et quelles circonstances indiquait l’Esprit du Christ qui était en eux, et qui attestait d’avance les souffrances réservées au Christ et la gloire dont elles devaient être suivies."
+    },
+    {
+      "type": "heading",
+      "text": "EXHORTATION. [I, 13 — V, 11.]"
+    },
+    {
+      "type": "heading",
+      "text": "I. — MENER UNE VIE SAINTE. [I, 13 — II, 1.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, i, 13-21 : Motif de la sainteté chrétienne. — a) Le devoir de ressembler au Dieu saint qui nous a préparé l’héritage du salut (13-16) et qui sera notre juste juge (17). — b) Le grand prix auquel nous avons été rachetés (18-21)."
+    },
+    {
+      "id": "1pe.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Il leur a été révélé que ce n’était pas pour eux-mêmes, mais pour vous, qu’ils avaient charge de dispenser les choses que vous ont aujourd’hui annoncées ceux qui, par le Saint-Esprit envoyé du ciel, vous ont prêché l’Évangile : mystère profond, où les anges désirent plonger leurs regards.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Mais pour vous</em> ; d’autres manuscrits ont pour nous. Sens : ce qu’ils annonçaient touchant le Messie ne devait s’accomplir que plus tard, de nos jours : ils n’en jouirent que par la foi."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "C’est pourquoi, ayant ceint les reins de votre esprit, soyez sobres, et tournez toute votre espérance vers cette grâce qui vous sera apportée le jour où Jésus-Christ paraîtra.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <a class=\"xr\" href=\"/bible/luk-12-25\">Luc, xii, 25</a> ; <a class=\"xr\" href=\"/bible/eph-6-14\">Eph. vi, 14</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Comme des enfants obéissants, ne vous conformez plus aux convoitises que vous suiviez autrefois, au temps de votre ignorance ;"
+    },
+    {
+      "id": "1pe.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "mais à l’imitation du Saint qui vous a appelés, vous-mêmes aussi soyez saints dans toute votre conduite,"
+    },
+    {
+      "id": "1pe.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "car il est écrit : « Soyez saints, parce que je suis saint. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <a class=\"xr\" href=\"/bible/lev-11-14\">Lév. xi, 14</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et si vous donnez le nom de Père à celui qui, sans faire acception des personnes, juge chacun selon ses œuvres, vivez dans la crainte[fn:1] pendant le temps de votre séjour comme étrangers ici-bas :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>La crainte</em> filiale d’offenser un père (comp. <a class=\"xr\" href=\"/bible/phi-2-12\">Phil. ii, 12</a>). Ou bien : N’oubliez pas que ce Père reste notre Juge, un Juge impartial."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "sachant que vous avez été affranchis de la vaine manière de vivre que vous teniez de vos pères, non par des choses périssables, de l’argent ou de l’or,"
+    },
+    {
+      "id": "1pe.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "mais par un sang précieux, celui de l’agneau sans défaut et sans tache, le sang du Christ,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <a class=\"xr\" href=\"/bible/lev-22-18\">Lév. xxii, 18</a> ; <a class=\"xr\" href=\"/bible/isa-53-7\">Is. liii, 7</a> ; <a class=\"xr\" href=\"/bible/joh-1-29\">Jean, i, 29</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "qui a été désigné dès avant la création du monde, et manifesté dans les derniers temps à cause de vous."
+    },
+    {
+      "id": "1pe.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "C’est par lui que vous avez la foi en Dieu, qui l’a ressuscité des morts et qui lui a donné la gloire, en sorte que votre foi[fn:1] est en même temps votre espérance en Dieu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. Notre <em>foi</em> en la résurrection de J.C., gage de la nôtre, porte avec elle la joyeuse espérance que nous serons un jour associés à sa gloire. D’autres : en sorte que (Vulgate afin que) notre foi et notre espérance soient (ou sont) en Dieu."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Puisque vous avez, en obéissant à la vérité,[fn:1] purifié vos âmes et que par là vous vous êtes engagés à un sincère amour fraternel, aimez-vous ardemment les uns les autres, du fond du cœur,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>À la vérité</em>, à la doctrine évangélique. Telle est la leçon de tous les manuscrits grecs. Vulgate par l’obéissance à la charité."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "régénérés que vous êtes d’un germe non corruptible mais incorruptible, par la parole de Dieu vivante et éternelle.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <a class=\"xr\" href=\"/bible/heb-4-12\">Hébr. iv, 12</a> ; <a class=\"xr\" href=\"/bible/act-7-38\">Act. vii, 38</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car « toute chair est comme l’herbe, et toute sa gloire comme la fleur de l’herbe : l’herbe sèche et sa fleur tombe ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "24. <a class=\"xr\" href=\"/bible/isa-40-6\">Is. xl, 6 sv.</a> Comp. <a class=\"xr\" href=\"/bible/jam-1-10\">Jac. i, 10</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "mais la parole du Seigneur demeure éternellement. » C’est cette parole dont la bonne nouvelle vous a été apportée."
+    },
+    {
+      "id": "1pe.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "1pe.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ayant donc[fn:1] dépouillé toute malice et toute fausseté, la dissimulation, l’envie et toute sorte de médisance,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>Donc</em>, rattache ce qui suit, à i, 22-23."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "comme des enfants nouvellement nés, désirez ardemment le pur lait spirituel, afin qu’il vous fasse grandir pour le salut,"
+    },
+    {
+      "id": "1pe.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "si « vous avez goûté que le Seigneur est bon. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <a class=\"xr\" href=\"/bible/psa-33-9\">Ps. xxxiv (33), 9</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Approchez-vous de lui, pierre vivante, rejetée des hommes, il est vrai, mais choisie et précieuse devant Dieu ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Comp. <a class=\"xr\" href=\"/bible/psa-117-22\">Ps. cxix (118), 22</a> ; <a class=\"xr\" href=\"/bible/mat-21-42\">Matth. xxi, 42</a> ; <a class=\"xr\" href=\"/bible/act-4-11\">Act. iv, 11</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et, vous-mêmes comme des pierres vivantes, entrez dans la structure de l’édifice, pour former un temple spirituel, un sacerdoce saint, afin d’offrir des sacrifices spirituels, agréables à Dieu, par Jésus-Christ.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Comp. <a class=\"xr\" href=\"/bible/1co-3-16\">I Cor. iii, 16 sv.</a> ; <a class=\"xr\" href=\"/bible/eph-2-19\">Eph. ii, 19</a>. — Un sacerdoce saint ; plusieurs manuscrits grecs, pour un sacerdoce, etc. (<a class=\"xr\" href=\"/bible/heb-9-11\">Hébr. ix, 11-14</a>)."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car il est dit dans l’Écriture : « Voici que je pose en Sion une pierre angulaire, choisie, précieuse, et celui qui met en elle sa confiance ne sera pas confondu. »"
+    },
+    {
+      "id": "1pe.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "À vous donc l’honneur, vous qui croyez ; mais pour les incrédules, « la pierre qu’ont rejetée ceux qui bâtissaient, c’est elle qui est devenue une pierre d’angle,"
+    },
+    {
+      "id": "1pe.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "une pierre d’achoppement et un rocher de scandale » : eux qui vont se heurter contre la parole parce qu’ils n’ont pas obéi ; aussi bien, c’est à cela qu’ils sont destinés.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Cit. libre d’<a class=\"xr\" href=\"/bible/isa-28-16\">Is.xxviii, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Mais vous, vous êtes une race choisie,[fn:1] un sacerdoce royal, une nation sainte, un peuple que Dieu s’est acquis afin que vous annonciez les perfections de Celui qui vous a appelés des ténèbres à son admirable lumière ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Race choisie</em> de Dieu, comme l’avait été le premier Israel (<a class=\"xr\" href=\"/bible/isa-43-20\">Is. xliii, 20</a>). — Sacerdoce royal (<a class=\"xr\" href=\"/bible/exo-19-6\">Exod. xix, 6</a>) : tout chrétien participe dans une certaine mesure à la royauté de Jésus-Christ, comme à son sacerdoce (verset 5). — <em>Nation sainte</em>, consacrée à Dieu (<a class=\"xr\" href=\"/bible/exo-19-6\">Exod. xix, 6</a>). — <em>Peuple acquis</em> (<a class=\"xr\" href=\"/bible/exo-19-5\">Exod. xix, 5</a> ; <a class=\"xr\" href=\"/bible/isa-43-21\">Is. xliii, 21</a>, d’après les Septante, propriété spéciale de Dieu."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "II. — CONDUITE À TENIR DANS LES CIRCONSTANCES PRÉSENTES [II, 11 — IV, 19.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. ii, 11 — iii, 12 : Comment les fidèles doivent se comporter dans le monde païen au milieu duquel ils vivent — Le devoir de l’édification (11-12). Devoirs spéciaux : a) de tous envers les autorités publiques (13-17) ; b) des serviteurs envers leurs maîtres (18-25) ; c) des femmes mariées envers leurs maris (111, 1-6), et des maris envers leurs femmes (7) ; d) des fidèles en général les uns à l’égard des autres : la charité (8-12)."
+    },
+    {
+      "id": "1pe.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "« vous qui autrefois n’étiez pas son peuple, et qui êtes maintenant le peuple de Dieu ; vous qui n’aviez pas obtenu miséricorde, et qui maintenant avez obtenu miséricorde. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <a class=\"xr\" href=\"/bible/hos-2-25\">Osée, ii, 25</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Bien-aimés, je vous exhorte, comme des étrangers et des voyageurs, à vous garder des convoitises de la chair qui font la guerre à l’âme."
+    },
+    {
+      "id": "1pe.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ayez une conduite honnête au milieu des Gentils, afin que, sur le point même où ils vous calomnient comme si vous étiez des malfaiteurs, ils arrivent, en y regardant bien, à glorifier Dieu pour vos bonnes œuvres au jour de sa visite."
+    },
+    {
+      "id": "1pe.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Soyez donc soumis à toute institution humaine à cause du Seigneur, soit au roi, comme souverain,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <a class=\"xr\" href=\"/bible/rom-13-1\">Rom. xiii, 1</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "soit aux gouverneurs, comme délégués par lui pour faire justice des malfaiteurs et approuver les gens de bien."
+    },
+    {
+      "id": "1pe.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car c’est la volonté de Dieu que, par votre bonne conduite, vous fermiez la bouche aux insensés qui vous méconnaissent."
+    },
+    {
+      "id": "1pe.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Comportez-vous comme des hommes libres, non pas comme des hommes qui se font de la liberté un manteau pour couvrir leur malice, mais comme des serviteurs de Dieu."
+    },
+    {
+      "id": "1pe.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Rendez honneur à tous ; aimez tous les frères ; craignez Dieu ; honorez le roi."
+    },
+    {
+      "id": "1pe.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Vous, serviteurs, soyez soumis à vos maîtres avec toutes sortes de respects, non seulement à ceux qui sont bons et doux, mais encore à ceux qui sont difficiles."
+    },
+    {
+      "id": "1pe.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Car c’est une chose agréable à Dieu que ce soit en vue[fn:1] de lui que l’on endure des peines infligées injustement.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>En vue</em>, litt. par la conscience de Dieu : ayant conscience que Dieu lui en fait un devoir."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "En effet, quel mérite y a-t-il si, après avoir fait une faute, vous supportez patiemment les coups ? Mais si, après avoir fait le bien, vous avez à souffrir et que vous le supportiez avec patience, voilà ce qui est agréable à Dieu.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Il ne s’agit pas ici de ceux qui sont persécutés pour la justice, comme dans iii, 14, mais des serviteurs, qui faisant le bien sont néanmoins maltraités."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "C’est à quoi, en effet, vous avez été appelés, puisque le Christ aussi a souffert pour vous, vous laissant un modèle, afin que vous suiviez ses traces :[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Pour vous</em> : Vulgate, et quelques manuscrits : pour nous."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "lui qui « n’a point commis de péché, et dans la bouche duquel il ne s’est point trouvé de fausseté » ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <a class=\"xr\" href=\"/bible/isa-53-8\">Is. liii, 8</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "lui qui, outragé, ne rendait point l’outrage ; qui, maltraité, ne faisait point de menaces, mais s’en remettait à celui qui juge avec justice ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. Comp. <a class=\"xr\" href=\"/bible/joh-8-15\">Jean, viii, 15</a>. Vulgate : <em>se livrait à qui le jugeait injustement</em>, à Pilate."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "qui a lui-même porté nos péchés en son corps sur le bois, afin que, morts au péché, nous vivions pour la justice ; c’est « par ses meurtrissures que vous avez été guéris. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "24. <a class=\"xr\" href=\"/bible/isa-53-11\">Is. liii, 11</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Car « vous étiez comme des brebis errantes », mais maintenant vous êtes revenus à celui qui est le pasteur et l’évêque de vos âmes.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. <a class=\"xr\" href=\"/bible/isa-53-6\">Is. liii, 6</a>. Comp. <a class=\"xr\" href=\"/bible/mat-18-11\">Matth. xviii, 11-14</a>, et paral. — <em>Le pasteur</em> : <a class=\"xr\" href=\"/bible/heb-13-20\">Hébr. xiii, 20</a> ; <a class=\"xr\" href=\"/bible/joh-10-11\">Jean, x, 11</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "1pe.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Vous de même, femmes, soyez soumises à vos maris, afin que, s’il en est qui n’obéissent pas à la prédication, ils soient gagnés sans la prédication, par la conduite de leurs femmes,"
+    },
+    {
+      "id": "1pe.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "rien qu’en voyant votre vie chaste et pleine de respect.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 2. <a class=\"xr\" href=\"/bible/eph-5-33\">Eph. v, 33</a>. Cf. S. Augustin, Confessions, I. ix, c. 9, n. 19."
+        }
+      ]
+    },
+    {
+      "id": "1pe.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Que votre parure ne soit pas celle du dehors : les cheveux tressés avec art, les ornements d’or ou l’ajustement des habits ;"
+    },
+    {
+      "id": "1pe.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "mais, parez l’homme caché du cœur, par la pureté incorruptible d’un esprit doux et paisible : telle est la vraie richesse devant Dieu."
+    },
+    {
+      "id": "1pe.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "C’est ainsi qu’autrefois se paraient les saintes femmes qui espéraient en Dieu, étant soumises à leurs maris."
+    },
+    {
+      "id": "1pe.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ainsi Sara obéissait à Abraham, le traitant de Seigneur ; et vous êtes devenues ses filles, si vous faites le bien sans craindre aucune menace."
+    },
+    {
+      "id": "1pe.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vous de votre côté, maris, conduisez-vous avec sagesse à l’égard de vos femmes, comme avec des êtres plus faibles, les traitant avec honneur, puisqu’elles sont avec vous héritières de la grâce qui donne la vie ; afin que rien n’arrête vos prières."
+    },
+    {
+      "id": "1pe.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Enfin qu’il y ait entre vous union de sentiments, bonté compatissante, charité fraternelle, affection miséricordieuse, humilité."
+    },
+    {
+      "id": "1pe.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ne rendez point le mal pour le mal, ni l’injure pour l’injure ; bénissez, au contraire ; car c’est à cela que vous avez été appelés, afin de devenir héritiers de la bénédiction."
+    },
+    {
+      "id": "1pe.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "« Celui qui veut aimer la vie et voir des jours heureux, qu’il garde sa langue du mal, et ses lèvres des paroles trompeuses ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <a class=\"xr\" href=\"/bible/psa-33-13\">Ps. xxxiv (33), 13-17</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "qu’il se détourne du mal, et fasse le bien ; qu’il cherche la paix et la poursuive."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. iii, 13 — iv, 19. : Comment tes fidèles doivent se comporter dans la persécution présente."
+    },
+    {
+      "type": "heading",
+      "text": "A. Être sans reproche (13-16) ; et à l’exemple du Christ souffrir volontiers l’injustice (17-22)."
+    },
+    {
+      "id": "1pe.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Car le Seigneur a les yeux sur les justes, et ses oreilles sont attentives à leurs prières ; mais la face du Seigneur est contre ceux qui font le mal. »"
+    },
+    {
+      "id": "1pe.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et qui pourra vous faire du mal, si vous êtes appliqués à faire le bien ?"
+    },
+    {
+      "id": "1pe.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Que si pourtant vous souffrez pour la justice, heureux êtes-vous ! « Ne craignez point leurs menaces et ne vous laissez point troubler ;"
+    },
+    {
+      "id": "1pe.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "mais sanctifiez[fn:1] dans vos cœurs le Seigneur, le Christ, étant toujours prêts à répondre mais avec douceur et respect, à quiconque vous demande raison de l’espérance qui est en vous ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Sanctifiez</em>, adorez le Seigneur qui n’est autre que le Christ, comme étant le Saint. Citation libre d’Is. (<a class=\"xr\" href=\"/bible/isa-8-12\">viii, 12 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "1pe.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "ayant une bonne conscience, afin que, sur le point même où l’on vous calomnie, vous couvriez de confusion ceux qui diffament votre bonne conduite dans le Christ."
+    },
+    {
+      "id": "1pe.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "En effet, il vaut mieux souffrir, si Dieu le veut ainsi, en faisant le bien, qu’en faisant le mal."
+    },
+    {
+      "id": "1pe.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Aussi le Christ a souffert une fois la mort pour nos péchés, lui juste pour des injustes, afin de nous ramener à Dieu, ayant été mis à mort selon la chair, mais rendu à la vie selon l’esprit.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. À Dieu, dont l’homme est séparé par le péché (<a class=\"xr\" href=\"/bible/eph-2-13\">Eph. ii, 13, 18</a>). Vulgate, <em>de nous offrir à Dieu</em>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "C’est aussi dans cet esprit[fn:1] qu’il est allé prêcher aux esprits en prison,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>Dans cet esprit</em> : dans son âme séparée de son corps, mais unie à la divinité, Notre-Seigneur est descendu aux enfers, dans le séjour des âmes, le scheol, où les âmes des justes attendaient, avec sa venue, leur délivrance, c’est-à-dire leur entrée au ciel. — <em>Prêcher</em>, annoncer l’Évangile, l’heureux accomplissement de la Rédemption."
+        }
+      ]
+    },
+    {
+      "id": "1pe.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "rebelles autrefois, lorsqu’aux jours de Noé la longanimité de Dieu temporisait,[fn:1] pendant que se construisait l’arche, dans laquelle un petit nombre, savoir huit personnes, furent sauvées à travers l’eau.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Temporisait</em>, pendant 120 ans (<a class=\"xr\" href=\"/bible/gen-6-3\">Gen. vi, 3 sv.</a> ; <a class=\"xr\" href=\"/bible/heb-11-7\">Hébr. xi, 7</a>) afin de laisser aux hommes le temps de se convertir. — Vulg. <em>Alors qu’ils attendaient la longanimité de Dieu</em>, espérant par une confiance présomptueuse que la patience de Dieu se prolongerait. Comp. <a class=\"xr\" href=\"/bible/mat-13-38\">Matth. xxiv, 38 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "1pe.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "C’est elle qui aujourd’hui vous sauve, vous aussi, par son antitype le baptême, non pas cette ablution qui ôte les souillures du corps, mais celle qui est la demande faite à Dieu d’une bonne conscience, par la résurrection de Jésus-Christ.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. Le grec ἰπερώτημα (employé dans le Nouveau Testament en ce seul endroit, et une autre fois dans les LXX, <a class=\"xr\" href=\"/bible/dan-4-14\">Dan. iv, 14</a>, où il répond au chaldéen <em>sche’eltha</em>) dérive sa signification du verbe ἐπιρωτὰν, qui n’est jamais celle de s’engager, mais celle de demander (comp. <a class=\"xr\" href=\"/bible/mat-16-1\">Matth. xvi, 1</a> ; <a class=\"xr\" href=\"/bible/psa-136-3\">Ps. cxxxvii (136, 3</a>). De plus le génitif συνειδήσεως ἀγαθῆς, répond au membre précédent ἀπόθεσις ῥύπου, et par conséquent désigne non pas le sujet, mais l’objet de l’ἐπερώτημα. C’est donc le rite sacramentel lui-même qui est la demande faite à Dieu (ἐπερώτημα εἰς θεὸν) d’une conscience bonne, c’est-à-dire purifiée de tout péché et sanctifiée par l’infusion de la grâce justifiante et des vertus. Comp. <a class=\"xr\" href=\"/bible/heb-10-22\">Hébr. x, 22</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Après être monté au ciel, il est maintenant à la droite de Dieu ;[fn:1] à lui sont soumis les anges, les principautés et les puissances.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>Après la droite de Dieu</em>, la Vulg. ajoute : ayant englouti la mort pour que nous devinssions héritiers de la vie éternelle. — <em>Les anges</em>, etc. : voyez <a class=\"xr\" href=\"/bible/eph-1-21\">Eph. i, 21-22</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "B. Ne pas se laisser entraîner par les païens à reprendre leur vie d’autrefois (iv, 1-6) ; par la pensée du prochain jugement s’animer à la pratique des vertus, surtout de la charité (7-11)."
+    },
+    {
+      "id": "1pe.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Puis donc que le Christ a souffert [pour nous] en la chair, armez-vous, vous aussi, de la même pensée, savoir, que celui qui a souffert dans la chair a rompu avec le péché,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 1. <em>Pour nous</em>, addition d’un grand nombre de manuscrits."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "pour vivre, pendant le temps qu’il lui reste à passer dans la chair, non plus selon les convoitises des hommes, mais selon la volonté de Dieu."
+    },
+    {
+      "id": "1pe.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "C’est bien assez d’avoir fait autrefois la volonté des païens,[fn:1] en vivant dans le désordre, les convoitises, l’ivrognerie, les orgies, les excès de boisson et le culte criminel des idoles.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>La volonté des païens</em>, par opposition à la volonté de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ils s’étonnent maintenant que vous ne couriez pas avec eux dans le même débordement de débauches ; et ils se répandent en injures."
+    },
+    {
+      "id": "1pe.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Mais ils rendront compte à celui qui est prêt à juger les vivants et les morts.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <a class=\"xr\" href=\"/bible/act-10-42\">Act. x, 42</a> ; <a class=\"xr\" href=\"/bible/1ti-4-1\">I Tim. iv, 1</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "C’est pour cela que l’Évangile a été aussi annoncé aux morts, afin que, condamnés, il est vrai, selon les hommes dans la chair, ils vivent selon Dieu dans l’esprit.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Ceux dont il vient d’être question <a class=\"xr\" href=\"/bible/1pe-3-19\">iii, 19 sv</a>. En leur annonçant l’Évangile de la Rédemption, le Christ exerce et manifeste sa souveraineté même sur les morts."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Or la fin de toutes choses est proche. Soyez donc prudents et sobres pour vaquer à la prière.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <a class=\"xr\" href=\"/bible/1co-15-31\">I Cor. xv, 31</a> ; <a class=\"xr\" href=\"/bible/1th-4-15\">I Thess. iv, 15</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais surtout ayez un ardent amour les uns pour les autres ; car l’amour couvre une multitude de péchés.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Dans Prov. x, 12, auxquels saint Pierre emprunte cette sentence, il s’agit <em>des péchés du prochain</em> : la charité les couvre de son manteau, et ainsi la paix et l’union se conservent dans la communauté."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Exercez entre vous l’hospitalité sans murmurer."
+    },
+    {
+      "id": "1pe.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Que chacun mette au service des autres le don qu’il a reçu comme de bons dispensateurs de la grâce de Dieu, laquelle est variée. Si quelqu’un parle, que ce soit selon les oracles de Dieu ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <a class=\"xr\" href=\"/bible/1co-12-1\">I Cor. xii, 1 sv.</a>"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "C. Le bonheur du chrétien persécuté. Il devient plus ressemblant à Jésus-Christ (iv, 12-16) ; il est sûr d’entrer en possession de la vie éternelle (17-19)."
+    },
+    {
+      "id": "1pe.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "si quelqu’un exerce un ministère, qu’il le fasse comme par la vertu que Dieu donne, afin qu’en toutes choses Dieu soit glorifié par Jésus-Christ, à qui appartiennent la gloire et la puissance aux siècles des siècles. Amen ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Comp. <a class=\"xr\" href=\"/bible/rom-1-25\">Rom. i, 25</a> ; cette doxologie n’est pas une conclusion, mais un élan du cœur."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Bien-aimés, ne soyez point surpris de l’incendie qui s’est allumé au milieu de vous pour vous éprouver, comme s’il vous arrivait quelque chose d’extraordinaire."
+    },
+    {
+      "id": "1pe.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mais, dans la mesure où vous avez part aux souffrances du Christ, réjouissez-vous, afin que, lorsque sa gloire sera manifestée, vous soyez aussi dans la joie et l’allégresse."
+    },
+    {
+      "id": "1pe.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Si vous êtes outragés pour le nom du Christ, heureux êtes-vous, parce que l’Esprit de gloire[fn:1] (et de puissance), l’Esprit de Dieu repose sur vous.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Esprit de gloire</em> ; quelques manuscrits ajoutent et de puissance avec la Vulgate, qui de plus traduit deux fois le mot δόξης, honoris et gloriae."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Que nul d’entre vous ne souffre comme meurtrier, comme voleur ou malfaiteur, ou comme avide[fn:1] du bien d’autrui.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Avide</em>, etc. ; c’est le sens attribué au mot grec par la Vulgate. Ce mot, qui ne se rencontre nulle part ailleurs, signifie étymologiquement : qui s’attribue une surveillance sur des choses étrangères, qui s’ingère dans les affaires d’autrui."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mais s’il souffre comme chrétien, qu’il n’en ait pas honte ; plutôt, qu’il glorifie Dieu pour ce même nom."
+    },
+    {
+      "id": "1pe.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Car voici le temps où le jugement[fn:1] va commencer par la maison de Dieu. Et s’il commence par nous, quelle sera la fin de ceux qui n’obéissent pas à l’Évangile de Dieu ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Le jugement</em>, les épreuves (verset 12) de la jeune Église chrétienne, la véritable maison de Dieu (<a class=\"xr\" href=\"/bible/1ti-3-15\">I Tim, iii, 15</a>), destinées à la purifier."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et « si le juste est sauvé avec peine, que deviendra l’impie et le pécheur ? »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. Citation libre de <a class=\"xr\" href=\"/bible/pro-11-31\">Prov. xi, 31</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Que ceux qui souffrent selon la volonté de Dieu, lui confient leurs âmes comme au Créateur fidèle, en pratiquant le bien.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. Comp. <a class=\"xr\" href=\"/bible/1co-10-13\">I Cor. x, 13</a>."
+        }
+      ]
+    },
+    {
+      "id": "1pe.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "III. — DERNIERS AVIS À LA COMMUNAUTÉ CHRÉTIENNE."
+    },
+    {
+      "type": "heading",
+      "text": "Chap. v, 1-11. — Devoirs des chefs de la communauté (1-4) et des fidèles (4-5a). — Devoirs communs : humilité (5b-7), vigilance (8-9), confiance en Dieu (10-11)."
+    },
+    {
+      "id": "1pe.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "J’exhorte les anciens qui sont parmi vous, moi ancien comme eux, témoin des souffrances du Christ, et qui prendrai part avec eux à la gloire qui doit être manifestée :[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 1. πρεσβυτήρους, <em>anciens</em> : ce mot désignait alors les préposés des diverses communautés, prêtres ou évêques."
+        }
+      ]
+    },
+    {
+      "id": "1pe.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "paissez le troupeau de Dieu qui vous est confié, veillant sur lui, non par contrainte, mais de bon gré ; non dans un intérêt sordide, mais par dévouement ;"
+    },
+    {
+      "id": "1pe.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "non en dominateurs des Églises,[fn:1] mais en devenant les modèles du troupeau.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Des Églises</em>, litt. des portions ou groupes de fidèles confiés à chacun."
+        }
+      ]
+    },
+    {
+      "id": "1pe.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et quand le Prince des pasteurs paraîtra, vous recevrez la couronne de gloire, qui ne se flétrit jamais."
+    },
+    {
+      "id": "1pe.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "De même, vous qui êtes plus jeunes, soyez soumis aux anciens ; tous, les uns à l’égard des autres, revêtez-vous d’humilité, car « Dieu résiste aux orgueilleux et donne sa grâce aux humbles. »"
+    },
+    {
+      "id": "1pe.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Humiliez-vous donc sous la puissante main de Dieu, afin qu’il vous élève au temps[fn:1] marqué ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Au temps</em> marqué ; Vulgate, au temps de sa visite (ii, 12)."
+        }
+      ]
+    },
+    {
+      "id": "1pe.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "déchargez-vous sur lui de toutes vos sollicitudes, car lui-même prend soin de vous."
+    },
+    {
+      "id": "1pe.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Soyez sobres, veillez ; votre adversaire, le diable, comme un lion rugissant, rode autour de vous, cherchant qui dévorer."
+    },
+    {
+      "id": "1pe.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Résistez-lui, fermes dans la foi, sachant que vos frères dispersés dans le monde, endurent les mêmes souffrances que vous."
+    },
+    {
+      "id": "1pe.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Le Dieu de toute grâce, qui vous a appelés à sa gloire éternelle dans le Christ, après quelques souffrances, achèvera lui-même son œuvre, vous affermira, vous fortifiera, vous rendra inébranlables.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Vous rendra inébranlables</em> : ces mots ne sont pas dans la Vulgate."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "ÉPILOGUE"
+    },
+    {
+      "id": "1pe.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "À lui soient la gloire et la puissance aux siècles des siècles ! Amen !"
+    },
+    {
+      "id": "1pe.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "C’est par Sylvain,[fn:1] un frère dont la fidélité m’est connue, que je vous écris ce peu de mots, pour vous exhorter et vous assurer que c’est bien dans la vraie grâce de Dieu que vous êtes établis.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Silvain</em>, ou Silas, secrétaire de Pierre ou porteur de cette lettre, était un compagnon de S. Paul (<a class=\"xr\" href=\"/bible/act-15-27\">Act. xv, 27</a> ; <a class=\"xr\" href=\"/bible/2co-1-19\">II Cor. i, 19</a>)."
+        }
+      ]
+    },
+    {
+      "id": "1pe.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "L’Église de Babylone,[fn:1] élue avec vous, et Marc, mon fils, vous saluent.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Babylone</em>, Rome. — Marc, l’auteur du deuxième évangile. — <em>Mon fils</em>, mon disciple, et probablement amené par Pierre à la foi."
+        }
+      ]
+    },
+    {
+      "id": "1pe.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Saluez-vous les uns les autres par un baiser d’amour.La paix soit avec vous tous qui êtes dans le Christ ! Amen !"
+    }
+  ]
+}

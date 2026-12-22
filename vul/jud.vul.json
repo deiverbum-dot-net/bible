@@ -1,0 +1,167 @@
+{
+  "docId": "jud",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "jud.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "jud.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Judas Jesu Christi servus, frater autem Jacobi, his qui sunt in Deo Patre dilectis, et Christo Jesu conservatis, et vocatis."
+    },
+    {
+      "id": "jud.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Misericordia vobis, et pax, et caritas adimpleatur."
+    },
+    {
+      "id": "jud.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Carissimi, omnem sollicitudinem faciens scribendi vobis de communi vestra salute, necesse habui scribere vobis: deprecans supercertari semel traditae sanctis fidei."
+    },
+    {
+      "id": "jud.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Subintroierunt enim quidam homines (qui olim praescripti sunt in hoc judicium) impii, Dei nostri gratiam transferentes in luxuriam, et solum Dominatorem, et Dominum nostrum Jesum Christum negantes."
+    },
+    {
+      "id": "jud.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Commonere autem vos volo, scientes semel omnia, quoniam Jesus populum de terra Aegypti salvans, secundo eos, qui non crediderunt, perdidit:"
+    },
+    {
+      "id": "jud.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "angelos vero, qui non servaverunt suum principatum, sed dereliquerunt suum domicilium, in judicium magni diei, vinculis aeternis sub caligine reservavit."
+    },
+    {
+      "id": "jud.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Sicut Sodoma, et Gomorrha, et finitimae civitates simili modo exfornicatae, et abeuntes post carnem alteram, factae sunt exemplum, ignis aeterni poenam sustinentes."
+    },
+    {
+      "id": "jud.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Similiter et hi carnem quidem maculant, dominationem autem spernunt, majestatem autem blasphemant."
+    },
+    {
+      "id": "jud.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Cum Michaël Archangelus cum diabolo disputans altercaretur de Moysi corpore, non est ausus judicium inferre blasphemiae: sed dixit: Imperet tibi Dominus."
+    },
+    {
+      "id": "jud.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Hi autem quaecumque quidem ignorant, blasphemant: quaecumque autem naturaliter, tamquam muta animalia, norunt, in his corrumpuntur."
+    },
+    {
+      "id": "jud.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Vae illis, quia in via Cain abierunt, et errore Balaam mercede effusi sunt, et in contradictione Core perierunt!"
+    },
+    {
+      "id": "jud.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Hi sunt in epulis suis maculae, convivantes sine timore, semetipsos pascentes, nubes sine aqua, quae a ventis circumferentur, arbores autumnales, infructuosae, bis mortuae, eradicatae,"
+    },
+    {
+      "id": "jud.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "fluctus feri maris, despumantes suas confusiones, sidera errantia: quibus procella tenebrarum servata est in aeternum."
+    },
+    {
+      "id": "jud.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Prophetavit autem et de his septimus ab Adam Enoch, dicens: Ecce venit Dominus in sanctis millibus suis"
+    },
+    {
+      "id": "jud.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "facere judicium contra omnes, et arguere omnes impios de omnibus operibus impietatis eorum, quibus impie egerunt, et de omnibus duris, quae locuti sunt contra Deum peccatores impii."
+    },
+    {
+      "id": "jud.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Hi sunt murmuratores querulosi, secundum desideria sua ambulantes, et os eorum loquitur superba, mirantes personas quaestus causa."
+    },
+    {
+      "id": "jud.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Vos autem carissimi, memores estote verborum, quae praedicta sunt ab apostolis Domini nostri Jesu Christi,"
+    },
+    {
+      "id": "jud.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "qui dicebant vobis, quoniam in novissimo tempore venient illusores, secundum desideria sua ambulantes in impietatibus."
+    },
+    {
+      "id": "jud.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Hi sunt, qui segregant semetipsos, animales, Spiritum non habentes."
+    },
+    {
+      "id": "jud.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Vos autem carissimi superaedificantes vosmetipsos sanctissimae vestrae fidei, in Spiritu Sancto orantes,"
+    },
+    {
+      "id": "jud.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "vosmetipsos in dilectione Dei servate, exspectantes misericordiam Domini nostri Jesu Christi in vitam aeternam."
+    },
+    {
+      "id": "jud.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et hos quidem arguite judicatos:"
+    },
+    {
+      "id": "jud.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "illos vero salvate, de igne rapientes. Aliis autem miseremini in timore: odientes et eam, quae carnalis est, maculatam tunicam."
+    },
+    {
+      "id": "jud.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Ei autem qui potens est vos conservare sine peccato et constituere ante conspectum gloriae suae immaculatos in exsultatione in adventu Domini nostri Jesu Christi,"
+    },
+    {
+      "id": "jud.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "soli Deo Salvatori nostro, per Jesum Christum Dominum nostrum, gloria et magnificentia, imperium et potestas ante omne saeculum, et nunc, et in omnia saecula saeculorum. Amen."
+    }
+  ]
+}

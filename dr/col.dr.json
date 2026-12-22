@@ -1,0 +1,601 @@
+{
+  "docId": "col",
+  "version": "dr",
+  "source": {
+    "name": "Douay-Rheims Bible, Challoner revision",
+    "url": "https://github.com/xxruyle/Bible-DouayRheims",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "col.1",
+      "type": "chapter",
+      "text": "Chapter 1"
+    },
+    {
+      "id": "col.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paul, an apostle of Jesus Christ, by the will of God, and Timothy, a brother:"
+    },
+    {
+      "id": "col.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "To them who are at Colosse, the saints and faithful brethren in Christ Jesus."
+    },
+    {
+      "id": "col.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Grace be to you and peace from God, our Father, and from the Lord Jesus Christ. We give thanks to God, and the Father of our Lord Jesus Christ, praying always for you."
+    },
+    {
+      "id": "col.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Hearing your faith in Christ Jesus, and the love which you have towards all the saints,"
+    },
+    {
+      "id": "col.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "For the hope that is laid up for you in heaven: which you have heard in the word of the truth of the gospel:"
+    },
+    {
+      "id": "col.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Which is come to you, as also it is in the whole world, and bringeth forth fruit, and groweth, even as it doth in you, since the day you heard, and knew the grace of God in truth,"
+    },
+    {
+      "id": "col.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "As you learned of Epaphras, our most beloved fellow-servant, who is for you a faithful minister of Christ Jesus."
+    },
+    {
+      "id": "col.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Who also hath manifested to us your love in the spirit."
+    },
+    {
+      "id": "col.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Therefore we also, from the day that we heard it, cease not to pray for you, and to beg that you may be filled with the knowledge of his will, in all wisdom, and spiritual understanding:"
+    },
+    {
+      "id": "col.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "That you may walk worthy of God, in all things pleasing: being fruitful in every good work, and increasing in the knowledge of God:"
+    },
+    {
+      "id": "col.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Strengthened with all might, according to the power of his glory, in all patience and long-suffering with joy."
+    },
+    {
+      "id": "col.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Giving thanks to God, the Father, who hath made us worthy to be partakers of the lot of the saints in light:"
+    },
+    {
+      "id": "col.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Who hath delivered us from the power of darkness, and hath translated us into the kingdom of the Son of his love,"
+    },
+    {
+      "id": "col.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "In whom we have redemption through his blood, the remission of sins:"
+    },
+    {
+      "id": "col.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Who is the image of the invisible God, the first-born of every creature:"
+    },
+    {
+      "id": "col.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "For in him were all things created in heaven, and on earth, visible, and invisible, whether thrones, or dominations, or principalities, or powers: all things were created by him, and in him:"
+    },
+    {
+      "id": "col.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "And he is before all, and by him all things consist."
+    },
+    {
+      "id": "col.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "And he is the head of the body, the church, who is the beginning, the first-born from the dead: that in all things he may hold the primacy."
+    },
+    {
+      "id": "col.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Because in him, it was pleasing that all fullness should dwell:"
+    },
+    {
+      "id": "col.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "And through him to reconcile all things unto himself, making peace through the blood of his cross, both as to the things that are on earth, and the things that are in heaven."
+    },
+    {
+      "id": "col.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "And you, whereas you were some time alienated, and enemies in mind in evil works:"
+    },
+    {
+      "id": "col.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Yet now he hath reconciled in the body of his flesh through death, to present you holy and unspotted, and blameless before him:"
+    },
+    {
+      "id": "col.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "If so ye continue in the faith, grounded and settled, and immoveable from the hope of the gospel which you have heard, which is preached in all the creation that is under heaven, whereof I Paul am made a minister."
+    },
+    {
+      "id": "col.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Who now rejoice in my sufferings for you, and fill up those things that are wanting of the sufferings of Christ, in my flesh, for his body, which is the church:"
+    },
+    {
+      "id": "col.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Whereof I am made a minister, according to the dispensation of God, which is given me towards you, that I may fulfil the word of God:"
+    },
+    {
+      "id": "col.1.26",
+      "type": "verse",
+      "num": 26,
+      "text": "The mystery which hath been hidden from ages and generations, but now is made manifest to his saints."
+    },
+    {
+      "id": "col.1.27",
+      "type": "verse",
+      "num": 27,
+      "text": "To whom God would make known the riches of the glory of this mystery among the Gentiles, which is Christ, in you the hope of glory."
+    },
+    {
+      "id": "col.1.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Whom we preach, admonishing every man, and teaching every man in all wisdom, that we may present every man perfect in Christ Jesus."
+    },
+    {
+      "id": "col.1.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Wherein also I labour, striving according to his working which he worketh in me in power."
+    },
+    {
+      "id": "col.2",
+      "type": "chapter",
+      "text": "Chapter 2"
+    },
+    {
+      "id": "col.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "For I would have you know, what solicitude I have for you, and for them who are at Laodicea, and as many as have not seen my face in the flesh:"
+    },
+    {
+      "id": "col.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "That their hearts may be comforted being instructed in charity, and unto all the riches of the fulness of understanding, unto the knowledge of the mystery of God the Father, and of Christ Jesus:"
+    },
+    {
+      "id": "col.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "In whom are hidden all the treasures of wisdom and knowledge."
+    },
+    {
+      "id": "col.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Now this I say, that no man may deceive you by loftiness of words."
+    },
+    {
+      "id": "col.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "For though I be absent in body, yet in spirit I am with you; rejoicing and beholding your order, and the steadfastness of your faith which is in Christ."
+    },
+    {
+      "id": "col.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "As therefore you have received Jesus Christ, the Lord, walk ye in him."
+    },
+    {
+      "id": "col.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Rooted and built up in him, and confirmed in the faith, as also you have learned, abounding in him in thanksgiving."
+    },
+    {
+      "id": "col.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Beware lest any man impose upon you by philosophy, and vain fallacy: according to the tradition of men, according to the rudiments of the world, and not according to Christ:"
+    },
+    {
+      "id": "col.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "For in him dwelleth all the fulness of the Godhead corporally:"
+    },
+    {
+      "id": "col.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "And you are filled in him, who is the head of all principality and power:"
+    },
+    {
+      "id": "col.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "In whom also you are circumcised with a circumcision not made by hand in despoiling of the body of the flesh, but in the circumcision of Christ:"
+    },
+    {
+      "id": "col.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Buried with him in baptism, in whom also you are risen again by the faith of the operation of God, who hath raised him up from the dead."
+    },
+    {
+      "id": "col.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "And you, when you were dead in your sins, and the uncircumcision of your flesh, he hath quickened together with him, forgiving you all offences:"
+    },
+    {
+      "id": "col.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Blotting out the hand-writing of the decree which was against us, which was contrary to us, and the same he took out of the way, fastening it to the cross:"
+    },
+    {
+      "id": "col.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "And despoiling the principalities and powers, he made a shew of them confidently, triumphing openly over them in himself."
+    },
+    {
+      "id": "col.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Let no man, therefore, judge you in meat, or in drink, or in respect of a festival day, or of the new moon, or of the sabbaths:"
+    },
+    {
+      "id": "col.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Which are a shadow of things to come: but the body is of Christ."
+    },
+    {
+      "id": "col.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Let no man seduce you, willing in humility and religion of Angels, walking in the things which he hath not seen, in vain puffed up by the sense of his flesh,"
+    },
+    {
+      "id": "col.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "And not holding the head, from which all the body, by joints and bands being supplied with nourishment and compacted, groweth unto the increase of God."
+    },
+    {
+      "id": "col.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "If then you be dead with Christ from the elements of this world: why do you yet decree as though living in the world?"
+    },
+    {
+      "id": "col.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Touch not, taste not, handle not:"
+    },
+    {
+      "id": "col.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Which all are unto destruction by the very use, according to the precepts and doctrines of men:"
+    },
+    {
+      "id": "col.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Which things have indeed a shew of wisdom in superstition, and humility, and not sparing the body; not in any honour to the filling of the flesh."
+    },
+    {
+      "id": "col.3",
+      "type": "chapter",
+      "text": "Chapter 3"
+    },
+    {
+      "id": "col.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Therefore, if you be risen with Christ, seek the things that are above: where Christ is sitting at the right hand of God:"
+    },
+    {
+      "id": "col.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Mind the things that are above, not the things that are on the earth."
+    },
+    {
+      "id": "col.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "For you are dead, and your life is hidden with Christ in God."
+    },
+    {
+      "id": "col.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "When Christ shall appear, who is your life: then shall you also appear with him in glory."
+    },
+    {
+      "id": "col.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Mortify therefore your members which are upon the earth: fornication, uncleanness, lust, evil concupiscence, and covetousness, which is the service of idols:"
+    },
+    {
+      "id": "col.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "For which things the wrath of God cometh upon the children of unbelief:"
+    },
+    {
+      "id": "col.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "In which you also walked some time, when you lived in them."
+    },
+    {
+      "id": "col.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "But now put you also all away: anger, indignation, malice, blasphemy, filthy speech out of your mouth."
+    },
+    {
+      "id": "col.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Lie not one to another: stripping yourselves of the old man with his deeds."
+    },
+    {
+      "id": "col.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "And putting on the new, him who is renewed unto knowledge, according to the image of him, who created him."
+    },
+    {
+      "id": "col.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Where there is neither Gentile nor Jew, circumcision nor uncircumcision, Barbarian nor Scythian, bond or free: but Christ is all, and in all."
+    },
+    {
+      "id": "col.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Put ye on, therefore, as the elect of God, holy, and beloved, the bowels of mercy, benignity, humility, modesty, patience:"
+    },
+    {
+      "id": "col.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Bearing with one another, and forgiving one another, if any have a complaint against another: even as the Lord hath forgiven you, so do you also."
+    },
+    {
+      "id": "col.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "But above all these things have charity, which is the bond of perfection:"
+    },
+    {
+      "id": "col.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "And let the peace of Christ rejoice in your hearts, wherein also you are called in one body: and be ye thankful."
+    },
+    {
+      "id": "col.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Let the word of Christ dwell in you abundantly, in all wisdom, teaching, and admonishing one another in psalms, hymns, and spiritual canticles, singing in grace in your hearts to God."
+    },
+    {
+      "id": "col.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "All whatsoever you do in word or in work, do all in the name of the Lord Jesus Christ, giving thanks to God and the Father by him."
+    },
+    {
+      "id": "col.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Wives, be subject to your husbands, as it behoveth in the Lord."
+    },
+    {
+      "id": "col.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Husbands, love your wives, and be not bitter towards them."
+    },
+    {
+      "id": "col.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Children, obey your parents in all things: for this is pleasing to the Lord."
+    },
+    {
+      "id": "col.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Fathers, provoke not your children to anger, lest they be discouraged."
+    },
+    {
+      "id": "col.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Servants, obey in all things your masters according to the flesh, not serving to the eye, as pleasing men, but in simplicity of heart, fearing God."
+    },
+    {
+      "id": "col.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Whatsoever you do, do it from the heart, as to the Lord, and not to men:"
+    },
+    {
+      "id": "col.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Knowing that you shall receive of the Lord the reward of inheritance. Serve ye the Lord Christ."
+    },
+    {
+      "id": "col.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "For he that doth an injury, shall receive for that which he hath done unjustly: and there is no respect of persons with God."
+    },
+    {
+      "id": "col.4",
+      "type": "chapter",
+      "text": "Chapter 4"
+    },
+    {
+      "id": "col.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Masters, do to your servants that which is just and equal: knowing that you also have a Master in heaven."
+    },
+    {
+      "id": "col.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Be instant in prayer: watching in it with thanksgiving:"
+    },
+    {
+      "id": "col.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Praying withal for us also, that God may open to us a door of speech to speak the mystery of Christ (for which also I am in bands.)"
+    },
+    {
+      "id": "col.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "That I may make it manifest as I ought to speak."
+    },
+    {
+      "id": "col.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Walk with wisdom towards those who are without: redeeming the time."
+    },
+    {
+      "id": "col.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Let your speech be always in grace seasoned with salt, that you may know how you ought to answer every man."
+    },
+    {
+      "id": "col.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "All the things that concern me, Tychicus, our dearest brother, and faithful minister, and fellow-servant in the Lord, will make known to you:"
+    },
+    {
+      "id": "col.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Whom I have sent to you for this same purpose, that he may know the things that concern you and comfort your hearts,"
+    },
+    {
+      "id": "col.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "With Onesimus, a most beloved and faithful brother, who is one of you. All things that are done here, they shall make known to you."
+    },
+    {
+      "id": "col.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Aristarchus, my fellow-prisoner, saluteth you, and Mark, the cousin-german of Barnabus, touching whom you have received commandments: if he come to you, receive him:"
+    },
+    {
+      "id": "col.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "And Jesus, who is called Justus: who are of the circumcision: these only are my helpers in the kingdom of God, who have been a comfort to me."
+    },
+    {
+      "id": "col.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Epaphras saluteth you, who is one of you, a servant of Christ Jesus, who is always solicitous for you in prayers, that you may stand perfect, and full in all the will of God."
+    },
+    {
+      "id": "col.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "For I bear him testimony that he hath much labour for you, and for them that are at Laodicea, and them at Hierapolis."
+    },
+    {
+      "id": "col.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Luke, the most beloved physician, saluteth you, and Demas."
+    },
+    {
+      "id": "col.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Salute the brethren who are at Laodicea: and Nymphas, and the church that is in his house."
+    },
+    {
+      "id": "col.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "And when this epistle shall be read among you, cause that it be read also in the church of the Laodiceans: and that you read that which is of the Laodiceans."
+    },
+    {
+      "id": "col.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "And say to Archippus: Take heed to the ministry which thou hast received in the Lord, that thou fulfil it."
+    },
+    {
+      "id": "col.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "The salutation of Paul with my own hand. Be mindful of my chains: Grace be with you. Amen"
+    }
+  ]
+}

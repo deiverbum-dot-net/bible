@@ -1,0 +1,5397 @@
+{
+  "docId": "joh",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "joh.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "joh.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum."
+    },
+    {
+      "id": "joh.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Hoc erat in principio apud Deum."
+    },
+    {
+      "id": "joh.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Omnia per ipsum facta sunt: et sine ipso factum est nihil, quod factum est."
+    },
+    {
+      "id": "joh.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "In ipso vita erat, et vita erat lux hominum:"
+    },
+    {
+      "id": "joh.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et lux in tenebris lucet, et tenebrae eam non comprehenderunt."
+    },
+    {
+      "id": "joh.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Fuit homo missus a Deo, cui nomen erat Joannes."
+    },
+    {
+      "id": "joh.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Hic venit in testimonium ut testimonium perhiberet de lumine, ut omnes crederent per illum."
+    },
+    {
+      "id": "joh.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Non erat ille lux, sed ut testimonium perhiberet de lumine."
+    },
+    {
+      "id": "joh.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Erat lux vera, quae illuminat omnem hominem venientem in hunc mundum."
+    },
+    {
+      "id": "joh.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "In mundo erat, et mundus per ipsum factus est, et mundus eum non cognovit."
+    },
+    {
+      "id": "joh.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "In propria venit, et sui eum non receperunt."
+    },
+    {
+      "id": "joh.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Quotquot autem receperunt eum, dedit eis potestatem filios Dei fieri, his qui credunt in nomine ejus:"
+    },
+    {
+      "id": "joh.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "qui non ex sanguinibus, neque ex voluntate carnis, neque ex voluntate viri, sed ex Deo nati sunt."
+    },
+    {
+      "id": "joh.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et Verbum caro factum est, et habitavit in nobis: et vidimus gloriam ejus, gloriam quasi unigeniti a Patre plenum gratiae et veritatis."
+    },
+    {
+      "id": "joh.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Joannes testimonium perhibet de ipso, et clamat dicens: Hic erat quem dixi: Qui post me venturus est, ante me factus est: quia prior me erat."
+    },
+    {
+      "id": "joh.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et de plenitudine ejus nos omnes accepimus, et gratiam pro gratia:"
+    },
+    {
+      "id": "joh.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "quia lex per Moysen data est, gratia et veritas per Jesum Christum facta est."
+    },
+    {
+      "id": "joh.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Deum nemo vidit umquam: unigenitus Filius, qui est in sinu Patris, ipse enarravit."
+    },
+    {
+      "id": "joh.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et hoc est testimonium Joannis, quando miserunt Judaei ab Jerosolymis sacerdotes et Levitas ad eum ut interrogarent eum: Tu quis es?"
+    },
+    {
+      "id": "joh.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et confessus est, et non negavit, et confessus est: Quia non sum ego Christus."
+    },
+    {
+      "id": "joh.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et interrogaverunt eum: Quid ergo? Elias es tu? Et dixit: Non sum. Propheta es tu? Et respondit: Non."
+    },
+    {
+      "id": "joh.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dixerunt ergo ei: Quis es ut responsum demus his qui miserunt nos? quid dicis de teipso?"
+    },
+    {
+      "id": "joh.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ait: Ego vox clamantis in deserto: Dirigite viam Domini, sicut dixit Isaias propheta."
+    },
+    {
+      "id": "joh.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et qui missi fuerant, erant ex pharisaeis."
+    },
+    {
+      "id": "joh.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Et interrogaverunt eum, et dixerunt ei: Quid ergo baptizas, si tu non es Christus, neque Elias, neque propheta?"
+    },
+    {
+      "id": "joh.1.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Respondit eis Joannes, dicens: Ego baptizo in aqua: medius autem vestrum stetit, quem vos nescitis."
+    },
+    {
+      "id": "joh.1.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Ipse est qui post me venturus est, qui ante me factus est: cujus ego non sum dignus ut solvam ejus corrigiam calceamenti."
+    },
+    {
+      "id": "joh.1.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Haec in Bethania facta sunt trans Jordanem, ubi erat Joannes baptizans."
+    },
+    {
+      "id": "joh.1.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Altera die vidit Joannes Jesum venientem ad se, et ait: Ecce agnus Dei, ecce qui tollit peccatum mundi."
+    },
+    {
+      "id": "joh.1.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Hic est de quo dixi: Post me venit vir qui ante me factus est: quia prior me erat:"
+    },
+    {
+      "id": "joh.1.31",
+      "type": "verse",
+      "num": 31,
+      "text": "et ego nesciebam eum, sed ut manifestetur in Israël, propterea veni ego in aqua baptizans."
+    },
+    {
+      "id": "joh.1.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et testimonium perhibuit Joannes, dicens: Quia vidi Spiritum descendentem quasi columbam de caelo, et mansit super eum."
+    },
+    {
+      "id": "joh.1.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Et ego nesciebam eum: sed qui misit me baptizare in aqua, ille mihi dixit: Super quem videris Spiritum descendentem, et manentem super eum, hic est qui baptizat in Spiritu Sancto."
+    },
+    {
+      "id": "joh.1.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Et ego vidi: et testimonium perhibui quia hic est Filius Dei."
+    },
+    {
+      "id": "joh.1.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Altera die iterum stabat Joannes, et ex discipulis ejus duo."
+    },
+    {
+      "id": "joh.1.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Et respiciens Jesum ambulantem, dicit: Ecce agnus Dei."
+    },
+    {
+      "id": "joh.1.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Et audierunt eum duo discipuli loquentem, et secuti sunt Jesum."
+    },
+    {
+      "id": "joh.1.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Conversus autem Jesus, et videns eos sequentes se, dicit eis: Quid quaeritis? Qui dixerunt ei: Rabbi (quod dicitur interpretatum Magister), ubi habitas?"
+    },
+    {
+      "id": "joh.1.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Dicit eis: Venite et videte. Venerunt, et viderunt ubi maneret, et apud eum manserunt die illo: hora autem erat quasi decima."
+    },
+    {
+      "id": "joh.1.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Erat autem Andreas, frater Simonis Petri, unus ex duobus qui audierant a Joanne, et secuti fuerant eum."
+    },
+    {
+      "id": "joh.1.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Invenit hic primum fratrem suum Simonem, et dicit ei: Invenimus Messiam (quod est interpretatum Christus)."
+    },
+    {
+      "id": "joh.1.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Et adduxit eum ad Jesum. Intuitus autem eum Jesus, dixit: Tu es Simon, filius Jona; tu vocaberis Cephas, quod interpretatur Petrus."
+    },
+    {
+      "id": "joh.1.43",
+      "type": "verse",
+      "num": 43,
+      "text": "In crastinum voluit exire in Galilaeam, et invenit Philippum. Et dicit ei Jesus: Sequere me."
+    },
+    {
+      "id": "joh.1.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Erat autem Philippus a Bethsaida, civitate Andreae et Petri."
+    },
+    {
+      "id": "joh.1.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Invenit Philippus Nathanaël, et dicit ei: Quem scripsit Moyses in lege, et prophetae, invenimus Jesum filium Joseph a Nazareth."
+    },
+    {
+      "id": "joh.1.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Et dixit ei Nathanaël: A Nazareth potest aliquid boni esse? Dicit ei Philippus: Veni et vide."
+    },
+    {
+      "id": "joh.1.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Vidit Jesus Nathanaël venientem ad se, et dicit de eo: Ecce vere Israëlita, in quo dolus non est."
+    },
+    {
+      "id": "joh.1.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Dicit ei Nathanaël: Unde me nosti? Respondit Jesus, et dixit ei: Priusquam te Philippus vocavit, cum esses sub ficu, vidi te."
+    },
+    {
+      "id": "joh.1.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Respondit ei Nathanaël, et ait: Rabbi, tu es Filius Dei, tu es rex Israël."
+    },
+    {
+      "id": "joh.1.50",
+      "type": "verse",
+      "num": 50,
+      "text": "Respondit Jesus, et dixit ei: Quia dixi tibi: Vidi te sub ficu, credis; majus his videbis."
+    },
+    {
+      "id": "joh.1.51",
+      "type": "verse",
+      "num": 51,
+      "text": "Et dicit ei: Amen, amen dico vobis, videbitis caelum apertum, et angelos Dei ascendentes, et descendentes supra Filium hominis."
+    },
+    {
+      "id": "joh.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "joh.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et die tertia nuptiae factae sunt in Cana Galilaeae, et erat mater Jesu ibi."
+    },
+    {
+      "id": "joh.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Vocatus est autem et Jesus, et discipuli ejus, ad nuptias."
+    },
+    {
+      "id": "joh.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et deficiente vino, dicit mater Jesu ad eum: Vinum non habent."
+    },
+    {
+      "id": "joh.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et dicit ei Jesus: Quid mihi et tibi est, mulier? nondum venit hora mea."
+    },
+    {
+      "id": "joh.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Dicit mater ejus ministris: Quodcumque dixerit vobis, facite."
+    },
+    {
+      "id": "joh.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Erant autem ibi lapideae hydriae sex positae secundum purificationem Judaeorum, capientes singulae metretas binas vel ternas."
+    },
+    {
+      "id": "joh.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dicit eis Jesus: Implete hydrias aqua. Et impleverunt eas usque ad summum."
+    },
+    {
+      "id": "joh.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et dicit eis Jesus: Haurite nunc, et ferte architriclino. Et tulerunt."
+    },
+    {
+      "id": "joh.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ut autem gustavit architriclinus aquam vinum factam, et non sciebat unde esset, ministri autem sciebant, qui hauserant aquam: vocat sponsum architriclinus,"
+    },
+    {
+      "id": "joh.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et dicit ei: Omnis homo primum bonum vinum ponit et cum inebriati fuerint, tunc id, quod deterius est. Tu autem servasti bonum vinum usque adhuc."
+    },
+    {
+      "id": "joh.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Hoc fecit initium signorum Jesus in Cana Galilaeae; et manifestavit gloriam suam, et crediderunt in eum discipuli ejus."
+    },
+    {
+      "id": "joh.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Post hoc descendit Capharnaum ipse, et mater ejus, et fratres ejus, et discipuli ejus: et ibi manserunt non multis diebus."
+    },
+    {
+      "id": "joh.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et prope erat Pascha Judaeorum, et ascendit Jesus Jerosolymam:"
+    },
+    {
+      "id": "joh.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et invenit in templo vendentes boves, et oves, et columbas, et numularios sedentes."
+    },
+    {
+      "id": "joh.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et cum fecisset quasi flagellum de funiculis, omnes ejecit de templo, oves quoque, et boves, et numulariorum effudit aes, et mensas subvertit."
+    },
+    {
+      "id": "joh.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et his qui columbas vendebant, dixit: Auferte ista hinc, et nolite facere domum patris mei, domum negotiationis."
+    },
+    {
+      "id": "joh.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Recordati sunt vero discipuli ejus quia scriptum est: Zelus domus tuae comedit me."
+    },
+    {
+      "id": "joh.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Responderunt ergo Judaei, et dixerunt ei: Quod signum ostendis nobis, quia haec facis?"
+    },
+    {
+      "id": "joh.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Respondit Jesus, et dixit eis: Solvite templum hoc, et in tribus diebus excitabo illud."
+    },
+    {
+      "id": "joh.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Dixerunt ergo Judaei: Quadraginta et sex annis aedificatum est templum hoc, et tu in tribus diebus excitabis illud?"
+    },
+    {
+      "id": "joh.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Ille autem dicebat de templo corporis sui."
+    },
+    {
+      "id": "joh.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Cum ergo resurrexisset a mortuis, recordati sunt discipuli ejus, quia hoc dicebat, et crediderunt scripturae et sermoni quem dixit Jesus."
+    },
+    {
+      "id": "joh.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Cum autem esset Jerosolymis in Pascha in die festo, multi crediderunt in nomine ejus, videntes signa ejus, quae faciebat."
+    },
+    {
+      "id": "joh.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Ipse autem Jesus non credebat semetipsum eis, eo quod ipse nosset omnes,"
+    },
+    {
+      "id": "joh.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "et quia opus ei non erat ut quis testimonium perhiberet de homine: ipse enim sciebat quid esset in homine."
+    },
+    {
+      "id": "joh.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "joh.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Erat autem homo ex pharisaeis, Nicodemus nomine, princeps Judaeorum."
+    },
+    {
+      "id": "joh.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Hic venit ad Jesum nocte, et dixit ei: Rabbi, scimus quia a Deo venisti magister, nemo enim potest haec signa facere, quae tu facis, nisi fuerit Deus cum eo."
+    },
+    {
+      "id": "joh.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Respondit Jesus, et dixit ei: Amen, amen dico tibi, nisi quis renatus fuerit denuo, non potest videre regnum Dei."
+    },
+    {
+      "id": "joh.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Dicit ad eum Nicodemus: Quomodo potest homo nasci, cum sit senex? numquid potest in ventrem matris suae iterato introire et renasci?"
+    },
+    {
+      "id": "joh.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Respondit Jesus: Amen, amen dico tibi, nisi quis renatus fuerit ex aqua, et Spiritu Sancto, non potest introire in regnum Dei."
+    },
+    {
+      "id": "joh.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quod natum est ex carne, caro est: et quod natum est ex spiritu, spiritus est."
+    },
+    {
+      "id": "joh.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Non mireris quia dixi tibi: oportet vos nasci denuo."
+    },
+    {
+      "id": "joh.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Spiritus ubi vult spirat, et vocem ejus audis, sed nescis unde veniat, aut quo vadat: sic est omnis qui natus est ex spiritu."
+    },
+    {
+      "id": "joh.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Respondit Nicodemus, et dixit ei: Quomodo possunt haec fieri?"
+    },
+    {
+      "id": "joh.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Respondit Jesus, et dixit ei: Tu es magister in Israël, et haec ignoras?"
+    },
+    {
+      "id": "joh.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Amen, amen dico tibi, quia quod scimus loquimur, et quod vidimus testamur, et testimonium nostrum non accipitis."
+    },
+    {
+      "id": "joh.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Si terrena dixi vobis, et non creditis: quomodo, si dixero vobis caelestia, credetis?"
+    },
+    {
+      "id": "joh.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et nemo ascendit in caelum, nisi qui descendit de caelo, Filius hominis, qui est in caelo."
+    },
+    {
+      "id": "joh.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et sicut Moyses exaltavit serpentem in deserto, ita exaltari oportet Filium hominis:"
+    },
+    {
+      "id": "joh.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "ut omnis qui credit in ipsum, non pereat, sed habeat vitam aeternam."
+    },
+    {
+      "id": "joh.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Sic enim Deus dilexit mundum, ut Filium suum unigenitum daret: ut omnis qui credit in eum, non pereat, sed habeat vitam aeternam."
+    },
+    {
+      "id": "joh.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Non enim misit Deus Filium suum in mundum, ut judicet mundum, sed ut salvetur mundus per ipsum."
+    },
+    {
+      "id": "joh.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Qui credit in eum, non judicatur; qui autem non credit, jam judicatus est: quia non credit in nomine unigeniti Filii Dei."
+    },
+    {
+      "id": "joh.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Hoc est autem judicium: quia lux venit in mundum, et dilexerunt homines magis tenebras quam lucem: erant enim eorum mala opera."
+    },
+    {
+      "id": "joh.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Omnis enim qui male agit, odit lucem, et non venit ad lucem, ut non arguantur opera ejus:"
+    },
+    {
+      "id": "joh.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "qui autem facit veritatem, venit ad lucem, ut manifestentur opera ejus, quia in Deo sunt facta."
+    },
+    {
+      "id": "joh.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Post haec venit Jesus et discipuli ejus in terram Judaeam: et illic demorabatur cum eis, et baptizabat."
+    },
+    {
+      "id": "joh.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Erat autem et Joannes baptizans, in Aennon, juxta Salim: quia aquae multae erant illic, et veniebant et baptizabantur."
+    },
+    {
+      "id": "joh.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Nondum enim missus fuerat Joannes in carcerem."
+    },
+    {
+      "id": "joh.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Facta est autem quaestio ex discipulis Joannis cum Judaeis de purificatione."
+    },
+    {
+      "id": "joh.3.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Et venerunt ad Joannem, et dixerunt ei: Rabbi, qui erat tecum trans Jordanem, cui tu testimonium perhibuisti, ecce hic baptizat, et omnes veniunt ad eum."
+    },
+    {
+      "id": "joh.3.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Respondit Joannes, et dixit: Non potest homo accipere quidquam, nisi fuerit ei datum de caelo."
+    },
+    {
+      "id": "joh.3.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Ipsi vos mihi testimonium perhibetis, quod dixerim: Non sum ego Christus: sed quia missus sum ante illum."
+    },
+    {
+      "id": "joh.3.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Qui habet sponsam, sponsus est: amicus autem sponsi, qui stat, et audit eum, gaudio gaudet propter vocem sponsi. Hoc ergo gaudium meum impletum est."
+    },
+    {
+      "id": "joh.3.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Illum oportet crescere, me autem minui."
+    },
+    {
+      "id": "joh.3.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Qui desursum venit, super omnes est. Qui est de terra, de terra est, et de terra loquitur. Qui de caelo venit, super omnes est."
+    },
+    {
+      "id": "joh.3.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et quod vidit, et audivit, hoc testatur: et testimonium ejus nemo accipit."
+    },
+    {
+      "id": "joh.3.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Qui accepit ejus testimonium signavit, quia Deus verax est."
+    },
+    {
+      "id": "joh.3.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Quem enim misit Deus, verba Dei loquitur: non enim ad mensuram dat Deus spiritum."
+    },
+    {
+      "id": "joh.3.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Pater diligit Filium et omnia dedit in manu ejus."
+    },
+    {
+      "id": "joh.3.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Qui credit in Filium, habet vitam aeternam; qui autem incredulus est Filio, non videbit vitam, sed ira Dei manet super eum."
+    },
+    {
+      "id": "joh.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "joh.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ut ergo cognovit Jesus quia audierunt pharisaei quod Jesus plures discipulos facit, et baptizat, quam Joannes"
+    },
+    {
+      "id": "joh.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "(quamquam Jesus non baptizaret, sed discipuli ejus),"
+    },
+    {
+      "id": "joh.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "reliquit Judaeam, et abiit iterum in Galilaeam."
+    },
+    {
+      "id": "joh.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Oportebat autem eum transire per Samariam."
+    },
+    {
+      "id": "joh.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Venit ergo in civitatem Samariae, quae dicitur Sichar, juxta praedium quod dedit Jacob Joseph filio suo."
+    },
+    {
+      "id": "joh.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Erat autem ibi fons Jacob. Jesus ergo fatigatus ex itinere, sedebat sic supra fontem. Hora erat quasi sexta."
+    },
+    {
+      "id": "joh.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Venit mulier de Samaria haurire aquam. Dicit ei Jesus: Da mihi bibere."
+    },
+    {
+      "id": "joh.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "(Discipuli enim ejus abierant in civitatem ut cibos emerent.)"
+    },
+    {
+      "id": "joh.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dicit ergo ei mulier illa Samaritana: Quomodo tu, Judaeus cum sis, bibere a me poscis, quae sum mulier Samaritana? non enim coutuntur Judaei Samaritanis."
+    },
+    {
+      "id": "joh.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Respondit Jesus, et dixit ei: Si scires donum Dei, et quis est qui dicit tibi: Da mihi bibere, tu forsitan petisses ab eo, et dedisset tibi aquam vivam."
+    },
+    {
+      "id": "joh.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Dicit ei mulier: Domine, neque in quo haurias habes, et puteus altus est: unde ergo habes aquam vivam?"
+    },
+    {
+      "id": "joh.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Numquid tu major es patre nostro Jacob, qui dedit nobis puteum, et ipse ex eo bibit, et filii ejus, et pecora ejus?"
+    },
+    {
+      "id": "joh.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Respondit Jesus, et dixit ei: Omnis qui bibit ex aqua hac, sitiet iterum; qui autem biberit ex aqua quam ego dabo ei, non sitiet in aeternum:"
+    },
+    {
+      "id": "joh.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "sed aqua quam ego dabo ei, fiet in eo fons aquae salientis in vitam aeternam."
+    },
+    {
+      "id": "joh.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Dicit ad eum mulier: Domine, da mihi hanc aquam, ut non sitiam, neque veniam huc haurire."
+    },
+    {
+      "id": "joh.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Dicit ei Jesus: Vade, voca virum tuum, et veni huc."
+    },
+    {
+      "id": "joh.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Respondit mulier, et dixit: Non habeo virum. Dicit ei Jesus: Bene dixisti, quia non habeo virum;"
+    },
+    {
+      "id": "joh.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "quinque enim viros habuisti, et nunc, quem habes, non est tuus vir: hoc vere dixisti."
+    },
+    {
+      "id": "joh.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Dicit ei mulier: Domine, video quia propheta es tu."
+    },
+    {
+      "id": "joh.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Patres nostri in monte hoc adoraverunt, et vos dicitis, quia Jerosolymis est locus ubi adorare oportet."
+    },
+    {
+      "id": "joh.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Dicit ei Jesus: Mulier, crede mihi, quia venit hora, quando neque in monte hoc, neque in Jerosolymis adorabitis Patrem."
+    },
+    {
+      "id": "joh.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Vos adoratis quod nescitis: nos adoramus quod scimus, quia salus ex Judaeis est."
+    },
+    {
+      "id": "joh.4.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Sed venit hora, et nunc est, quando veri adoratores adorabunt Patrem in spiritu et veritate. Nam et Pater tales quaerit, qui adorent eum."
+    },
+    {
+      "id": "joh.4.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Spiritus est Deus: et eos qui adorant eum, in spiritu et veritate oportet adorare."
+    },
+    {
+      "id": "joh.4.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Dicit ei mulier: Scio quia Messias venit (qui dicitur Christus): cum ergo venerit ille, nobis annuntiabit omnia."
+    },
+    {
+      "id": "joh.4.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Dicit ei Jesus: Ego sum, qui loquor tecum."
+    },
+    {
+      "id": "joh.4.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et continuo venerunt discipuli ejus, et mirabantur quia cum muliere loquebatur. Nemo tamen dixit: Quid quaeris? aut, Quid loqueris cum ea?"
+    },
+    {
+      "id": "joh.4.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Reliquit ergo hydriam suam mulier, et abiit in civitatem, et dicit illis hominibus:"
+    },
+    {
+      "id": "joh.4.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Venite, et videte hominem qui dixit mihi omnia quaecumque feci: numquid ipse est Christus?"
+    },
+    {
+      "id": "joh.4.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Exierunt ergo de civitate et veniebant ad eum."
+    },
+    {
+      "id": "joh.4.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Interea rogabant eum discipuli, dicentes: Rabbi, manduca."
+    },
+    {
+      "id": "joh.4.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Ille autem dicit eis: Ego cibum habeo manducare, quem vos nescitis."
+    },
+    {
+      "id": "joh.4.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Dicebant ergo discipuli ad invicem: Numquid aliquis attulit ei manducare?"
+    },
+    {
+      "id": "joh.4.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Dicit eis Jesus: Meus cibus est ut faciam voluntatem ejus qui misit me, ut perficiam opus ejus."
+    },
+    {
+      "id": "joh.4.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Nonne vos dicitis quod adhuc quatuor menses sunt, et messis venit? Ecce dico vobis: levate oculos vestros, et videte regiones, quia albae sunt jam ad messem."
+    },
+    {
+      "id": "joh.4.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Et qui metit, mercedem accipit, et congregat fructum in vitam aeternam: ut et qui seminat, simul gaudeat, et qui metit."
+    },
+    {
+      "id": "joh.4.37",
+      "type": "verse",
+      "num": 37,
+      "text": "In hoc enim est verbum verum: quia alius est qui seminat, et alius est qui metit."
+    },
+    {
+      "id": "joh.4.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Ego misi vos metere quod vos non laborastis: alii laboraverunt, et vos in labores eorum introistis."
+    },
+    {
+      "id": "joh.4.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Ex civitate autem illa multi crediderunt in eum Samaritanorum, propter verbum mulieris testimonium perhibentis: Quia dixit mihi omnia quaecumque feci."
+    },
+    {
+      "id": "joh.4.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Cum venissent ergo ad illum Samaritani, rogaverunt eum ut ibi maneret. Et mansit ibi duos dies."
+    },
+    {
+      "id": "joh.4.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Et multo plures crediderunt in eum propter sermonem ejus."
+    },
+    {
+      "id": "joh.4.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Et mulieri dicebant: Quia jam non propter tuam loquelam credimus: ipsi enim audivimus, et scimus quia hic est vere Salvator mundi."
+    },
+    {
+      "id": "joh.4.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Post duos autem dies exiit inde, et abiit in Galilaeam."
+    },
+    {
+      "id": "joh.4.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Ipse enim Jesus testimonium perhibuit, quia propheta in sua patria honorem non habet."
+    },
+    {
+      "id": "joh.4.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Cum ergo venisset in Galilaeam, exceperunt eum Galilaei, cum omnia vidissent quae fecerat Jerosolymis in die festo: et ipsi enim venerant ad diem festum."
+    },
+    {
+      "id": "joh.4.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Venit ergo iterum in Cana Galilaeae, ubi fecit aquam vinum. Et erat quidam regulus, cujus filius infirmabatur Capharnaum."
+    },
+    {
+      "id": "joh.4.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Hic cum audisset quia Jesus adveniret a Judaea in Galilaeam, abiit ad eum, et rogabat eum ut descenderet, et sanaret filium ejus: incipiebat enim mori."
+    },
+    {
+      "id": "joh.4.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Dixit ergo Jesus ad eum: Nisi signa et prodigia videritis, non creditis."
+    },
+    {
+      "id": "joh.4.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Dicit ad eum regulus: Domine, descende priusquam moriatur filius meus."
+    },
+    {
+      "id": "joh.4.50",
+      "type": "verse",
+      "num": 50,
+      "text": "Dicit ei Jesus: Vade, filius tuus vivit. Credidit homo sermoni quem dixit ei Jesus, et ibat."
+    },
+    {
+      "id": "joh.4.51",
+      "type": "verse",
+      "num": 51,
+      "text": "Jam autem eo descendente, servi occurrerunt ei, et nuntiaverunt dicentes, quia filius ejus viveret."
+    },
+    {
+      "id": "joh.4.52",
+      "type": "verse",
+      "num": 52,
+      "text": "Interrogabat ergo horam ab eis in qua melius habuerit. Et dixerunt ei: Quia heri hora septima reliquit eum febris."
+    },
+    {
+      "id": "joh.4.53",
+      "type": "verse",
+      "num": 53,
+      "text": "Cognovit ergo pater, quia illa hora erat in qua dixit ei Jesus: Filius tuus vivit; et credidit ipse et domus ejus tota."
+    },
+    {
+      "id": "joh.4.54",
+      "type": "verse",
+      "num": 54,
+      "text": "Hoc iterum secundum signum fecit Jesus, cum venisset a Judaea in Galilaeam."
+    },
+    {
+      "id": "joh.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "joh.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Post haec erat dies festus Judaeorum, et ascendit Jesus Jerosolymam."
+    },
+    {
+      "id": "joh.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Est autem Jerosolymis probatica piscina, quae cognominatur hebraice Bethsaida, quinque porticus habens."
+    },
+    {
+      "id": "joh.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "In his jacebat multitudo magna languentium, caecorum, claudorum, aridorum, exspectantium aquae motum."
+    },
+    {
+      "id": "joh.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Angelus autem Domini descendebat secundum tempus in piscinam, et movebatur aqua. Et qui prior descendisset in piscinam post motionem aquae, sanus fiebat a quacumque detinebatur infirmitate."
+    },
+    {
+      "id": "joh.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Erat autem quidam homo ibi triginta et octo annos habens in infirmitate sua."
+    },
+    {
+      "id": "joh.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Hunc autem cum vidisset Jesus jacentem, et cognovisset quia jam multum tempus haberet, dicit ei: Vis sanus fieri?"
+    },
+    {
+      "id": "joh.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Respondit ei languidus: Domine, hominem non habeo, ut, cum turbata fuerit aqua, mittat me in piscinam: dum venio enim ego, alius ante me descendit."
+    },
+    {
+      "id": "joh.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Dicit ei Jesus: Surge, tolle grabatum tuum et ambula."
+    },
+    {
+      "id": "joh.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et statim sanus factus est homo ille: et sustulit grabatum suum, et ambulabat. Erat autem sabbatum in die illo."
+    },
+    {
+      "id": "joh.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dicebant ergo Judaei illi qui sanatus fuerat: Sabbatum est, non licet tibi tollere grabatum tuum."
+    },
+    {
+      "id": "joh.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Respondit eis: Qui me sanum fecit, ille mihi dixit: Tolle grabatum tuum et ambula."
+    },
+    {
+      "id": "joh.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Interrogaverunt ergo eum: Quis est ille homo qui dixit tibi: Tolle grabatum tuum et ambula?"
+    },
+    {
+      "id": "joh.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Is autem qui sanus fuerat effectus, nesciebat quis esset. Jesus enim declinavit a turba constituta in loco."
+    },
+    {
+      "id": "joh.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Postea invenit eum Jesus in templo, et dixit illi: Ecce sanus factus es; jam noli peccare, ne deterius tibi aliquid contingat."
+    },
+    {
+      "id": "joh.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Abiit ille homo, et nuntiavit Judaeis quia Jesus esset, qui fecit eum sanum."
+    },
+    {
+      "id": "joh.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Propterea persequebantur Judaei Jesum, quia haec faciebat in sabbato."
+    },
+    {
+      "id": "joh.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Jesus autem respondit eis: Pater meus usque modo operatur, et ego operor."
+    },
+    {
+      "id": "joh.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Propterea ergo magis quaerebant eum Judaei interficere: quia non solum solvebat sabbatum, sed et patrem suum dicebat Deum, aequalem se faciens Deo. Respondit itaque Jesus, et dixit eis:"
+    },
+    {
+      "id": "joh.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Amen, amen dico vobis: non potest Filius a se facere quidquam, nisi quod viderit Patrem facientem: quaecumque enim ille fecerit, haec et Filius similiter facit."
+    },
+    {
+      "id": "joh.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Pater enim diligit Filium, et omnia demonstrat ei quae ipse facit: et majora his demonstrabit ei opera, ut vos miremini."
+    },
+    {
+      "id": "joh.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Sicut enim Pater suscitat mortuos, et vivificat, sic et Filius, quos vult, vivificat."
+    },
+    {
+      "id": "joh.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Neque enim Pater judicat quemquam: sed omne judicium dedit Filio,"
+    },
+    {
+      "id": "joh.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "ut omnes honorificent Filium, sicut honorificant Patrem; qui non honorificat Filium, non honorificat Patrem, qui misit illum."
+    },
+    {
+      "id": "joh.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Amen, amen dico vobis, quia qui verbum meum audit, et credit ei qui misit me, habet vitam aeternam, et in judicium non venit, sed transiit a morte in vitam."
+    },
+    {
+      "id": "joh.5.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Amen, amen dico vobis, quia venit hora, et nunc est, quando mortui audient vocem Filii Dei: et qui audierint, vivent."
+    },
+    {
+      "id": "joh.5.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Sicut enim Pater habet vitam in semetipso, sic dedit et Filio habere vitam in semetipso:"
+    },
+    {
+      "id": "joh.5.27",
+      "type": "verse",
+      "num": 27,
+      "text": "et potestatem dedit ei judicium facere, quia Filius hominis est."
+    },
+    {
+      "id": "joh.5.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Nolite mirari hoc, quia venit hora in qua omnes qui in monumentis sunt audient vocem Filii Dei:"
+    },
+    {
+      "id": "joh.5.29",
+      "type": "verse",
+      "num": 29,
+      "text": "et procedent qui bona fecerunt, in resurrectionem vitae; qui vero mala egerunt, in resurrectionem judicii."
+    },
+    {
+      "id": "joh.5.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Non possum ego a meipso facere quidquam. Sicut audio, judico: et judicium meum justum est, quia non quaero voluntatem meam, sed voluntatem ejus qui misit me."
+    },
+    {
+      "id": "joh.5.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Si ego testimonium perhibeo de meipso, testimonium meum non est verum."
+    },
+    {
+      "id": "joh.5.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Alius est qui testimonium perhibet de me: et scio quia verum est testimonium, quod perhibet de me."
+    },
+    {
+      "id": "joh.5.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Vos misistis ad Joannem, et testimonium perhibuit veritati."
+    },
+    {
+      "id": "joh.5.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Ego autem non ab homine testimonium accipio: sed haec dico ut vos salvi sitis."
+    },
+    {
+      "id": "joh.5.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Ille erat lucerna ardens et lucens: vos autem voluistis ad horam exsultare in luce ejus."
+    },
+    {
+      "id": "joh.5.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Ego autem habeo testimonium majus Joanne. Opera enim quae dedit mihi Pater ut perficiam ea: ipsa opera, quae ego facio, testimonium perhibent de me, quia Pater misit me:"
+    },
+    {
+      "id": "joh.5.37",
+      "type": "verse",
+      "num": 37,
+      "text": "et qui misit me Pater, ipse testimonium perhibuit de me: neque vocem ejus umquam audistis, neque speciem ejus vidistis:"
+    },
+    {
+      "id": "joh.5.38",
+      "type": "verse",
+      "num": 38,
+      "text": "et verbum ejus non habetis in vobis manens: quia quem misit ille, huic vos non creditis."
+    },
+    {
+      "id": "joh.5.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Scrutamini Scripturas, quia vos putatis in ipsis vitam aeternam habere: et illae sunt quae testimonium perhibent de me:"
+    },
+    {
+      "id": "joh.5.40",
+      "type": "verse",
+      "num": 40,
+      "text": "et non vultis venire ad me ut vitam habeatis."
+    },
+    {
+      "id": "joh.5.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Claritatem ab hominibus non accipio."
+    },
+    {
+      "id": "joh.5.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Sed cognovi vos, quia dilectionem Dei non habetis in vobis."
+    },
+    {
+      "id": "joh.5.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Ego veni in nomine Patris mei, et non accipitis me; si alius venerit in nomine suo, illum accipietis."
+    },
+    {
+      "id": "joh.5.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Quomodo vos potestis credere, qui gloriam ab invicem accipitis, et gloriam quae a solo Deo est, non quaeritis?"
+    },
+    {
+      "id": "joh.5.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Nolite putare quia ego accusaturus sim vos apud Patrem: est qui accusat vos Moyses, in quo vos speratis."
+    },
+    {
+      "id": "joh.5.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Si enim crederetis Moysi, crederetis forsitan et mihi: de me enim ille scripsit."
+    },
+    {
+      "id": "joh.5.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Si autem illius litteris non creditis, quomodo verbis meis credetis?"
+    },
+    {
+      "id": "joh.6",
+      "type": "chapter",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "joh.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Post haec abiit Jesus trans mare Galilaeae, quod est Tiberiadis:"
+    },
+    {
+      "id": "joh.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et sequebatur eum multitudo magna, quia videbant signa quae faciebat super his qui infirmabantur."
+    },
+    {
+      "id": "joh.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Subiit ergo in montem Jesus et ibi sedebat cum discipulis suis."
+    },
+    {
+      "id": "joh.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Erat autem proximum Pascha dies festus Judaeorum."
+    },
+    {
+      "id": "joh.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cum sublevasset ergo oculos Jesus, et vidisset quia multitudo maxima venit ad eum, dixit ad Philippum: Unde ememus panes, ut manducent hi?"
+    },
+    {
+      "id": "joh.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Hoc autem dicebat tentans eum: ipse enim sciebat quid esset facturus."
+    },
+    {
+      "id": "joh.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Respondit ei Philippus: Ducentorum denariorum panes non sufficiunt eis, ut unusquisque modicum quid accipiat."
+    },
+    {
+      "id": "joh.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Dicit ei unus ex discipulis ejus, Andreas, frater Simonis Petri:"
+    },
+    {
+      "id": "joh.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Est puer unus hic qui habet quinque panes hordeaceos et duos pisces: sed haec quid sunt inter tantos?"
+    },
+    {
+      "id": "joh.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dixit ergo Jesus: Facite homines discumbere. Erat autem foenum multum in loco. Discubuerunt ergo viri, numero quasi quinque millia."
+    },
+    {
+      "id": "joh.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Accepit ergo Jesus panes: et cum gratias egisset, distribuit discumbentibus: similiter et ex piscibus quantum volebant."
+    },
+    {
+      "id": "joh.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ut autem impleti sunt, dixit discipulis suis: Colligite quae superaverunt fragmenta, ne pereant."
+    },
+    {
+      "id": "joh.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Collegerunt ergo, et impleverunt duodecim cophinos fragmentorum ex quinque panibus hordeaceis, quae superfuerunt his qui manducaverant."
+    },
+    {
+      "id": "joh.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Illi ergo homines cum vidissent quod Jesus fecerat signum, dicebant: Quia hic est vere propheta, qui venturus est in mundum."
+    },
+    {
+      "id": "joh.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Jesus ergo cum cognovisset quia venturi essent ut raperent eum, et facerent eum regem, fugit iterum in montem ipse solus."
+    },
+    {
+      "id": "joh.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ut autem sero factum est, descenderunt discipuli ejus ad mare."
+    },
+    {
+      "id": "joh.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et cum ascendissent navim, venerunt trans mare in Capharnaum: et tenebrae jam factae erant et non venerat ad eos Jesus."
+    },
+    {
+      "id": "joh.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mare autem, vento magno flante, exsurgebat."
+    },
+    {
+      "id": "joh.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Cum remigassent ergo quasi stadia viginti quinque aut triginta, vident Jesum ambulantem supra mare, et proximum navi fieri, et timuerunt."
+    },
+    {
+      "id": "joh.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ille autem dicit eis: Ego sum, nolite timere."
+    },
+    {
+      "id": "joh.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Voluerunt ergo accipere eum in navim et statim navis fuit ad terram, in quam ibant."
+    },
+    {
+      "id": "joh.6.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Altera die, turba, quae stabat trans mare, vidit quia navicula alia non erat ibi nisi una, et quia non introisset cum discipulis suis Jesus in navim, sed soli discipuli ejus abiissent:"
+    },
+    {
+      "id": "joh.6.23",
+      "type": "verse",
+      "num": 23,
+      "text": "aliae vero supervenerunt naves a Tiberiade juxta locum ubi manducaverant panem, gratias agente Domino."
+    },
+    {
+      "id": "joh.6.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Cum ergo vidisset turba quia Jesus non esset ibi, neque discipuli ejus, ascenderunt in naviculas, et venerunt Capharnaum quaerentes Jesum."
+    },
+    {
+      "id": "joh.6.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Et cum invenissent eum trans mare, dixerunt ei: Rabbi, quando huc venisti?"
+    },
+    {
+      "id": "joh.6.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Respondit eis Jesus, et dixit: Amen, amen dico vobis: quaeritis me non quia vidistis signa, sed quia manducastis ex panibus et saturati estis."
+    },
+    {
+      "id": "joh.6.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Operamini non cibum, qui perit, sed qui permanet in vitam aeternam, quem Filius hominis dabit vobis. Hunc enim Pater signavit Deus."
+    },
+    {
+      "id": "joh.6.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Dixerunt ergo ad eum: Quid faciemus ut operemur opera Dei?"
+    },
+    {
+      "id": "joh.6.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Respondit Jesus, et dixit eis: Hoc est opus Dei, ut credatis in eum quem misit ille."
+    },
+    {
+      "id": "joh.6.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Dixerunt ergo ei: Quod ergo tu facis signum ut videamus et credamus tibi? quid operaris?"
+    },
+    {
+      "id": "joh.6.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Patres nostri manducaverunt manna in deserto, sicut scriptum est: Panem de caelo dedit eis manducare."
+    },
+    {
+      "id": "joh.6.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Dixit ergo eis Jesus: Amen, amen dico vobis: non Moyses dedit vobis panem de caelo, sed Pater meus dat vobis panem de caelo verum."
+    },
+    {
+      "id": "joh.6.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Panis enim Dei est, qui de caelo descendit, et dat vitam mundo."
+    },
+    {
+      "id": "joh.6.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Dixerunt ergo ad eum: Domine, semper da nobis panem hunc."
+    },
+    {
+      "id": "joh.6.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Dixit autem eis Jesus: Ego sum panis vitae: qui venit ad me, non esuriet, et qui credit in me, non sitiet umquam."
+    },
+    {
+      "id": "joh.6.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Sed dixi vobis quia et vidistis me, et non creditis."
+    },
+    {
+      "id": "joh.6.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Omne quod dat mihi Pater, ad me veniet: et eum qui venit ad me, non ejiciam foras:"
+    },
+    {
+      "id": "joh.6.38",
+      "type": "verse",
+      "num": 38,
+      "text": "quia descendi de caelo, non ut faciam voluntatem meam, sed voluntatem ejus qui misit me."
+    },
+    {
+      "id": "joh.6.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Haec est autem voluntas ejus qui misit me, Patris: ut omne quod dedit mihi, non perdam ex eo, sed resuscitem illud in novissimo die."
+    },
+    {
+      "id": "joh.6.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Haec est autem voluntas Patris mei, qui misit me: ut omnis qui videt Filium et credit in eum, habeat vitam aeternam, et ego resuscitabo eum in novissimo die."
+    },
+    {
+      "id": "joh.6.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Murmurabant ergo Judaei de illo, quia dixisset: Ego sum panis vivus, qui de caelo descendi,"
+    },
+    {
+      "id": "joh.6.42",
+      "type": "verse",
+      "num": 42,
+      "text": "et dicebant: Nonne hic est Jesus filius Joseph, cujus nos novimus patrem et matrem? quomodo ergo dicit hic: Quia de caelo descendi?"
+    },
+    {
+      "id": "joh.6.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Respondit ergo Jesus, et dixit eis: Nolite murmurare in invicem:"
+    },
+    {
+      "id": "joh.6.44",
+      "type": "verse",
+      "num": 44,
+      "text": "nemo potest venire ad me, nisi Pater, qui misit me, traxerit eum; et ego resuscitabo eum in novissimo die."
+    },
+    {
+      "id": "joh.6.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Est scriptum in prophetis: Et erunt omnes docibiles Dei. Omnis qui audivit a Patre, et didicit, venit ad me."
+    },
+    {
+      "id": "joh.6.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Non quia Patrem vidit quisquam, nisi is, qui est a Deo, hic vidit Patrem."
+    },
+    {
+      "id": "joh.6.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Amen, amen dico vobis: qui credit in me, habet vitam aeternam."
+    },
+    {
+      "id": "joh.6.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Ego sum panis vitae."
+    },
+    {
+      "id": "joh.6.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Patres vestri manducaverunt manna in deserto, et mortui sunt."
+    },
+    {
+      "id": "joh.6.50",
+      "type": "verse",
+      "num": 50,
+      "text": "Hic est panis de caelo descendens: ut si quis ex ipso manducaverit, non moriatur."
+    },
+    {
+      "id": "joh.6.51",
+      "type": "verse",
+      "num": 51,
+      "text": "Ego sum panis vivus, qui de caelo descendi."
+    },
+    {
+      "id": "joh.6.52",
+      "type": "verse",
+      "num": 52,
+      "text": "Si quis manducaverit ex hoc pane, vivet in aeternum: et panis quem ego dabo, caro mea est pro mundi vita."
+    },
+    {
+      "id": "joh.6.53",
+      "type": "verse",
+      "num": 53,
+      "text": "Litigabant ergo Judaei ad invicem, dicentes: Quomodo potest hic nobis carnem suam dare ad manducandum?"
+    },
+    {
+      "id": "joh.6.54",
+      "type": "verse",
+      "num": 54,
+      "text": "Dixit ergo eis Jesus: Amen, amen dico vobis: nisi manducaveritis carnem Filii hominis, et biberitis ejus sanguinem, non habebitis vitam in vobis."
+    },
+    {
+      "id": "joh.6.55",
+      "type": "verse",
+      "num": 55,
+      "text": "Qui manducat meam carnem, et bibit meum sanguinem, habet vitam aeternam: et ego resuscitabo eum in novissimo die."
+    },
+    {
+      "id": "joh.6.56",
+      "type": "verse",
+      "num": 56,
+      "text": "Caro enim mea vere est cibus: et sanguis meus, vere est potus;"
+    },
+    {
+      "id": "joh.6.57",
+      "type": "verse",
+      "num": 57,
+      "text": "qui manducat meam carnem et bibit meum sanguinem, in me manet, et ego in illo."
+    },
+    {
+      "id": "joh.6.58",
+      "type": "verse",
+      "num": 58,
+      "text": "Sicut misit me vivens Pater, et ego vivo propter Patrem: et qui manducat me, et ipse vivet propter me."
+    },
+    {
+      "id": "joh.6.59",
+      "type": "verse",
+      "num": 59,
+      "text": "Hic est panis qui de caelo descendit. Non sicut manducaverunt patres vestri manna, et mortui sunt. Qui manducat hunc panem, vivet in aeternum."
+    },
+    {
+      "id": "joh.6.60",
+      "type": "verse",
+      "num": 60,
+      "text": "Haec dixit in synagoga docens, in Capharnaum."
+    },
+    {
+      "id": "joh.6.61",
+      "type": "verse",
+      "num": 61,
+      "text": "Multi ergo audientes ex discipulis ejus, dixerunt: Durus est hic sermo, et quis potest eum audire?"
+    },
+    {
+      "id": "joh.6.62",
+      "type": "verse",
+      "num": 62,
+      "text": "Sciens autem Jesus apud semetipsum quia murmurarent de hoc discipuli ejus, dixit eis: Hoc vos scandalizat?"
+    },
+    {
+      "id": "joh.6.63",
+      "type": "verse",
+      "num": 63,
+      "text": "si ergo videritis Filium hominis ascendentem ubi erat prius?"
+    },
+    {
+      "id": "joh.6.64",
+      "type": "verse",
+      "num": 64,
+      "text": "Spiritus est qui vivificat: caro non prodest quidquam: verba quae ego locutus sum vobis, spiritus et vita sunt."
+    },
+    {
+      "id": "joh.6.65",
+      "type": "verse",
+      "num": 65,
+      "text": "Sed sunt quidam ex vobis qui non credunt. Sciebat enim ab initio Jesus qui essent non credentes, et quis traditurus esset eum."
+    },
+    {
+      "id": "joh.6.66",
+      "type": "verse",
+      "num": 66,
+      "text": "Et dicebat: Propterea dixi vobis, quia nemo potest venire ad me, nisi fuerit ei datum a Patre meo."
+    },
+    {
+      "id": "joh.6.67",
+      "type": "verse",
+      "num": 67,
+      "text": "Ex hoc multi discipulorum ejus abierunt retro: et jam non cum illo ambulabant."
+    },
+    {
+      "id": "joh.6.68",
+      "type": "verse",
+      "num": 68,
+      "text": "Dixit ergo Jesus ad duodecim: Numquid et vos vultis abire?"
+    },
+    {
+      "id": "joh.6.69",
+      "type": "verse",
+      "num": 69,
+      "text": "Respondit ergo ei Simon Petrus: Domine, ad quem ibimus? verba vitae aeternae habes:"
+    },
+    {
+      "id": "joh.6.70",
+      "type": "verse",
+      "num": 70,
+      "text": "et nos credidimus, et cognovimus quia tu es Christus Filius Dei."
+    },
+    {
+      "id": "joh.6.71",
+      "type": "verse",
+      "num": 71,
+      "text": "Respondit eis Jesus: Nonne ego vos duodecim elegi: et ex vobis unus diabolus est?"
+    },
+    {
+      "id": "joh.6.72",
+      "type": "verse",
+      "num": 72,
+      "text": "Dicebat autem Judam Simonis Iscariotem: hic enim erat traditurus eum, cum esset unus ex duodecim."
+    },
+    {
+      "id": "joh.7",
+      "type": "chapter",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "joh.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Post haec autem ambulabat Jesus in Galilaeam: non enim volebat in Judaeam ambulare, quia quaerebant eum Judaei interficere."
+    },
+    {
+      "id": "joh.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Erat autem in proximo dies festus Judaeorum, Scenopegia."
+    },
+    {
+      "id": "joh.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Dixerunt autem ad eum fratres ejus: Transi hinc, et vade in Judaeam, ut et discipuli tui videant opera tua, quae facis."
+    },
+    {
+      "id": "joh.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nemo quippe in occulto quid facit, et quaerit ipse in palam esse: si haec facis, manifesta teipsum mundo."
+    },
+    {
+      "id": "joh.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Neque enim fratres ejus credebant in eum."
+    },
+    {
+      "id": "joh.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dicit ergo eis Jesus: Tempus meum nondum advenit: tempus autem vestrum semper est paratum."
+    },
+    {
+      "id": "joh.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Non potest mundus odisse vos: me autem odit, quia ego testimonium perhibeo de illo quod opera ejus mala sunt."
+    },
+    {
+      "id": "joh.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Vos ascendite ad diem festum hunc, ego autem non ascendo ad diem festum istum: quia meum tempus nondum impletum est."
+    },
+    {
+      "id": "joh.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Haec cum dixisset, ipse mansit in Galilaea."
+    },
+    {
+      "id": "joh.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ut autem ascenderunt fratres ejus, tunc et ipse ascendit ad diem festum non manifeste, sed quasi in occulto."
+    },
+    {
+      "id": "joh.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Judaei ergo quaerebant eum in die festo, et dicebant: Ubi est ille?"
+    },
+    {
+      "id": "joh.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et murmur multum erat in turba de eo. Quidam enim dicebant: Quia bonus est. Alii autem dicebant: Non, sed seducit turbas."
+    },
+    {
+      "id": "joh.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Nemo tamen palam loquebatur de illo propter metum Judaeorum."
+    },
+    {
+      "id": "joh.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Jam autem die festo mediante, ascendit Jesus in templum, et docebat."
+    },
+    {
+      "id": "joh.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et mirabantur Judaei, dicentes: Quomodo hic litteras scit, cum non didicerit?"
+    },
+    {
+      "id": "joh.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Respondit eis Jesus, et dixit: Mea doctrina non est mea, sed ejus qui misit me."
+    },
+    {
+      "id": "joh.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Si quis voluerit voluntatem ejus facere, cognoscet de doctrina, utrum ex Deo sit, an ego a meipso loquar."
+    },
+    {
+      "id": "joh.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Qui a semetipso loquitur, gloriam propriam quaerit; qui autem quaerit gloriam ejus qui misit eum, hic verax est, et injustitia in illo non est."
+    },
+    {
+      "id": "joh.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Nonne Moyses dedit vobis legem: et nemo ex vobis facit legem?"
+    },
+    {
+      "id": "joh.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Quid me quaeritis interficere? Respondit turba, et dixit: Daemonium habes: quis te quaerit interficere?"
+    },
+    {
+      "id": "joh.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Respondit Jesus et dixit eis: Unum opus feci, et omnes miramini:"
+    },
+    {
+      "id": "joh.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "propterea Moyses dedit vobis circumcisionem (non quia ex Moyse est, sed ex patribus), et in sabbato circumciditis hominem."
+    },
+    {
+      "id": "joh.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Si circumcisionem accipit homo in sabbato, ut non solvatur lex Moysi: mihi indignamini quia totum hominem sanum feci in sabbato?"
+    },
+    {
+      "id": "joh.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Nolite judicare secundum faciem, sed justum judicium judicate."
+    },
+    {
+      "id": "joh.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Dicebant ergo quidam ex Jerosolymis: Nonne hic est, quem quaerunt interficere?"
+    },
+    {
+      "id": "joh.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "et ecce palam loquitur, et nihil ei dicunt. Numquid vere cognoverunt principes quia hic est Christus?"
+    },
+    {
+      "id": "joh.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Sed hunc scimus unde sit: Christus autem cum venerit, nemo scit unde sit."
+    },
+    {
+      "id": "joh.7.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Clamabat ergo Jesus in templo docens, et dicens: Et me scitis, et unde sim scitis: et a meipso non veni, sed est verus qui misit me, quem vos nescitis."
+    },
+    {
+      "id": "joh.7.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Ego scio eum: quia ab ipso sum, et ipse me misit."
+    },
+    {
+      "id": "joh.7.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Quaerebant ergo eum apprehendere: et nemo misit in illum manus, quia nondum venerat hora ejus."
+    },
+    {
+      "id": "joh.7.31",
+      "type": "verse",
+      "num": 31,
+      "text": "De turba autem multi crediderunt in eum, et dicebant: Christus cum venerit, numquid plura signa faciet quam quae hic facit?"
+    },
+    {
+      "id": "joh.7.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Audierunt pharisaei turbam murmurantem de illo haec: et miserunt principes et pharisaei ministros ut apprehenderent eum."
+    },
+    {
+      "id": "joh.7.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Dixit ergo eis Jesus: Adhuc modicum tempus vobiscum sum: et vado ad eum qui me misit."
+    },
+    {
+      "id": "joh.7.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Quaeretis me, et non invenietis: et ubi ego sum, vos non potestis venire."
+    },
+    {
+      "id": "joh.7.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Dixerunt ergo Judaei ad semetipsos: Quo hic iturus est, quia non inveniemus eum? numquid in dispersionem gentium iturus est, et docturus gentes?"
+    },
+    {
+      "id": "joh.7.36",
+      "type": "verse",
+      "num": 36,
+      "text": "quis est hic sermo, quem dixit: Quaeretis me, et non invenietis: et ubi sum ego, vos non potestis venire?"
+    },
+    {
+      "id": "joh.7.37",
+      "type": "verse",
+      "num": 37,
+      "text": "In novissimo autem die magno festivitatis stabat Jesus, et clamabat dicens: Si quis sitit, veniat ad me et bibat."
+    },
+    {
+      "id": "joh.7.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Qui credit in me, sicut dicit Scriptura, flumina de ventre ejus fluent aquae vivae."
+    },
+    {
+      "id": "joh.7.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Hoc autem dixit de Spiritu, quem accepturi erant credentes in eum: nondum enim erat Spiritus datus, quia Jesus nondum erat glorificatus."
+    },
+    {
+      "id": "joh.7.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Ex illa ergo turba cum audissent hos sermones ejus, dicebant: Hic est vere propheta."
+    },
+    {
+      "id": "joh.7.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Alii dicebant: Hic est Christus. Quidam autem dicebant: Numquid a Galilaea venit Christus?"
+    },
+    {
+      "id": "joh.7.42",
+      "type": "verse",
+      "num": 42,
+      "text": "nonne Scriptura dicit: Quia ex semine David, et de Bethlehem castello, ubi erat David, venit Christus?"
+    },
+    {
+      "id": "joh.7.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Dissensio itaque facta est in turba propter eum."
+    },
+    {
+      "id": "joh.7.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Quidam autem ex ipsis volebant apprehendere eum: sed nemo misit super eum manus."
+    },
+    {
+      "id": "joh.7.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Venerunt ergo ministri ad pontifices et pharisaeos. Et dixerunt eis illi: Quare non adduxistis illum?"
+    },
+    {
+      "id": "joh.7.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Responderunt ministri: Numquam sic locutus est homo, sicut hic homo."
+    },
+    {
+      "id": "joh.7.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Responderunt ergo eis pharisaei: Numquid et vos seducti estis?"
+    },
+    {
+      "id": "joh.7.48",
+      "type": "verse",
+      "num": 48,
+      "text": "numquid ex principibus aliquis credidit in eum, aut ex pharisaeis?"
+    },
+    {
+      "id": "joh.7.49",
+      "type": "verse",
+      "num": 49,
+      "text": "sed turba haec, quae non novit legem, maledicti sunt."
+    },
+    {
+      "id": "joh.7.50",
+      "type": "verse",
+      "num": 50,
+      "text": "Dixit Nicodemus ad eos, ille qui venit ad eum nocte, qui unus erat ex ipsis:"
+    },
+    {
+      "id": "joh.7.51",
+      "type": "verse",
+      "num": 51,
+      "text": "Numquid lex nostra judicat hominem, nisi prius audierit ab ipso, et cognoverit quid faciat?"
+    },
+    {
+      "id": "joh.7.52",
+      "type": "verse",
+      "num": 52,
+      "text": "Responderunt, et dixerunt ei: Numquid et tu Galilaeus es? scrutare Scripturas, et vide quia a Galilaea propheta non surgit."
+    },
+    {
+      "id": "joh.7.53",
+      "type": "verse",
+      "num": 53,
+      "text": "Et reversi sunt unusquisque in domum suam."
+    },
+    {
+      "id": "joh.8",
+      "type": "chapter",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "joh.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Jesus autem perrexit in montem Oliveti:"
+    },
+    {
+      "id": "joh.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et diluculo iterum venit in templum, et omnis populus venit ad eum, et sedens docebat eos."
+    },
+    {
+      "id": "joh.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Adducunt autem scribae et pharisaei mulierem in adulterio deprehensam: et statuerunt eam in medio,"
+    },
+    {
+      "id": "joh.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "et dixerunt ei: Magister, haec mulier modo deprehensa est in adulterio."
+    },
+    {
+      "id": "joh.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "In lege autem Moyses mandavit nobis hujusmodi lapidare. Tu ergo quid dicis?"
+    },
+    {
+      "id": "joh.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Hoc autem dicebant tentantes eum, ut possent accusare eum. Jesus autem inclinans se deorsum, digito scribebat in terra."
+    },
+    {
+      "id": "joh.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Cum ergo perseverarent interrogantes eum, erexit se, et dixit eis: Qui sine peccato est vestrum, primus in illam lapidem mittat."
+    },
+    {
+      "id": "joh.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et iterum se inclinans, scribebat in terra."
+    },
+    {
+      "id": "joh.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Audientes autem unus post unum exibant, incipientes a senioribus: et remansit solus Jesus, et mulier in medio stans."
+    },
+    {
+      "id": "joh.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Erigens autem se Jesus, dixit ei: Mulier, ubi sunt qui te accusabant? nemo te condemnavit?"
+    },
+    {
+      "id": "joh.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Quae dixit: Nemo, Domine. Dixit autem Jesus: Nec ego te condemnabo: vade, et jam amplius noli peccare."
+    },
+    {
+      "id": "joh.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Iterum ergo locutus est eis Jesus, dicens: Ego sum lux mundi: qui sequitur me, non ambulat in tenebris, sed habebit lumen vitae."
+    },
+    {
+      "id": "joh.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Dixerunt ergo ei pharisaei: Tu de teipso testimonium perhibes; testimonium tuum non est verum."
+    },
+    {
+      "id": "joh.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Respondit Jesus, et dixit eis: Et si ego testimonium perhibeo de meipso, verum est testimonium meum: quia scio unde veni et quo vado; vos autem nescitis unde venio aut quo vado."
+    },
+    {
+      "id": "joh.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Vos secundum carnem judicatis: ego non judico quemquam;"
+    },
+    {
+      "id": "joh.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et si judico ego, judicium meum verum est, quia solus non sum: sed ego et qui misit me, Pater."
+    },
+    {
+      "id": "joh.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et in lege vestra scriptum est, quia duorum hominum testimonium verum est."
+    },
+    {
+      "id": "joh.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ego sum qui testimonium perhibeo de meipso, et testimonium perhibet de me qui misit me, Pater."
+    },
+    {
+      "id": "joh.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Dicebant ergo ei: Ubi est Pater tuus? Respondit Jesus: Neque me scitis, neque Patrem meum: si me sciretis, forsitan et Patrem meum sciretis."
+    },
+    {
+      "id": "joh.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Haec verba locutus est Jesus in gazophylacio, docens in templo: et nemo apprehendit eum, quia necdum venerat hora ejus."
+    },
+    {
+      "id": "joh.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Dixit ergo iterum eis Jesus: Ego vado, et quaeretis me, et in peccato vestro moriemini. Quo ego vado, vos non potestis venire."
+    },
+    {
+      "id": "joh.8.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dicebant ergo Judaei: Numquid interficiet semetipsum, quia dixit: Quo ego vado, vos non potestis venire?"
+    },
+    {
+      "id": "joh.8.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et dicebat eis: Vos de deorsum estis, ego de supernis sum. Vos de mundo hoc estis, ego non sum de hoc mundo."
+    },
+    {
+      "id": "joh.8.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Dixi ergo vobis quia moriemini in peccatis vestris: si enim non credideritis quia ego sum, moriemini in peccato vestro."
+    },
+    {
+      "id": "joh.8.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Dicebant ergo ei: Tu quis es? Dixit eis Jesus: Principium, qui et loquor vobis."
+    },
+    {
+      "id": "joh.8.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Multa habeo de vobis loqui, et judicare; sed qui me misit, verax est; et ego quae audivi ab eo, haec loquor in mundo."
+    },
+    {
+      "id": "joh.8.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et non cognoverunt quia Patrem ejus dicebat Deum."
+    },
+    {
+      "id": "joh.8.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Dixit ergo eis Jesus: Cum exaltaveritis Filium hominis, tunc cognoscetis quia ego sum, et a meipso facio nihil, sed sicut docuit me Pater, haec loquor:"
+    },
+    {
+      "id": "joh.8.29",
+      "type": "verse",
+      "num": 29,
+      "text": "et qui me misit, mecum est, et non reliquit me solum: quia ego quae placita sunt ei, facio semper."
+    },
+    {
+      "id": "joh.8.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Haec illo loquente, multi crediderunt in eum."
+    },
+    {
+      "id": "joh.8.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Dicebat ergo Jesus ad eos, qui crediderunt ei, Judaeos: Si vos manseritis in sermone meo, vere discipuli mei eritis,"
+    },
+    {
+      "id": "joh.8.32",
+      "type": "verse",
+      "num": 32,
+      "text": "et cognoscetis veritatem, et veritas liberabit vos."
+    },
+    {
+      "id": "joh.8.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Responderunt ei: Semen Abrahae sumus, et nemini servivimus umquam: quomodo tu dicis: Liberi eritis?"
+    },
+    {
+      "id": "joh.8.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Respondit eis Jesus: Amen, amen dico vobis: quia omnis qui facit peccatum, servus est peccati."
+    },
+    {
+      "id": "joh.8.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Servus autem non manet in domo in aeternum: filius autem manet in aeternum."
+    },
+    {
+      "id": "joh.8.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Si ergo vos filius liberaverit, vere liberi eritis."
+    },
+    {
+      "id": "joh.8.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Scio quia filii Abrahae estis: sed quaeritis me interficere, quia sermo meus non capit in vobis."
+    },
+    {
+      "id": "joh.8.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Ego quod vidi apud Patrem meum, loquor: et vos quae vidistis apud patrem vestrum, facitis."
+    },
+    {
+      "id": "joh.8.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Responderunt, et dixerunt ei: Pater noster Abraham est. Dicit eis Jesus: Si filii Abrahae estis, opera Abrahae facite."
+    },
+    {
+      "id": "joh.8.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Nunc autem quaeritis me interficere, hominem, qui veritatem vobis locutus sum, quam audivi a Deo: hoc Abraham non fecit."
+    },
+    {
+      "id": "joh.8.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Vos facitis opera patris vestri. Dixerunt itaque ei: Nos ex fornicatione non sumus nati: unum patrem habemus Deum."
+    },
+    {
+      "id": "joh.8.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Dixit ergo eis Jesus: Si Deus pater vester esset, diligeretis utique et me; ego enim ex Deo processi, et veni: neque enim a meipso veni, sed ille me misit."
+    },
+    {
+      "id": "joh.8.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Quare loquelam meam non cognoscitis? Quia non potestis audire sermonem meum."
+    },
+    {
+      "id": "joh.8.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Vos ex patre diabolo estis: et desideria patris vestri vultis facere. Ille homicida erat ab initio, et in veritate non stetit: quia non est veritas in eo: cum loquitur mendacium, ex propriis loquitur, quia mendax est, et pater ejus."
+    },
+    {
+      "id": "joh.8.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Ego autem si veritatem dico, non creditis mihi."
+    },
+    {
+      "id": "joh.8.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Quis ex vobis arguet me de peccato? si veritatem dico vobis, quare non creditis mihi?"
+    },
+    {
+      "id": "joh.8.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Qui ex Deo est, verba Dei audit. Propterea vos non auditis, quia ex Deo non estis."
+    },
+    {
+      "id": "joh.8.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Responderunt ergo Judaei, et dixerunt ei: Nonne bene dicimus nos quia Samaritanus es tu, et daemonium habes?"
+    },
+    {
+      "id": "joh.8.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Respondit Jesus: Ego daemonium non habeo: sed honorifico Patrem meum, et vos inhonorastis me."
+    },
+    {
+      "id": "joh.8.50",
+      "type": "verse",
+      "num": 50,
+      "text": "Ego autem non quaero gloriam meam: est qui quaerat, et judicet."
+    },
+    {
+      "id": "joh.8.51",
+      "type": "verse",
+      "num": 51,
+      "text": "Amen, amen dico vobis: si quis sermonem meum servaverit, mortem non videbit in aeternum."
+    },
+    {
+      "id": "joh.8.52",
+      "type": "verse",
+      "num": 52,
+      "text": "Dixerunt ergo Judaei: Nunc cognovimus quia daemonium habes. Abraham mortuus est, et prophetae; et tu dicis: Si quis sermonem meum servaverit, non gustabit mortem in aeternum."
+    },
+    {
+      "id": "joh.8.53",
+      "type": "verse",
+      "num": 53,
+      "text": "Numquid tu major es patre nostro Abraham, qui mortuus est? et prophetae mortui sunt. Quem teipsum facis?"
+    },
+    {
+      "id": "joh.8.54",
+      "type": "verse",
+      "num": 54,
+      "text": "Respondit Jesus: Si ego glorifico meipsum, gloria mea nihil est: est Pater meus, qui glorificat me, quem vos dicitis quia Deus vester est,"
+    },
+    {
+      "id": "joh.8.55",
+      "type": "verse",
+      "num": 55,
+      "text": "et non cognovistis eum: ego autem novi eum. Et si dixero quia non scio eum, ero similis vobis, mendax. Sed scio eum, et sermonem ejus servo."
+    },
+    {
+      "id": "joh.8.56",
+      "type": "verse",
+      "num": 56,
+      "text": "Abraham pater vester exsultavit ut videret diem meum: vidit, et gavisus est."
+    },
+    {
+      "id": "joh.8.57",
+      "type": "verse",
+      "num": 57,
+      "text": "Dixerunt ergo Judaei ad eum: Quinquaginta annos nondum habes, et Abraham vidisti?"
+    },
+    {
+      "id": "joh.8.58",
+      "type": "verse",
+      "num": 58,
+      "text": "Dixit eis Jesus: Amen, amen dico vobis, antequam Abraham fieret, ego sum."
+    },
+    {
+      "id": "joh.8.59",
+      "type": "verse",
+      "num": 59,
+      "text": "Tulerunt ergo lapides, ut jacerent in eum: Jesus autem abscondit se, et exivit de templo."
+    },
+    {
+      "id": "joh.9",
+      "type": "chapter",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "joh.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et praeteriens Jesus vidit hominem caecum a nativitate:"
+    },
+    {
+      "id": "joh.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et interrogaverunt eum discipuli ejus: Rabbi, quis peccavit, hic, aut parentes ejus, ut caecus nasceretur?"
+    },
+    {
+      "id": "joh.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Respondit Jesus: Neque hic peccavit, neque parentes ejus: sed ut manifestentur opera Dei in illo."
+    },
+    {
+      "id": "joh.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Me oportet operari opera ejus qui misit me, donec dies est: venit nox, quando nemo potest operari:"
+    },
+    {
+      "id": "joh.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "quamdiu sum in mundo, lux sum mundi."
+    },
+    {
+      "id": "joh.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Haec cum dixisset, exspuit in terram, et fecit lutum ex sputo, et linivit lutum super oculos ejus,"
+    },
+    {
+      "id": "joh.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et dixit ei: Vade, lava in natatoria Siloë (quod interpretatur Missus). Abiit ergo, et lavit, et venit videns."
+    },
+    {
+      "id": "joh.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Itaque vicini, et qui viderant eum prius quia mendicus erat, dicebant: Nonne hic est qui sedebat, et mendicabat? Alii dicebant: Quia hic est."
+    },
+    {
+      "id": "joh.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Alii autem: Nequaquam, sed similis est ei. Ille vero dicebat: Quia ego sum."
+    },
+    {
+      "id": "joh.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dicebant ergo ei: Quomodo aperti sunt tibi oculi?"
+    },
+    {
+      "id": "joh.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Respondit: Ille homo qui dicitur Jesus, lutum fecit: et unxit oculos meos, et dixit mihi: Vade ad natatoria Siloë, et lava. Et abii, et lavi, et video."
+    },
+    {
+      "id": "joh.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et dixerunt ei: Ubi est ille? Ait: Nescio."
+    },
+    {
+      "id": "joh.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Adducunt eum ad pharisaeos, qui caecus fuerat."
+    },
+    {
+      "id": "joh.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Erat autem sabbatum quando lutum fecit Jesus, et aperuit oculos ejus."
+    },
+    {
+      "id": "joh.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Iterum ergo interrogabant eum pharisaei quomodo vidisset. Ille autem dixit eis: Lutum mihi posuit super oculos, et lavi, et video."
+    },
+    {
+      "id": "joh.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Dicebant ergo ex pharisaeis quidam: Non est hic homo a Deo, qui sabbatum non custodit. Alii autem dicebant: Quomodo potest homo peccator haec signa facere? Et schisma erat inter eos."
+    },
+    {
+      "id": "joh.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dicunt ergo caeco iterum: Tu quid dicis de illo qui aperuit oculos tuos? Ille autem dixit: Quia propheta est."
+    },
+    {
+      "id": "joh.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Non crediderunt ergo Judaei de illo, quia caecus fuisset et vidisset, donec vocaverunt parentes ejus, qui viderat:"
+    },
+    {
+      "id": "joh.9.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et interrogaverunt eos, dicentes: Hic est filius vester, quem vos dicitis quia caecus natus est? quomodo ergo nunc videt?"
+    },
+    {
+      "id": "joh.9.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Responderunt eis parentes ejus, et dixerunt: Scimus quia hic est filius noster, et quia caecus natus est:"
+    },
+    {
+      "id": "joh.9.21",
+      "type": "verse",
+      "num": 21,
+      "text": "quomodo autem nunc videat, nescimus: aut quis ejus aperuit oculos, nos nescimus; ipsum interrogate: aetatem habet, ipse de se loquatur."
+    },
+    {
+      "id": "joh.9.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Haec dixerunt parentes ejus, quoniam timebant Judaeos: jam enim conspiraverunt Judaei, ut si quis eum confiteretur esse Christum, extra synagogam fieret."
+    },
+    {
+      "id": "joh.9.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Propterea parentes ejus dixerunt: Quia aetatem habet, ipsum interrogate."
+    },
+    {
+      "id": "joh.9.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Vocaverunt ergo rursum hominem qui fuerat caecus, et dixerunt ei: Da gloriam Deo: nos scimus quia hic homo peccator est."
+    },
+    {
+      "id": "joh.9.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Dixit ergo eis ille: Si peccator est, nescio; unum scio, quia caecus cum essem, modo video."
+    },
+    {
+      "id": "joh.9.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Dixerunt ergo illi: Quid fecit tibi? quomodo aperuit tibi oculos?"
+    },
+    {
+      "id": "joh.9.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Respondit eis: Dixi vobis jam, et audistis: quod iterum vultis audire? numquid et vos vultis discipuli ejus fieri?"
+    },
+    {
+      "id": "joh.9.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Maledixerunt ergo ei, et dixerunt: Tu discipulus illius sis: nos autem Moysi discipuli sumus."
+    },
+    {
+      "id": "joh.9.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Nos scimus quia Moysi locutus est Deus; hunc autem nescimus unde sit."
+    },
+    {
+      "id": "joh.9.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Respondit ille homo, et dixit eis: In hoc enim mirabile est quia vos nescitis unde sit, et aperuit meos oculos:"
+    },
+    {
+      "id": "joh.9.31",
+      "type": "verse",
+      "num": 31,
+      "text": "scimus autem quia peccatores Deus non audit: sed si quis Dei cultor est, et voluntatem ejus facit, hunc exaudit."
+    },
+    {
+      "id": "joh.9.32",
+      "type": "verse",
+      "num": 32,
+      "text": "A saeculo non est auditum quia quis aperuit oculos caeci nati."
+    },
+    {
+      "id": "joh.9.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Nisi esset hic a Deo, non poterat facere quidquam."
+    },
+    {
+      "id": "joh.9.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Responderunt, et dixerunt ei: In peccatis natus es totus, et tu doces nos? Et ejecerunt eum foras."
+    },
+    {
+      "id": "joh.9.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Audivit Jesus quia ejecerunt eum foras: et cum invenisset eum, dixit ei: Tu credis in Filium Dei?"
+    },
+    {
+      "id": "joh.9.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Respondit ille, et dixit: Quis est, Domine, ut credam in eum?"
+    },
+    {
+      "id": "joh.9.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Et dixit ei Jesus: Et vidisti eum, et qui loquitur tecum, ipse est."
+    },
+    {
+      "id": "joh.9.38",
+      "type": "verse",
+      "num": 38,
+      "text": "At ille ait: Credo, Domine. Et procidens adoravit eum."
+    },
+    {
+      "id": "joh.9.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Et dixit Jesus: In judicium ego in hunc mundum veni: ut qui non vident videant, et qui vident caeci fiant."
+    },
+    {
+      "id": "joh.9.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Et audierunt quidam ex pharisaeis qui cum ipso erant, et dixerunt ei: Numquid et nos caeci sumus?"
+    },
+    {
+      "id": "joh.9.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Dixit eis Jesus: Si caeci essetis, non haberetis peccatum. Nunc vero dicitis, Quia videmus: peccatum vestrum manet."
+    },
+    {
+      "id": "joh.10",
+      "type": "chapter",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "joh.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Amen, amen dico vobis: qui non intrat per ostium in ovile ovium, sed ascendit aliunde, ille fur est et latro."
+    },
+    {
+      "id": "joh.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Qui autem intrat per ostium, pastor est ovium."
+    },
+    {
+      "id": "joh.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Huic ostiarius aperit, et oves vocem ejus audiunt, et proprias oves vocat nominatim, et educit eas."
+    },
+    {
+      "id": "joh.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et cum proprias oves emiserit, ante eas vadit: et oves illum sequuntur, quia sciunt vocem ejus."
+    },
+    {
+      "id": "joh.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Alienum autem non sequuntur, sed fugiunt ab eo: quia non noverunt vocem alienorum."
+    },
+    {
+      "id": "joh.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Hoc proverbium dixit eis Jesus: illi autem non cognoverunt quid loqueretur eis."
+    },
+    {
+      "id": "joh.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dixit ergo eis iterum Jesus: Amen, amen dico vobis, quia ego sum ostium ovium."
+    },
+    {
+      "id": "joh.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Omnes quotquot venerunt, fures sunt, et latrones, et non audierunt eos oves."
+    },
+    {
+      "id": "joh.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ego sum ostium. Per me si quis introierit, salvabitur: et ingredietur, et egredietur, et pascua inveniet."
+    },
+    {
+      "id": "joh.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Fur non venit nisi ut furetur, et mactet, et perdat. Ego veni ut vitam habeant, et abundantius habeant."
+    },
+    {
+      "id": "joh.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ego sum pastor bonus. Bonus pastor animam suam dat pro ovibus suis."
+    },
+    {
+      "id": "joh.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Mercenarius autem, et qui non est pastor, cujus non sunt oves propriae, videt lupum venientem, et dimittit oves, et fugit: et lupus rapit, et dispergit oves;"
+    },
+    {
+      "id": "joh.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "mercenarius autem fugit, quia mercenarius est, et non pertinet ad eum de ovibus."
+    },
+    {
+      "id": "joh.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ego sum pastor bonus: et cognosco meas, et cognoscunt me meae."
+    },
+    {
+      "id": "joh.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Sicut novit me Pater, et ego agnosco Patrem: et animam meam pono pro ovibus meis."
+    },
+    {
+      "id": "joh.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et alias oves habeo, quae non sunt ex hoc ovili: et illas oportet me adducere, et vocem meam audient, et fiet unum ovile et unus pastor."
+    },
+    {
+      "id": "joh.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Propterea me diligit Pater: quia ego pono animam meam, ut iterum sumam eam."
+    },
+    {
+      "id": "joh.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Nemo tollit eam a me: sed ego pono eam a meipso, et potestatem habeo ponendi eam, et potestatem habeo iterum sumendi eam. Hoc mandatum accepi a Patre meo."
+    },
+    {
+      "id": "joh.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Dissensio iterum facta est inter Judaeos propter sermones hos."
+    },
+    {
+      "id": "joh.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Dicebant autem multi ex ipsis: Daemonium habet, et insanit: quid eum auditis?"
+    },
+    {
+      "id": "joh.10.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Alii dicebant: Haec verba non sunt daemonium habentis: numquid daemonium potest caecorum oculos aperire?"
+    },
+    {
+      "id": "joh.10.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Facta sunt autem Encaenia in Jerosolymis, et hiems erat."
+    },
+    {
+      "id": "joh.10.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et ambulabat Jesus in templo, in porticu Salomonis."
+    },
+    {
+      "id": "joh.10.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Circumdederunt ergo eum Judaei, et dicebant ei: Quousque animam nostram tollis? si tu es Christus, dic nobis palam."
+    },
+    {
+      "id": "joh.10.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Respondit eis Jesus: Loquor vobis, et non creditis: opera quae ego facio in nomine Patris mei, haec testimonium perhibent de me:"
+    },
+    {
+      "id": "joh.10.26",
+      "type": "verse",
+      "num": 26,
+      "text": "sed vos non creditis, quia non estis ex ovibus meis."
+    },
+    {
+      "id": "joh.10.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Oves meae vocem meam audiunt, et ego cognosco eas, et sequuntur me:"
+    },
+    {
+      "id": "joh.10.28",
+      "type": "verse",
+      "num": 28,
+      "text": "et ego vitam aeternam do eis, et non peribunt in aeternum, et non rapiet eas quisquam de manu mea."
+    },
+    {
+      "id": "joh.10.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Pater meus quod dedit mihi, majus omnibus est: et nemo potest rapere de manu Patris mei."
+    },
+    {
+      "id": "joh.10.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Ego et Pater unum sumus."
+    },
+    {
+      "id": "joh.10.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Sustulerunt ergo lapides Judaei, ut lapidarent eum."
+    },
+    {
+      "id": "joh.10.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Respondit eis Jesus: Multa bona opera ostendi vobis ex Patre meo: propter quod eorum opus me lapidatis?"
+    },
+    {
+      "id": "joh.10.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Responderunt ei Judaei: De bono opere non lapidamus te, sed de blasphemia; et quia tu homo cum sis, facis teipsum Deum."
+    },
+    {
+      "id": "joh.10.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Respondit eis Jesus: Nonne scriptum est in lege vestra, Quia ego dixi: Dii estis?"
+    },
+    {
+      "id": "joh.10.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Si illos dixit deos, ad quos sermo Dei factus est, et non potest solvi Scriptura:"
+    },
+    {
+      "id": "joh.10.36",
+      "type": "verse",
+      "num": 36,
+      "text": "quem Pater sanctificavit, et misit in mundum vos dicitis: Quia blasphemas, quia dixi: Filius Dei sum?"
+    },
+    {
+      "id": "joh.10.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Si non facio opera Patris mei, nolite credere mihi."
+    },
+    {
+      "id": "joh.10.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Si autem facio: etsi mihi non vultis credere, operibus credite, ut cognoscatis, et credatis quia Pater in me est, et ego in Patre."
+    },
+    {
+      "id": "joh.10.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Quaerebant ergo eum apprehendere: et exivit de manibus eorum."
+    },
+    {
+      "id": "joh.10.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Et abiit iterum trans Jordanem, in eum locum ubi erat Joannes baptizans primum, et mansit illic;"
+    },
+    {
+      "id": "joh.10.41",
+      "type": "verse",
+      "num": 41,
+      "text": "et multi venerunt ad eum, et dicebant: Quia Joannes quidem signum fecit nullum."
+    },
+    {
+      "id": "joh.10.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Omnia autem quaecumque dixit Joannes de hoc, vera erant. Et multi crediderunt in eum."
+    },
+    {
+      "id": "joh.11",
+      "type": "chapter",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "joh.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Erat autem quidam languens Lazarus a Bethania, de castello Mariae et Marthae sororis ejus."
+    },
+    {
+      "id": "joh.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "(Maria autem erat quae unxit Dominum unguento, et extersit pedes ejus capillis suis: cujus frater Lazarus infirmabatur.)"
+    },
+    {
+      "id": "joh.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Miserunt ergo sorores ejus ad eum dicentes: Domine, ecce quem amas infirmatur."
+    },
+    {
+      "id": "joh.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Audiens autem Jesus dixit eis: Infirmitas haec non est ad mortem, sed pro gloria Dei, ut glorificetur Filius Dei per eam."
+    },
+    {
+      "id": "joh.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Diligebat autem Jesus Martham, et sororem ejus Mariam, et Lazarum."
+    },
+    {
+      "id": "joh.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ut ergo audivit quia infirmabatur, tunc quidem mansit in eodem loco duobus diebus;"
+    },
+    {
+      "id": "joh.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "deinde post haec dixit discipulis suis: Eamus in Judaeam iterum."
+    },
+    {
+      "id": "joh.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Dicunt ei discipuli: Rabbi, nunc quaerebant te Judaei lapidare, et iterum vadis illuc?"
+    },
+    {
+      "id": "joh.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Respondit Jesus: Nonne duodecim sunt horae diei? Si quis ambulaverit in die, non offendit, quia lucem hujus mundi videt:"
+    },
+    {
+      "id": "joh.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "si autem ambulaverit in nocte, offendit, quia lux non est in eo."
+    },
+    {
+      "id": "joh.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Haec ait, et post haec dixit eis: Lazarus amicus noster dormit: sed vado ut a somno excitem eum."
+    },
+    {
+      "id": "joh.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Dixerunt ergo discipuli ejus: Domine, si dormit, salvus erit."
+    },
+    {
+      "id": "joh.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Dixerat autem Jesus de morte ejus: illi autem putaverunt quia de dormitione somni diceret."
+    },
+    {
+      "id": "joh.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tunc ergo Jesus dixit eis manifeste: Lazarus mortuus est:"
+    },
+    {
+      "id": "joh.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et gaudeo propter vos, ut credatis, quoniam non eram ibi, sed eamus ad eum."
+    },
+    {
+      "id": "joh.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Dixit ergo Thomas, qui dicitur Didymus, ad condiscipulos: Eamus et nos, ut moriamur cum eo."
+    },
+    {
+      "id": "joh.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Venit itaque Jesus: et invenit eum quatuor dies jam in monumento habentem."
+    },
+    {
+      "id": "joh.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "(Erat autem Bethania juxta Jerosolymam quasi stadiis quindecim.)"
+    },
+    {
+      "id": "joh.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Multi autem ex Judaeis venerant ad Martham et Mariam, ut consolarentur eas de fratre suo."
+    },
+    {
+      "id": "joh.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Martha ergo ut audivit quia Jesus venit, occurrit illi: Maria autem domi sedebat."
+    },
+    {
+      "id": "joh.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Dixit ergo Martha ad Jesum: Domine, si fuisses hic, frater meus non fuisset mortuus:"
+    },
+    {
+      "id": "joh.11.22",
+      "type": "verse",
+      "num": 22,
+      "text": "sed et nunc scio quia quaecumque poposceris a Deo, dabit tibi Deus."
+    },
+    {
+      "id": "joh.11.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Dicit illi Jesus: Resurget frater tuus."
+    },
+    {
+      "id": "joh.11.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Dicit ei Martha: Scio quia resurget in resurrectione in novissimo die."
+    },
+    {
+      "id": "joh.11.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Dixit ei Jesus: Ego sum resurrectio et vita: qui credit in me, etiam si mortuus fuerit, vivet:"
+    },
+    {
+      "id": "joh.11.26",
+      "type": "verse",
+      "num": 26,
+      "text": "et omnis qui vivit et credit in me, non morietur in aeternum. Credis hoc?"
+    },
+    {
+      "id": "joh.11.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Ait illi: Utique Domine, ego credidi quia tu es Christus, Filius Dei vivi, qui in hunc mundum venisti."
+    },
+    {
+      "id": "joh.11.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Et cum haec dixisset, abiit, et vocavit Mariam sororem suam silentio, dicens: Magister adest, et vocat te."
+    },
+    {
+      "id": "joh.11.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Illa ut audivit, surgit cito, et venit ad eum;"
+    },
+    {
+      "id": "joh.11.30",
+      "type": "verse",
+      "num": 30,
+      "text": "nondum enim venerat Jesus in castellum: sed erat adhuc in illo loco, ubi occurrerat ei Martha."
+    },
+    {
+      "id": "joh.11.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Judaei ergo, qui erant cum ea in domo, et consolabantur eam, cum vidissent Mariam quia cito surrexit, et exiit, secuti sunt eam dicentes: Quia vadit ad monumentum, ut ploret ibi."
+    },
+    {
+      "id": "joh.11.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Maria ergo, cum venisset ubi erat Jesus, videns eum, cecidit ad pedes ejus, et dicit ei: Domine, si fuisses hic, non esset mortuus frater meus."
+    },
+    {
+      "id": "joh.11.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Jesus ergo, ut vidit eam plorantem, et Judaeos, qui venerant cum ea, plorantes, infremuit spiritu, et turbavit seipsum,"
+    },
+    {
+      "id": "joh.11.34",
+      "type": "verse",
+      "num": 34,
+      "text": "et dixit: Ubi posuistis eum? Dicunt ei: Domine, veni, et vide."
+    },
+    {
+      "id": "joh.11.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Et lacrimatus est Jesus."
+    },
+    {
+      "id": "joh.11.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Dixerunt ergo Judaei: Ecce quomodo amabat eum."
+    },
+    {
+      "id": "joh.11.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Quidam autem ex ipsis dixerunt: Non poterat hic, qui aperuit oculos caeci nati, facere ut hic non moreretur?"
+    },
+    {
+      "id": "joh.11.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Jesus ergo rursum fremens in semetipso, venit ad monumentum. Erat autem spelunca, et lapis superpositus erat ei."
+    },
+    {
+      "id": "joh.11.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Ait Jesus: Tollite lapidem. Dicit ei Martha, soror ejus qui mortuus fuerat: Domine, jam foetet, quatriduanus est enim."
+    },
+    {
+      "id": "joh.11.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Dicit ei Jesus: Nonne dixi tibi quoniam si credideris, videbis gloriam Dei?"
+    },
+    {
+      "id": "joh.11.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Tulerunt ergo lapidem: Jesus autem, elevatis sursum oculis, dixit: Pater, gratias ago tibi quoniam audisti me."
+    },
+    {
+      "id": "joh.11.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Ego autem sciebam quia semper me audis, sed propter populum qui circumstat, dixi: ut credant quia tu me misisti."
+    },
+    {
+      "id": "joh.11.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Haec cum dixisset, voce magna clamavit: Lazare, veni foras."
+    },
+    {
+      "id": "joh.11.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Et statim prodiit qui fuerat mortuus, ligatus pedes, et manus institis, et facies illius sudario erat ligata. Dixit eis Jesus: Solvite eum et sinite abire."
+    },
+    {
+      "id": "joh.11.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Multi ergo ex Judaeis, qui venerant ad Mariam, et Martham, et viderant quae fecit Jesus, crediderunt in eum."
+    },
+    {
+      "id": "joh.11.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Quidam autem ex ipsis abierunt ad pharisaeos, et dixerunt eis quae fecit Jesus."
+    },
+    {
+      "id": "joh.11.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Collegerunt ergo pontifices et pharisaei concilium, et dicebant: Quid facimus, quia hic homo multa signa facit?"
+    },
+    {
+      "id": "joh.11.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Si dimittimus eum sic, omnes credent in eum, et venient Romani, et tollent nostrum locum, et gentem."
+    },
+    {
+      "id": "joh.11.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Unus autem ex ipsis, Caiphas nomine, cum esset pontifex anni illius, dixit eis: Vos nescitis quidquam,"
+    },
+    {
+      "id": "joh.11.50",
+      "type": "verse",
+      "num": 50,
+      "text": "nec cogitatis quia expedit vobis ut unus moriatur homo pro populo, et non tota gens pereat."
+    },
+    {
+      "id": "joh.11.51",
+      "type": "verse",
+      "num": 51,
+      "text": "Hoc autem a semetipso non dixit: sed cum esset pontifex anni illius, prophetavit, quod Jesus moriturus erat pro gente,"
+    },
+    {
+      "id": "joh.11.52",
+      "type": "verse",
+      "num": 52,
+      "text": "et non tantum pro gente, sed ut filios Dei, qui erant dispersi, congregaret in unum."
+    },
+    {
+      "id": "joh.11.53",
+      "type": "verse",
+      "num": 53,
+      "text": "Ab illo ergo die cogitaverunt ut interficerent eum."
+    },
+    {
+      "id": "joh.11.54",
+      "type": "verse",
+      "num": 54,
+      "text": "Jesus ergo jam non in palam ambulabat apud Judaeos, sed abiit in regionem juxta desertum, in civitatem quae dicitur Ephrem, et ibi morabatur cum discipulis suis."
+    },
+    {
+      "id": "joh.11.55",
+      "type": "verse",
+      "num": 55,
+      "text": "Proximum autem erat Pascha Judaeorum, et ascenderunt multi Jerosolymam de regione ante Pascha, ut sanctificarent seipsos."
+    },
+    {
+      "id": "joh.11.56",
+      "type": "verse",
+      "num": 56,
+      "text": "Quaerebant ergo Jesum, et colloquebantur ad invicem, in templo stantes: Quid putatis, quia non venit ad diem festum?"
+    },
+    {
+      "id": "joh.11.57",
+      "type": "verse",
+      "num": 57,
+      "text": "Dederant autem pontifices et pharisaei mandatum ut si quis cognoverit ubi sit, indicet, ut apprehendant eum."
+    },
+    {
+      "id": "joh.12",
+      "type": "chapter",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "joh.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Jesus ergo ante sex dies Paschae venit Bethaniam, ubi Lazarus fuerat mortuus, quem suscitavit Jesus."
+    },
+    {
+      "id": "joh.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Fecerunt autem ei coenam ibi, et Martha ministrabat, Lazarus vero unus erat ex discumbentibus cum eo."
+    },
+    {
+      "id": "joh.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Maria ergo accepit libram unguenti nardi pistici pretiosi, et unxit pedes Jesu, et extersit pedes ejus capillis suis: et domus impleta est ex odore unguenti."
+    },
+    {
+      "id": "joh.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Dixit ergo unus ex discipulis ejus, Judas Iscariotes, qui erat eum traditurus:"
+    },
+    {
+      "id": "joh.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quare hoc unguentum non veniit trecentis denariis, et datum est egenis?"
+    },
+    {
+      "id": "joh.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dixit autem hoc, non quia de egenis pertinebat ad eum, sed quia fur erat, et loculos habens, ea quae mittebantur, portabat."
+    },
+    {
+      "id": "joh.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dixit ergo Jesus: Sinite illam ut in diem sepulturae meae servet illud."
+    },
+    {
+      "id": "joh.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Pauperes enim semper habetis vobiscum: me autem non semper habetis."
+    },
+    {
+      "id": "joh.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Cognovit ergo turba multa ex Judaeis quia illic est, et venerunt, non propter Jesum tantum, sed ut Lazarum viderent, quem suscitavit a mortuis."
+    },
+    {
+      "id": "joh.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Cogitaverunt autem principes sacerdotum ut et Lazarum interficerent:"
+    },
+    {
+      "id": "joh.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "quia multi propter illum abibant ex Judaeis, et credebant in Jesum."
+    },
+    {
+      "id": "joh.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "In crastinum autem, turba multa quae venerat ad diem festum, cum audissent quia venit Jesus Jerosolymam,"
+    },
+    {
+      "id": "joh.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "acceperunt ramos palmarum, et processerunt obviam ei, et clamabant: Hosanna, benedictus qui venit in nomine Domini, rex Israël."
+    },
+    {
+      "id": "joh.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et invenit Jesus asellum, et sedit super eum, sicut scriptum est:"
+    },
+    {
+      "id": "joh.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Noli timere, filia Sion: ecce rex tuus venit sedens super pullum asinae."
+    },
+    {
+      "id": "joh.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Haec non cognoverunt discipuli ejus primum: sed quando glorificatus est Jesus, tunc recordati sunt quia haec erant scripta de eo, et haec fecerunt ei."
+    },
+    {
+      "id": "joh.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Testimonium ergo perhibebat turba, quae erat cum eo quando Lazarum vocavit de monumento, et suscitavit eum a mortuis."
+    },
+    {
+      "id": "joh.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Propterea et obviam venit ei turba: quia audierunt fecisse hoc signum."
+    },
+    {
+      "id": "joh.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Pharisaei ergo dixerunt ad semetipsos: Videtis quia nihil proficimus? ecce mundus totus post eum abiit."
+    },
+    {
+      "id": "joh.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Erant autem quidam gentiles, ex his qui ascenderant ut adorarent in die festo."
+    },
+    {
+      "id": "joh.12.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Hi ergo accesserunt ad Philippum, qui erat a Bethsaida Galilaeae, et rogabant eum, dicentes: Domine, volumus Jesum videre."
+    },
+    {
+      "id": "joh.12.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Venit Philippus, et dicit Andreae; Andreas rursum et Philippus dixerunt Jesu."
+    },
+    {
+      "id": "joh.12.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Jesus autem respondit eis, dicens: Venit hora, ut clarificetur Filius hominis."
+    },
+    {
+      "id": "joh.12.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Amen, amen dico vobis, nisi granum frumenti cadens in terram, mortuum fuerit,"
+    },
+    {
+      "id": "joh.12.25",
+      "type": "verse",
+      "num": 25,
+      "text": "ipsum solum manet: si autem mortuum fuerit, multum fructum affert. Qui amat animam suam, perdet eam; et qui odit animam suam in hoc mundo, in vitam aeternam custodit eam."
+    },
+    {
+      "id": "joh.12.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Si quis mihi ministrat, me sequatur, et ubi sum ego, illic et minister meus erit. Si quis mihi ministraverit, honorificabit eum Pater meus."
+    },
+    {
+      "id": "joh.12.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Nunc anima mea turbata est. Et quid dicam? Pater, salvifica me ex hac hora. Sed propterea veni in horam hanc:"
+    },
+    {
+      "id": "joh.12.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Pater, clarifica nomen tuum. Venit ergo vox de caelo: Et clarificavi, et iterum clarificabo."
+    },
+    {
+      "id": "joh.12.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Turba ergo, quae stabat, et audierat, dicebat tonitruum esse factum. Alii dicebant: Angelus ei locutus est."
+    },
+    {
+      "id": "joh.12.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Respondit Jesus, et dixit: Non propter me haec vox venit, sed propter vos."
+    },
+    {
+      "id": "joh.12.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Nunc judicium est mundi: nunc princeps hujus mundi ejicietur foras."
+    },
+    {
+      "id": "joh.12.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et ego, si exaltatus fuero a terra, omnia traham ad meipsum."
+    },
+    {
+      "id": "joh.12.33",
+      "type": "verse",
+      "num": 33,
+      "text": "(Hoc autem dicebat, significans qua morte esset moriturus.)"
+    },
+    {
+      "id": "joh.12.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Respondit ei turba: Nos audivimus ex lege, quia Christus manet in aeternum: et quomodo tu dicis: Oportet exaltari Filium hominis? quis est iste Filius hominis?"
+    },
+    {
+      "id": "joh.12.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Dixit ergo eis Jesus: Adhuc modicum, lumen in vobis est. Ambulate dum lucem habetis, ut non vos tenebrae comprehendant; et qui ambulat in tenebris, nescit quo vadat."
+    },
+    {
+      "id": "joh.12.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Dum lucem habetis, credite in lucem, ut filii lucis sitis. Haec locutus est Jesus, et abiit et abscondit se ab eis."
+    },
+    {
+      "id": "joh.12.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Cum autem tanta signa fecisset coram eis, non credebant in eum;"
+    },
+    {
+      "id": "joh.12.38",
+      "type": "verse",
+      "num": 38,
+      "text": "ut sermo Isaiae prophetae impleretur, quem dixit: Domine, quis credidit auditui nostro? et brachium Domini cui revelatum est?"
+    },
+    {
+      "id": "joh.12.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Propterea non poterant credere, quia iterum dixit Isaias:"
+    },
+    {
+      "id": "joh.12.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Excaecavit oculos eorum, et induravit cor eorum ut non videant oculis, et non intelligant corde, et convertantur, et sanem eos."
+    },
+    {
+      "id": "joh.12.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Haec dixit Isaias, quando vidit gloriam ejus, et locutus est de eo."
+    },
+    {
+      "id": "joh.12.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Verumtamen et ex principibus multi crediderunt in eum: sed propter pharisaeos non confitebantur, ut e synagoga non ejicerentur."
+    },
+    {
+      "id": "joh.12.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Dilexerunt enim gloriam hominum magis quam gloriam Dei."
+    },
+    {
+      "id": "joh.12.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Jesus autem clamavit, et dixit: Qui credit in me, non credit in me, sed in eum qui misit me."
+    },
+    {
+      "id": "joh.12.45",
+      "type": "verse",
+      "num": 45,
+      "text": "Et qui videt me, videt eum qui misit me."
+    },
+    {
+      "id": "joh.12.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Ego lux in mundum veni, ut omnis qui credit in me, in tenebris non maneat."
+    },
+    {
+      "id": "joh.12.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Et si quis audierit verba mea, et non custodierit, ego non judico eum; non enim veni ut judicem mundum, sed ut salvificem mundum."
+    },
+    {
+      "id": "joh.12.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Qui spernit me et non accipit verba mea, habet qui judicet eum. Sermo quem locutus sum, ille judicabit eum in novissimo die."
+    },
+    {
+      "id": "joh.12.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Quia ego ex meipso non sum locutus, sed qui misit me, Pater, ipse mihi mandatum dedit quid dicam et quid loquar."
+    },
+    {
+      "id": "joh.12.50",
+      "type": "verse",
+      "num": 50,
+      "text": "Et scio quia mandatum ejus vita aeterna est: quae ergo ego loquor, sicut dixit mihi Pater, sic loquor."
+    },
+    {
+      "id": "joh.13",
+      "type": "chapter",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "joh.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ante diem festum Paschae, sciens Jesus quia venit hora ejus ut transeat ex hoc mundo ad Patrem: cum dilexisset suos, qui erant in mundo, in finem dilexit eos."
+    },
+    {
+      "id": "joh.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et coena facta, cum diabolus jam misisset in cor ut traderet eum Judas Simonis Iscariotae:"
+    },
+    {
+      "id": "joh.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "sciens quia omnia dedit ei Pater in manus, et quia a Deo exivit, et ad Deum vadit:"
+    },
+    {
+      "id": "joh.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "surgit a coena, et ponit vestimenta sua, et cum accepisset linteum, praecinxit se."
+    },
+    {
+      "id": "joh.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Deinde mittit aquam in pelvim, et coepit lavare pedes discipulorum, et extergere linteo, quo erat praecinctus."
+    },
+    {
+      "id": "joh.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Venit ergo ad Simonem Petrum. Et dicit ei Petrus: Domine, tu mihi lavas pedes?"
+    },
+    {
+      "id": "joh.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Respondit Jesus, et dixit ei: Quod ego facio, tu nescis modo: scies autem postea."
+    },
+    {
+      "id": "joh.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Dicit ei Petrus: Non lavabis mihi pedes in aeternum. Respondit ei Jesus: Si non lavero te, non habebis partem mecum."
+    },
+    {
+      "id": "joh.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dicit ei Simon Petrus: Domine, non tantum pedes meos, sed et manus, et caput."
+    },
+    {
+      "id": "joh.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dicit ei Jesus: Qui lotus est, non indiget nisi ut pedes lavet, sed est mundus totus. Et vos mundi estis, sed non omnes."
+    },
+    {
+      "id": "joh.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Sciebat enim quisnam esset qui traderet eum; propterea dixit: Non estis mundi omnes."
+    },
+    {
+      "id": "joh.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Postquam ergo lavit pedes eorum, et accepit vestimenta sua, cum recubuisset iterum, dixit eis: Scitis quid fecerim vobis?"
+    },
+    {
+      "id": "joh.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Vos vocatis me Magister et Domine, et bene dicitis: sum etenim."
+    },
+    {
+      "id": "joh.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Si ergo ego lavi pedes vestros, Dominus et Magister, et vos debetis alter alterius lavare pedes."
+    },
+    {
+      "id": "joh.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Exemplum enim dedi vobis, ut quemadmodum ego feci vobis, ita et vos faciatis."
+    },
+    {
+      "id": "joh.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Amen, amen dico vobis: non est servus major domino suo: neque apostolus major est eo qui misit illum."
+    },
+    {
+      "id": "joh.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Si haec scitis, beati eritis si feceritis ea."
+    },
+    {
+      "id": "joh.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Non de omnibus vobis dico: ego scio quos elegerim; sed ut adimpleatur Scriptura: Qui manducat mecum panem, levabit contra me calcaneum suum."
+    },
+    {
+      "id": "joh.13.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Amodo dico vobis, priusquam fiat: ut cum factum fuerit, credatis quia ego sum."
+    },
+    {
+      "id": "joh.13.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Amen, amen dico vobis: qui accipit si quem misero, me accipit; qui autem me accipit, accipit eum qui me misit."
+    },
+    {
+      "id": "joh.13.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Cum haec dixisset Jesus, turbatus est spiritu: et protestatus est, et dixit: Amen, amen dico vobis, quia unus ex vobis tradet me."
+    },
+    {
+      "id": "joh.13.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Aspiciebant ergo ad invicem discipuli, haesitantes de quo diceret."
+    },
+    {
+      "id": "joh.13.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Erat ergo recumbens unus ex discipulis ejus in sinu Jesu, quem diligebat Jesus."
+    },
+    {
+      "id": "joh.13.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Innuit ergo huic Simon Petrus, et dixit ei: Quis est, de quo dicit?"
+    },
+    {
+      "id": "joh.13.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Itaque cum recubuisset ille supra pectus Jesu, dicit ei: Domine, quis est?"
+    },
+    {
+      "id": "joh.13.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Respondit Jesus: Ille est cui ego intinctum panem porrexero. Et cum intinxisset panem, dedit Judae Simonis Iscariotae."
+    },
+    {
+      "id": "joh.13.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et post buccellam, introivit in eum Satanas. Et dixit ei Jesus: Quod facis, fac citius."
+    },
+    {
+      "id": "joh.13.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Hoc autem nemo scivit discumbentium ad quid dixerit ei."
+    },
+    {
+      "id": "joh.13.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Quidam enim putabant, quia loculos habebat Judas, quod dixisset ei Jesus: Eme ea quae opus sunt nobis ad diem festum: aut egenis ut aliquid daret."
+    },
+    {
+      "id": "joh.13.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Cum ergo accepisset ille buccellam, exivit continuo. Erat autem nox."
+    },
+    {
+      "id": "joh.13.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Cum ergo exisset, dixit Jesus: Nunc clarificatus est Filius hominis, et Deus clarificatus est in eo."
+    },
+    {
+      "id": "joh.13.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Si Deus clarificatus est in eo, et Deus clarificabit eum in semetipso: et continuo clarificabit eum."
+    },
+    {
+      "id": "joh.13.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Filioli, adhuc modicum vobiscum sum. Quaeretis me; et sicut dixi Judaeis, quo ego vado, vos non potestis venire: et vobis dico modo."
+    },
+    {
+      "id": "joh.13.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Mandatum novum do vobis: ut diligatis invicem: sicut dilexi vos, ut et vos diligatis invicem."
+    },
+    {
+      "id": "joh.13.35",
+      "type": "verse",
+      "num": 35,
+      "text": "In hoc cognoscent omnes quia discipuli mei estis, si dilectionem habueritis ad invicem."
+    },
+    {
+      "id": "joh.13.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Dicit ei Simon Petrus: Domine, quo vadis? Respondit Jesus: Quo ego vado non potes me modo sequi: sequeris autem postea."
+    },
+    {
+      "id": "joh.13.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Dicit ei Petrus: Quare non possum te sequi modo? animam meam pro te ponam."
+    },
+    {
+      "id": "joh.13.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Respondit ei Jesus: Animam tuam pro me pones? amen, amen dico tibi: non cantabit gallus, donec ter me neges."
+    },
+    {
+      "id": "joh.14",
+      "type": "chapter",
+      "text": "Chapitre 14"
+    },
+    {
+      "id": "joh.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Non turbetur cor vestrum. Creditis in Deum, et in me credite."
+    },
+    {
+      "id": "joh.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "In domo Patris mei mansiones multae sunt; si quominus dixissem vobis: quia vado parare vobis locum."
+    },
+    {
+      "id": "joh.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et si abiero, et praeparavero vobis locum, iterum venio, et accipiam vos ad meipsum: ut ubi sum ego, et vos sitis."
+    },
+    {
+      "id": "joh.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et quo ego vado scitis, et viam scitis."
+    },
+    {
+      "id": "joh.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Dicit ei Thomas: Domine, nescimus quo vadis: et quomodo possumus viam scire?"
+    },
+    {
+      "id": "joh.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dicit ei Jesus: Ego sum via, et veritas, et vita. Nemo venit ad Patrem, nisi per me."
+    },
+    {
+      "id": "joh.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Si cognovissetis me, et Patrem meum utique cognovissetis: et amodo cognoscetis eum, et vidistis eum."
+    },
+    {
+      "id": "joh.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Dicit ei Philippus: Domine, ostende nobis Patrem, et sufficit nobis."
+    },
+    {
+      "id": "joh.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dicit ei Jesus: Tanto tempore vobiscum sum, et non cognovistis me? Philippe, qui videt me, videt et Patrem. Quomodo tu dicis: Ostende nobis Patrem?"
+    },
+    {
+      "id": "joh.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Non creditis quia ego in Patre, et Pater in me est? Verba quae ego loquor vobis, a meipso non loquor. Pater autem in me manens, ipse fecit opera."
+    },
+    {
+      "id": "joh.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Non creditis quia ego in Patre, et Pater in me est?"
+    },
+    {
+      "id": "joh.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "alioquin propter opera ipsa credite. Amen, amen dico vobis, qui credit in me, opera quae ego facio, et ipse faciet, et majora horum faciet: quia ego ad Patrem vado."
+    },
+    {
+      "id": "joh.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et quodcumque petieritis Patrem in nomine meo, hoc faciam: ut glorificetur Pater in Filio."
+    },
+    {
+      "id": "joh.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Si quid petieritis me in nomine meo, hoc faciam."
+    },
+    {
+      "id": "joh.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Si diligitis me, mandata mea servate:"
+    },
+    {
+      "id": "joh.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et ego rogabo Patrem, et alium Paraclitum dabit vobis, ut maneat vobiscum in aeternum,"
+    },
+    {
+      "id": "joh.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Spiritum veritatis, quem mundus non potest accipere, quia non videt eum, nec scit eum: vos autem cognoscetis eum, quia apud vos manebit, et in vobis erit."
+    },
+    {
+      "id": "joh.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Non relinquam vos orphanos: veniam ad vos."
+    },
+    {
+      "id": "joh.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Adhuc modicum, et mundus me jam non videt. Vos autem videtis me: quia ego vivo, et vos vivetis."
+    },
+    {
+      "id": "joh.14.20",
+      "type": "verse",
+      "num": 20,
+      "text": "In illo die vos cognoscetis quia ego sum in Patre meo, et vos in me, et ego in vobis."
+    },
+    {
+      "id": "joh.14.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Qui habet mandata mea, et servat ea: ille est qui diligit me. Qui autem diligit me, diligetur a Patre meo: et ego diligam eum, et manifestabo ei meipsum."
+    },
+    {
+      "id": "joh.14.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dicit ei Judas, non ille Iscariotes: Domine, quid factum est, quia manifestaturus es nobis teipsum, et non mundo?"
+    },
+    {
+      "id": "joh.14.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Respondit Jesus, et dixit ei: Si quis diligit me, sermonem meum servabit, et Pater meus diliget eum, et ad eum veniemus, et mansionem apud eum faciemus;"
+    },
+    {
+      "id": "joh.14.24",
+      "type": "verse",
+      "num": 24,
+      "text": "qui non diligit me, sermones meos non servat. Et sermonem, quem audistis, non est meus: sed ejus qui misit me, Patris."
+    },
+    {
+      "id": "joh.14.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Haec locutus sum vobis apud vos manens."
+    },
+    {
+      "id": "joh.14.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Paraclitus autem Spiritus Sanctus, quem mittet Pater in nomine meo, ille vos docebit omnia, et suggeret vobis omnia quaecumque dixero vobis."
+    },
+    {
+      "id": "joh.14.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Pacem relinquo vobis, pacem meam do vobis: non quomodo mundus dat, ego do vobis. Non turbetur cor vestrum, neque formidet."
+    },
+    {
+      "id": "joh.14.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Audistis quia ego dixi vobis: Vado, et venio ad vos. Si diligeretis me, gauderetis utique, quia vado ad Patrem: quia Pater major me est."
+    },
+    {
+      "id": "joh.14.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Et nunc dixi vobis priusquam fiat: ut cum factum fuerit, credatis."
+    },
+    {
+      "id": "joh.14.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Jam non multa loquar vobiscum: venit enim princeps mundi hujus, et in me non habet quidquam."
+    },
+    {
+      "id": "joh.14.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Sed ut cognoscat mundus quia diligo Patrem, et sicut mandatum dedit mihi Pater, sic facio. Surgite, eamus hinc."
+    },
+    {
+      "id": "joh.15",
+      "type": "chapter",
+      "text": "Chapitre 15"
+    },
+    {
+      "id": "joh.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ego sum vitis vera, et Pater meus agricola est."
+    },
+    {
+      "id": "joh.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Omnem palmitem in me non ferentem fructum, tollet eum, et omnem qui fert fructum, purgabit eum, ut fructum plus afferat."
+    },
+    {
+      "id": "joh.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Jam vos mundi estis propter sermonem quem locutus sum vobis."
+    },
+    {
+      "id": "joh.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Manete in me, et ego in vobis. Sicut palmes non potest ferre fructum a semetipso, nisi manserit in vite, sic nec vos, nisi in me manseritis."
+    },
+    {
+      "id": "joh.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ego sum vitis, vos palmites: qui manet in me, et ego in eo, hic fert fructum multum, quia sine me nihil potestis facere."
+    },
+    {
+      "id": "joh.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Si quis in me non manserit, mittetur foras sicut palmes, et arescet, et colligent eum, et in ignem mittent, et ardet."
+    },
+    {
+      "id": "joh.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Si manseritis in me, et verba mea in vobis manserint, quodcumque volueritis petetis, et fiet vobis."
+    },
+    {
+      "id": "joh.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "In hoc clarificatus est Pater meus, ut fructum plurimum afferatis, et efficiamini mei discipuli."
+    },
+    {
+      "id": "joh.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Sicut dilexit me Pater, et ego dilexi vos. Manete in dilectione mea."
+    },
+    {
+      "id": "joh.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Si praecepta mea servaveritis, manebitis in dilectione mea, sicut et ego Patris mei praecepta servavi, et maneo in ejus dilectione."
+    },
+    {
+      "id": "joh.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Haec locutus sum vobis: ut gaudium meum in vobis sit, et gaudium vestrum impleatur."
+    },
+    {
+      "id": "joh.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Hoc est praeceptum meum, ut diligatis invicem, sicut dilexi vos."
+    },
+    {
+      "id": "joh.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Majorem hac dilectionem nemo habet, ut animam suam ponat quis pro amicis suis."
+    },
+    {
+      "id": "joh.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Vos amici mei estis, si feceritis quae ego praecipio vobis."
+    },
+    {
+      "id": "joh.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Jam non dicam vos servos: quia servus nescit quid faciat dominus ejus. Vos autem dixi amicos: quia omnia quaecumque audivi a Patre meo, nota feci vobis."
+    },
+    {
+      "id": "joh.15.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Non vos me elegistis, sed ego elegi vos, et posui vos ut eatis, et fructum afferatis, et fructus vester maneat: ut quodcumque petieritis Patrem in nomine meo, det vobis."
+    },
+    {
+      "id": "joh.15.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Haec mando vobis: ut diligatis invicem."
+    },
+    {
+      "id": "joh.15.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Si mundus vos odit, scitote quia me priorem vobis odio habuit."
+    },
+    {
+      "id": "joh.15.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Si de mundo fuissetis, mundus quod suum erat diligeret: quia vero de mundo non estis, sed ego elegi vos de mundo, propterea odit vos mundus."
+    },
+    {
+      "id": "joh.15.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Mementote sermonis mei, quem ego dixi vobis: non est servus major domino suo. Si me persecuti sunt, et vos persequentur; si sermonem meum servaverunt, et vestrum servabunt."
+    },
+    {
+      "id": "joh.15.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Sed haec omnia facient vobis propter nomen meum: quia nesciunt eum qui misit me."
+    },
+    {
+      "id": "joh.15.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Si non venissem, et locutus fuissem eis, peccatum non haberent: nunc autem excusationem non habent de peccato suo."
+    },
+    {
+      "id": "joh.15.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Qui me odit, et Patrem meum odit."
+    },
+    {
+      "id": "joh.15.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Si opera non fecissem in eis quae nemo alius fecit, peccatum non haberent: nunc autem et viderunt, et oderunt et me, et Patrem meum."
+    },
+    {
+      "id": "joh.15.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Sed ut adimpleatur sermo, qui in lege eorum scriptus est: Quia odio habuerunt me gratis."
+    },
+    {
+      "id": "joh.15.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Cum autem venerit Paraclitus, quem ego mittam vobis a Patre, Spiritum veritatis, qui a Patre procedit, ille testimonium perhibebit de me;"
+    },
+    {
+      "id": "joh.15.27",
+      "type": "verse",
+      "num": 27,
+      "text": "et vos testimonium perhibebitis, quia ab initio mecum estis."
+    },
+    {
+      "id": "joh.16",
+      "type": "chapter",
+      "text": "Chapitre 16"
+    },
+    {
+      "id": "joh.16.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Haec locutus sum vobis, ut non scandalizemini."
+    },
+    {
+      "id": "joh.16.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Absque synagogis facient vos: sed venit hora, ut omnis qui interficit vos arbitretur obsequium se praestare Deo."
+    },
+    {
+      "id": "joh.16.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et haec facient vobis, quia non noverunt Patrem, neque me."
+    },
+    {
+      "id": "joh.16.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Sed haec locutus sum vobis, ut cum venerit hora eorum, reminiscamini quia ego dixi vobis."
+    },
+    {
+      "id": "joh.16.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Haec autem vobis ab initio non dixi, quia vobiscum eram. Et nunc vado ad eum qui misit me; et nemo ex vobis interrogat me: Quo vadis?"
+    },
+    {
+      "id": "joh.16.6",
+      "type": "verse",
+      "num": 6,
+      "text": "sed quia haec locutus sum vobis, tristitia implevit cor vestrum."
+    },
+    {
+      "id": "joh.16.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Sed ego veritatem dico vobis: expedit vobis ut ego vadam: si enim non abiero, Paraclitus non veniet ad vos; si autem abiero, mittam eum ad vos."
+    },
+    {
+      "id": "joh.16.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et cum venerit ille, arguet mundum de peccato, et de justitia, et de judicio."
+    },
+    {
+      "id": "joh.16.9",
+      "type": "verse",
+      "num": 9,
+      "text": "De peccato quidem, quia non crediderunt in me."
+    },
+    {
+      "id": "joh.16.10",
+      "type": "verse",
+      "num": 10,
+      "text": "De justitia vero, quia ad Patrem vado, et jam non videbitis me."
+    },
+    {
+      "id": "joh.16.11",
+      "type": "verse",
+      "num": 11,
+      "text": "De judicio autem, quia princeps hujus mundi jam judicatus est."
+    },
+    {
+      "id": "joh.16.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Adhuc multa habeo vobis dicere, sed non potestis portare modo."
+    },
+    {
+      "id": "joh.16.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Cum autem venerit ille Spiritus veritatis, docebit vos omnem veritatem: non enim loquetur a semetipso, sed quaecumque audiet loquetur, et quae ventura sunt annuntiabit vobis."
+    },
+    {
+      "id": "joh.16.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ille me clarificabit, quia de meo accipiet, et annuntiabit vobis."
+    },
+    {
+      "id": "joh.16.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Omnia quaecumque habet Pater, mea sunt. Propterea dixi: quia de meo accipiet, et annuntiabit vobis."
+    },
+    {
+      "id": "joh.16.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Modicum, et jam non videbitis me; et iterum modicum, et videbitis me: quia vado ad Patrem."
+    },
+    {
+      "id": "joh.16.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dixerunt ergo ex discipulis ejus ad invicem: Quid est hoc quod dicit nobis: Modicum, et non videbitis me; et iterum modicum, et videbitis me, et quia vado ad Patrem?"
+    },
+    {
+      "id": "joh.16.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Dicebant ergo: Quid est hoc quod dicit: Modicum? nescimus quid loquitur."
+    },
+    {
+      "id": "joh.16.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Cognovit autem Jesus, quia volebant eum interrogare, et dixit eis: De hoc quaeritis inter vos quia dixi: Modicum, et non videbitis me; et iterum modicum, et videbitis me."
+    },
+    {
+      "id": "joh.16.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Amen, amen dico vobis: quia plorabitis, et flebitis vos, mundus autem gaudebit; vos autem contristabimini, sed tristitia vestra vertetur in gaudium."
+    },
+    {
+      "id": "joh.16.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mulier cum parit, tristitiam habet, quia venit hora ejus; cum autem pepererit puerum, jam non meminit pressurae propter gaudium, quia natus est homo in mundum."
+    },
+    {
+      "id": "joh.16.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et vos igitur nunc quidem tristitiam habetis, iterum autem videbo vos, et gaudebit cor vestrum: et gaudium vestrum nemo tollet a vobis."
+    },
+    {
+      "id": "joh.16.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et in illo die me non rogabitis quidquam. Amen, amen dico vobis: si quid petieritis Patrem in nomine meo, dabit vobis."
+    },
+    {
+      "id": "joh.16.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Usque modo non petistis quidquam in nomine meo: petite, et accipietis, ut gaudium vestrum sit plenum."
+    },
+    {
+      "id": "joh.16.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Haec in proverbiis locutus sum vobis. Venit hora cum jam non in proverbiis loquar vobis, sed palam de Patre annuntiabo vobis:"
+    },
+    {
+      "id": "joh.16.26",
+      "type": "verse",
+      "num": 26,
+      "text": "in illo die in nomine meo petetis: et non dico vobis quia ego rogabo Patrem de vobis:"
+    },
+    {
+      "id": "joh.16.27",
+      "type": "verse",
+      "num": 27,
+      "text": "ipse enim Pater amat vos, quia vos me amastis, et credidistis, quia ego a Deo exivi."
+    },
+    {
+      "id": "joh.16.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Exivi a Patre, et veni in mundum: iterum relinquo mundum, et vado ad Patrem."
+    },
+    {
+      "id": "joh.16.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Dicunt ei discipuli ejus: Ecce nunc palam loqueris, et proverbium nullum dicis:"
+    },
+    {
+      "id": "joh.16.30",
+      "type": "verse",
+      "num": 30,
+      "text": "nunc scimus quia scis omnia, et non opus est tibi ut quis te interroget: in hoc credimus quia a Deo existi."
+    },
+    {
+      "id": "joh.16.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Respondit eis Jesus: Modo creditis?"
+    },
+    {
+      "id": "joh.16.32",
+      "type": "verse",
+      "num": 32,
+      "text": "ecce venit hora, et jam venit, ut dispergamini unusquisque in propria, et me solum relinquatis: et non sum solus, quia Pater mecum est."
+    },
+    {
+      "id": "joh.16.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Haec locutus sum vobis, ut in me pacem habeatis. In mundo pressuram habebitis: sed confidite, ego vici mundum."
+    },
+    {
+      "id": "joh.17",
+      "type": "chapter",
+      "text": "Chapitre 17"
+    },
+    {
+      "id": "joh.17.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Haec locutus est Jesus: et sublevatis oculis in caelum, dixit: Pater, venit hora: clarifica Filium tuum, ut Filius tuus clarificet te:"
+    },
+    {
+      "id": "joh.17.2",
+      "type": "verse",
+      "num": 2,
+      "text": "sicut dedisti ei potestatem omnis carnis, ut omne, quod dedisti ei, det eis vitam aeternam."
+    },
+    {
+      "id": "joh.17.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Haec est autem vita aeterna: ut cognoscant te, solum Deum verum, et quem misisti Jesum Christum."
+    },
+    {
+      "id": "joh.17.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ego te clarificavi super terram: opus consummavi, quod dedisti mihi ut faciam:"
+    },
+    {
+      "id": "joh.17.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et nunc clarifica me tu, Pater, apud temetipsum, claritate quam habui, priusquam mundus esset, apud te."
+    },
+    {
+      "id": "joh.17.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Manifestavi nomen tuum hominibus, quos dedisti mihi de mundo: tui erant, et mihi eos dedisti: et sermonem tuum servaverunt."
+    },
+    {
+      "id": "joh.17.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Nunc cognoverunt quia omnia quae dedisti mihi, abs te sunt:"
+    },
+    {
+      "id": "joh.17.8",
+      "type": "verse",
+      "num": 8,
+      "text": "quia verba quae dedisti mihi, dedi eis: et ipsi acceperunt, et cognoverunt vere quia a te exivi, et crediderunt quia tu me misisti."
+    },
+    {
+      "id": "joh.17.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ego pro eis rogo; non pro mundo rogo, sed pro his quos dedisti mihi: quia tui sunt:"
+    },
+    {
+      "id": "joh.17.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et mea omnia tua sunt, et tua mea sunt: et clarificatus sum in eis."
+    },
+    {
+      "id": "joh.17.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et jam non sum in mundo, et hi in mundo sunt, et ego ad te venio. Pater sancte, serva eos in nomine tuo, quos dedisti mihi: ut sint unum, sicut et nos."
+    },
+    {
+      "id": "joh.17.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Cum essem cum eis, ego servabam eos in nomine tuo. Quos dedisti mihi, custodivi: et nemo ex eis periit, nisi filius perditionis, ut Scriptura impleatur."
+    },
+    {
+      "id": "joh.17.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Nunc autem ad te venio: et haec loquor in mundo, ut habeant gaudium meum impletum in semetipsis."
+    },
+    {
+      "id": "joh.17.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ego dedi eis sermonem tuum, et mundus eos odio habuit, quia non sunt de mundo, sicut et ego non sum de mundo."
+    },
+    {
+      "id": "joh.17.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Non rogo ut tollas eos de mundo, sed ut serves eos a malo."
+    },
+    {
+      "id": "joh.17.16",
+      "type": "verse",
+      "num": 16,
+      "text": "De mundo non sunt, sicut et ego non sum de mundo."
+    },
+    {
+      "id": "joh.17.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Sanctifica eos in veritate. Sermo tuus veritas est."
+    },
+    {
+      "id": "joh.17.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sicut tu me misisti in mundum, et ego misi eos in mundum:"
+    },
+    {
+      "id": "joh.17.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et pro eis ego sanctifico meipsum: ut sint et ipsi sanctificati in veritate."
+    },
+    {
+      "id": "joh.17.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Non pro eis autem rogo tantum, sed et pro eis qui credituri sunt per verbum eorum in me:"
+    },
+    {
+      "id": "joh.17.21",
+      "type": "verse",
+      "num": 21,
+      "text": "ut omnes unum sint, sicut tu Pater in me, et ego in te, ut et ipsi in nobis unum sint: ut credat mundus, quia tu me misisti."
+    },
+    {
+      "id": "joh.17.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et ego claritatem, quam dedisti mihi, dedi eis: ut sint unum, sicut et nos unum sumus."
+    },
+    {
+      "id": "joh.17.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ego in eis, et tu in me: ut sint consummati in unum: et cognoscat mundus quia tu me misisti, et dilexisti eos, sicut et me dilexisti."
+    },
+    {
+      "id": "joh.17.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Pater, quos dedisti mihi, volo ut ubi sum ego, et illi sint mecum: ut videant claritatem meam, quam dedisti mihi: quia dilexisti me ante constitutionem mundi."
+    },
+    {
+      "id": "joh.17.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Pater juste, mundus te non cognovit, ego autem te cognovi: et hi cognoverunt, quia tu me misisti."
+    },
+    {
+      "id": "joh.17.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Et notum feci eis nomen tuum, et notum faciam: ut dilectio, qua dilexisti me, in ipsis sit, et ego in ipsis."
+    },
+    {
+      "id": "joh.18",
+      "type": "chapter",
+      "text": "Chapitre 18"
+    },
+    {
+      "id": "joh.18.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Haec cum dixisset Jesus, egressus est cum discipulis suis trans torrentem Cedron, ubi erat hortus, in quem introivit ipse, et discipuli ejus."
+    },
+    {
+      "id": "joh.18.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Sciebat autem et Judas, qui tradebat eum, locum: quia frequenter Jesus convenerat illuc cum discipulis suis."
+    },
+    {
+      "id": "joh.18.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Judas ergo cum accepisset cohortem, et a pontificibus et pharisaeis ministros, venit illuc cum laternis, et facibus, et armis."
+    },
+    {
+      "id": "joh.18.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Jesus itaque sciens omnia quae ventura erant super eum, processit, et dixit eis: Quem quaeritis?"
+    },
+    {
+      "id": "joh.18.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Responderunt ei: Jesum Nazarenum. Dicit eis Jesus: Ego sum. Stabat autem et Judas, qui tradebat eum, cum ipsis."
+    },
+    {
+      "id": "joh.18.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ut ergo dixit eis: Ego sum: abierunt retrorsum, et ceciderunt in terram."
+    },
+    {
+      "id": "joh.18.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Iterum ergo interrogavit eos: Quem quaeritis? Illi autem dixerunt: Jesum Nazarenum."
+    },
+    {
+      "id": "joh.18.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Respondit Jesus: Dixi vobis, quia ego sum: si ergo me quaeritis, sinite hos abire."
+    },
+    {
+      "id": "joh.18.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ut impleretur sermo, quem dixit: Quia quos dedisti mihi, non perdidi ex eis quemquam."
+    },
+    {
+      "id": "joh.18.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Simon ergo Petrus habens gladium eduxit eum: et percussit pontificis servum, et abscidit auriculam ejus dexteram. Erat autem nomen servo Malchus."
+    },
+    {
+      "id": "joh.18.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Dixit ergo Jesus Petro: Mitte gladium tuum in vaginam. Calicem, quem dedit mihi Pater, non bibam illum?"
+    },
+    {
+      "id": "joh.18.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Cohors ergo, et tribunus, et ministri Judaeorum comprehenderunt Jesum, et ligaverunt eum."
+    },
+    {
+      "id": "joh.18.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et adduxerunt eum ad Annam primum: erat enim socer Caiphae, qui erat pontifex anni illius."
+    },
+    {
+      "id": "joh.18.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Erat autem Caiphas, qui consilium dederat Judaeis: Quia expedit unum hominem mori pro populo."
+    },
+    {
+      "id": "joh.18.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Sequebatur autem Jesum Simon Petrus, et alius discipulus. Discipulus autem ille erat notus pontifici, et introivit cum Jesu in atrium pontificis."
+    },
+    {
+      "id": "joh.18.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Petrus autem stabat ad ostium foris. Exivit ergo discipulus alius, qui erat notus pontifici, et dixit ostiariae: et introduxit Petrum."
+    },
+    {
+      "id": "joh.18.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dicit ergo Petro ancilla ostiaria: Numquid et tu ex discipulis es hominis istius? Dicit ille: Non sum."
+    },
+    {
+      "id": "joh.18.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Stabant autem servi et ministri ad prunas, quia frigus erat, et calefaciebant se: erat autem cum eis et Petrus stans, et calefaciens se."
+    },
+    {
+      "id": "joh.18.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Pontifex ergo interrogavit Jesum de discipulis suis, et de doctrina ejus."
+    },
+    {
+      "id": "joh.18.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Respondit ei Jesus: Ego palam locutus sum mundo: ego semper docui in synagoga, et in templo, quo omnes Judaei conveniunt, et in occulto locutus sum nihil."
+    },
+    {
+      "id": "joh.18.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Quid me interrogas? interroga eos qui audierunt quid locutus sim ipsis: ecce hi sciunt quae dixerim ego."
+    },
+    {
+      "id": "joh.18.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Haec autem cum dixisset, unus assistens ministrorum dedit alapam Jesu, dicens: Sic respondes pontifici?"
+    },
+    {
+      "id": "joh.18.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Respondit ei Jesus: Si male locutus sum, testimonium perhibe de malo: si autem bene, quid me caedis?"
+    },
+    {
+      "id": "joh.18.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et misit eum Annas ligatum ad Caipham pontificem."
+    },
+    {
+      "id": "joh.18.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Erat autem Simon Petrus stans, et calefaciens se. Dixerunt ergo ei: Numquid et tu ex discipulis ejus es? Negavit ille, et dixit: Non sum."
+    },
+    {
+      "id": "joh.18.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Dicit ei unus ex servis pontificis, cognatus ejus, cujus abscidit Petrus auriculam: Nonne ego te vidi in horto cum illo?"
+    },
+    {
+      "id": "joh.18.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Iterum ergo negavit Petrus: et statim gallus cantavit."
+    },
+    {
+      "id": "joh.18.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Adducunt ergo Jesum a Caipha in praetorium. Erat autem mane: et ipsi non introierunt in praetorium, ut non contaminarentur, sed ut manducarent Pascha."
+    },
+    {
+      "id": "joh.18.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Exivit ergo Pilatus ad eos foras, et dixit: Quam accusationem affertis adversus hominem hunc?"
+    },
+    {
+      "id": "joh.18.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Responderunt, et dixerunt ei: Si non esset hic malefactor, non tibi tradidissemus eum."
+    },
+    {
+      "id": "joh.18.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Dixit ergo eis Pilatus: Accipite eum vos, et secundum legem vestram judicate eum. Dixerunt ergo ei Judaei: Nobis non licet interficere quemquam."
+    },
+    {
+      "id": "joh.18.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Ut sermo Jesu impleretur, quem dixit, significans qua morte esset moriturus."
+    },
+    {
+      "id": "joh.18.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Introivit ergo iterum in praetorium Pilatus: et vocavit Jesum, et dixit ei: Tu es rex Judaeorum?"
+    },
+    {
+      "id": "joh.18.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Respondit Jesus: A temetipso hoc dicis, an alii dixerunt tibi de me?"
+    },
+    {
+      "id": "joh.18.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Respondit Pilatus: Numquid ego Judaeus sum? gens tua et pontifices tradiderunt te mihi: quid fecisti?"
+    },
+    {
+      "id": "joh.18.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Respondit Jesus: Regnum meum non est de hoc mundo. Si ex hoc mundo esset regnum meum, ministri mei utique decertarent ut non traderer Judaeis: nunc autem regnum meum non est hinc."
+    },
+    {
+      "id": "joh.18.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Dixit itaque ei Pilatus: Ergo rex es tu? Respondit Jesus: Tu dicis quia rex sum ego. Ego in hoc natus sum, et ad hoc veni in mundum, ut testimonium perhibeam veritati: omnis qui est ex veritate, audit vocem meam."
+    },
+    {
+      "id": "joh.18.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Dicit ei Pilatus: Quid est veritas? Et cum hoc dixisset, iterum exivit ad Judaeos, et dicit eis: Ego nullam invenio in eo causam."
+    },
+    {
+      "id": "joh.18.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Est autem consuetudo vobis ut unum dimittam vobis in Pascha: vultis ergo dimittam vobis regem Judaeorum?"
+    },
+    {
+      "id": "joh.18.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Clamaverunt ergo rursum omnes, dicentes: Non hunc, sed Barabbam. Erat autem Barabbas latro."
+    },
+    {
+      "id": "joh.19",
+      "type": "chapter",
+      "text": "Chapitre 19"
+    },
+    {
+      "id": "joh.19.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Tunc ergo apprehendit Pilatus Jesum, et flagellavit."
+    },
+    {
+      "id": "joh.19.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et milites plectentes coronam de spinis, imposuerunt capiti ejus: et veste purpurea circumdederunt eum."
+    },
+    {
+      "id": "joh.19.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et veniebant ad eum, et dicebant: Ave, rex Judaeorum: et dabant ei alapas."
+    },
+    {
+      "id": "joh.19.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Exivit ergo iterum Pilatus foras, et dicit eis: Ecce adduco vobis eum foras, ut cognoscatis quia nullam invenio in eo causam."
+    },
+    {
+      "id": "joh.19.5",
+      "type": "verse",
+      "num": 5,
+      "text": "(Exivit ergo Jesus portans coronam spineam, et purpureum vestimentum.) Et dicit eis: Ecce homo."
+    },
+    {
+      "id": "joh.19.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Cum ergo vidissent eum pontifices et ministri, clamabant, dicentes: Crucifige, crucifige eum. Dicit eis Pilatus: Accipite eum vos, et crucifigite: ego enim non invenio in eo causam."
+    },
+    {
+      "id": "joh.19.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Responderunt ei Judaei: Nos legem habemus, et secundum legem debet mori, quia Filium Dei se fecit."
+    },
+    {
+      "id": "joh.19.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cum ergo audisset Pilatus hunc sermonem, magis timuit."
+    },
+    {
+      "id": "joh.19.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et ingressus est praetorium iterum: et dixit ad Jesum: Unde es tu? Jesus autem responsum non dedit ei."
+    },
+    {
+      "id": "joh.19.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dicit ergo ei Pilatus: Mihi non loqueris? nescis quia potestatem habeo crucifigere te, et potestatem habeo dimittere te?"
+    },
+    {
+      "id": "joh.19.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Respondit Jesus: Non haberes potestatem adversum me ullam, nisi tibi datum esset desuper. Propterea qui me tradidit tibi, majus peccatum habet."
+    },
+    {
+      "id": "joh.19.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et exinde quaerebat Pilatus dimittere eum. Judaei autem clamabant dicentes: Si hunc dimittis, non es amicus Caesaris. Omnis enim qui se regem facit, contradicit Caesari."
+    },
+    {
+      "id": "joh.19.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Pilatus autem cum audisset hos sermones, adduxit foras Jesum: et sedit pro tribunali, in loco qui dicitur Lithostrotos, hebraice autem Gabbatha."
+    },
+    {
+      "id": "joh.19.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Erat autem parasceve Paschae, hora quasi sexta, et dicit Judaeis: Ecce rex vester."
+    },
+    {
+      "id": "joh.19.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Illi autem clamabant: Tolle, tolle, crucifige eum. Dicit eis Pilatus: Regem vestrum crucifigam? Responderunt pontifices: Non habemus regem, nisi Caesarem."
+    },
+    {
+      "id": "joh.19.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tunc ergo tradidit eis illum ut crucifigeretur. Susceperunt autem Jesum, et eduxerunt."
+    },
+    {
+      "id": "joh.19.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et bajulans sibi crucem exivit in eum, qui dicitur Calvariae locum, hebraice autem Golgotha:"
+    },
+    {
+      "id": "joh.19.18",
+      "type": "verse",
+      "num": 18,
+      "text": "ubi crucifixerunt eum, et cum eo alios duos hinc et hinc, medium autem Jesum."
+    },
+    {
+      "id": "joh.19.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Scripsit autem et titulum Pilatus, et posuit super crucem. Erat autem scriptum: Jesus Nazarenus, Rex Judaeorum."
+    },
+    {
+      "id": "joh.19.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Hunc ergo titulum multi Judaeorum legerunt: quia prope civitatem erat locus, ubi crucifixus est Jesus, et erat scriptum hebraice, graece, et latine."
+    },
+    {
+      "id": "joh.19.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Dicebant ergo Pilato pontifices Judaeorum: Noli scribere: Rex Judaeorum: sed quia ipse dixit: Rex sum Judaeorum."
+    },
+    {
+      "id": "joh.19.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Respondit Pilatus: Quod scripsi, scripsi."
+    },
+    {
+      "id": "joh.19.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Milites ergo cum crucifixissent eum, acceperunt vestimenta ejus (et fecerunt quatuor partes, unicuique militi partem) et tunicam. Erat autem tunica inconsutilis, desuper contexta per totum."
+    },
+    {
+      "id": "joh.19.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Dixerunt ergo ad invicem: Non scindamus eam, sed sortiamur de illa cujus sit. Ut Scriptura impleretur, dicens: Partiti sunt vestimenta mea sibi: et in vestem meam miserunt sortem. Et milites quidem haec fecerunt."
+    },
+    {
+      "id": "joh.19.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Stabant autem juxta crucem Jesu mater ejus, et soror matris ejus, Maria Cleophae, et Maria Magdalene."
+    },
+    {
+      "id": "joh.19.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Cum vidisset ergo Jesus matrem, et discipulum stantem, quem diligebat, dicit matri suae: Mulier, ecce filius tuus."
+    },
+    {
+      "id": "joh.19.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Deinde dicit discipulo: Ecce mater tua. Et ex illa hora accepit eam discipulus in sua."
+    },
+    {
+      "id": "joh.19.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Postea sciens Jesus quia omnia consummata sunt, ut consummaretur Scriptura, dixit: Sitio."
+    },
+    {
+      "id": "joh.19.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Vas ergo erat positum aceto plenum. Illi autem spongiam plenam aceto, hyssopo circumponentes, obtulerunt ori ejus."
+    },
+    {
+      "id": "joh.19.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Cum ergo accepisset Jesus acetum, dixit: Consummatum est. Et inclinato capite tradidit spiritum."
+    },
+    {
+      "id": "joh.19.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Judaei ergo (quoniam parasceve erat) ut non remanerent in cruce corpora sabbato (erat enim magnus dies ille sabbati), rogaverunt Pilatum ut frangerentur eorum crura, et tollerentur."
+    },
+    {
+      "id": "joh.19.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Venerunt ergo milites: et primi quidem fregerunt crura, et alterius, qui crucifixus est cum eo."
+    },
+    {
+      "id": "joh.19.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Ad Jesum autem cum venissent, ut viderunt eum jam mortuum, non fregerunt ejus crura,"
+    },
+    {
+      "id": "joh.19.34",
+      "type": "verse",
+      "num": 34,
+      "text": "sed unus militum lancea latus ejus aperuit, et continuo exivit sanguis et aqua."
+    },
+    {
+      "id": "joh.19.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Et qui vidit, testimonium perhibuit: et verum est testimonium ejus. Et ille scit quia vera dicit: ut et vos credatis."
+    },
+    {
+      "id": "joh.19.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Facta sunt enim haec ut Scriptura impleretur: Os non comminuetis ex eo."
+    },
+    {
+      "id": "joh.19.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Et iterum alia Scriptura dicit: Videbunt in quem transfixerunt."
+    },
+    {
+      "id": "joh.19.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Post haec autem rogavit Pilatum Joseph ab Arimathaea (eo quod esset discipulus Jesu, occultus autem propter metum Judaeorum), ut tolleret corpus Jesu. Et permisit Pilatus. Venit ergo, et tulit corpus Jesu."
+    },
+    {
+      "id": "joh.19.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Venit autem et Nicodemus, qui venerat ad Jesum nocte primum, ferens mixturam myrrhae et aloës, quasi libras centum."
+    },
+    {
+      "id": "joh.19.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Acceperunt ergo corpus Jesu, et ligaverunt illud linteis cum aromatibus, sicut mos est Judaeis sepelire."
+    },
+    {
+      "id": "joh.19.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Erat autem in loco, ubi crucifixus est, hortus: et in horto monumentum novum, in quo nondum quisquam positus erat."
+    },
+    {
+      "id": "joh.19.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Ibi ergo propter parasceven Judaeorum, quia juxta erat monumentum, posuerunt Jesum."
+    },
+    {
+      "id": "joh.20",
+      "type": "chapter",
+      "text": "Chapitre 20"
+    },
+    {
+      "id": "joh.20.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Una autem sabbati, Maria Magdalene venit mane, cum adhuc tenebrae essent, ad monumentum: et vidit lapidem sublatum a monumento."
+    },
+    {
+      "id": "joh.20.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cucurrit ergo, et venit ad Simonem Petrum, et ad alium discipulum, quem amabat Jesus, et dicit illis: Tulerunt Dominum de monumento, et nescimus ubi posuerunt eum."
+    },
+    {
+      "id": "joh.20.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Exiit ergo Petrus, et ille alius discipulus, et venerunt ad monumentum."
+    },
+    {
+      "id": "joh.20.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Currebant autem duo simul, et ille alius discipulus praecucurrit citius Petro, et venit primus ad monumentum."
+    },
+    {
+      "id": "joh.20.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et cum se inclinasset, vidit posita linteamina: non tamen introivit."
+    },
+    {
+      "id": "joh.20.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Venit ergo Simon Petrus sequens eum, et introivit in monumentum, et vidit linteamina posita,"
+    },
+    {
+      "id": "joh.20.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et sudarium, quod fuerat super caput ejus, non cum linteaminibus positum, sed separatim involutum in unum locum."
+    },
+    {
+      "id": "joh.20.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Tunc ergo introivit et ille discipulus qui venerat primus ad monumentum: et vidit, et credidit:"
+    },
+    {
+      "id": "joh.20.9",
+      "type": "verse",
+      "num": 9,
+      "text": "nondum enim sciebant Scripturam, quia oportebat eum a mortuis resurgere."
+    },
+    {
+      "id": "joh.20.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Abierunt ergo iterum discipuli ad semetipsos."
+    },
+    {
+      "id": "joh.20.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Maria autem stabat ad monumentum foris, plorans. Dum ergo fleret, inclinavit se, et prospexit in monumentum:"
+    },
+    {
+      "id": "joh.20.12",
+      "type": "verse",
+      "num": 12,
+      "text": "et vidit duos angelos in albis sedentes, unum ad caput, et unum ad pedes, ubi positum fuerat corpus Jesu."
+    },
+    {
+      "id": "joh.20.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Dicunt ei illi: Mulier, quid ploras? Dicit eis: Quia tulerunt Dominum meum: et nescio ubi posuerunt eum."
+    },
+    {
+      "id": "joh.20.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Haec cum dixisset, conversa est retrorsum, et vidit Jesum stantem: et non sciebat quia Jesus est."
+    },
+    {
+      "id": "joh.20.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Dicit ei Jesus: Mulier, quid ploras? quem quaeris? Illa existimans quia hortulanus esset, dicit ei: Domine, si tu sustulisti eum, dicito mihi ubi posuisti eum, et ego eum tollam."
+    },
+    {
+      "id": "joh.20.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Dicit ei Jesus: Maria. Conversa illa, dicit ei: Rabboni (quod dicitur Magister)."
+    },
+    {
+      "id": "joh.20.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dicit ei Jesus: Noli me tangere, nondum enim ascendi ad Patrem meum: vade autem ad fratres meos, et dic eis: Ascendo ad Patrem meum, et Patrem vestrum, Deum meum, et Deum vestrum."
+    },
+    {
+      "id": "joh.20.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Venit Maria Magdalene annuntians discipulis: Quia vidi Dominum, et haec dixit mihi."
+    },
+    {
+      "id": "joh.20.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Cum ergo sero esset die illo, una sabbatorum, et fores essent clausae, ubi erant discipuli congregati propter metum Judaeorum: venit Jesus, et stetit in medio, et dixit eis: Pax vobis."
+    },
+    {
+      "id": "joh.20.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et cum hoc dixisset, ostendit eis manus et latus. Gavisi sunt ergo discipuli, viso Domino."
+    },
+    {
+      "id": "joh.20.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Dixit ergo eis iterum: Pax vobis. Sicut misit me Pater, et ego mitto vos."
+    },
+    {
+      "id": "joh.20.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Haec cum dixisset, insufflavit, et dixit eis: Accipite Spiritum Sanctum:"
+    },
+    {
+      "id": "joh.20.23",
+      "type": "verse",
+      "num": 23,
+      "text": "quorum remiseritis peccata, remittuntur eis: et quorum retinueritis, retenta sunt."
+    },
+    {
+      "id": "joh.20.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Thomas autem unus ex duodecim, qui dicitur Didymus, non erat cum eis quando venit Jesus."
+    },
+    {
+      "id": "joh.20.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Dixerunt ergo ei alii discipuli: Vidimus Dominum. Ille autem dixit eis: Nisi videro in manibus ejus fixuram clavorum, et mittam digitum meum in locum clavorum, et mittam manum meam in latus ejus, non credam."
+    },
+    {
+      "id": "joh.20.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Et post dies octo, iterum erant discipuli ejus intus, et Thomas cum eis. Venit Jesus januis clausis, et stetit in medio, et dixit: Pax vobis."
+    },
+    {
+      "id": "joh.20.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Deinde dicit Thomae: Infer digitum tuum huc, et vide manus meas, et affer manum tuam, et mitte in latus meum: et noli esse incredulus, sed fidelis."
+    },
+    {
+      "id": "joh.20.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Respondit Thomas, et dixit ei: Dominus meus et Deus meus."
+    },
+    {
+      "id": "joh.20.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Dixit ei Jesus: Quia vidisti me, Thoma, credidisti: beati qui non viderunt, et crediderunt."
+    },
+    {
+      "id": "joh.20.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Multa quidem et alia signa fecit Jesus in conspectu discipulorum suorum, quae non sunt scripta in libro hoc."
+    },
+    {
+      "id": "joh.20.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Haec autem scripta sunt ut credatis, quia Jesus est Christus Filius Dei: et ut credentes, vitam habeatis in nomine ejus."
+    },
+    {
+      "id": "joh.21",
+      "type": "chapter",
+      "text": "Chapitre 21"
+    },
+    {
+      "id": "joh.21.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Postea manifestavit se iterum Jesus discipulis ad mare Tiberiadis. Manifestavit autem sic:"
+    },
+    {
+      "id": "joh.21.2",
+      "type": "verse",
+      "num": 2,
+      "text": "erant simul Simon Petrus, et Thomas, qui dicitur Didymus, et Nathanaël, qui erat a Cana Galilaeae, et filii Zebedaei, et alii ex discipulis ejus duo."
+    },
+    {
+      "id": "joh.21.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Dicit eis Simon Petrus: Vado piscari. Dicunt ei: Venimus et nos tecum. Et exierunt, et ascenderunt in navim: et illa nocte nihil prendiderunt."
+    },
+    {
+      "id": "joh.21.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mane autem facto stetit Jesus in littore: non tamen cognoverunt discipuli quia Jesus est."
+    },
+    {
+      "id": "joh.21.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Dixit ergo eis Jesus: Pueri, numquid pulmentarium habetis? Responderunt ei: Non."
+    },
+    {
+      "id": "joh.21.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dicit eis: Mittite in dexteram navigii rete, et invenietis. Miserunt ergo: et jam non valebant illud trahere prae multitudine piscium."
+    },
+    {
+      "id": "joh.21.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dixit ergo discipulus ille, quem diligebat Jesus, Petro: Dominus est. Simon Petrus cum audisset quia Dominus est, tunica succinxit se (erat enim nudus) et misit se in mare."
+    },
+    {
+      "id": "joh.21.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Alii autem discipuli navigio venerunt (non enim longe erant a terra, sed quasi cubitis ducentis), trahentes rete piscium."
+    },
+    {
+      "id": "joh.21.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ut ergo descenderunt in terram, viderunt prunas positas, et piscem superpositum, et panem."
+    },
+    {
+      "id": "joh.21.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dicit eis Jesus: Afferte de piscibus, quos prendidistis nunc."
+    },
+    {
+      "id": "joh.21.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ascendit Simon Petrus et traxit rete in terram, plenum magnis piscibus centum quinquaginta tribus. Et cum tanti essent, non est scissum rete."
+    },
+    {
+      "id": "joh.21.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Dicit eis Jesus: Venite, prandete. Et nemo audebat discumbentium interrogare eum: Tu quis es? scientes, quia Dominus est."
+    },
+    {
+      "id": "joh.21.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et venit Jesus, et accipit panem, et dat eis, et piscem similiter."
+    },
+    {
+      "id": "joh.21.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Hoc jam tertio manifestatus est Jesus discipulis suis cum resurrexisset a mortuis."
+    },
+    {
+      "id": "joh.21.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Cum ergo prandissent, dicit Simoni Petro Jesus: Simon Joannis, diligis me plus his? Dicit ei: Etiam Domine, tu scis quia amo te. Dicit ei: Pasce agnos meos."
+    },
+    {
+      "id": "joh.21.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Dicit ei iterum: Simon Joannis, diligis me? Ait illi: Etiam Domine, tu scis quia amo te. Dicit ei: Pasce agnos meos."
+    },
+    {
+      "id": "joh.21.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dicit ei tertio: Simon Joannis, amas me? Contristatus est Petrus, quia dixit ei tertio: Amas me? et dixit ei: Domine, tu omnia nosti, tu scis quia amo te. Dixit ei: Pasce oves meas."
+    },
+    {
+      "id": "joh.21.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Amen, amen dico tibi: cum esses junior, cingebas te, et ambulabas ubi volebas: cum autem senueris, extendes manus tuas, et alius te cinget, et ducet quo tu non vis."
+    },
+    {
+      "id": "joh.21.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Hoc autem dixit significans qua morte clarificaturus esset Deum. Et cum hoc dixisset, dicit ei: Sequere me."
+    },
+    {
+      "id": "joh.21.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Conversus Petrus vidit illum discipulum, quem diligebat Jesus, sequentem, qui et recubuit in coena super pectus ejus, et dixit: Domine, quis est qui tradet te?"
+    },
+    {
+      "id": "joh.21.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Hunc ergo cum vidisset Petrus, dixit Jesu: Domine, hic autem quid?"
+    },
+    {
+      "id": "joh.21.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dicit ei Jesus: Sic eum volo manere donec veniam, quid ad te? tu me sequere."
+    },
+    {
+      "id": "joh.21.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Exiit ergo sermo iste inter fratres quia discipulus ille non moritur. Et non dixit ei Jesus: Non moritur, sed: Sic eum volo manere donec veniam, quid ad te?"
+    },
+    {
+      "id": "joh.21.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Hic est discipulus ille qui testimonium perhibet de his, et scripsit haec: et scimus quia verum est testimonium ejus."
+    },
+    {
+      "id": "joh.21.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Sunt autem et alia multa quae fecit Jesus: quae si scribantur per singula, nec ipsum arbitror mundum capere posse eos, qui scribendi sunt, libros."
+    }
+  ]
+}

@@ -1,0 +1,719 @@
+{
+  "docId": "1ti",
+  "version": "dr",
+  "source": {
+    "name": "Douay-Rheims Bible, Challoner revision",
+    "url": "https://github.com/xxruyle/Bible-DouayRheims",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "1ti.1",
+      "type": "chapter",
+      "text": "Chapter 1"
+    },
+    {
+      "id": "1ti.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paul, an apostle of Jesus Christ, according to the commandment of God our Savior, and of Christ Jesus our hope."
+    },
+    {
+      "id": "1ti.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "To Timothy, beloved son in faith. Grace, mercy, and peace from God the Father, and from Christ Jesus our Lord."
+    },
+    {
+      "id": "1ti.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "As I desired thee to remain at Ephesus when I went into Macedonia, that thou mightest charge some not to teach otherwise,"
+    },
+    {
+      "id": "1ti.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nor to give heed to fables and endless genealogies: which furnish questions rather than the edification of God, which is in faith."
+    },
+    {
+      "id": "1ti.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Now the end of the commandment is charity from a pure heart, and a good conscience, and an unfeigned faith."
+    },
+    {
+      "id": "1ti.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "From which things some going astray, are turned aside to vain talk,"
+    },
+    {
+      "id": "1ti.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Desiring to be teachers of the law, understanding neither the things they say, nor whereof they affirm."
+    },
+    {
+      "id": "1ti.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "But we know that the law is good, if a man use it lawfully:"
+    },
+    {
+      "id": "1ti.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Knowing this, that the law is not made for the just man, but for the unjust and disobedient, for the ungodly, and for sinners, for the wicked, and defiled, for murderers of fathers, and murderers of mothers, for manslayers,"
+    },
+    {
+      "id": "1ti.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "For fornicators, for them that defile themselves with mankind, for men-stealers, for liars, for perjurers, and whatever else is contrary to sound doctrine,"
+    },
+    {
+      "id": "1ti.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Which is according to the gospel of the glory of the blessed God, which hath been committed to my trust."
+    },
+    {
+      "id": "1ti.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "I give thanks to him who hath strengthened me, Christ Jesus our Lord, for that he deemed me faithful, putting me in the ministry:"
+    },
+    {
+      "id": "1ti.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Who before was a blasphemer, and a persecutor, and contumelious: but I obtained the mercy of God, because I did it ignorantly in unbelief."
+    },
+    {
+      "id": "1ti.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Now the grace of our Lord hath abounded exceedingly with faith and love, which is in Christ Jesus."
+    },
+    {
+      "id": "1ti.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "A faithful saying, and worthy of all acceptation: that Christ Jesus came into this world to save sinners, of whom I am the chief."
+    },
+    {
+      "id": "1ti.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "But for this cause have I obtained mercy: that in me first Christ Jesus might shew forth all patience, for the information of those who shall believe in him unto life everlasting."
+    },
+    {
+      "id": "1ti.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Now to the king of ages, immortal, invisible, the only God, be honour and glory for ever and ever. Amen."
+    },
+    {
+      "id": "1ti.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "This precept I commend to thee, son Timothy; according to the prophecies which went before on thee, that thou war in them a good warfare,"
+    },
+    {
+      "id": "1ti.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Having faith and a good conscience, which some rejecting have made shipwreck concerning the faith:"
+    },
+    {
+      "id": "1ti.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Of whom is Hymenaeus and Alexander: whom I have delivered up to Satan, that they may learn not to blaspheme."
+    },
+    {
+      "id": "1ti.2",
+      "type": "chapter",
+      "text": "Chapter 2"
+    },
+    {
+      "id": "1ti.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "I desire, therefore, first of all, that supplications, prayers, intercessions, and thanksgivings be made for all men:"
+    },
+    {
+      "id": "1ti.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "For kings, and for all who are in high station, that we may lead a quiet and a peaceable life, in all piety and chastity."
+    },
+    {
+      "id": "1ti.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "For this is good and acceptable in the sight of God, our Saviour,"
+    },
+    {
+      "id": "1ti.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Who will have all men to be saved, and to come to the knowledge of the truth."
+    },
+    {
+      "id": "1ti.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "For there is one God, and one mediator of God and men, the man Christ Jesus:"
+    },
+    {
+      "id": "1ti.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Who gave himself a redemption for all, a testimony in due times:"
+    },
+    {
+      "id": "1ti.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Whereunto I am appointed a preacher, and an apostle, (I say the truth, I lie not) a doctor of the Gentiles in faith and truth."
+    },
+    {
+      "id": "1ti.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "I will, therefore, that men pray in every place, lifting up pure hands, without anger and contention."
+    },
+    {
+      "id": "1ti.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "In like manner women also in decent apparel, adorning themselves with modesty and sobriety, not with plaited hair, or gold, or pearls, or costly attire:"
+    },
+    {
+      "id": "1ti.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "But as it becometh women professing piety, by good works."
+    },
+    {
+      "id": "1ti.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Let the women learn in silence, with all subjection."
+    },
+    {
+      "id": "1ti.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "But I permit not a woman to teach, nor to use authority over the man: but to be in silence."
+    },
+    {
+      "id": "1ti.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "For Adam was first formed, then Eve:"
+    },
+    {
+      "id": "1ti.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "And Adam was not seduced, but the woman being seduced was in the transgression."
+    },
+    {
+      "id": "1ti.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Yet she shall be saved by bearing children, if she continue in faith, and love, and sanctification with sobriety."
+    },
+    {
+      "id": "1ti.3",
+      "type": "chapter",
+      "text": "Chapter 3"
+    },
+    {
+      "id": "1ti.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "A faithful saying: if a man desire the office of a bishop, he desireth a good work."
+    },
+    {
+      "id": "1ti.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "It behoveth, therefore, a bishop to be blameless, the husband of one wife, sober, prudent, of good behaviour, chaste, given to hospitality, a teacher,"
+    },
+    {
+      "id": "1ti.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Not given to wine, no striker, but modest; not quarrelsome, not covetous, but"
+    },
+    {
+      "id": "1ti.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "One that ruleth well his own house, having his children in subjection with all chastity."
+    },
+    {
+      "id": "1ti.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "But if a man know not how to rule his own house, how shall he take care of the church of God?"
+    },
+    {
+      "id": "1ti.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Not a neophyte: lest being puffed up with pride, he fall into the judgment of the devil."
+    },
+    {
+      "id": "1ti.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Moreover he must have a good testimony from them who are without, lest he fall into reproach and into the snare of the devil."
+    },
+    {
+      "id": "1ti.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Deacons in like manner chaste, not double-tongued, not given to much wine, not greedy of filthy lucre:"
+    },
+    {
+      "id": "1ti.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Holding the mystery of faith in a pure conscience."
+    },
+    {
+      "id": "1ti.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "And let these also first be proved: and so let them minister, having no crime."
+    },
+    {
+      "id": "1ti.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "The women in like manner chaste, not slanderers, but sober, faithful in all things."
+    },
+    {
+      "id": "1ti.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Let deacons be the husbands of one wife: who rule well their children, and their own houses."
+    },
+    {
+      "id": "1ti.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "For they that have ministered well, shall purchase to themselves a good degree, and much confidence in the faith, which is in Christ Jesus."
+    },
+    {
+      "id": "1ti.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "These things I write to thee, hoping that I shall come to thee shortly."
+    },
+    {
+      "id": "1ti.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "But if I tarry long, that thou mayest know how thou oughtest to behave thyself in the house of God, which is the church of the living God, the pillar and ground of the truth."
+    },
+    {
+      "id": "1ti.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "And evidently great is the mystery of piety, which was manifested in the flesh, was justified in the spirit, appeared to Angels, hath been preached to the Gentiles, is believed in the world, is taken up in glory."
+    },
+    {
+      "id": "1ti.4",
+      "type": "chapter",
+      "text": "Chapter 4"
+    },
+    {
+      "id": "1ti.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Now the Spirit manifestly saith, that in the last times some shall depart from the faith, giving heed to spirits of error, and doctrines of devils,"
+    },
+    {
+      "id": "1ti.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Speaking lies in hypocrisy, and having their conscience seared,"
+    },
+    {
+      "id": "1ti.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Forbidding to marry, to abstain from meats, which God hath created to be received with thanksgiving by the faithful, and by them that have known the truth."
+    },
+    {
+      "id": "1ti.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "For every creature of God is good, and nothing to be rejected that is received with thanksgiving:"
+    },
+    {
+      "id": "1ti.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "For it is sanctified by the word of God and prayer."
+    },
+    {
+      "id": "1ti.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Proposing these things to the brethren, thou shalt be a good minister of Christ Jesus, nourished up in the words of faith, and of the good doctrine which thou hast attained."
+    },
+    {
+      "id": "1ti.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "But avoid foolish and old wives' fables: and exercise thyself to piety."
+    },
+    {
+      "id": "1ti.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "For bodily exercise is profitable to little: but piety is profitable to all things, having promise of the life that now is, and of that which is to come."
+    },
+    {
+      "id": "1ti.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "A faithful saying and worthy of all acceptation."
+    },
+    {
+      "id": "1ti.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "For we labor for this, and are reviled, because we hope in the living God, who is the Saviour of all men, especially of the faithful."
+    },
+    {
+      "id": "1ti.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "These things command, and teach."
+    },
+    {
+      "id": "1ti.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Let no man despise thy youth, but be thou an example of the faithful, in word, in conversation, in charity, in faith, in chastity."
+    },
+    {
+      "id": "1ti.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Till I come, attend to reading, to exhortation, and to doctrine."
+    },
+    {
+      "id": "1ti.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Neglect not the grace which is in thee, which was given thee by prophecy, with imposition of the hands of the priesthood."
+    },
+    {
+      "id": "1ti.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Meditate upon these things: be wholly in these things: that thy proficiency may be manifest to all."
+    },
+    {
+      "id": "1ti.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Attend to thyself and to doctrine: be earnest in them. For in doing this thou shalt both save thyself and them that hear thee."
+    },
+    {
+      "id": "1ti.5",
+      "type": "chapter",
+      "text": "Chapter 5"
+    },
+    {
+      "id": "1ti.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "An ancient man rebuke not, but entreat him as a father; young men, as brethren:"
+    },
+    {
+      "id": "1ti.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Old women, as mothers; young women, as sisters, in all chastity."
+    },
+    {
+      "id": "1ti.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Honour widows, who are widows indeed."
+    },
+    {
+      "id": "1ti.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "But if any widow have children, or grandchildren, let her learn first to govern her own house, and to make a return of duty to her parents: for this is acceptable before God."
+    },
+    {
+      "id": "1ti.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "But she that is a widow indeed, and desolate, let her hope in God, and continue in supplications and prayers night and day."
+    },
+    {
+      "id": "1ti.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "For she that liveth in pleasures, is dead while she is living."
+    },
+    {
+      "id": "1ti.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "And this give in charge, that they may be blameless."
+    },
+    {
+      "id": "1ti.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "But if any man have not care of his own, and especially of those of his house, he hath denied the faith, and is worse than an infidel."
+    },
+    {
+      "id": "1ti.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Let a widow be chosen, not under threescore years of age, who hath been the wife of one husband."
+    },
+    {
+      "id": "1ti.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Having testimony for her good works, if she have educated children, if she have exercised hospitality, if she have washed the saints' feet, if she have ministered to them that suffer tribulation, if she have diligently followed every good work."
+    },
+    {
+      "id": "1ti.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "But the younger widows avoid: For when they have grown wanton in Christ, they will marry:"
+    },
+    {
+      "id": "1ti.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Having damnation, because they have made void their first faith."
+    },
+    {
+      "id": "1ti.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "And withal being idle, they learn to go about from house to house: not only idle, but tattlers also, and inquisitive, speaking things which they ought not."
+    },
+    {
+      "id": "1ti.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "I will, therefore, that the younger should marry, bear children, be mistresses of families, give no occasion to the adversary to speak evil."
+    },
+    {
+      "id": "1ti.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "For some are already turned aside after Satan."
+    },
+    {
+      "id": "1ti.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "If any of the faithful have widows, let him relieve them, and let not the church be burthened: that there may be sufficient for them who are widows indeed."
+    },
+    {
+      "id": "1ti.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Let the priests who rule well, be esteemed worthy of double honour: especially they who labour in the word and doctrine."
+    },
+    {
+      "id": "1ti.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "For the Scripture saith: Thou shalt not muzzle the ox that treadeth out the corn. And: The labourer is worthy of his hire."
+    },
+    {
+      "id": "1ti.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Against a priest receive not an accusation, but under two or three witnesses."
+    },
+    {
+      "id": "1ti.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Them that sin reprove before all: that the rest also may have fear."
+    },
+    {
+      "id": "1ti.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "I charge thee, before God, and Christ Jesus, and the elect Angels, that thou observe these things without prejudice, doing nothing by declining to either side."
+    },
+    {
+      "id": "1ti.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Impose not hands lightly upon any man, neither be partaker of other men's sins. Keep thyself chaste."
+    },
+    {
+      "id": "1ti.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Do not still drink water, but use a little wine for thy stomach's sake, and thy frequent infirmities."
+    },
+    {
+      "id": "1ti.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Some men's sins are manifest, going before to judgment: and some men they follow after."
+    },
+    {
+      "id": "1ti.5.25",
+      "type": "verse",
+      "num": 25,
+      "text": "In like manner also good deeds are manifest; and they that are otherwise cannot be hid."
+    },
+    {
+      "id": "1ti.6",
+      "type": "chapter",
+      "text": "Chapter 6"
+    },
+    {
+      "id": "1ti.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Whosoever are servants under the yoke, let them count their masters worthy of all honour, lest the name and doctrine of the Lord be blasphemed."
+    },
+    {
+      "id": "1ti.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "But they who have believing masters, let them not despise them, because they are brethren: but serve them the rather, because they are faithful and beloved, who are partakers of the benefit. These things teach, and exhort."
+    },
+    {
+      "id": "1ti.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "If any man teach otherwise, and consent not to the sound words of our Lord Jesus Christ, and to that doctrine which is according to piety:"
+    },
+    {
+      "id": "1ti.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "He is proud, knowing nothing, but sick about questions and strifes of words: from which arise envies, contentions, blasphemies, evil suspicions,"
+    },
+    {
+      "id": "1ti.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Conflicts of men corrupted in mind, and who are destitute of the truth, supposing gain to be piety."
+    },
+    {
+      "id": "1ti.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "But piety with sufficiency, is great gain."
+    },
+    {
+      "id": "1ti.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "For we brought nothing into this world: and certainly we can carry nothing out."
+    },
+    {
+      "id": "1ti.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "But having food, and wherewith to be covered, with these we are content."
+    },
+    {
+      "id": "1ti.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "For they who wish to become rich, fall into temptation, and into the snare of the devil, and into many unprofitable and hurtful desires, which drown men in destruction and perdition."
+    },
+    {
+      "id": "1ti.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "For covetousness is the root of all evils; which some desiring, have erred from the faith, and have entangled themselves in many sorrows."
+    },
+    {
+      "id": "1ti.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "But thou, O man of God, fly these things: and pursue justice, piety, faith, charity, patience, meekness."
+    },
+    {
+      "id": "1ti.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Fight the good fight of faith, lay hold on eternal life whereunto thou art called, and hast confessed a good confession before many witnesses."
+    },
+    {
+      "id": "1ti.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "I charge thee before God, who quickeneth all things, and before Christ Jesus, who gave testimony under Pontius Pilate, a good confession:"
+    },
+    {
+      "id": "1ti.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "That thou keep the commandment without spot, blameless, unto the coming of our Lord Jesus Christ:"
+    },
+    {
+      "id": "1ti.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Which in his times he shall shew, who is the Blessed and only Mighty, the King of kings, and Lord of lords:"
+    },
+    {
+      "id": "1ti.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Who only hath immortality, and inhabiteth light inaccessible, whom no man hath seen, nor can see: to whom be honour and empire everlasting. Amen."
+    },
+    {
+      "id": "1ti.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Charge the rich of this world not to be high-minded, nor to hope in uncertain of riches, but in the living God (who giveth us abundantly all things to enjoy)"
+    },
+    {
+      "id": "1ti.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "To do good, to be rich in good works, to distribute readily, to communicate."
+    },
+    {
+      "id": "1ti.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "To lay up in store for themselves a good foundation against the time to come, that they may obtain true life."
+    },
+    {
+      "id": "1ti.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "O Timothy, keep that which is committed to thy trust, avoiding the profane novelties of words, and oppositions of knowledge falsely so called,"
+    },
+    {
+      "id": "1ti.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Which some promising, have erred concerning the faith. Grace be with thee. Amen."
+    }
+  ]
+}

@@ -1,0 +1,1336 @@
+{
+  "docId": "lam",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "lam.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE LAMENTATION. [I, 1-22.] MALHEUR DE JÉRUSALEM, SES APPELS."
+    },
+    {
+      "type": "heading",
+      "text": "Solitude et deuil (i, 1,2) ; exil (i, 3-5) ; gloire perdue (i, 6, 7) ; châtiment du péché (i, 8-10). Appels de Jérusalem : c’est Yahweh qui la frappe pour ses faute (i, 11-14), qui la livre à l’ennemi sans soutien (i, 15-17). Confession de ses péchés (i,18-20) Que ses ennemis aient leur tour (i, 21, 22) !"
+    },
+    {
+      "id": "lam.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Comment est-elle assise solitaire,\nla cité populeuse !\nElle est devenue comme une veuve,\ncelle qui était grande parmi les nations.\nCelle qui était reine parmi les provinces\na été soumise au tribut.[fn:1]\n\nBETH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. Jérusalem est représentée comme une princesse devenue pauvre et veuve, assise dans un endroit retiré pour se livrer à son deuil."
+        }
+      ]
+    },
+    {
+      "id": "lam.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Elle pleure amèrement durant la nuit,\net les larmes couvrent ses joues ;\npas un ne la console,\nde tous ses amants ;\ntous ses compagnons l’ont trahie,\nils sont devenus ses ennemis.\n\nGHIMEL."
+    },
+    {
+      "id": "lam.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Juda s’en est allé en exil, misérable,\net condamné à un rude travail ;[fn:1]\nil habite chez les nations,\nsans trouver le repos ;\nses persécuteurs l’ont atteint,\ndans d’étroits défilés.\n\nDALETH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Misérable et condamné à un rude travail</em> ; m. à m., de (latin ex) la misère et de la grandeur du travail. Le sens pourrait être que, déjà malheureux, il a quitté cet état pour un autre plus lamentable encore."
+        }
+      ]
+    },
+    {
+      "id": "lam.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Les chemins de Sion sont dans le deuil,\nparce que nul ne vient plus à ses fêtes ;\ntoutes ses portes sont en ruines,\nses prêtres gémissent,\nses vierges se désolent,\net elle-même est dans l’amertume.\n\nHÉ."
+    },
+    {
+      "id": "lam.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ses oppresseurs ont le dessus,\nses ennemis prospèrent ;\ncar Yahweh l’a affligée,\nà cause de la multitude de ses offenses ;\nses petits enfants s’en sont allés captifs,\ndevant l’oppresseur.\n\nVAV."
+    },
+    {
+      "id": "lam.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et la fille de Sion a perdu\ntoute sa gloire ;\nses princes sont comme des cerfs,\nqui ne trouvent pas de pâture,\net qui s’en vont sans force\ndevant celui qui les poursuit.\n\nZAÏN."
+    },
+    {
+      "id": "lam.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Jérusalem se souvient,\naux jours de son affliction et de sa vie errante,\nde tous ses biens précieux qu’elle possédait,\ndès les jours anciens.\nMaintenant que son peuple est tombé sous la main de l’oppresseur,\net que personne ne vient a son aide,\nses ennemis la voient, et ils rient\nde son chômage.\n\nHETH."
+    },
+    {
+      "id": "lam.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Jérusalem a multiplié ses péchés ;\nc’est pourquoi elle est devenue une chose souillée ;\ntous ceux qui l’honoraient la méprisent,\ncar ils ont vu sa nudité ;\nelle-même pousse des gémissements,\net détourne la face.\n\nTETH."
+    },
+    {
+      "id": "lam.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Sa souillure apparaît sous les pans de sa robe ;\nelle ne songeait pas à sa fin.\nEt elle est tombée d’une manière étrange,\net personne ne la console !\n« Vois, Yahweh, ma misère,\ncar l’ennemi triomphe ! »\n\nJOD."
+    },
+    {
+      "id": "lam.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "L’oppresseur a étendu la main\nsur tous ses trésors ;\ncar elle a vu les nations\nentrer dans son sanctuaire,\nles nations au sujet desquelles tu avais donné cet ordre :\n« Elles n’entreront pas dans ton assemblée. »\n\nCAPH."
+    },
+    {
+      "id": "lam.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Tout son peuple gémit,\ncherchant du pain ;\nils donnent leurs joyaux pour des aliments,\nqui leur rendent la vie.\n« Vois Yahweh et considère\nl’abjection où je suis tombée ! »\n\nLAMED."
+    },
+    {
+      "id": "lam.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "« Ô vous tous, qui passez par le chemin,\nregardez et voyez\ns’il y a une douleur pareille à la douleur\nqui pèse sur moi,\nmoi que Yahweh a frappée,\nau jour de son ardente colère !\n\nMEM."
+    },
+    {
+      "id": "lam.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "« D’en haut il a lancé dans mes os\nun feu qui les dévore ;\nil a étendu un filet devant mes pieds,\nil m’a fait reculer ;\nil m’a jeté dans la désolation,\nje languis tout le jour.\n\nNUN."
+    },
+    {
+      "id": "lam.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "« Le joug de mes iniquités[fn:1] a été lié\ndans sa main ;\nunies en faisceau, elles pèsent sur mon cou ;\nil a fait chanceler ma force.\nLe Seigneur m’a livré à des mains\nauxquelles je ne puis résister.\n\nSAMECH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Les iniquités</em> de Jérusalem, liées en un faisceau par la main du Seigneur, sont un joug accablant sur son cou, comp. <a class=\"xr\" href=\"/bible/isa-5-18\">Is. v, 18</a>."
+        }
+      ]
+    },
+    {
+      "id": "lam.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "« Le Seigneur a enlevé tous les guerriers\nqui étaient au milieu de moi ;\nil a appelé contre moi une armée,\npour écraser mes jeunes hommes ;\nle Seigneur a foulé au pressoir\nla vierge, fille de Juda.\n\nAÏN."
+    },
+    {
+      "id": "lam.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "« C’est pour cela que je pleure,\nque mon œil, mon œil se fond en larmes ;\ncar il n’y a près de moi personne qui me console,\nqui me rende la vie ;\nmes fils sont dans la désolation,\ncar l’ennemi l’emporte. »\n\nPHÉ."
+    },
+    {
+      "id": "lam.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Sion a tendu les mains…\nPersonne qui la console !\nYahweh a mandé contre Jacob\nses ennemis qui l’enveloppent ;[fn:1]\nJérusalem est devenue au milieu d’eux\ncomme une chose souillée.\n\nTSADÉ.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Les ennemis qui l’enveloppent</em> ; à m., autour de lui ses ennemis."
+        }
+      ]
+    },
+    {
+      "id": "lam.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "« Yahweh est vraiment juste,\ncar j’ai été rebelle à ses ordres.\nOh ! écoutez tous, peuples,\net voyez ma douleur :\nmes vierges et mes jeunes gens\nsont allés en exil !\n\nQOPH."
+    },
+    {
+      "id": "lam.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "J’ai appelé mes amants,\nils m’ont trompée ;\nmes prêtres et mes anciens\nont péri dans la ville,\nen cherchant de la nourriture,\npour ranimer leur vie.\n\nRESCH."
+    },
+    {
+      "id": "lam.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "« Regarde, Yahweh, quelle est mon angoisse !\nMes entrailles sont émues ;\nmon cœur est bouleversé au dedans de moi,\nparce que j’ai été bien rebelle.\nAu dehors l’épée tue mes enfants ;\nau dedans, c’est la mort !\n\nSIN."
+    },
+    {
+      "id": "lam.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "« On entend mes gémissements ;\npersonne qui me console !\nTous mes ennemis, en apprenant mon malheur,\nse réjouissent de ce que tu as agi.\nTu feras venir[fn:1] le jour que tu as annoncé,\net ils deviendront tels que moi !\n\nTHAV.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Tu feras venir</em>, ou encore fais donc venir. En hébreu, on a le parfait (tu as fait venir), sans doute le parfait prophétique."
+        }
+      ]
+    },
+    {
+      "id": "lam.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "« Que toute leur méchanceté soit présente devant toi,\npour que tu les traites\ncomme tu m’as traitée moi-même,\nà cause de toutes mes offenses !\nCar mes gémissements sont nombreux,\net mon cœur est malade ! »"
+    },
+    {
+      "id": "lam.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME LAMENTATION. [II, 1-22.] LA RUINE DE JÉRUSALEM."
+    },
+    {
+      "type": "heading",
+      "text": "Yahweh a détruit Jérusalem, ses murs, ses palais (ii, 1-5) ; il n’a pas épargné son sanctuaire (ii, 6-8). Ruine, deuil universel, détresse sans exemple (ii, 9-13). Jérusalem victime des faux prophètes (ii, 14) ; joie de ses ennemis (ii, 14-16) ; Yahweh a réalisé ses menaces (ii, 17) : que Jérusalem fasse monter vers lui sa plainte (ii, 18-22) !"
+    },
+    {
+      "id": "lam.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Comment le Seigneur, dans sa colère, a-t-il couvert d’un nuage\nla fille de Sion ?\nIl a précipité du ciel sur la terre\nla magnificence d’Israël ;\nil ne s’est plus souvenu de l’escabeau de ses pieds,[fn:1]\nau jour de sa colère.\n\nBETH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>L’escabeau de ses pieds</em>, l’arche d’alliance (<a class=\"xr\" href=\"/bible/1ch-36-5\">I Par. xxviii, 2</a> ; <a class=\"xr\" href=\"/bible/psa-98-5\">Ps. xcix, 5</a>)."
+        }
+      ]
+    },
+    {
+      "id": "lam.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Le Seigneur a détruit sans pitié\ntoutes les demeures de Jacob ;\nil a renversé dans sa fureur\nles forteresses de la fille de Juda ;\nil les a jetées par terre ;\nil a profané la royauté et ses princes.\n\nGHIMEL."
+    },
+    {
+      "id": "lam.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Dans l’ardeur de sa colère, il a brisé\ntoute force d’Israël ;\nil a ramené sa droite en arrière,\ndevant l’ennemi ;\nil a allumé dans Jacob comme un feu ardent\nqui dévore de tous côtés.\n\nDALETH."
+    },
+    {
+      "id": "lam.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Il a bandé son arc comme fait un ennemi ;\nsa droite s’est levée comme celle d’un assaillant ;\net il a égorgé tout ce qui charmait les yeux ;\ndans la tente de la fille de Sion,\nil a versé son courroux comme un feu.\n\nHÉ."
+    },
+    {
+      "id": "lam.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Le Seigneur a été comme un ennemi,\nil a détruit Israël ;\nil a détruit tous ses palais,\nabattu ses citadelles ;\nil a amoncelé sur la fille de Sion\ndouleur sur douleur.\n\nVAV."
+    },
+    {
+      "id": "lam.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il a forcé son enclos, comme un jardin ;\nil a détruit son sanctuaire.\nYahweh a fait cesser dans Sion\nsolennités et sabbats ;\ndans l’ardeur de sa colère, il a rejeté avec dédain\nroi et prêtre.\n\nZAÏN."
+    },
+    {
+      "id": "lam.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Le Seigneur a pris en dégoût son autel,\nen abomination son sanctuaire ;\nil a livré aux mains de l’ennemi\nles murs de ses citadelles ;\non a poussé des cris dans la maison de Yahweh,\ncomme en un jour de fête.\n\nHETH."
+    },
+    {
+      "id": "lam.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Yahweh a médité de renverser\nles murs de la fille de Sion ;\nil a étendu le cordeau, il n’a pas retiré\nsa main qu’il ne les eût détruits ;\nil a mis en deuil le mur et l’avant-mur ;\nils gisent tristement ensemble.\n\nTETH."
+    },
+    {
+      "id": "lam.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ses portes sont enfoncées en terre,\nil en a rompu, brisé les barres ;\nson roi et ses princes sont parmi les nations,\nil n’y a plus de loi ;\nmême ses prophètes ne reçoivent plus\nde vision de Yahweh.\n\nJOD."
+    },
+    {
+      "id": "lam.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ils sont assis par terre,\nen silence, les anciens de la fille de Sion ;\nils ont jeté de la poussière sur leur tête,\nils sont vêtus de sacs ;\nelles inclinent leur tête vers la terre,\nles vierges de Jérusalem.\n\nCAPH."
+    },
+    {
+      "id": "lam.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mes yeux se consument dans les larmes,\nmes entrailles sont émues ;\nmon foie[fn:1] se répand sur la terre,\nà cause de la blessure de la fille de mon peuple,\nlorsque enfants et nourrissons tombent en défaillance,\nsur les places de la ville.\n\nLAMED.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Mon foie</em>, siège et organe des émotions violentes."
+        }
+      ]
+    },
+    {
+      "id": "lam.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ils disent à leurs mères :\n« Où y a-t-il du pain et du vin ? »\net ils tombent comme frappés du glaive,\nsur les places de la ville ;\net leur âme expire[fn:1],\nsur le sein de leurs mères.\n\nMEM.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Expire</em> ; litt., se répand."
+        }
+      ]
+    },
+    {
+      "id": "lam.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Que puis-je te dire ?\nQui trouver de semblable à toi,\nfille de Jérusalem ?\nÀ qui te comparer pour te consoler,\nvierge, fille de Sion ?\nCar ta plaie est grande comme la mer :\nqui te guérirait ?\n\nNUN."
+    },
+    {
+      "id": "lam.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tes prophètes ont eu pour toi,\nde vaines et folles visions ;[fn:1]\nils ne t’ont pas dévoilé ton iniquité,\nafin de détourner de toi l’exil ;\nmais ils t’ont donné pour visions des oracles\nde mensonge et de séduction.\n\nSAMECH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>De vaines et folles visions,</em> m. à m. vanité et plâtre (Comp. <a class=\"xr\" href=\"/bible/eze-13-10\">Ezéch. xiii, 10</a>)."
+        }
+      ]
+    },
+    {
+      "id": "lam.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ils battent des mains à ton sujet,\ntous ceux qui passent sur le chemin ;\nils sifflent, ils branlent la tête\nsur la fille de Jérusalem ;\n« Est-ce là cette ville qu’on appelait la parfaite en beauté\nla joie de toute la terre ? »\n\nPHÉ."
+    },
+    {
+      "id": "lam.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ils ouvrent la bouche contre toi,\ntous tes ennemis ;\nils sifflent, ils grincent des dents,\nils disent : « Nous l’avons engloutie !\nC’est là le jour que nous attendions,\nnous y sommes arrivés, nous le voyons ! »[fn:1]\n\nAÏN.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16, 17. Contrairement à l’ordre des lettres dans l’alphabet hébreu, la strophe Phé précédé ici la strophe Aïn. Il en est de même dans plusieurs autres compositions alphabétiques, notamment dans <a class=\"xr\" href=\"/bible/lam-3-1\">Lam. iii, iv</a>."
+        }
+      ]
+    },
+    {
+      "id": "lam.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Yahweh a exécuté ce qu’il avait résolu ;\nil a accompli sa parole,\nqu’il avait prononcée dès les jours anciens ;\nil a détruit sans pitié ;\nil a réjoui l’ennemi à ton sujet,\nil a élevé la corne de tes oppresseurs.\n\nTSADÉ."
+    },
+    {
+      "id": "lam.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Leur cœur crie vers le Seigneur !\nÔ muraille de la fille de Sion,[fn:1]\nlaisse couler, comme un torrent, tes larmes,\nle jour et la nuit ;\nne te donne aucune relâche,\nque ta prunelle n’ait point de repos !\n\nQOPH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Ô muraille de la fille de Sion</em>. Texte douteux, diversement interprété par les versions. Vulg. au sujet des murs de la fille de Sion."
+        }
+      ]
+    },
+    {
+      "id": "lam.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Lève-toi, pousse des cris pendant la nuit,\nau commencement des veilles ;\népanche ton cœur comme de l’eau,\ndevant la face du Seigneur !\nLève tes mains vers lui\npour la vie de tes petits enfants,\nqui tombent en défaillance à cause de la faim,\naux coins de toutes les rues !\n\nRESCH."
+    },
+    {
+      "id": "lam.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "« Vois, Yahweh et considère :\nqui as-tu jamais traité ainsi ?\nQuoi ! des femmes mangent le fruit de leurs entrailles,[fn:1]\nles petits enfants qu’elles chérissent ?\nQuoi ! Ils sont égorgés dans le sanctuaire du Seigneur,\nle prêtre et le prophète !\n\nSIN.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Les petits enfants qu’elles portent dans leurs bras</em> ; Vulg., qui ne mesurent encore qu’un palme."
+        }
+      ]
+    },
+    {
+      "id": "lam.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "« Ils sont couchés par terre dans les rues,\nl’enfant et le vieillard ;\nmes vierges et mes jeunes hommes\nsont tombés par l’épée ;\ntu as égorgé au jour de ta colère,\ntu as immolé sans pitié.\n\nTHAV."
+    },
+    {
+      "id": "lam.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "« Tu as convoqué, comme à un jour de fête,\nmes terreurs de toutes parts ;\nau jour de la colère de Yahweh, il n’y a eu\nni échappé ni fugitif :\nceux que j’avais chéris et élevés,\nmon ennemi les a exterminés ! »"
+    },
+    {
+      "id": "lam.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "TROISIÈME LAMENTATION. [III, 1-66.] PLAINTE, ESPOIR, CONSOLATION."
+    },
+    {
+      "type": "heading",
+      "text": "Plaintes (iii, 1-18). Espoir et résignation (iii, 19-39). Confession des fautes qui ont été la cause de tant de maux (iii, 40-54). Prière en vue de la délivrance (iii, 55-66)."
+    },
+    {
+      "id": "lam.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je suis l’homme qui a vu l’affliction,\nsous la verge de sa fureur.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 1. Dans cette troisième élégie, c’est le prophète qui parle au nom des pieux Israélites. Au point vue de la composition, il faut noter que dans chaque strophe, les trois distiques commencent par la même lettre de l’alphabet."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Il m’a conduit et m’a fait marcher\ndans les ténèbres et non dans la lumière ;"
+    },
+    {
+      "id": "lam.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "contre moi seul il tourne et retourne\nsa main tout le jour.\n\nBETH."
+    },
+    {
+      "id": "lam.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Il a usé ma chair et ma peau,\nil a brisé mes os ;"
+    },
+    {
+      "id": "lam.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Il a bâti contre moi, il m’a environné\nd’amertume et d’ennui."
+    },
+    {
+      "id": "lam.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il m’a fait habiter dans les ténèbres,\ncomme ceux qui sont morts depuis longtemps.\n\nGHIMEL."
+    },
+    {
+      "id": "lam.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Il m’a entouré d’un mur pour que je ne puisse sortir,\nil a rendu lourdes mes chaînes."
+    },
+    {
+      "id": "lam.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Lors même que je crie et que j’implore,\nil ferme tout accès à ma prière."
+    },
+    {
+      "id": "lam.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Il a muré mes chemins avec des pierres de taille,\nil a bouleversé mes sentiers.\n\nDALETH."
+    },
+    {
+      "id": "lam.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Il a été pour moi comme un ours aux aguets,\ncomme un lion dans les embuscades ;"
+    },
+    {
+      "id": "lam.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "il a détourné mes voies et m’a mis en pièces,\nil m’a réduit à l’abandon ;"
+    },
+    {
+      "id": "lam.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "il a bandé son arc et m’a placé\ncomme but à ses flèches.\n\nHÉ."
+    },
+    {
+      "id": "lam.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Il a fait pénétrer dans mes reins\nles fils de son carquois ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Le fils de son carquois</em>, ses flèches."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "je suis la risée de tout mon peuple,[fn:1]\nleur chanson tout le jour ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>La risée de mon peuple</em>, hébr. ’ammi, ou bien, d’après une autre leçon avec le syriaque, ’ammim, de la masse du peuple incrédule (<a class=\"xr\" href=\"/bible/jer-20-7\">Jér. xx, 7</a>)."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "il m’a rassasié d’amertume,\nil m’a abreuvé d’absinthe.\n\nVAV."
+    },
+    {
+      "id": "lam.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et il a fait broyer du gravier à mes dents,[fn:1]\nil m’a enfoncé dans la cendre ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Il a fait broyer du gravier à mes dents</em>. Traduction incertaine d’un texte difficile."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "et mon âme est violemment écartée[fn:1] de la sécurité ;\nj’ai oublié le bonheur ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Et mon âme est écartée</em>. On pourrait aussi traduire et tu écartes mon âme."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et j’ai dit : « Ma force est perdue,\nainsi que mon espérance en Yahweh ! »\n\nZAÏN."
+    },
+    {
+      "id": "lam.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Souviens-toi de mon affliction et de ma souffrance,\nde l’absinthe et de l’amertume !"
+    },
+    {
+      "id": "lam.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Mon âme s’en souvient[fn:1] sans cesse,\net elle est abattue en moi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Mon âme s’en souvient</em>. On pourrait aussi traduire : Souviens-toi de grâce que mon âme est abattue en moi."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Voici ce que je me rappellerai en mon cœur,[fn:1]\net ce pourquoi j’espérerai :\n\nHETH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Ce que je me rappellerai en mon cœur</em>, litt. 'ce que je ramènerai à mon cœur."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "C’est une grâce de Yahweh que nous ne soyons pas anéantis,\ncar ses miséricordes ne sont pas épuisées !"
+    },
+    {
+      "id": "lam.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Elles se renouvellent chaque matin ;\ngrande est ta fidélité !"
+    },
+    {
+      "id": "lam.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "« Yahweh est mon partage, a dit mon âme ;\nc’est pourquoi j’espérerai en lui. »\n\nTETH."
+    },
+    {
+      "id": "lam.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Yahweh est bon pour qui espère en lui,\npour l’âme qui le cherche."
+    },
+    {
+      "id": "lam.3.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Il est bon d’attendre en silence\nla délivrance de Yahweh."
+    },
+    {
+      "id": "lam.3.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Il est bon à l’homme de porter\nle joug dès sa jeunesse.\n\nJOD."
+    },
+    {
+      "id": "lam.3.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Qu’il s’asseye à l’écart, en silence,\nsi Dieu le lui impose !"
+    },
+    {
+      "id": "lam.3.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Qu’il mette sa bouche dans la poussière :[fn:1]\npeut-être y a-t-il de l’espérance !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "29. <em>Qu’il mette sa bouche</em> etc. : qu’il s’humilie profondément devant Dieu, comme on le fait en Orient devant un supérieur."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Qu’il tende la joue à celui qui le frappe ;\nqu’il se rassasie d’opprobre ![fn:1]\n\nCAPH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "30. L’homme soumis à Dieu accepte l’épreuve avec une sorte de satisfaction ; il tend la joue à Dieu qui le frappe."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Car le Seigneur ne rejette pas\nà toujours ;"
+    },
+    {
+      "id": "lam.3.32",
+      "type": "verse",
+      "num": 32,
+      "text": "mais, s’il afflige, il a compassion,\nselon sa grande miséricorde ;"
+    },
+    {
+      "id": "lam.3.33",
+      "type": "verse",
+      "num": 33,
+      "text": "car ce n’est pas de bon cœur qu’il humilie,\net qu’il afflige les enfants des hommes.\n\nLAMED."
+    },
+    {
+      "id": "lam.3.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Quand on foule aux pieds\ntous les captifs du pays,"
+    },
+    {
+      "id": "lam.3.35",
+      "type": "verse",
+      "num": 35,
+      "text": "quand on fait fléchir le droit d’un homme,\nà la face du Très-Haut,"
+    },
+    {
+      "id": "lam.3.36",
+      "type": "verse",
+      "num": 36,
+      "text": "quand on fait tort à quelqu’un dans sa cause,\nle Seigneur ne le verrait donc pas !\n\nMEM."
+    },
+    {
+      "id": "lam.3.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Qui a parlé, et la chose s’est faite,\nsans que le Seigneur l’ait commandé ?"
+    },
+    {
+      "id": "lam.3.38",
+      "type": "verse",
+      "num": 38,
+      "text": "N’est-ce pas de la bouche du Très-Haut que procèdent\nles maux et les biens ?"
+    },
+    {
+      "id": "lam.3.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Pourquoi l’homme se plaindrait-il tant qu’il vit ?\nQue chacun se plaigne de ses péchés ![fn:1]\n\nNUN.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "39. D’autres : <em>Pourquoi un homme se plaindrait-il, tant qu’il vit, chacun au sujet du châtiment de ses péchés</em>."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Examinons nos voies et scrutons-les,\net retournons à Yahweh."
+    },
+    {
+      "id": "lam.3.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Élevons nos cœurs, avec nos mains,\nvers Dieu dans les cieux :[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "41. <em>Avec nos mains</em>, litt. vers nos mains : que nos sentiments suivent nos gestes extérieurs !"
+        }
+      ]
+    },
+    {
+      "id": "lam.3.42",
+      "type": "verse",
+      "num": 42,
+      "text": "« Nous, nous avons péché, nous avons été rebelles ;\ntoi, tu n’as pas pardonné. »\n\nSAMECH."
+    },
+    {
+      "id": "lam.3.43",
+      "type": "verse",
+      "num": 43,
+      "text": "« Tu t’es enveloppé dans ta colère, et tu nous as poursuivis ;\ntu as tué sans épargner ;"
+    },
+    {
+      "id": "lam.3.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Tu t’es couvert d’une nuée,\nafin que la prière ne passe point ;"
+    },
+    {
+      "id": "lam.3.45",
+      "type": "verse",
+      "num": 45,
+      "text": "tu as fait de nous des balayures et un rebut,\nau milieu des peuples. »\n\nPHÉ."
+    },
+    {
+      "id": "lam.3.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Ils ouvrent la bouche contre nous,\ntous nos ennemis.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "46-48. Même remarque que pour <a class=\"xr\" href=\"/bible/lam-2-16\">Lam. ii, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.47",
+      "type": "verse",
+      "num": 47,
+      "text": "La frayeur et la fosse ont été notre part,[fn:1]\nainsi que la dévastation et la ruine.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "47. <em>Notre part</em>, litt. pour nous."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.48",
+      "type": "verse",
+      "num": 48,
+      "text": "Mon œil se fond en un ruisseau de larmes,\nà cause de la ruine de la fille de mon peuple.\n\nAÏN."
+    },
+    {
+      "id": "lam.3.49",
+      "type": "verse",
+      "num": 49,
+      "text": "Mon œil pleure et ne cesse point,\nparce qu’il n’y a pas de répit,"
+    },
+    {
+      "id": "lam.3.50",
+      "type": "verse",
+      "num": 50,
+      "text": "jusqu’à ce qu’il regarde et voie,\nYahweh, du haut des cieux.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "50. C’est Yahweh qui est sujet de ce membre de phrase."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.51",
+      "type": "verse",
+      "num": 51,
+      "text": "Mon œil fait mal à mon âme,[fn:1]\nà cause de toutes les filles de ma ville.\n\nTSADÉ.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "51. <em>Fait mal à mon âme</em>, me fait mal."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.52",
+      "type": "verse",
+      "num": 52,
+      "text": "Ils m’ont donné la chasse comme a un passereau,\nceux qui me haïssent sans cause."
+    },
+    {
+      "id": "lam.3.53",
+      "type": "verse",
+      "num": 53,
+      "text": "Ils ont voulu anéantir ma vie dans la fosse,\net ils ont jeté une pierre sur moi.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "53. <em>Une pierre sur moi</em>, pour termer l’ouverture de la fosse."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.54",
+      "type": "verse",
+      "num": 54,
+      "text": "Les eaux montaient au-dessus de ma tête ;\nje disais : « Je suis perdu ! »\n\nQOPH."
+    },
+    {
+      "id": "lam.3.55",
+      "type": "verse",
+      "num": 55,
+      "text": "J’ai invoqué ton nom, Yahweh,\nde la fosse profonde ;"
+    },
+    {
+      "id": "lam.3.56",
+      "type": "verse",
+      "num": 56,
+      "text": "tu as entendu ma voix : « Ne ferme point ton oreille\nà mes soupirs, à mes cris ! »"
+    },
+    {
+      "id": "lam.3.57",
+      "type": "verse",
+      "num": 57,
+      "text": "Tu t’es approché, au jour où je t’ai invoqué,\net tu as dit : « Ne crains point ! »\n\nRESCH."
+    },
+    {
+      "id": "lam.3.58",
+      "type": "verse",
+      "num": 58,
+      "text": "Seigneur tu as pris en main ma cause,[fn:1]\ntu m’as sauvé la vie.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "58. <em>Tu as pris en main ma cause</em> ; m. à m., tu as plaidé les procès de mon âme."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.59",
+      "type": "verse",
+      "num": 59,
+      "text": "Tu as vu, Yahweh, la violence qu’ils me font ;\nfais-moi justice !"
+    },
+    {
+      "id": "lam.3.60",
+      "type": "verse",
+      "num": 60,
+      "text": "Tu as vu toute leur rancune,\ntous leurs complots contre moi.\n\nSIN."
+    },
+    {
+      "id": "lam.3.61",
+      "type": "verse",
+      "num": 61,
+      "text": "Tu as entendu leurs outrages, Yahweh,\ntous leurs complots contre moi,"
+    },
+    {
+      "id": "lam.3.62",
+      "type": "verse",
+      "num": 62,
+      "text": "les propos de mes adversaires et ce qu’ils méditent\n, contre moi tout le jour."
+    },
+    {
+      "id": "lam.3.63",
+      "type": "verse",
+      "num": 63,
+      "text": "Quand ils s’asseyent ou qu’ils se lèvent, regarde :\nje suis l’objet de leurs chansons.\n\nTHAV."
+    },
+    {
+      "id": "lam.3.64",
+      "type": "verse",
+      "num": 64,
+      "text": "Tu leur rendras, Yahweh, ce qu’ils méritent,\nselon l’œuvre de leurs mains ;"
+    },
+    {
+      "id": "lam.3.65",
+      "type": "verse",
+      "num": 65,
+      "text": "Tu leur donneras l’aveuglement[fn:1] du cœur ;\nta malédiction sera pour eux.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "65. <em>L’aveuglement</em>, litt. le recouvrement comme par un voile épais qui empêche de voir."
+        }
+      ]
+    },
+    {
+      "id": "lam.3.66",
+      "type": "verse",
+      "num": 66,
+      "text": "Tu les poursuivras avec colère et tu les extermineras,\nde dessous les cieux de Yahweh !"
+    },
+    {
+      "id": "lam.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "QUATRIÈME LAMENTATION. [IV, 1-22.] CALAMITÉS DES DERNIERS JOURS DU SIÈGE."
+    },
+    {
+      "type": "heading",
+      "text": "La misère extrême (iv, 1-10). Colère de Yahweh : responsabilité des prêtres et des prophètes (iv, 11-16) Pas de secours humain (iv, 17-20). Joie d’Édom ; il aura son tour (iv, 21, 22)."
+    },
+    {
+      "id": "lam.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Comment l’or s’est-il terni,\nl’or pur s’est-il altéré,\nles pierres sacrées ont-elles été dispersées,\nau coin de toutes les rues ?[fn:1]\n\nBETH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV. Tandis que les trois premières lamentations se composaient de strophes de trois distiques chacune, la quatrième est faite de strophes de deux distiques seulement."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Les plus nobles fils de Sion,\nestimés au poids de l’or fin,\ncomment ont-ils été comptés pour des vases de terre,\nouvrage des mains d’un potier ?\n\nGHIMEL."
+    },
+    {
+      "id": "lam.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Même les chacals présentent les mamelles,\net allaitent leurs petits ;\nla fille de mon peuple est devenue cruelle,[fn:1]\ncomme les autruches dans le désert.\n\nDALETH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Cruelle </em> : les femmes juives, pendant le siège, ne pouvaient plus nourrir leurs enfants."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "La langue du nourrisson s’attache\nà son palais, à cause de la soif ;\nles petits enfants demandent du pain,\net personne ne leur en donne.\n\nHÉ."
+    },
+    {
+      "id": "lam.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ceux qui se nourrissaient de mets délicats\ntombent d’inanition dans les rues ;\nceux qu’on portait sur la pourpre\nembrassent le fumier.\n\nVAV."
+    },
+    {
+      "id": "lam.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et l’iniquité de la fille de mon peuple a été plus grande\nque le péché de Sodome,\nqui fut renversée en un instant,\nsans que des mains se levassent contre elle.\n\nZAÏN."
+    },
+    {
+      "id": "lam.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ses princes[fn:1] surpassaient la neige en éclat,\nle lait en blancheur ;\nleur corps était plus vermeil que le corail,\nleur figure était un saphir.\n\nHETH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Ses princes</em> (hébr., nazir, couronné, séparé). Les princes et les nobles, et, par suite aussi, les prêtres. — <em>Leur corps</em>, litt os, la partie pour le tout. — <em>Leur figure</em> ; le sens du mot hébreu est douteux et imprécis."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Leur aspect est plus sombre que le noir même ;\non ne les reconnaît plus dans les rues ;\nleur peau est collée à leurs os,\nelle est sèche comme du bois.\n\nTETH."
+    },
+    {
+      "id": "lam.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Plus heureuses sont les victimes de l’épée\nque les victimes de la faim,\nqui s’épuisent lentement, blessées,\nfaute des produits des champs !\n\nJOD."
+    },
+    {
+      "id": "lam.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Des femmes compatissantes[fn:1] ont de leurs mains\nfait cuire leurs enfants ;\nils leur ont servi de nourriture,\ndans le désastre de la fille de mon peuple.\n\nCAPH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Des femmes compatissantes</em>, ordinairement pleines de tendresse ; cette épithète a pour but de faire ressortir l’horreur de cette situation. Comp ii, 20."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Yahweh a épuisé sa fureur ;\nil a répandu l’ardeur de sa colère,\net a allumé dans Sion un feu\nqui en a dévoré les fondements.\n\nLAMED."
+    },
+    {
+      "id": "lam.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ils ne croyaient pas, les rois de la terre,\nni tous les habitants du monde,\nque l’adversaire, l’ennemi entrerait\ndans les portes de Jérusalem.\n\nMEM."
+    },
+    {
+      "id": "lam.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "C’est à cause des péchés de ses prophètes,\ndes iniquités de ses prêtres,\nqui répandaient dans son enceinte\nle sang des justes.\n\nNUN."
+    },
+    {
+      "id": "lam.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ils erraient[fn:1] comme des aveugles dans les rues,\nsouillés de sang,\nde sorte qu’on ne pouvait toucher\nleurs vêtements.\n\nSAMECH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Ils erraient</em>, dans les derniers temps du siège et après la prise de la ville, les faux prophètes et les prêtres, pris de remords, maudits du peuple et rejetés de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "« Écartez-vous ![fn:1] Un impur ! » leur criait-on. « Écartez-vous !\nÉcartez-vous ! Ne le touchez pas ! »\nIls erraient, et l’on disait parmi les nations :\n« Qu’ils ne séjournent point ici ! »\n\nPHÉ.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Écartez-vous</em> : en voyant s’avancer un de ces prêtres ou de ces prophètes prévaricateurs, les passants se criaient les uns aux autres : Écartez-vous, c’est un impur ! — <em>Parmi les nations</em> : les païens eux-mêmes ne pouvaient souffrir parmi eux le séjour de ces hommes néfastes."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "La face irritée de Yahweh les a dispersés ;\nil ne les regarde plus.\nL’ennemi n’a eu ni respect pour les prêtres,\nni pitié pour les vieillards.[fn:1]\n\nAÏN.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. Ici encore la strophe Phé précède la strophe Aïn. Comp. <a class=\"xr\" href=\"/bible/lam-2-16\">Lam. ii, 16</a> ; iii, 46-48. — <em>Pour les vieillards</em>. LXX, pour les prophètes."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et nous, nos yeux se consumaient encore\nà attendre un vain secours ;[fn:1]\ndu haut de nos tours, nous regardions\nvers une nation qui ne peut sauver.\n\nTSADÉ.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Un vain secours</em>, particulièrement celui de l’Égypte (<a class=\"xr\" href=\"/bible/jer-36-5\">Jér. xxxvii, 5</a>)."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ils[fn:1] épiaient nos pas,\nnous empêchant de marcher dans nos places.\nNotre fin approche, nos jours sont accomplis ;\noui, notre fin est arrivée !\n\nQOPH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Ils</em> : les Chaldéens, qui avaient élevé des terrasses assez rapprochées de la ville pour pouvoir lancer des flèches et des pierres jusque dans les rues et les places."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ceux qui nous poursuivaient ont été plus légers\nque les aigles du ciel ;\nils nous ont pourchassés sur les montagnes ;\nils nous ont dressé des embûches dans le désert.[fn:1]\n\nRESCH.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. Ceux même qui avaient pu s’échapper de la ville sont tombés entre les mains des Chaldéens. Ainsi Sédécias, dans le désert de Jéricho, Voy. <a class=\"xr\" href=\"/bible/jer-39-5\">Jér. xxxix, 5</a> ; <a class=\"xr\" href=\"/bible/jer-52-8\">lii, 8</a> ; <a class=\"xr\" href=\"/bible/2ki-25-5\">II Rois, xxv, 5</a>. Comp. <a class=\"xr\" href=\"/bible/deu-28-49\">Deut. xxviii, 49</a>."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Le souffle de nos narines,[fn:1] l’oint de Yahweh,\na été pris dans leurs fosses,\nlui dont nous disions : « À son ombre\nnous vivrons parmi les nations. »\n\nSIN.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Le souffle de nos narines, le roi Sédécias, descendant de David, celui dont dépendait l’existence même de la nation, qui était comme le souffle de sa vie."
+        }
+      ]
+    },
+    {
+      "id": "lam.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Réjouis-toi et sois dans l’allégresse, fille d’Édom,\nqui habite au pays de Hus !\nÀ toi aussi passera la coupe ;\ntu t’enivreras et tu te mettras à nu.\n\nTHAV."
+    },
+    {
+      "id": "lam.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Ton iniquité a pris fin, fille de Sion,\nil ne t’enverra[fn:1] plus en exil.\nIl visite ton iniquité, fille d’Édom ;\nil met à découvert tes péchés.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>Il ne t’enverra plus</em>. Il s’agit de Yahweh."
+        }
+      ]
+    },
+    {
+      "id": "lam.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "CINQUIÈME LAMENTATION. [V, 1-22.] PRIÈRE DE JÉRÉMIE, LE PROPHÈTE."
+    },
+    {
+      "type": "heading",
+      "text": "Que Yahweh regarde son peuple malheureux (v, 1), soumis aux étrangers (v, 2-6), las de porter le péché des pères (v, 7-10) ! Tant de maux ont fait cesser toute joie, mais surtout la violation du Temple (v, 11-18). Que Yahweh prenne pitié de son peuple (v, 19-22) !"
+    },
+    {
+      "id": "lam.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Souviens-toi,[fn:1] Yahweh, de ce qui nous est arrivé,\nregarde et vois notre opprobre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V. La Vulgate présente, au début du cinquième poème, un titre. <em>Prière de Jérémie le prophète</em> qui n’existe pas en hébreu ni dans les LXX. — Ce poème, bien qu’il ne soit pas alphabétique comme les précédents, compte autant de distiques qu’il y a de lettres dans l’alphabet."
+        }
+      ]
+    },
+    {
+      "id": "lam.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Notre héritage a passé à des étrangers,\nnos maisons à des inconnus."
+    },
+    {
+      "id": "lam.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Nous sommes orphelins, sans père ;\nnos mères sont comme des veuves."
+    },
+    {
+      "id": "lam.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nous buvons notre eau à prix d’argent,\nle bois ne nous vient que pour un salaire."
+    },
+    {
+      "id": "lam.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Nos persécuteurs[fn:1] nous pressent par derrière ;\nnous sommes épuisés ; plus de repos pour nous.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. ((Nos persécuteurs nous pressent par derrière<em>. M. à m.</em>sur nos cous, nous sommes poursuivis. Peut-être : Le joug sur le cou, etc."
+        }
+      ]
+    },
+    {
+      "id": "lam.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Nous tendons la main vers l’Égypte,\net vers l’Assyrie, pour nous rassasier de pain."
+    },
+    {
+      "id": "lam.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Nos pères ont péché, ils ne sont plus ;\net nous, nous portons leurs iniquités ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Leurs iniquités</em>, la peine de leurs fautes."
+        }
+      ]
+    },
+    {
+      "id": "lam.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Des esclaves dominent sur nous ;\npersonne ne nous délivre de leurs mains."
+    },
+    {
+      "id": "lam.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Nous acquérons notre pain au péril de notre vie ;\ndevant l’épée du désert.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>L’épée du désert</em>, les Arabes pillards, les Bédouins, qui habitent le désert et qui sont toujours prêts à faire des incursions dans le pays dévasté."
+        }
+      ]
+    },
+    {
+      "id": "lam.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Notre peau est brûlante comme un four,\npar suite des ardeurs de la faim.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Notre peau</em> etc. : une fièvre causée par la faim nous consume."
+        }
+      ]
+    },
+    {
+      "id": "lam.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ils ont déshonoré les femmes dans Sion,\nles vierges dans les villes de Juda."
+    },
+    {
+      "id": "lam.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Des chefs ont été pendus par leurs mains ;\nla face des vieillards n’a pas été respectée."
+    },
+    {
+      "id": "lam.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Des adolescents ont porté la meule ;\ndes enfants ont chancelé, chargés de bois."
+    },
+    {
+      "id": "lam.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Les vieillards ont cessé d’aller à la porte ;\nles jeunes gens, de jouer de leur lyre."
+    },
+    {
+      "id": "lam.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "La joie de nos cœurs a cessé,\nnos danses sont changées en deuil."
+    },
+    {
+      "id": "lam.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "La couronne de notre tête est tombée ;\noui, malheur à nous, car nous avons péché !"
+    },
+    {
+      "id": "lam.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Voici pourquoi notre cœur est malade,\npourquoi nos yeux sont obscurcis :"
+    },
+    {
+      "id": "lam.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "c’est parce que la montagne de Sion est désolée,\net que les chacals s’y promènent."
+    },
+    {
+      "id": "lam.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Toi, Yahweh, tu sièges éternellement ;\nton trône subsiste d’âge en âge !"
+    },
+    {
+      "id": "lam.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Pourquoi nous oublierais-tu à jamais,\nnous abandonnerais-tu pour de si longs jours ?"
+    },
+    {
+      "id": "lam.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Fais-nous revenir à toi, Yahweh, et nous reviendrons ;\nrenouvelle nos jours comme autrefois."
+    },
+    {
+      "id": "lam.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Car nous aurais-tu entièrement rejetés,\nserais-tu irrité contre nous sans mesure ?"
+    }
+  ]
+}

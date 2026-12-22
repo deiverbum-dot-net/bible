@@ -1,0 +1,2101 @@
+{
+  "docId": "zec",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "zec.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. [I, I — VIII, 23.] PROPHÉTIES EN RAPPORT AVEC LA RECONSTRUCTION DU TEMPLE."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 1-6 : Appel à la conversion."
+    },
+    {
+      "id": "zec.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Le huitième mois[fn:1], en la deuxième année de Darius, la parole de Yahweh fut adressée à Zacharie, fils de Barachie, petit-fils d’Addo, le prophète, en ces termes :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 1. <em>Le huitième mois</em>, par conséquent entre la deuxième et la troisième prophétie d’Aggée ; le peuple était revenu de l’exil depuis seize ans."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Yahweh a été dans un grand courroux contre vos pères."
+    },
+    {
+      "id": "zec.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et tu leur diras : Ainsi parle Yahweh des armées :\nRevenez à moi, – oracle de Yahweh des armées,\net je reviendrai à vous, – dit Yahweh des armées."
+    },
+    {
+      "id": "zec.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ne soyez pas comme vos pères,\nauxquels ont prêché les premiers prophètes en disant :\n« Ainsi parle Yahweh des armées :\nRevenez donc de vos mauvaises voies,\net de vos mauvaises actions !\n« et qui n’ont pas écouté et ne m’ont pas prêté attention,\n– oracle de Yahweh."
+    },
+    {
+      "id": "zec.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Vos pères, où sont-ils ?\nEt les prophètes, pouvaient-ils vivre éternellement ?"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. i, 7 — vi, 15 : Visions nocturnes : la théocratie nouvelle."
+    },
+    {
+      "type": "heading",
+      "text": "A. Chap. i, 7-17 : Vision des chevaux et des cavaliers. — Date (i, 7). La vision (i, 8-11). Question concernant Jérusalem (i, 12). Réponse de consolation (i, 13-15) ; Jérusalem sera rebâtie et bénie (i, 16, 17)."
+    },
+    {
+      "id": "zec.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mais mes paroles et mes décrets,\ndont j’avais chargé mes serviteurs les prophètes,\nn’ont-ils pas atteint vos pères,\nsi bien qu’ils se sont convertis[fn:1] et ont dit :\n« Comme Yahweh des armées avait résolu d’agir à notre égard,\nselon nos voies et selon nos actions,\nainsi il a agi envers nous. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Se sont convertis</em>, mais trop tard pour leur salut."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Le vingt-quatrième jour du onzième mois, qui est le mois de Sabath[fn:1], en la deuxième année de Darius, la parole de Dieu fut adressée à Zacharie, fils de Barachie, petit-fils d’Addo, le prophète, en ces termes :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Sabath</em> (hébr. Schebal), février-mars. La date donnée en ce vers. et complétée par l’indication « pendant la nuit » du vers. suiv., convient à toutes les visions des chap, i, 8 — vi, 8."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "J’ai eu une vision pendant la nuit : Voici qu’un homme[fn:1] était monté sur un cheval roux, et il se tenait entre des myrtes dans un lieu ombragé, et il y avait derrière lui des chevaux roux, alezans et blancs.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Un homme</em>, un ange suivi de trois groupes de cavaliers dont il est le chef ; ils sont chargés de reconnaître l’état actuel des peuples qui environnent le pays d’Israël (vers. 10), et sont comme le symbole du regard divin qui se promène sur la terre : comp. <a class=\"xr\" href=\"/bible/job-1-7\">Job, i, 7</a> ; <a class=\"xr\" href=\"/bible/job-2-2\">ii, 2</a>. — <em>Entre des myrtes</em>. LXX, au milieu des montagnes de même vers. 10, 11. cheval roux, et il se tenait entre des myrtes dans un lieu ombragé, et il y avait derrière lui des chevaux roux, alezans et blancs."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Je dis[fn:1] : « Que sont ceux-ci, mon seigneur ? » Et l’ange qui parlait avec moi me dit : « Je te ferai voir ce que sont ceux-ci. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Je dis</em> à l’ange qui va servir d’interprète à Zacharie dans tout le cours de ses visions, et qu’il voit déjà présent à côté de lui. — <em>L’ange qui parlait avec moi</em>, ou en moi."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et l’homme qui se tenait entre les myrtes prit la parole et dit : « Ce sont ceux que Yahweh a envoyés pour parcourir la terre. »"
+    },
+    {
+      "id": "zec.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et ils répondirent à l’ange de Yahweh[fn:1] qui se tenait entre les myrtes, et ils dirent : « Nous avons parcouru la terre, et voici que toute la terre est habitée et tranquille. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>L’ange de Yahweh</em>, l’image personnelle du Dieu invisible, qui toutefois s’en distingue (vers. 12). — <em>Toute la terre</em>, les contrées voisines de la Palestine, est en repos : la paix et la tranquillité régnaient partout dans les premières années de Darius, tandis que les villes de Juda étaient encore en ruines."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "L’ange de Yahweh prit la parole et dit : « Yahweh des armées, jusques à quand n’auras-tu pas pitié de Jérusalem et des villes de Juda contre lesquelles tu es irrité voilà soixante-dix ans[fn:1] ? »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Soixante-dix ans</em>, en prenant comme point de départ la destruction complète de Jérusalem (an 588)."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et Yahweh adressa à l’ange qui parlait avec moi de bonnes paroles, des paroles de consolation."
+    },
+    {
+      "id": "zec.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et l’ange qui parlait avec moi me dit : « Proclame ceci : Ainsi parle Yahweh des armées :\nJ’ai été animé d’une grande jalousie\npour Jérusalem et pour Sion ;"
+    },
+    {
+      "id": "zec.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et je suis animé d’un grand courroux\ncontre les nations qui vivent dans l’opulence !\nCar moi, j’étais un peu irrité ;\net elles ont, elles, travaillé à la ruine[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Et elles ont, elles, travaillé à la ruine</em> ; m. à m., et elles ont, elles, aidé, concouru, au mal. Les nations, dépassant ma volonté et se montrant cruelles à l’excès, ont travaillé à la destruction totale d’Israël."
+        }
+      ]
+    },
+    {
+      "id": "zec.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "C’est pourquoi ainsi parle Yahweh :\nJe reviens à Jérusalem avec compassion ;\nma maison y sera rebâtie,\n– oracle de Yahweh des armées,\net le cordeau sera étendu sur Jérusalem."
+    },
+    {
+      "id": "zec.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Proclame encore ceci :\nAinsi parle Yahweh des armées :\nMes villes regorgeront encore de biens,\net Yahweh consolera encore Sion,\net choisira encore Jérusalem. »"
+    },
+    {
+      "id": "zec.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "zec.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je levai les yeux et je vis : Et voici quatre cornes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. <em>Quatre cornes</em>, symbolisant l’ensemble des ennemis d’Israël, venus de tous les côtés, des quatre points de l’horizon."
+        }
+      ]
+    },
+    {
+      "id": "zec.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et je dis à l’ange qui parlait avec moi : « Que sont celles-ci ? » Il me dit : « Ce sont les cornes qui ont dispersé Juda, Israël et Jérusalem. »"
+    },
+    {
+      "id": "zec.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et Yahweh me fit voir quatre forgerons."
+    },
+    {
+      "id": "zec.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et je dis : « Que viennent faire ceux-ci ? » Il répondit en ces termes : « Ce sont là les cornes qui ont dispersé Juda, au point que personne ne levait la tête, et ceux-ci sont venus pour les frapper de terreur, pour abattre les cornes des nations qui ont levé la corne contre le pays de Juda pour le disperser[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Si maintenant la terre est calme (vers. II), l’heure du châtiment des ennemis d’Israël viendra certainement."
+        }
+      ]
+    },
+    {
+      "id": "zec.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Je levai les yeux et je vis : Et voici un homme ayant à la main un cordeau à mesurer[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Un cordeau à mesurer</em> (voy. i, 16), comme pour délimiter l’enceinte de la ville à reconstruire."
+        }
+      ]
+    },
+    {
+      "id": "zec.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et je dis : « Où vas-tu ? » Et il me dit : « Je vais mesurer Jérusalem pour voir quelle en doit être la largeur et quelle en doit être la longueur. »"
+    },
+    {
+      "id": "zec.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et voici que parut l’ange qui parlait avec moi ; et un autre ange apparut, allant à sa rencontre ;"
+    },
+    {
+      "id": "zec.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et il lui dit[fn:1] : « Cours ! Parle à ce jeune homme en ces termes : C’est comme une ville ouverte que sera habitée Jérusalem, tant il y aura en son sein d’hommes et de bêtes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Et il</em> (l’ange interprète) lui (à l’autre ange du vers. 7) dit. — <em>C’est comme une ville ouverte</em>. Jérusalem ne doit pas avoir de murailles qui empêchent son accroissement."
+        }
+      ]
+    },
+    {
+      "id": "zec.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et moi, je serai pour elle, — oracle de Yahweh, — une muraille de feu à l’entour, et je serai en gloire au milieu d’elle."
+    },
+    {
+      "id": "zec.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Holà ! Holà ![fn:1] Fuyez du pays du septentrion,\n— oracle de Yahweh,\ncar je vous ai dispersés aux quatre vents du ciel,\n— oracle de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Holà</em> ! Appel adressé aux Juifs restés à Babylone, pour les engager à rejoindre leurs frères revenus dans leur patrie. Tout le discours qui suit est de l’ange de Yahweh, parlant tantôt comme un seul et même être avec Yahweh, tantôt comme une personne distincte."
+        }
+      ]
+    },
+    {
+      "id": "zec.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Holà ! Sion, sauve-toi,\ntoi qui habites chez la fille de Babylone !"
+    },
+    {
+      "id": "zec.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Car ainsi parle Yahweh des armées :\nPour sa gloire il m’a envoyé vers les nations qui vous ont pillés ;\ncar qui vous touche touche\nla prunelle de son œil."
+    },
+    {
+      "id": "zec.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car voici que j’agite ma main sur elles,\net elles seront un butin pour ceux qui leur sont asservis ;\net vous saurez que Yahweh des armées m’a envoyé."
+    },
+    {
+      "id": "zec.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Pousse des cris de joie et sois dans l’allégresse, fille de Sion ;\ncar voici que je viens et j’habiterai au milieu de toi,\n— oracle de Yahweh."
+    },
+    {
+      "id": "zec.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Beaucoup de nations s’attacheront à Yahweh en ce jour-là,[fn:1]\net elles seront mon peuple ;\net j’habiterai au milieu de toi,\net tu sauras que Yahweh des armées m’a envoyé vers toi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. Conversion des païens au Dieu d’Israël."
+        }
+      ]
+    },
+    {
+      "id": "zec.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Yahweh possédera Juda comme sa portion\nsur la terre sainte,\net il choisira encore Jérusalem."
+    },
+    {
+      "id": "zec.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Que toute chair fasse silence devant Yahweh,\ncar il s’est élevé de sa sainte demeure."
+    },
+    {
+      "id": "zec.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "zec.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Il me fit voir Jésus, le grand prêtre, debout devant l’ange de Yahweh ; et Satan[fn:1] se tenait à sa droite pour lui faire opposition.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. <em>Satan</em>, l’adversaire et l’accusateur. — <em>Se tenait à sa droite</em>, place ordinaire de l’accusateur (<a class=\"xr\" href=\"/bible/psa-108-6\">Ps. cix, 6</a>). — <em>Lui faire opposition</em> : la matière de l’accusation n’est pas indiquée."
+        }
+      ]
+    },
+    {
+      "id": "zec.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et Yahweh dit à Satan : « Que Yahweh te réprime, Satan, que Yahweh te réprime, lui qui a choisi Jérusalem ! Celui-ci n’est-il pas un tison arraché du feu ? »"
+    },
+    {
+      "id": "zec.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Or Jésus était couvert d’habits sales et se tenait devant l’ange."
+    },
+    {
+      "id": "zec.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et l’ange prit la parole et parla à ceux qui se tenaient devant lui, en ces termes : « Ôtez-lui les vêtements sales. » Et il lui dit : « Vois, j’ai fait enlever de dessus toi ton iniquité, et je t’ai revêtu d’habits de fête[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Habits de fête</em>, litt. dont on change (Vulg.), symbole de la pureté restituée au grand prêtre."
+        }
+      ]
+    },
+    {
+      "id": "zec.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et je dis[fn:1] : « Qu’ils lui mettent une tiare pure sur la tête. » Et ils posèrent la tiare pure sur sa tête, et le revêtirent d’habits ; et l’ange de Yahweh se tenait debout.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Je dis</em> ; mieux, avec la Vulg., il dit ; il, l’ange de Yahweh. — <em>Qu’ils lui mettent une tiare</em>, la tiare du grand prêtre portait sur le devant une lame d’or qui le déclarait saint devant Yahweh (<a class=\"xr\" href=\"/bible/exo-28-36\">Exod. xxviii, 36 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "zec.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et l’ange de Yahweh fit à Jésus cette déclaration[fn:1] :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Fit cette déclaration</em> ; litt., adjura Jésus."
+        }
+      ]
+    },
+    {
+      "id": "zec.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ainsi parle Yahweh des armées :\nSi tu marches dans mes voies,\net si tu es fidèle à mon ministère,\ntoi aussi tu gouverneras ma maison,\net tu garderas mes parvis ;\net je te donnerai libre accès\nparmi ceux qui se tiennent ici."
+    },
+    {
+      "id": "zec.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Écoute donc, Jésus, grand prêtre,\ntoi et tes collègues[fn:1] qui siègent devant toi :\n— car ce sont des hommes de présage ;\n— Voici que je vais faire venir mon serviteur Germe.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Tes collègues</em> etc., soit tous les prêtres, soit les chefs des vingt-quatre classes des prêtres (comp. <a class=\"xr\" href=\"/bible/eze-8-16\">Ezéch. viii, 16</a>), formant le collège habituellement présidé par Jésus. — <em>Mon serviteur Germe</em> (hébr. tsémach) : comp. <a class=\"xr\" href=\"/bible/isa-4-2\">Is. iv, 2</a> ; <a class=\"xr\" href=\"/bible/jer-23-5\">Jér. xxiii, 5</a> ; <a class=\"xr\" href=\"/bible/jer-23-15\">xxxiii, 15</a> ; ce nom caractérise le Messie comme le rejeton par excellence de la famille de David, dont il doit opérer le relèvement."
+        }
+      ]
+    },
+    {
+      "id": "zec.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Car voici la pierre[fn:1]\nque j’ai placée devant Jésus ;\nsur cette unique pierre il y a sept yeux ;\nvoici que je vais sculpter sa sculpture,\n— oracle de Yahweh des armées,\net j’enlèverai l’iniquité de ce pays en un seul jour !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>La pierre</em>, la pierre du sommet ou fronton du temple (comp. <a class=\"xr\" href=\"/bible/zec-4-7\">iv, 7</a>), celle qui doit couronner l’édifice enfin achevé ; d’autres, une pierre précieuse de la couronne du roi à venir. — <em>Sur cette unique pierre sept yeux</em>. Ce sont les yeux de Yahweh diriges sur cette pierre, à moins qu’il ne s’agisse des facettes de la pierre précieuse elle-même ou de la sculpture divine dont il est parlé ensuite. — Sculpter sa sculpture : y mettre des ornements pour en relever la beauté. — <em>J’enlèverai l’iniquité</em> : l’œuvre essentielle du Messie. — <em>En un seul jour</em> : allusion au jour où le grand prêtre juif faisait l’expiation de tous les péchés de l’année pour le peuple entier (<a class=\"xr\" href=\"/bible/lev-16-1\">Lév. xvi, 1 sv</a>.). D’autres : en ce même jour."
+        }
+      ]
+    },
+    {
+      "id": "zec.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "En ce jour-là, — oracle de Yahweh des armées,\nvous vous inviterez les uns les autres,\nsous la vigne et sous le figuier."
+    },
+    {
+      "id": "zec.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "E. Chap, iv, 1-14 : Vision du candélabre et des deux oliviers. — La vision (iv, 1-3). Symbolisme des sept lampes (iv, 4-6a, 10b). Digression sur le rôle de Zorobabel (iv, 6b-10a). Symbolisme des deux oliviers (iv, 11-14).[24]"
+    },
+    {
+      "id": "zec.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "L’ange qui parlait avec moi revint, et il me réveilla comme un homme qui se réveille de son sommeil."
+    },
+    {
+      "id": "zec.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et il me dit : « Que vois-tu ? » Je répondis : « J’ai vu, et voici un candélabre tout en or, avec son bassin à son sommet, portant ses sept lampes avec sept conduits pour les lampes qui sont au sommet du candélabre[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Un candélabre</em>, dont les lampes paraissent alimentées par un réservoir qui se trouvait au sommet de la tige centrale."
+        }
+      ]
+    },
+    {
+      "id": "zec.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et deux oliviers sont à côté de lui, l’un à droite du bassin, et l’autre à sa gauche. »"
+    },
+    {
+      "id": "zec.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et je repris la parole et je dis à l’ange qui parlait avec moi : « Que sont ces choses, mon seigneur ? »"
+    },
+    {
+      "id": "zec.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "L’ange qui parlait avec moi me répondit et me dit : « Ne sais-tu pas ce que sont ces choses ? » Je répondis : « Non, mon seigneur. »"
+    },
+    {
+      "id": "zec.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et il reprit et me dit :Ceci est[fn:1] la parole de Yahweh à Zorobabel, savoir : « Ni par une armée, ni par la force, mais par mon Esprit, dit Yahweh des armées.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6b (Ceci est) — 10a (<em>Zorobabel</em>) constituent une parenthèse."
+        }
+      ]
+    },
+    {
+      "id": "zec.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Qui es-tu, grande montagne[fn:1], devant Zorobabel ? Tu seras une plaine. Et il élèvera la pierre du sommet au milieu des acclamations : Grâce, grâce sur elle ! »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Grande montagne</em> : l’œuvre que Zorobabel doit accomplir est comparée à une montagne (comp. <a class=\"xr\" href=\"/bible/mat-21-21\">Matth. xxi, 21</a>), qui, par le secours de l’Esprit de Dieu, va devenir une plaine unie. On pourrait diviser le texte autrement : qui es-tu, grande montagne ? Devant Zorobabel tu seras une plaine : aplanie. — <em>La pierre du sommet, le fronton du temple</em>."
+        }
+      ]
+    },
+    {
+      "id": "zec.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "La parole de Yahweh me fut adressée en ces termes :"
+    },
+    {
+      "id": "zec.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "« Les mains de Zorobabel ont fondé cette maison, et ses mains l’achèveront, et tu sauras que Yahweh des armées m’a envoyé vers vous."
+    },
+    {
+      "id": "zec.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car qui mépriserait le temps des petites choses[fn:1] ? Ils se réjouiront en voyant le fil à plomb dans la main de Zorobabel. »« Ces sept lampes sont les yeux de Yahweh, qui parcourent toute la terre.[fn:2] »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Ceux qui auront vu <em>le temps des petites choses</em>, c’est-à-dire la situation actuelle d’Israël, se réjouiront en voyant entre les mains de Zorobabel le fil à plomb."
+        },
+        {
+          "n": 2,
+          "label": "2",
+          "text": "10b donne la réponse à la question du vers. 4 et explique le sens des sept lampes ; ainsi pensent plusieurs commentateurs."
+        }
+      ]
+    },
+    {
+      "id": "zec.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Je repris la parole et je lui dis : « Que sont ces deux oliviers à la droite du candélabre et à sa gauche ? »"
+    },
+    {
+      "id": "zec.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Je repris une seconde fois la parole et lui dis : « Que sont ces deux grappes d’olivier qui se trouvent auprès des deux entonnoirs d’or d’où l’or découle ? »"
+    },
+    {
+      "id": "zec.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Il me parla en ces termes : « Ne sais-tu pas ce que c’est ? » Je répondis : « Non, mon seigneur. »"
+    },
+    {
+      "id": "zec.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et il me dit : « Ce sont les deux fils de l’onction[fn:1] qui se tiennent près du Seigneur de toute la terre. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Les deux fils de l’onction</em>, les deux oints, les deux représentants du sacerdoce et du pouvoir terrestre, Jésus et Zorobabel. Ce vers. ainsi que le précédent se rattachent au vers. 11."
+        }
+      ]
+    },
+    {
+      "id": "zec.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "F. Chap. v, 1-4 : Vision du rouleau volant.[31]"
+    },
+    {
+      "id": "zec.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je levai de nouveau les yeux et je vis : Et voici un rouleau[fn:1] qui volait.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. <em>Un rouleau</em> : une bande de parchemin étalée dans toute sa longueur et planant dans les airs."
+        }
+      ]
+    },
+    {
+      "id": "zec.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Il me dit : « Que vois-tu ? » Je dis : « Je vois un rouleau qui vole ; sa longueur est de vingt coudées et sa largeur de dix coudées. »"
+    },
+    {
+      "id": "zec.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et il me dit : C’est la malédiction qui sort sur la face de tout le pays ; car, selon ce qui y est écrit[fn:1], quiconque dérobe sera balayé d’ici, et, selon ce qui y est écrit, quiconque jure sera balayé d’ici.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Selon ce qui y est écrit</em> ; m. à m., selon elle."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "G. Chap. v, 5-11 : Vision de l’épha. — L’épha et son symbolisme (v, 5, 6). La femme dans l’épha, son symbolisme (v, 7, 8). L’épha en terre de Sennaar (v, 9-11)."
+    },
+    {
+      "id": "zec.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Je l’ai déchaînée, – oracle de Yahweh des armées, – et elle arrivera à la maison du voleur et à la maison de celui qui jure par mon nom en mentant ; elle se logera au milieu de sa maison et la consumera, le bois et les pierres."
+    },
+    {
+      "id": "zec.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "L’ange qui parlait avec moi parut et me dit : « Lève les yeux et regarde ce qui apparaît. » Je dis : « Qu’est-ce ? »"
+    },
+    {
+      "id": "zec.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il dit : « C’est l’épha[fn:1] qui apparaît ». Et il ajouta : « C’est à cela que s’attache leur regard dans tout le pays. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Epha</em>, trente-huit litres. — <em>C’est à cela</em> etc. ; m. à m., cela est leur oeil, leur regard, dans tout le pays ; le commerce, les affaires, sont leur seule préoccupation. LXX : Cela est leur iniquité (awônâm au lieu de ῾ênâm) dans tout le pays. Après les fautes des individus, l’iniquité nationale."
+        }
+      ]
+    },
+    {
+      "id": "zec.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et voici qu’un disque de plomb fut soulevé, et il y avait une femme assise au milieu de l’épha."
+    },
+    {
+      "id": "zec.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Il dit : « Cette femme[fn:1] est l’improbité. « Et il la repoussa au milieu de l’épha et jeta sur l’ouverture de celui-ci la masse de plomb.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Cette femme</em> personnifie l’improbité. — <em>Il la repoussa</em> : elle doit attendre dans cette prison le châtiment qui va suivre, savoir son expulsion de la terre sainte."
+        }
+      ]
+    },
+    {
+      "id": "zec.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et je levai les yeux, et je vis. Et voici que deux femmes apparurent ; du vent soufflait dans leurs ailes ; elles avaient des ailes pareilles aux ailes de la cigogne. Et elles enlevèrent l’épha entre le ciel et la terre."
+    },
+    {
+      "id": "zec.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Je dis à l’ange qui parlait avec moi : « Où emportent-elles l’épha ? »"
+    },
+    {
+      "id": "zec.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Il me répondit : « Elles l’emportent pour lui bâtir une maison au pays de Sennaar[fn:1] ; et, quand elle aura été fondée, on le placera là en son lieu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Sennaar</em>, ancien nom de la Babylonie (<a class=\"xr\" href=\"/bible/gen-10-10\">Gen. x, 10</a> ; <a class=\"xr\" href=\"/bible/gen-10-2\">xi, 2</a>). — <em>On le (l’épha) placera là en son lieu</em> : symbole d’une captivité permanente dans la terre des Gentils, de l’exclusion définitive de l’assemblée des saints."
+        }
+      ]
+    },
+    {
+      "id": "zec.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "type": "heading",
+      "text": "H. Chap. vi, 1 -8 : Vision des quatre chars. — Description et symbolisme (vi, 1-5). Leur départ vers les quatre régions : ceux qui vont vers le Nord (vi, 6, 8).[37]"
+    },
+    {
+      "id": "zec.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je levai de nouveau les yeux et je vis : Et voici quatre chars sortant d’entre les deux montagnes, et les montagnes étaient des montagnes d’airain."
+    },
+    {
+      "id": "zec.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Au premier char il y avait des chevaux roux, au second char des chevaux noirs,"
+    },
+    {
+      "id": "zec.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "au troisième char des chevaux blancs, et au quatrième char des chevaux tachetés, vigoureux."
+    },
+    {
+      "id": "zec.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Je pris la parole et je dis à l’ange qui parlait avec moi : « Que sont ceux-ci, mon seigneur ? »"
+    },
+    {
+      "id": "zec.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "L’ange répondit et me dit : « Ce sont les quatre vents du ciel[fn:1] qui viennent de se tenir devant le Seigneur de toute la terre. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Les quatre vents du ciel</em>, dont Dieu fait ses messagers et son char, et les exécuteurs de ses jugements."
+        }
+      ]
+    },
+    {
+      "id": "zec.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Le char auquel il y a des chevaux noirs sortit vers le pays du septentrion[fn:1] ; les blancs sortirent après eux, et les tachetés sortirent vers le pays du midi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Le pays du septentrion</em>, peut-être l’Assyrie et la Babylonie. — <em>Le pays du midi</em>, peut-être l’Égypte, la plus ancienne ennemie du peuple de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "zec.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Les coursiers vigoureux sortirent et ils demandèrent à partir pour parcourir la terre. L’ange leur dit : « Allez, parcourez la terre[fn:1] ! « Et ils parcoururent la terre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Parcourir la terre</em>, pour exécuter partout les jugements de Yahweh."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "I. Chap. vi, 9-15 : Acte symbolique : le couronnement du grand prêtre."
+    },
+    {
+      "id": "zec.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et il m’appela et il me parla en ces termes : « Vois, ceux qui sont partis vers le pays du septentrion ont apaisé mon esprit dans le pays du septentrion »."
+    },
+    {
+      "id": "zec.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "La parole de Yahweh me fut adressée en ces termes :"
+    },
+    {
+      "id": "zec.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Prends de la main des exilés[fn:1], de Holdaï, de Tobia et d’Idaïa, – tu iras toi-même en ce jour-là, tu iras dans la maison de Josias, chez qui ils se sont rendus en arrivant de Babylone, –",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. — On traduit aussi : <em>Prends des hommes de l’exil</em>, des familles de Holdaï, de Tobia et d’Idaïa. Les exilés seraient en réalité des rapatriés revenus depuis peu au pays ; les noms propres seraient des noms de famille (Van Hoonacker). Zacharie prendrait ainsi des témoins avant de se rendre chez Josias. — <em>Chez qui ils se sont rendus en arrivant de Babylone</em>. Traduction problématique : Le mot à mot serait plus simplement : qui sont revenus de Babylone. LXX qui est revenu, se rapportant à Josias."
+        }
+      ]
+    },
+    {
+      "id": "zec.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et tu prendras de l’argent et de l’or, et tu feras des couronnes, et tu les poseras sur la tête de Jésus, fils de Josédec, le grand prêtre."
+    },
+    {
+      "id": "zec.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Tu lui parleras en ces termes : Ainsi parle Yahweh des armées : Voici un homme dont le nom est Germe[fn:1] ; il lèvera en son lieu, et il bâtira le temple de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Germe</em> (voir iii, 8). — <em>Il lèvera en son lieu</em> ; litt., de sous lui. D’autres : et il y aura une termination sous lui. Le Germe sera le point de départ nouveau de la lignée messianique."
+        }
+      ]
+    },
+    {
+      "id": "zec.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Il bâtira le temple de Yahweh, et sera revêtu de majesté ; il sera assis en souverain sur son trône, et il sera prêtre sur son trône[fn:1], et entre eux deux il y aura un conseil de paix.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Et il sera prêtre sur son trône</em> ; LXX, Et le prêtre sera à sa droite (du Germe)."
+        }
+      ]
+    },
+    {
+      "id": "zec.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et la couronne[fn:1] sera pour Hélem, pour Tobia, pour Idaïa et pour Hen, fils de Sophonie, en souvenir dans le temple de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Et la couronne</em> ; litt. et les couronnes, avec le verbe au singulier. — <em>Et pour Hen</em>. D’autres voient ici un nom commun : et pour la générosité du fils de Sophonie (LXX)."
+        }
+      ]
+    },
+    {
+      "id": "zec.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Des hommes qui sont au loin viendront et travailleront à la construction du temple de Yahweh, et vous saurez que Yahweh des armées m’a envoyé vers vous. Cela arrivera si vous obéissez fidèlement à la voix de Yahweh."
+    },
+    {
+      "id": "zec.7",
+      "type": "chapter",
+      "label": "7",
+      "text": "Chapitre 7"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. vii, 1 — viii, 23 : Réponse de Yahweh à une consultation touchant les anciens jours de deuil. — La consultation des envoyés de Béthel (vii, 1-3). Réponse divine : on n’a jeûné que pour des motifs personnels (vii, 4-6), suivant en cela les errements condamnés par les prophètes, et qui ont amené le malheur du peuple (vii, 7-14). Mais Yahweh qui aime Sion (viii, 1, 2), y est revenu (viii, 3) ; elle va être repeuplée (viii, 4, 5), son peuple va lui être merveilleusement ramené (viii, 6-8). Changements déjà réalisés depuis la reprise des travaux du Temple (viii, (9-13) : conditions à observer (viii, 14-17). Fin des deuils (viii, 18, 19). Affluence des nations à Jérusalem (viii, 20-23.)[45]"
+    },
+    {
+      "id": "zec.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "La quatrième année du roi Darius, la parole de Yahweh fut adressée à Zacharie, au quatrième jour du neuvième mois, en Casleu."
+    },
+    {
+      "id": "zec.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Béthel avait envoyé Sarasar et Rogommélech, avec ses gens, pour implorer Yahweh,"
+    },
+    {
+      "id": "zec.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "pour parler aux prêtres de la maison de Yahweh des armées et aux prophètes, en ces termes : « Dois-je pleurer au cinquième mois, et faire abstinence, comme j’ai fait depuis tant d’années ?[fn:1] »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Maintenant que Dieu a rendu sa faveur à son peuple, convient-il d’observer les jeûnes commémoratifs de la destruction de Jérusalem ?"
+        }
+      ]
+    },
+    {
+      "id": "zec.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "La parole de Yahweh[fn:1] des armées me fut adressée en ces termes :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>La parole de Yahweh</em> etc. Dieu ne répond qu’indirectement à la question proposée : les cérémonies de deuil n’ont de valeur et d’intérêt que dans la mesure où elles correspondent aux sentiments du cœur, repentir et humiliation."
+        }
+      ]
+    },
+    {
+      "id": "zec.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Parle à tout le peuple du pays et aux prêtres, en ces termes : Quand vous avez jeûné et célébré le deuil au cinquième et au septième mois, et cela depuis soixante-dix ans, est-ce pour moi que vous jeûniez ?"
+    },
+    {
+      "id": "zec.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et quand vous mangez et buvez, n’est-ce pas vous qui mangez et vous qui buvez ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5, 6. Quand vous jeûniez, c’était, non pour m’honorer, mais pour des motifs personnels. Il en était de vos jeûnes comme de vos festins, dans lesquels vous ne recherchez que votre avantage."
+        }
+      ]
+    },
+    {
+      "id": "zec.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "N’y a-t-il pas les paroles qu’a proclamées Yahweh par l’intermédiaire des anciens prophètes, quand Jérusalem était habitée et tranquille, avec ses villes autour d’elle, et que le négéb et la sephélah étaient habités ?"
+    },
+    {
+      "id": "zec.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "La parole de Yahweh fut adressée à Zacharie en ces termes :"
+    },
+    {
+      "id": "zec.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ainsi parlait Yahweh des armées en disant : « Rendez la justice selon la vérité ; pratiquez la miséricorde et la compassion chacun envers son frère ;"
+    },
+    {
+      "id": "zec.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "n’opprimez pas la veuve et l’orphelin, l’étranger et le pauvre, et ne méditez pas l’un contre l’autre le mal dans vos cœurs. »"
+    },
+    {
+      "id": "zec.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mais ils ont refusé d’écouter, ils ont prêté une épaule rebelle et endurci leurs oreilles pour ne pas entendre."
+    },
+    {
+      "id": "zec.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ils ont rendu leur cœur tel que le diamant, pour ne pas entendre la loi et les paroles que Yahweh des armées leur adressait par son Esprit, par l’intermédiaire des anciens prophètes. Aussi y eut-il une violente indignation de la part de Yahweh des armées."
+    },
+    {
+      "id": "zec.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et il arriva : De même qu’il avait appelé sans qu’ils écoutassent, « de même ils appelleront sans que je les écoute, dit Yahweh des armées."
+    },
+    {
+      "id": "zec.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je les disperserai parmi toutes les nations qu’ils ne connaissent pas, et derrière eux le pays restera désolé, sans personne qui passe ou revienne. « D’un pays de délices ils ont fait un désert."
+    },
+    {
+      "id": "zec.8",
+      "type": "chapter",
+      "label": "8",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "zec.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "La parole de Yahweh des armées se fit entendre en ces termes :"
+    },
+    {
+      "id": "zec.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ainsi parle Yahweh des armées : Je suis animé pour Sion d’un grand zèle ; je suis animé pour elle d’une grande fureur."
+    },
+    {
+      "id": "zec.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ainsi parle Yahweh : Je suis revenu à Sion[fn:1] et je veux habiter au milieu de Jérusalem ; Jérusalem sera appelée la ville de vérité, et la montagne de Yahweh des armées, montagne de sainteté.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VIII, 3. <em>Je suis revenu à Sion</em>, après l’avoir quittée : comp. <a class=\"xr\" href=\"/bible/eze-10-18\">Ezéch. x, 18</a> ; <a class=\"xr\" href=\"/bible/eze-11-23\">xi, 23</a> ; <a class=\"xr\" href=\"/bible/eze-43-4\">xliii, 4</a>. Ou bien : Je me suis retourné vers Sion. — Ville de <em>vérité</em> ou de fidélité."
+        }
+      ]
+    },
+    {
+      "id": "zec.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ainsi parle Yahweh des armées : Il y aura de nouveau des vieillards et des femmes âgées assis sur les places de Jérusalem, chacun son bâton à la main, à cause du grand nombre de leurs jours."
+    },
+    {
+      "id": "zec.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Les places de la ville seront remplies de jeunes garçons et de jeunes filles jouant sur ses places."
+    },
+    {
+      "id": "zec.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ainsi parle Yahweh des armées : Si cela paraît merveilleux aux yeux du reste de ce peuple, en ces jours-là, cela sera-t-il merveilleux aussi à mes yeux, — oracle de Yahweh des armées ?"
+    },
+    {
+      "id": "zec.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ainsi parle Yahweh des armées : Voici que je vais délivrer mon peuple du pays de l’orient et du pays du soleil couchant."
+    },
+    {
+      "id": "zec.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je les amènerai et ils habiteront au milieu de Jérusalem ; ils seront mon peuple, et moi je serai leur Dieu, avec vérité et justice."
+    },
+    {
+      "id": "zec.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ainsi parle Yahweh des armées : Que vos mains se fortifient, vous qui entendez en ces jours ces paroles[fn:1] de la bouche des prophètes qui ont parlé au jour où fut fondée la maison de Yahweh des armées, pour que le temple soit rebâti.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Ces paroles</em>, les paroles des prophètes Aggée et Zacharie."
+        }
+      ]
+    },
+    {
+      "id": "zec.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car, avant ces jours-là[fn:1], il n’y avait point de salaire pour les hommes, point de salaire pour le bétail, point de sûreté contre l’ennemi pour ceux qui sortaient et entraient, et j’avais lâché tous les hommes les uns contre les autres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Avant ces jours-là</em> ; voy. <a class=\"xr\" href=\"/bible/hag-1-6\">Agg. i, 6, 9-11</a> ; <a class=\"xr\" href=\"/bible/hag-2-16\">ii, 16-19</a>."
+        }
+      ]
+    },
+    {
+      "id": "zec.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mais maintenant, je ne suis plus, moi, à l’égard du reste de ce peuple comme aux jours d’autrefois, — oracle de Yahweh des armées."
+    },
+    {
+      "id": "zec.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Car la semence prospérera[fn:1], la vigne donnera son fruit, la terre donnera ses produits, les cieux donneront leur rosée, et je mettrai le reste de ce peuple en possession de toutes ces choses.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Car la semence prospérera</em>. Ou bien : car ce sont les semailles de la paix."
+        }
+      ]
+    },
+    {
+      "id": "zec.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et il arrivera : comme vous avez été malédiction parmi les nations, maison de Juda et maison d’Israël, ainsi je vous délivrerai, et vous serez bénédiction ! Ne craignez point, que vos mains se fortifient !"
+    },
+    {
+      "id": "zec.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car ainsi parle Yahweh des armées : Comme J’ai eu le dessein de vous faire du mal lorsque vos pères provoquaient ma colère, dit Yahweh des armées, et que je ne m’en suis pas repenti,"
+    },
+    {
+      "id": "zec.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "ainsi j’ai en ces jours-ci, au contraire, le dessein de faire du bien à Jérusalem et à la maison de Juda ; ne craignez point !"
+    },
+    {
+      "id": "zec.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Voici les paroles que vous observerez : Dites la vérité, chacun à votre prochain ; rendez la justice dans vos portes selon la vérité et pour la paix ;"
+    },
+    {
+      "id": "zec.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "ne méditez pas dans vos cœurs le mal les uns des autres ; et n’aimez pas le faux serment ; car ce sont là toutes choses que je hais, — oracle de Yahweh."
+    },
+    {
+      "id": "zec.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "La parole de Yahweh des armées me fut adressée en ces termes :"
+    },
+    {
+      "id": "zec.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ainsi parle Yahweh des armées : Le jeûne du quatrième mois, le jeûne du cinquième, le jeûne du septième et le jeûne du dixième mois seront changés pour la maison de Juda en réjouissance et en allégresse, et en solennités joyeuses[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. Nous avons ici l’énumération complète des jeûnes commémoratifs de l’exil. Celui du quatrième mois rappelait la prise de Jérusalem par les Chaldéens (quatrième mois de l’an XI de Sédécias). Celui du cinquième mois rappelait la destruction de la Ville Sainte et du Temple par l’armée chaldéenne. Celui du septième mois commémorait le meurtre de Godolias. Celui du dixième mois enfin rappelait le début du siège (dixième mois de l’an IX de Sédécias)."
+        }
+      ]
+    },
+    {
+      "id": "zec.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ainsi parle Yahweh des armées : Il viendra encore des peuples et des habitants d’un grand nombre de villes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20 sv. Conversion future des nations païennes : comp. ii, 15 ; vi, 15."
+        }
+      ]
+    },
+    {
+      "id": "zec.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Les habitants de l’une iront à l’autre, en disant : « Allons, allons implorer Yahweh et chercher Yahweh des armées ! » – « Moi aussi, je veux aller ! »"
+    },
+    {
+      "id": "zec.8.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Des peuples nombreux et de puissantes nations viendront chercher Yahweh des armées à Jérusalem et implorer Yahweh."
+    },
+    {
+      "id": "zec.8.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ainsi parle Yahweh des armées : En ces jours-là, dix hommes de toutes les langues des nations saisiront, oui, saisiront le pan de la robe d’un Juif en disant : Nous voulons aller aussi avec vous, car nous avons appris que Dieu est avec vous. »"
+    },
+    {
+      "id": "zec.9",
+      "type": "chapter",
+      "label": "9",
+      "text": "Chapitre 9"
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE. [IX, 1 — XIV, 21.] AVENIR DES PUISSANCES DU MONDE ET DU ROYAUME DE DIEU."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. ix, 1 — x, 1 : Bénédictions promises à Juda et a Israel. — Châtiment des nations voisines de la Palestine (ix, 1-7). Délivrance de Juda (ix, 8). Le roi humble et pacifique, son œuvre de paix (ix, 9, 10). Yahweh donne à son peuple victoire (ix, 11-16) et prospérité (ix, 17 ; x, 1)."
+    },
+    {
+      "id": "zec.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sentence Parole de Yahweh contre le pays d’Hadrach[fn:1] ;\net à Damas sera son séjour,\n– car Yahweh a l’œil sur les hommes,\net sur toutes les tribus d’Israël ; –",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IX, 1. <em>Hadrach</em> : Dans les inscriptions assyriennes Hatariku, ville et contrée de la Syrie, dans le voisinage du Liban."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et aussi à Hamath, voisine de Damas,\nà Tyr, ainsi qu’à Sidon,\nparce que leur sagesse est grande."
+    },
+    {
+      "id": "zec.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Tyr s’est construit une citadelle[fn:1],\nelle a amassé l’argent comme la poussière,\net l’or comme la boue des rues.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Une citadelle</em> : la nouvelle Tyr, bâtie dans une île à un kilomètre de la côte."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Voici que le Seigneur s’en emparera ;\nil frappera sur mer sa puissance,\net elle-même sera dévorée par le feu."
+    },
+    {
+      "id": "zec.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ascalon le verra et craindra ;\nGaza aussi, et elle se tordra de douleur ;\nAccaron aussi, car son espérance[fn:1] est confondue.\nIl n’y aura plus de roi à Gaza,\net Ascalon ne sera plus habitée.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Son espérance</em>, la ville de Tyr, protection et source de richesses pour ces petites cités."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Un vil étranger[fn:1] s’installera à Azoth,\net je détruirai l’orgueil des Philistins.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Un vil étranger</em>, litt. un bâtard, une population bâtarde."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "J’ôterai son sang de sa bouche, et ses abominations d’entre ses dents ;\net lui aussi sera un reste pour notre Dieu[fn:1] ;\nil sera comme un chef en Juda ;\net Accaron sera comme le Jébuséen.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. La Philistie renoncera aux idoles et sera incorporée au nouveau peuple de Dieu. — <em>Un chef</em>, de tribu, de famille."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je camperai autour de ma maison pour la défendre ;\ncontre toute armée, tout allant et venant ;\net il ne passera plus chez eux d’oppresseur,\ncar maintenant j’ai vu de mes yeux."
+    },
+    {
+      "id": "zec.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Tressaille d’une grande joie, fille de Sion !\nPousse des cris d’allégresse, fille de Jérusalem !\nVoici que ton Roi vient à toi ;\nil est juste, lui, et protégé de Dieu ;\nil est humble ; monté sur un âne[fn:1],\net sur un poulain, petit d’une ânesse.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Sur un âne</em>, par opposition au cheval de guerre (vers. 10) : symbole du caractère pacifique du Roi Messie. Comp. <a class=\"xr\" href=\"/bible/deu-17-16\">Deut. xvii, 16</a> ; <a class=\"xr\" href=\"/bible/isa-2-6\">Is. ii, 6-9</a>. Dans les premiers temps de l’histoire d’Israël, l’âne était la monture des princes et des chefs (<a class=\"xr\" href=\"/bible/jdg-5-10\">Jug. v, 10</a> ; <a class=\"xr\" href=\"/bible/jdg-10-4\">x, 4</a>). Le poulain n’est ici mentionné qu’en vertu du parallélisme synonymique ; ce n’est pas un second animal."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Je retrancherai[fn:1]\nd’Éphraïm les chars de guerre,\net de Jérusalem les chevaux,\net l’arc du combat sera détruit.\nIl parlera de paix aux nations ;\nsa domination s’étendra d’une mer à l’autre,\ndu fleuve jusqu’aux extrémités de la terre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Je retrancherai</em>. Cette 1re pers. suppose une parole du Messie introduite dans le texte d’une façon très abrupte."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Pour toi aussi, à cause du sang de ton alliance[fn:1],\nje retirerai tes captifs de la fosse sans eau.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11 . <em>De l’alliance</em> contractée entre Dieu et Israël au Sinaï, et scellée par le sang d’une victime (<a class=\"xr\" href=\"/bible/exo-24-8\">Exod. xxiv, 8</a>). — <em>La fosse sans eau</em> figure le pays de la captivité où l’on souffre sans périr."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Revenez au lieu fort[fn:1], captifs d’espérance !\nAujourd’hui encore je le déclare :\nje te rendrai au double.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Au lieu fort</em>, au pays d’Israël."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car je bande pour moi Juda,\net sur l’arc je place Ephraïm ;\nj’exciterai tes fils, ô Sion,\ncontre tes fils, ô Javan[fn:1],\net je ferai de toi comme une épée de vaillant.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. Juda et Ephraïm sont un arc et une flèche dans la main de Dieu, qui s’en servira pour vaincre les païens. — <em>Javan</em>, les Grecs."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Yahweh apparaîtra au-dessus d’eux,\nsa flèche partira comme l’éclair ;\nle Seigneur Yahweh sonnera de la trompette,\net s’avancera dans les ouragans du midi."
+    },
+    {
+      "id": "zec.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Yahweh des armées les protégera ;\nIls dévoreront[fn:1], ils fouleront aux pieds les pierres de fronde ;\nIls boiront, ils se démèneront comme pris de vin,\net ils seront remplis comme la coupe des sacrifices,\ncomme les cornes de l’autel.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Ils dévoreront… ils boitant… pris de vin</em>. Texte difficile. — La coupe pleine du sang des victimes, dont on aspergeait les quatre cornes ou angles saillants de l’autel des holocaustes."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Yahweh leur Dieu sera leur salut en ce jour-là,\nle salut du troupeau qui est son peuple ;\nils seront comme des pierres de diadème[fn:1],\nqui brilleront dans son pays.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. Autre verset difficile. — <em>Comme des pierres de diadème</em>, comme les pierres précieuses qui ornent un diadème royal."
+        }
+      ]
+    },
+    {
+      "id": "zec.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Quelle prospérité, quelle beauté que la leur !\nLe froment fera croître les jeunes gens,\net le vin nouveau les vierges."
+    },
+    {
+      "id": "zec.10",
+      "type": "chapter",
+      "label": "10",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "zec.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Demandez à Yahweh de la pluie au printemps.\nC’est Yahweh qui fait les éclairs ;\nil leur donnera une pluie abondante,\nà chacun de l’herbe dans son champ."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. x, 2 — xi, 3 : Contraste entre les malheurs passés et l’avenir brillant du peuple de Dieu. — L’idolâtrie et les mauvais pasteurs, cause des malheurs du peuple (x, 2) ; Yahweh punira les mauvais chefs (x, 3b ; xi, 1-3). Il comblera de bénédictions Juda (x, 3a-6) et Ephraïm (x, 7-12)."
+    },
+    {
+      "id": "zec.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Car les théraphim ont parlé futilité,\net les devins ont eu des visions de mensonge ;\nils débitent de vains songes,\net donnent de fausses consolations.\nC’est pourquoi[fn:1] ils sont partis comme un troupeau ;\nils ont été opprimés, faute de berger.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "X, 2. <em>C’est pourquoi</em>, pour avoir cru à ces vains oracles, les Israélites sont partis en exil. — <em>Faute de berger</em>, de bon guide."
+        }
+      ]
+    },
+    {
+      "id": "zec.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ma colère s’est enflammée contre les bergers[fn:1],\net je châtierai les boucs !\nCar Yahweh des armées visite son troupeau,\nla maison de Juda,\net il en fait son cheval d’honneur dans la bataille.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Bergers</em>, mauvais chefs d’Israël (comp. <a class=\"xr\" href=\"/bible/jer-23-1\">Jér. xxiii, 1 sv</a>. ; <a class=\"xr\" href=\"/bible/eze-34-1\">Ez. xxxiv</a>). — <em>Boucs</em>, les grands (comp. <a class=\"xr\" href=\"/bible/eze-34-17\">Ez. xxxiv, 17 sv</a>.)."
+        }
+      ]
+    },
+    {
+      "id": "zec.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "De lui viendra la troupe,\nde lui le pieu, de lui l’arc de guerre ;\nde lui sortiront tous les chefs ensemble."
+    },
+    {
+      "id": "zec.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ils seront comme des héros,\nfoulant la boue des chemins dans la bataille ;\nils combattront, car Yahweh sera avec eux,\net ils couvriront de honte ceux qui sont montés sur des chevaux."
+    },
+    {
+      "id": "zec.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Je fortifierai la maison de Juda,\net je sauverai la maison de Joseph ;\nje les rétablirai, car j’ai compassion d’eux,\net ils seront comme si je ne les avais pas rejetés.\nCar moi, je suis Yahweh, leur Dieu, et je les exaucerai."
+    },
+    {
+      "id": "zec.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ceux d’Ephraïm seront comme des héros,\net leur cœur sera joyeux comme par le vin ;\nleurs fils le verront et se réjouiront,\net leur cœur tressaillira en Yahweh.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7 sv. Il s’agit surtout d’Ephraïm que désigne déjà, au vers. 6, <em>la maison de Joseph</em>."
+        }
+      ]
+    },
+    {
+      "id": "zec.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je sifflerai après eux,\net je les rassemblerai, car je les ai rachetés,\net ils se multiplieront comme ils s’étaient multipliés[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Et ils se multiplieront comme ils s’étaient multipliés</em>. Ou bien : et ils se multiplieront sans cesse."
+        }
+      ]
+    },
+    {
+      "id": "zec.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quand je les aurai répandus parmi les peuples,\net qu’ils se souviendront de moi dans les pays lointains,\nils vivront avec leurs enfants et ils reviendront."
+    },
+    {
+      "id": "zec.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Je les ramènerai du pays d’Égypte,\net je les rassemblerai d’Assyrie,\net je les ferai venir au pays de Galaad et au Liban,\net il ne se trouvera pas assez d’espace pour eux."
+    },
+    {
+      "id": "zec.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Il passera[fn:1] par la mer, mer de détresse,\nil frappera les flots dans la mer,\net toutes les profondeurs du fleuve seront mises à sec.\nL’orgueil de l’Assyrie sera abattu,\net le sceptre de l’Égypte sera ôté.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Il passera</em> : Yahweh, précédant et guidant son peuple. Images tirées de la sortie d’Égypte (comp. <a class=\"xr\" href=\"/bible/isa-11-11\">Is. xi, 11 sv</a>.). — <em>La mer de détresse</em>. D’autres : la mer, parce qu’il sera à l’étroit. (Van Hoonacker). Le sujet serait alors le peuple."
+        }
+      ]
+    },
+    {
+      "id": "zec.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Je les fortifierai en Yahweh,\net ils marcheront en son nom, – oracle de Yahweh."
+    },
+    {
+      "id": "zec.11",
+      "type": "chapter",
+      "label": "11",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "zec.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ouvre tes portes, Liban,\net que le feu dévore tes cèdres ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XI, 1-3. Ces vers. complètent la description de la désolation, interrompue depuis x, 4 par les promesses."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Lamente-toi, cyprès,\ncar le cèdre est tombé,\nles arbres magnifiques ont été ravagés !\nLamentez-vous, chênes de Basan,\ncar la forêt impénétrable est abattue !"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. xi, 4-17 : Le bon pasteur : l’indocilité du troupeau, cause de ses malheurs. — Thème général, ordre divin (xi, 4-6). Le bon pasteur, sa vigilance pour protéger ses brebis (xi, 7-8a) ; las de ses brebis, il brise sa première houlette et réclame son salaire (xi, 8b-12) ; injurié par ses brebis, il brise sa seconde houlette (xi, 13, 14) Les brebis sous la conduite d’un mauvais pasteur (xi, 15-17)."
+    },
+    {
+      "id": "zec.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "On entend la lamentation des bergers,\nparce que leur gloire est ruinée ;\non entend le rugissement des lionceaux,\ncar ce qui faisait l’orgueil du Jourdain a été ruiné."
+    },
+    {
+      "id": "zec.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ainsi parle Yahweh, mon Dieu : « Sois pasteur du troupeau de carnage[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Le troupeau de carnage</em>, les brebis que des maîtres et des bergers cruels mènent à leur perte, c.-à-d. la nation israélite, chefs et peuple. La parole est adressée au prophète, qui, dans la suite, joue d’abord le rôle du bon berger ; puis, lorsque l’entreprise du bon berger a échoué, devient le mauvais berger."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "que leurs acheteurs tuent impunément, et dont les vendeurs disent : Béni soit Yahweh ! je m’enrichis, – et que leurs bergers n’épargnent point."
+    },
+    {
+      "id": "zec.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car je n’épargnerai plus les habitants du pays, – oracle de Yahweh ; voici que moi-même je livrerai les hommes aux mains les uns des autres et aux mains de leur roi ; ils dévasteront le pays, et je ne délivrerai pas de leur main. »"
+    },
+    {
+      "id": "zec.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Alors je me fis pasteur du troupeau de carnage, et aussi des plus misérables[fn:1] du troupeau. Je pris deux houlettes ; je nommai l’une Grâce, et je nommai l’autre Lien, et je fis paître le troupeau.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Les plus misérables</em>, dont on aurait été tenté de ne pas s’occuper, mais qui furent les plus fidèles au divin pasteur. — <em>Grâce, Lien</em> ; voir vers. 10 et 14."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je retranchai les trois pasteurs[fn:1] en un seul mois.Et je perdis patience avec les brebis, et elles aussi étaient lasses de moi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Les trois pasteurs</em>, les autorités existantes : chefs politiques, prêtres, prophètes. À moins qu’il ne s’agisse d’individualités précises, v. g. de trois rois. — <em>En un seul mois</em> : expression symbolique ; un mois suffit au pasteur pour éprouver la docilité de son troupeau."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et je dis : « Je ne vous paîtrai plus ; que celle qui meurt, meure ; que celle qui disparaît, disparaisse, et que celles qui restent se dévorent les unes les autres ! »"
+    },
+    {
+      "id": "zec.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Je pris ma houlette Grâce et je la brisai, pour rompre mon alliance que j’avais faite avec tous les peuples."
+    },
+    {
+      "id": "zec.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Elle fut brisée en ce jour-là, et ainsi les plus misérables du troupeau, qui faisaient cas de moi[fn:1], connurent que telle était la parole de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Qui faisaient cas de moi</em> ; litt., qui m’observaient."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et je leur dis : « Si vous le trouvez bon, donnez-moi mon salaire ; sinon, n’en faites rien. » Et ils pesèrent mon salaire, trente sicles d’argent[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Trente sicles d’argent</em>, environ quatre-vingt-dix francs de notre monnaie ; c’était le prix d’un esclave (<a class=\"xr\" href=\"/bible/exo-21-32\">Exod. xxi, 32</a>)."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et Yahweh me dit : « Jette-le au potier[fn:1], ce prix magnifique auquel j’ai été estimé par eux ! « Et je pris les trente sicles d’argent et je les jetai dans la maison de Yahweh, au potier.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Jette-le au potier</em>, avec mépris. — <em>Ce prix magnifique</em> : ironie."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je brisai ensuite ma seconde houlette Lien, pour rompre la fraternité entre Juda et Israël[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Suite du départ du bon pasteur : schisme et manque d’unité."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Yahweh me dit : « Prends maintenant l’attirail d’un nouveau pasteur.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. Après avoir repoussé le bon pasteur, Israël vivra désormais sous la conduite de mauvais pasteurs."
+        }
+      ]
+    },
+    {
+      "id": "zec.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car voici que moi-même je vais susciter sur le pays un berger qui n’aura pas souci des brebis qui se perdent, qui ne cherchera pas ce qui est dispersé, qui ne guérira pas celle qui est blessée ; il ne nourrira pas celle qui est saine, il mangera la chair de celle qui est grasse et fendra leur sabot."
+    },
+    {
+      "id": "zec.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Malheur au pasteur de néant qui délaisse le troupeau ! Que le glaive soit sur son bras et sur son œil droit ! Que son bras se dessèche, et que son œil droit s’éteigne ! »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. Condamnation du mauvais pasteur."
+        }
+      ]
+    },
+    {
+      "id": "zec.12",
+      "type": "chapter",
+      "label": "12",
+      "text": "Chapitre 12"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. xii, 1 — xiii, 6 : Victoires d’Israël, sa purification. — En vain les nations assiègent Juda et Jérusalem (xii, 1-3) ; leur déroute (xii, 4). Forts de cette citadelle (xii, 5), les habitants de Juda vont à la conquête (xii, 6). Protection de Yahweh sur le pays et la ville (xii, 7, 8). Sur celle-ci, il répand un esprit de grâce et elle revient vers lui (xii, 9, 10a), repentante de ses fautes (xii, 10b-14). Purification de la ville (xiii, 1) ; plus d’idoles ni de faux prophètes (xiii, 2-6)."
+    },
+    {
+      "id": "zec.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sentence. Parole de Yahweh sur Israël. Oracle de Yahweh\nqui a étendu les cieux et fondé la terre,\net qui a formé l’esprit de l’homme au-dedans de lui :"
+    },
+    {
+      "id": "zec.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Voici que moi, je ferai de Jérusalem un seuil d’ébranlement[fn:1],\npour tous les peuples d’alentour ;\net cela sera aussi pour Juda,\nquand on assiégera Jérusalem.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XII, 2. <em>Un seuil d’ébranlement</em>, foulé et comme ébranlé par les multitudes qui cherchent à s’en emparer. Ou encore : un seuil que les peuples ne pourront franchir sans être ébranlés, pris de vertige. D’autres : une coupe de vertige, d’étourdissement. — <em>Quand on assiégera Jérusalem</em>, ou quand l’angoisse sera sur Jérusalem."
+        }
+      ]
+    },
+    {
+      "id": "zec.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et il arrivera en ce jour-là :\nje ferai de Jérusalem une pierre à soulever[fn:1],\npour tous les peuples ;\nquiconque la soulèvera sera tout meurtri,\net toutes les nations de la terre s’assembleront contre elle.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Jérusalem sera pour la nation qui l’attaquera un fardeau à soulever qui la blessera."
+        }
+      ]
+    },
+    {
+      "id": "zec.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "En ce jour-là, – oracle de Yahweh,\nje frapperai de terreur tous les chevaux,\net de délire leurs cavaliers ;\nj’aurai les yeux ouverts sur la maison de Juda,\nmais je frapperai d’aveuglement tous les chevaux des peuples."
+    },
+    {
+      "id": "zec.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et les chefs de Juda diront en leur cœur :\n« Les habitants de Jérusalem sont une force pour moi,\npar Yahweh des armées, leur Dieu. »"
+    },
+    {
+      "id": "zec.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "En ce jour-là, je ferai des chefs de Juda\ncomme un brasier ardent dans du bois,\ncomme une torche enflammée dans une gerbe ;\net ils dévoreront à droite et à gauche tous les peuples d’alentour,\net Jérusalem restera encore à sa place[fn:1], à Jérusalem.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Restera à sa place</em>, ou sera habitée en son lieu."
+        }
+      ]
+    },
+    {
+      "id": "zec.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Yahweh sauvera les tentes de Juda en premier lieu,\nafin que l’orgueil de la maison de David\net l’orgueil des habitants de Jérusalem\nne s’élève pas au-dessus de Juda.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. Le salut s’effectuant par Dieu seul, aucune portion de la nation n’aura le droit de s’élever au-dessus de l’autre."
+        }
+      ]
+    },
+    {
+      "id": "zec.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "En ce jour-là, Yahweh établira un rempart\nautour des habitants de Jérusalem,\net celui qui chancelle parmi eux sera en ce jour-là comme David,\net la maison de David sera comme Dieu,\ncomme l’ange de Yahweh devant eux."
+    },
+    {
+      "id": "zec.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et il arrivera en ce jour-là :\nJe m’appliquerai à détruire tous les peuples\nqui viendront contre Jérusalem."
+    },
+    {
+      "id": "zec.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et je répandrai sur la maison de David\net sur l’habitant de Jérusalem un esprit de grâce et de supplication,\net ils tourneront les yeux vers moi qu’ils ont transpercé[fn:1].\nEt ils feront le deuil sur lui,\ncomme on fait le deuil sur un fils unique ;\nils pleureront amèrement sur lui, comme on pleure amèrement sur un premier-né.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Qu’ils ont transpercé</em>, hébr. dâqâru. Les LXX ont lu râqâdu, qu’ils ont insulté. On pourrait peut-être diviser autrement le texte : Et ils tourneront les yeux vers moi. Celui qu’ils ont transpercé, ils feront le deuil sur lui…"
+        }
+      ]
+    },
+    {
+      "id": "zec.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "En ce jour-là, le deuil sera grand à Jérusalem,\ncomme le deuil d’Adadremmon dans la vallée de Mageddo[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Allusion à la défaite et à la mort du roi Josias dans la bataille qu’il livra au roi d’Égypte Néchao dans la plaine d’Esdrelon. <em>Adadremmon</em>, près de Mageddo (<a class=\"xr\" href=\"/bible/2ki-23-30\">II Rois, xxiii, 30</a> ; <a class=\"xr\" href=\"/bible/2ch-35-24\">II Par. xxxv, 24</a>)."
+        }
+      ]
+    },
+    {
+      "id": "zec.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Le pays sera dans le deuil, chaque famille[fn:1] à part ;\nla famille de la maison de David à part et ses femmes à part ;\nla famille de la maison de Nathan à part et ses femmes à part ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Chaque famille</em> : ce ne sera pas seulement un deuil national, mais un deuil de chaque famille. Le prophète mentionne comme exemple deux familles principales, et dans chacune, une branche particulière : la famille royale de David, et la branche de Nathan, fils de David ; la famille de Lévi, et la branche de Séméï. Les femmes sont distinguées à part, parce qu’elles avaient un rôle important dans les cérémonies de deuil."
+        }
+      ]
+    },
+    {
+      "id": "zec.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "la famille de la maison de Lévi à part et ses femmes à part ;\nla famille de Séméï à part et ses femmes à part ;"
+    },
+    {
+      "id": "zec.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "toutes les familles qui restent,\nchaque famille à part et ses femmes à part."
+    },
+    {
+      "id": "zec.13",
+      "type": "chapter",
+      "label": "13",
+      "text": "Chapitre 13"
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap, xiii, 7-9 : Le pasteur est frappé ; sort des brebis."
+    },
+    {
+      "id": "zec.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "En ce jour-là, il y aura une source ouverte\nà la maison de David et aux habitants de Jérusalem\npour laver le péché et la souillure."
+    },
+    {
+      "id": "zec.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et il arrivera en ce jour-là,\n– oracle de Yahweh des armées : J’abolirai du pays les noms des idoles,\net on n’en fera plus mention ;\net j’ôterai aussi du pays\nles prophètes et l’esprit d’impureté."
+    },
+    {
+      "id": "zec.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et si quelqu’un prophétise[fn:1] encore,\nson père et sa mère, qui l’ont engendré,\nlui diront : « Tu ne vivras pas, car tu as dit des mensonges,\nau nom de Yahweh !\n« Et son père et sa mère, qui l’ont engendré,\nle transperceront pendant qu’il prophétisera.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIII, 3. <em>Si quelqu’un prophétise</em> ; il s’agit des faux prophètes."
+        }
+      ]
+    },
+    {
+      "id": "zec.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et il arrivera en ce jour-là :\nLes prophètes auront honte,\nchacun de sa vision quand il prophétisera,\net ils ne revêtiront plus le manteau de poil, en vue de mentir."
+    },
+    {
+      "id": "zec.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Tel dira : « Je ne suis pas prophète, moi ;\nmoi, je suis un homme qui cultive la terre,\ncar un homme m’a acheté dès ma jeunesse. »"
+    },
+    {
+      "id": "zec.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et on lui dira : « Qu’est-ce que ces blessures[fn:1] à tes mains ? » et il répondra : « J’ai reçu ces coups dans la maison de mes amis. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Ces blessures</em> : incisions que les faux prophètes pratiquaient sur leur corps (<a class=\"xr\" href=\"/bible/1ki-18-28\">I Rois, xviii, 28</a>. Comp. <a class=\"xr\" href=\"/bible/jer-48-37\">Jér. xlviii, 37</a>). — <em>Il répondra</em>, en inventant une rixe sanglante dans un lieu de réjouissance, où il aurait été battu par ses compagnons."
+        }
+      ]
+    },
+    {
+      "id": "zec.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Epée, réveille-toi contre mon pasteur[fn:1], contre l’homme qui est mon compagnon, – oracle de Yahweh des armées ! Frappe le pasteur, et que le troupeau soit dispersé. Et je ramènerai ma main sur les petit.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Contre mon pasteur</em> : celui dont il a été question xi, 4-14. — <em>Sur les petits</em> : les misérables de xi, 7."
+        }
+      ]
+    },
+    {
+      "id": "zec.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et dans tout le pays, – oracle de Yahweh, – les deux tiers seront exterminés, périront, et l’autre tiers y sera laissé."
+    },
+    {
+      "id": "zec.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Je ferai entrer ce tiers dans le feu et je l’épurerai comme on épure l’argent, je l’éprouverai comme on éprouve l’or. Lui, il invoquera mon nom, et moi je l’exaucerai. Je dirai : « C’est mon peuple ! » Et il dira : « Yahweh est mon Dieu ! »"
+    },
+    {
+      "id": "zec.14",
+      "type": "chapter",
+      "label": "14",
+      "text": "Chapitre 14"
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap. xiv, 1-21 : Jugement des païens et sanctification de Jérusalem. — Jérusalem attaquée par les nations, une moitié de la ville en captivité (xiv, 1, 2) Yahweh vient au secours du reste de son peuple et lui fraie un passage pour qu’il s’enfuie (xiv, 3-5). Jour unique (xiv, 6, 7). Prospérité (xiv, 8-11). Destruction d’une partie des nations hostiles (xiv, 12-15) ; conversion des autres (xiv, 16-19). Sainteté de Jérusalem (xiv, 20, 21)."
+    },
+    {
+      "id": "zec.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Voici qu’un jour vient pour Yahweh, et tes dépouilles seront partagées au milieu de toi."
+    },
+    {
+      "id": "zec.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "J’assemblerai toutes les nations devant Jérusalem pour la guerre ; et la ville sera prise, les maisons seront pillées, les femmes violées, et la moitié de la ville partira en captivité ; mais le reste du peuple ne sera pas retranché de la ville."
+    },
+    {
+      "id": "zec.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et Yahweh sortira et combattra contre ces nations, comme lorsqu’il combat, en un jour de bataille."
+    },
+    {
+      "id": "zec.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ses pieds se poseront en ce jour-là sur la montagne des Oliviers, qui est en face de Jérusalem, du coté de l’orient ; et le mont des Oliviers se fendra par le milieu, vers l’orient et vers l’occident, en une très grande vallée ; une moitié de la montagne reculera vers le septentrion, et l’autre moitié vers le midi ;"
+    },
+    {
+      "id": "zec.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et vous fuirez par la vallée de mes montagnes, car la vallée des montagnes s’étendra jusqu’à Atsal[fn:1]. Vous fuirez comme vous avez fui devant le tremblement de terre, aux jours d’Osias, roi de Juda. Et Yahweh, mon Dieu, viendra, tous les saints avec toi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIV, 5. <em>Atsal</em>, localité inconnue. — <em>Le tremblement de terre</em> : comp. Amos, i, 1. — <em>Les saints</em>, les anges (comp. <a class=\"xr\" href=\"/bible/deu-33-2\">Deut. xxxiii, 2 sv</a>. ; <a class=\"xr\" href=\"/bible/dan-7-9\">Dan. vii, 9 sv</a>.) avec toi pour avec lui : le prophète s’adresse à Yahweh lui-même."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et il arrivera en ce jour-là : Il n’y aura point de lumière, mais du froid et de la glace[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Du froid et de la glace</em> : leçon en rapport avec le qerey ; kethib : les astres brillants s’obscurciront, propr. se contracteront. D’autres traduisent ainsi tout le membre de phrase : les pierres précieuses ne laisseront pas leur clarté (leur lumière) s’éteindre, m. à m., il n’arrivera pas que les pierres précieuses laissent etc. (Van Hoonacker). Les pierres précieuses symboliseraient les astres."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ce sera un jour unique, et il est connu de Yahweh ; et il ne sera[fn:1] ni jour ni nuit, et au temps du soir la lumière sera.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Et il ne sera</em> etc. Ou encore : Et il n’y aura ni jour ni nuit, pas de succession de jour et de nuit, et au temps du soir, il y aura de la lumière, il fera clair."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et il arrivera en ce jour-là : Des eaux vives[fn:1] sortiront de Jérusalem, moitié vers la mer orientale, moitié vers la mer occidentale ; il en sera ainsi en été comme en hiver.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Des eaux vives</em>, symboles des bénédictions."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et Yahweh deviendra roi sur toute la terre ; en ce jour-là, Yahweh sera unique, et son nom unique."
+    },
+    {
+      "id": "zec.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tout le pays sera transformé en plaine, depuis Gabaa jusqu’à Remmon, au midi de Jérusalem. Et Jérusalem sera élevée et occupera son lieu[fn:1], de la porte de Benjamin jusqu’à l’emplacement de la première porte, jusqu’à la porte de l’Angle, et depuis la tour de Hananéel jusqu’aux pressoirs du roi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Occupera son lieu</em>, ou sera habitée en son lieu."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "On y habitera, et il n’y aura plus d’anathème ; et Jérusalem reposera[fn:1] en sécurité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Reposera</em>, ou sera habitée en sécurité."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Voici quelle sera la plaie dont Yahweh frappera tous les peuples qui auront combattu contre Jérusalem : il fera tomber leur chair en pourriture pendant qu’ils seront sur pied ; leurs yeux pourriront dans leurs orbites, et leur langue pourrira dans leur bouche."
+    },
+    {
+      "id": "zec.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et il arrivera en ce jour-là : Il y aura de par Yahweh un grand désarroi[fn:1] parmi eux ; chacun saisira la main de son frère, et ils lèveront la main les uns sur les autres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Il y aura de par Yahweh un grand désarroi</em> ; m. à m., un grand désarroi de Yahweh. — <em>Chacun saisira</em> etc. ; m. à m., et ils saisiront, chacun la main de son compagnon, et sa main montera, se posera, sur la main de son compagnon : qu’il s’agisse de chercher un appui au milieu du trouble, ou d’user de procédés hostiles, constituant des éléments du trouble."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Juda aussi combattra contre Jérusalem. Et les richesses de toutes les nations d’alentour seront réunies, de l’or, de l’argent et des vêtements en très grande quantité."
+    },
+    {
+      "id": "zec.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et la plaie[fn:1] qui frappera les chevaux, les mulets, les chameaux, les ânes et toutes les bêtes qui seront dans ces camps sera semblable à cette plaie-là.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Cette plaie-là</em>, celle du vers. 12."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tous ceux qui resteront, de toutes les nations qui seront venues contre Jérusalem, monteront chaque année pour se prosterner devant le Roi Yahweh des armées, et pour célébrer la fête des Tabernacles[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>La fête des Tabernacles</em> est mentionnée à cause de sa signification historique : séjour dans le désert, entrée dans la Terre promise."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Celle des familles de la terre qui ne montera pas à Jérusalem pour se prosterner devant le Roi Yahweh des armées, il n’y aura pas sur elle de pluie."
+    },
+    {
+      "id": "zec.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et si la famille d’Égypte[fn:1] ne monte pas et ne vient pas, il n’y aura pas non plus de pluie sur elle ; elle sera frappée de la plaie dont Yahweh frappera les nations qui ne monteront pas pour célébrer la fête des Tabernacles.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. L’Égypte est nommée à cause de sa vieille inimitié contre le peuple de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Telle sera la punition de l’Égypte, et la punition de toutes les nations qui ne monteront pas pour célébrer la fête des Tabernacles."
+    },
+    {
+      "id": "zec.14.20",
+      "type": "verse",
+      "num": 20,
+      "text": "En ce jour-là, il y aura sur les clochettes des chevaux : « Sainteté à Yahweh » ; et les chaudières, dans la maison de Yahweh, seront comme les coupes devant l’autel.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Tout sera marqué du sceau de la consécration positive à Dieu ; le profane n’existera plus."
+        }
+      ]
+    },
+    {
+      "id": "zec.14.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et toute chaudière dans Jérusalem et dans Juda sera chose consacrée à Yahweh des armées. Et tous ceux qui sacrifieront viendront en prendre et y cuiront leurs viandes, et il n’y aura plus de Chananéen[fn:1] dans la maison de Yahweh des armées, en ce jour-là.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>De Chananéen</em> : c.-à-d. de trafiquant (fournissant les choses nécessaires au culte, selon les uns ; d’étranger, selon les autres."
+        }
+      ]
+    }
+  ]
+}

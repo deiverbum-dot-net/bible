@@ -1,0 +1,3000 @@
+{
+  "docId": "jdt",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "jdt.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. [I, 1 — VI, 21.] AVANT LE SIÈGE DE BÉTHULIE."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 1 — ii, 6 : Occasion de la guerre. — Grandeur et orgueil d’Arphaxad (i, 1-4) ; il est vaincu par Nabuchodonosor (i, 5, 6). Orgueil du roi de Ninive ; son message aux peuples de l’Asie occidentale (i, 7-9). Ils le dédaignent, colère du roi (i, 10-12). Il charge Holoferne d’exécuter ses vengeances et de lui soumettre l’univers (ii, 1-6)."
+    },
+    {
+      "id": "jdt.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Arphaxad,[fn:1] roi des Mèdes, après avoir soumis à son empire beaucoup de nations, bâtit de pierres de taille équarries une ville très forte, qu’il appela Ecbatane.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. 1. <em>Arphaxad</em> : ce nom, défiguré par les copistes, désigne probablement Phraorte (forme modique, Phravortis ou Phraazad), fils de Déjocès et le véritable fondateur du royaume des Mèdes (655-633 av. J. C.)."
+        }
+      ]
+    },
+    {
+      "id": "jdt.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Il l’entoura de murailles hautes de soixante-dix coudées,[fn:1] sur trente coudées de largeur, et il y construisit des tours hautes de cent coudées,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Hautes de soixante-dix coudées</em> ; c’est la leçon du grec, qui donne à ces murs une largeur de cinquante coudées. Pour la leçon ordinaire de la Vulg. larges de soixante-dix coudées, peut être les copistes auront-ils confondu altitudinem et latitudinem."
+        }
+      ]
+    },
+    {
+      "id": "jdt.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "de forme carrée, chaque côté ayant vingt pieds de largeur, et il fit les portes[fn:1] en proportion de la hauteur des tours.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Les portes</em> d’après la Vulg. sembleraient avoir eu cent coudées de haut ; mais d’après le grec, plus explicite, Arphaxad leur donna soixante-dix coudées de haut et quarante de large, pour laisser sortir les bataillons de ses vaillants et les rangées de ses fantassins (1, 4)."
+        }
+      ]
+    },
+    {
+      "id": "jdt.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Il se glorifiait comme étant invincible par la puissance de son armée et par la multitude de ses chars."
+    },
+    {
+      "id": "jdt.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Or, la douzième année de son règne, Nabuchodonosor,[fn:1] roi des Assyriens, qui régnait à Ninive, la grande ville, fit la guerre à Arphaxad et le vainquit",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Nabuchodonosor</em> : quelques-uns croient qu’il s’agit d’Assurbanipal. Le traducteur ne trouvant, à cet endroit du texte original, aucun nom donné au roi d’Assyrie, y aurait mis un nom célèbre entre tous."
+        }
+      ]
+    },
+    {
+      "id": "jdt.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "dans la grande plaine appelée Ragau, avec l’aide de ceux qui habitent près de l’Euphrate, du Tigre et du Jadason, dans la plaine d’Erioch, le roi des Eliciens.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Les mots en italique reposent sur la donnée de la version grecque. À ce vers. les LXX ajoutent : <em>Beaucoup de peuples se réunirent pour combattre les fils de Chéléoul</em>."
+        }
+      ]
+    },
+    {
+      "id": "jdt.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Alors fut agrandie la domination de Nabuchodonosor, et son cœur s’éleva, et il envoya des messagers à tous ceux qui habitaient en Cilicie, à Damas et sur le montLiban,"
+    },
+    {
+      "id": "jdt.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "aux peuples du Carmel, de Cédar, aux habitants de la Galilée, dans la grande plaine d’Esdrelon,"
+    },
+    {
+      "id": "jdt.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "à tous ceux qui étaient dans la Samarie, au-delà du fleuve du Jourdain, jusqu’à Jérusalem[fn:1], et dans tout le pays de Gessen jusqu’aux frontières de l’Éthiopie :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. Après <em>Jérusalem</em>, les LXX ajoutent : « Dans Bétone, Chellus et Cadès, vers le fleuve d’Égypte, Taphnès, Rarnsès et toute la terre de Gésem, jusqu’au delà de Tanis et de Memphis, et vers tous ceux qui habitent l’Égypte jusqu’aux confins d’Éthiopie. » Au lieu de Gésem du grec, ou Gessen du syriaque, la Vulgate a Jessé."
+        }
+      ]
+    },
+    {
+      "id": "jdt.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "à tous ces peuples, Nabuchodonosor, roi d’Assyrie, envoya des messagers."
+    },
+    {
+      "id": "jdt.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et tous, d’un commun accord, refusèrent ;[fn:1] ils les renvoyèrent sans présents et n’eurent pour eux que du mépris.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Refusèrent</em> : les LXX sont plus explicites : « Refusèrent de se joindre à lui pour faire la guerre à Arphaxad »."
+        }
+      ]
+    },
+    {
+      "id": "jdt.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Alors le roi Nabuchodonosor entra en fureur contre tous ces pays, et jura par son trône et par son royaume de tirer vengeance de toutes ces contrées.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. À ce vers. les LXX ajoutent : « <em>De Cilicie, de Damas, de Syrie, et de tuer par le glaive tous les habitants du pays de Moab, tous les fils d’Ammon, toute la Judée</em> (Alexand. et Sinaït. : Vat., l’Idumée) et tous ceux qui étaient en Égypte, jusqu’aux frontières des deux mers. » Vient ensuite le récit de la défaite d’Arphaxad, simplement mentionnée dans la Vulg. (i, 5) : « Et il livra bataille avec son armée à Arphaxad en la 17e année de son règne, et il eut l’avantage sur lui dans ce combat, renversa toute l’armée d’Arphaxad, toute sa cavalerie et tous ses chariots. Il se rendit maître de toutes ses villes, parvint jusqu’à Ecbatane, prit ses tours, pilla ses places, et changea sa gloire en opprobre. Il prit Arphaxad dans les montagnes de Ragau, le perça de ses flèches et l’extermina en ce jour là. Ensuite il revint (à Ninive, dit l’Alexandrinus) avec tous ceux qui l’avaient accompagné dans cette guerre et qui formaient une multitude prodigieuse de guerriers, et ils se livrèrent là au repos et aux festins, lui et son armée, pendant cent vingt jours. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "jdt.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "La treizième année du roi Nabuchodonosor, le vingt-deuxième jour du premier mois, il fut décidé dans la maison de Nabuchodonosor, roi d’Assyrie, qu’il se vengerait.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. LXX : <em>la dix-huitième année</em>."
+        }
+      ]
+    },
+    {
+      "id": "jdt.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et il convoqua tous les anciens, tous ses chefs et ses guerriers, et il tint avec eux un conseil secret."
+    },
+    {
+      "id": "jdt.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Il leur dit que son dessein était de soumettre toute la terre à son empire."
+    },
+    {
+      "id": "jdt.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ce discours ayant été approuvé de tous, le roi Nabuchodonosor fit venir Holoferne, général en chef de son armée,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Les LXX ajoutent qu’Holoferne était le second après le roi."
+        }
+      ]
+    },
+    {
+      "id": "jdt.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et il lui dit : « Mets-toi en marche contre tous les royaumes d’Occident, et principalement contre ceux qui ont méprisé mon ordre.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Le discours de Nabuchodonosor à Holoferne est beaucoup plus développé dans les LXX."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii, 7-iii, 15 : Guerres d’Holoferne jusqu’à son arrivée en Juda. — Son départ (ii, 7-11) ; vers la Cilicie (ii, 12, 13), en Mésopotamie (ii, 14) ; vers Damas (ii, 15-18). Beaucoup de peuples lui offrent leur soumission (iii, 1-6), mais rien ne peut adoucir sa férocité (iii, 7-11) ; la guerre aux emblèmes religieux (iii, 12, 13). Dans la plaine d’Esdrelon (iii, 14, 15)."
+    },
+    {
+      "id": "jdt.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ton œil n’épargnera aucun royaume, et tu me soumettras toutes les villes fortes."
+    },
+    {
+      "id": "jdt.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Alors Holoferne, ayant appelé les chefs et les officiers de l’armée des Assyriens, enrôla des hommes pour l’expédition, selon l’ordre du roi, au nombre de cent vingt mille fantassins et douze mille archers à cheval."
+    },
+    {
+      "id": "jdt.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Il fit précéder son armée d’une multitude innombrable de chameaux, avec des provisions en abondance pour ses soldats, et d’innombrables troupeaux de bœufs et de moutons."
+    },
+    {
+      "id": "jdt.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Il fit préparer sur son passage du blé de toute la Syrie."
+    },
+    {
+      "id": "jdt.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Il prit de la maison du roi des sommes immenses d’or et d’argent."
+    },
+    {
+      "id": "jdt.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et il se mit en marche, lui et toute l’armée, avec les chariots, les cavaliers et les archers, qui couvraient la face de la terre, comme des sauterelles.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. D’après les LXX, Nabuchodonosor suivait l’armée, d’autre part Holoferne recrutait dans sa marche une foule d’auxiliaires."
+        }
+      ]
+    },
+    {
+      "id": "jdt.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ayant franchi la frontière de l’Assyrie, il arriva aux grandes montagnes d’Angé, qui sont au nord de la Cilicie, et il pénétra dans toutes leurs forteresses et s’empara de tous les retranchements.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. Les LXX mentionnent une marche de trois jours avant l’arrivée aux montagnes."
+        }
+      ]
+    },
+    {
+      "id": "jdt.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Il emporta d’assaut la célèbre ville de Mélitène,[fn:1] et pilla tous les habitants de Tarse, ainsi que les enfants d’Ismaël qui étaient en face du désert et au sud du pays de Cellon.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Mélitène</em> (Vulg. Melothi) en Cappadoce ; cette ville donna son nom à la province de Mélitène. Les LXX et la Peschito ajoutent ici que Holoferne ravagea ensuite Phud (pour Phusd), la Pisidie, et Lud, la Lydie. — <em>Tarse</em> (Vulg. Tharsis, en grec Rassis : faute de copiste) ville principale de la Cilicie."
+        }
+      ]
+    },
+    {
+      "id": "jdt.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Passant l’Euphrate, il alla en Mésopotamie, et força toutes les places fortes de la contrée, depuis le torrent de Chaboras[fn:1] jusqu’à la mer.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Le <em>Chaboras</em> ou Aborras des Grecs, le Khabour actuel est un affluent gauche de l’Euphrate. Le texte grec l’appelle ici Abrona ou, dans le ms. sinaïtique, Chebron, d’où vient peut-être le Mambre de la Vulg. ; comp. <a class=\"xr\" href=\"/bible/gen-13-18\">Gen. xiii, 18</a>."
+        }
+      ]
+    },
+    {
+      "id": "jdt.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ensuite il s’empara de tous les pays limitrophes de l’Euphrate depuis la Cilicie jusqu’au territoire de Japheth, qui s’étend vers le sud."
+    },
+    {
+      "id": "jdt.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Il emmena captifs tous les fils de Madian, pilla toutes leurs richesses et fit périr par le glaive tous ceux qui lui résistèrent."
+    },
+    {
+      "id": "jdt.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Il descendit ensuite dans les campagnes de Damas, au temps de la moisson, brûla toutes les récoltes et fit couper tous les arbres et toutes les vignes.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. Les LXX ajoutent qu’Holoferne « <em>fit disparaître le gros et menu bétail, dévasta les villes, ravagea les campagnes, passa tous leurs jeunes gens au fil de l’épée</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et la terreur de ses armes s’empara de tous les habitants de la terre."
+    },
+    {
+      "id": "jdt.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "jdt.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Alors les rois et les princes de toutes les villes et de tous les pays, savoir de la Syrie Mésopotamienne, de la Syrie de Soba,[fn:1] de la Libye et de la Cilicie envoyèrent leurs ambassadeurs, qui se rendirent auprès d’Holoferne et lui dirent :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 1. <em>Soba</em>, écrit Sobal dans le livre de Judith et dans le titre du Psaume lxx (LXX et Vulg.), se trouvait, d’après <a class=\"xr\" href=\"/bible/1ch-18-3\">I Par. xviii, 3 sv.</a>, dans la direction d’Emath au nord de Damas ; elle donnait son nom à la Syrie occidentale (cis-euphratique), tandis que la Syrie orientale s’appelait Aram-Naharaïm, Mésopotamie. — <em>Libye</em>, contrée d’Afrique, à l’O. de l’Égypte ; il faut très probablement lire Lydie : voir la note de ii, 13. — Omettant tous les pays cités ici par la Vulg., le grec (ii, 18) nous dit que la terreur se répandit à Sidon, Tyr, Sour (l’ancienne Tyr continentale, détruite sous Cambyse), Ocina (Acco, Acre), Jemnaa (ville maritime connue par les documents assyriens), Azot et Ascalon. Toutes ces villes, voisines de la Judée, avaient jusqu’alors échappé aux ravages de l’armée d’Holoferne."
+        }
+      ]
+    },
+    {
+      "id": "jdt.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "« Apaise ta colère contre nous ; il vaut mieux, avec la vie sauve, servir Nabuchodonosor, le grand roi, et nous soumettre à toi, que de mourir, après avoir souffert, en périssant, les maux de la servitude.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2-6. Dans les LXX, le texte du discours est moins développé. De même le récit des vers. 7-13."
+        }
+      ]
+    },
+    {
+      "id": "jdt.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Toutes nos villes, tout ce que nous possédons, toutes nos montagnes, nos collines, nos champs, nos troupeaux de bœufs, de brebis, de chèvres, de chevaux, de chameaux, tous nos biens et nos familles sont devant toi."
+    },
+    {
+      "id": "jdt.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Que tout ce que nous avons soit sous ta dépendance."
+    },
+    {
+      "id": "jdt.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Nous et nos enfants, nous sommes tes serviteurs."
+    },
+    {
+      "id": "jdt.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Viens à nous comme un maître pacifique, et fais usage de nos services comme il te plaira. »"
+    },
+    {
+      "id": "jdt.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Holoferne descendit alors des montagnes avec ses cavaliers, en grande force, et il se rendit maître de toutes les villes et de tous les habitants du pays."
+    },
+    {
+      "id": "jdt.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Il prit de toutes les villes, pour en faire des auxiliaires, des hommes vaillants et choisis pour la guerre."
+    },
+    {
+      "id": "jdt.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Or, telle était la frayeur qui pesait sur ces provinces, que les habitants de toutes les villes, les magistrats et les plus honorables personnages, comme les gens du peuple, sortaient à son approche au-devant de lui,"
+    },
+    {
+      "id": "jdt.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et le recevaient avec des couronnes et des flambeaux, en dansant au son des tambours et des flûtes."
+    },
+    {
+      "id": "jdt.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Néanmoins, même par cette conduite, ils ne purent pas adoucir la férocité de son cœur."
+    },
+    {
+      "id": "jdt.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Il détruisit leurs villes et coupa leurs bois sacrés."
+    },
+    {
+      "id": "jdt.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car Nabuchodonosor lui avait ordonné d’exterminer tous les dieux de la terre, afin que lui-même fût seul appelé Dieu par toutes les nations que la puissance d’Holoferne pourrait soumettre."
+    },
+    {
+      "id": "jdt.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Après avoir parcouru la Syrie et Soba, toute l’Apamée et toute la Mésopotamie, il arriva chez les Iduméens[fn:1] dans le pays de Gabaa ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Les Iduméens</em> : lisez, d’après les indications du texte grec, les Judéens, les Juifs. — <em>Gabaa</em>, en grec Gaibai, très probablement Gelboë."
+        }
+      ]
+    },
+    {
+      "id": "jdt.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et, ayant pris leurs villes, il s’arrêta là trente jours, pendant lesquels il fit rassembler toutes les troupes de son armée.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. D’après le texte grec, Holoferne descendit sur la côte méditerranéenne (vers. 7), pilla les villes fortes, puis, passant par la plaine d’Esdrelon, près de Dothaïn (voy. <a class=\"xr\" href=\"/bible/gen-37-17\">Gen. xxxvii, 17</a> ; <a class=\"xr\" href=\"/bible/2ki-6-13\">II Rois, vi, 13</a>), il vint camper pendant un mois entre Gelboë (<a class=\"xr\" href=\"/bible/1sa-28-4\">I Sam. xxviii, 4</a>) et Scythopolis, l’antique Bethsan (<a class=\"xr\" href=\"/bible/jos-6-11\">Jos. xvii, 11</a>)."
+        }
+      ]
+    },
+    {
+      "id": "jdt.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iv, 1-17 : Attitude des Juifs. — Leur effroi (iv, 1, 2). Mesures de défense (iv, 3-7). Prière et pénitence du peuple (iv, 8-10). Exhortations du grand prêtre Eliacim, leur efficacité (iv, 11-17)."
+    },
+    {
+      "id": "jdt.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Les enfants d’Israël qui habitaient dans le pays de Juda, ayant appris ces choses, furent saisis de crainte à l’approche d’Holoferne."
+    },
+    {
+      "id": "jdt.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ils éprouvèrent un sentiment d’effroi et d’horreur à la pensée qu’il pourrait traiter Jérusalem et le temple du Seigneur comme il avait traité les autres villes et leurs temples.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 2. Les LXX ajoutent : « <em>Car ils étaient revenus depuis peu de leur captivité ; et tout le peuple de la Judée était nouvellement rassemblé ; les vases, l’autel et le temple venaient d’être purifiés de leur profanation</em>. » Allusion possible à la déportation de Manassé sous Assurbanipal."
+        }
+      ]
+    },
+    {
+      "id": "jdt.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ils envoyèrent des messagers dans toute la Samarie et aux environs jusqu’à Jéricho, et ils occupèrent d’avance tous les sommets des montagnes.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. LXX : « <em>Dans toute la Samarie et les villages, à Bethoron, Belmen et Jéricho, à Choba et Esora et à la vallée de Salem.</em> »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ils entourèrent leurs bourgs de murailles et firent des provisions[fn:1] de blé pour se préparer à soutenir la lutte.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Les LXX ajoutent qu’on venait de faire la moisson."
+        }
+      ]
+    },
+    {
+      "id": "jdt.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Le grand prêtre Eliacim[fn:1] écrivit aussi à tous ceux qui demeuraient en face d’Esdrelon, vis-à-vis de la grande plaine qui est près de Dothaïn, et à tous ceux sur le territoire desquels étaient les passages,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Le grand prêtre Eliacim</em> (le gr. partout et la Vulgate xv, 9, disent Joakim). Le nom d’Eliacim ne se trouve point dans la liste des grand-prêtres, <a class=\"xr\" href=\"/bible/1ch-4-12\">I Par. vi, 12-15</a> ; sans doute il faut y admettre des lacunes intentionnelles ou accidentelles."
+        }
+      ]
+    },
+    {
+      "id": "jdt.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "leur recommandant d’occuper les versants des montagnes par où l’on pouvait aller à Jérusalem, et de garder les défilés qui pouvaient offrir un chemin entre les montagnes."
+    },
+    {
+      "id": "jdt.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Les enfants d’Israël exécutèrent les ordres d’Eliacim, prêtre du Seigneur.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. Les LXX ajoutent : « <em>et</em> (les ordres) des anciens de tout le peuple d’Israël qui demeuraient à Jérusalem. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et tout le peuple invoqua le Seigneur avec grande instance, et ils humilièrent leurs âmes dans le jeûne et la prière, eux et leurs femmes.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8, 10. La description de la pénitence et de la supplication publiques présente des variantes de détail dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Les prêtres se revêtirent de cilices, et les enfants se prosternèrent devant le temple du Seigneur, et l’on couvrit d’un cilice l’autel du Seigneur."
+    },
+    {
+      "id": "jdt.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et d’un cœur unanime ils crièrent vers le Seigneur, Dieu d’Israël, afin qu’il ne permît pas que leurs enfants devinssent la proie d’un vainqueur et leurs femmes un butin à partager, que leurs villes fussent livrées à la destruction et leur sanctuaire profané, et qu’eux-mêmes fussent un objet d’opprobre parmi les nations."
+    },
+    {
+      "id": "jdt.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Alors Eliacim, le grand prêtre du Seigneur, parcourut tout le pays d’Israël, et il s’adressa au peuple,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11-13. Les paroles d’Eliacim ou Joakim ne sont pas dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "en disant : « Sachez que le Seigneur exaucera vos supplications, si vous persévérez dans le jeûne et la prière en sa présence."
+    },
+    {
+      "id": "jdt.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Souvenez-vous de Moïse, serviteur du Seigneur : Amalec se confiait dans sa force et dans sa puissance, dans son armée, dans ses boucliers, dans ses chars et dans ses cavaliers ; Moïse le vainquit, non en combattant avec le fer, mais en adressant à Dieu de saintes prières."
+    },
+    {
+      "id": "jdt.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Il en sera ainsi de tous les ennemis d’Israël, si vous persévérez dans l’œuvre que vous avez commencée. »"
+    },
+    {
+      "id": "jdt.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "À la suite de cette exhortation, ils supplièrent le Seigneur, demeurant en sa présence :"
+    },
+    {
+      "id": "jdt.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "en sorte que ceux mêmes qui offraient des holocaustes, les offraient au Seigneur étant revêtus de cilices et ayant de la cendre sur leurs têtes."
+    },
+    {
+      "id": "jdt.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et tous priaient Dieu de tout leur cœur, afin qu’il visitât son peuple d’Israël."
+    },
+    {
+      "id": "jdt.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. v, 1-25 : Discours d’Achior. — Informé de ce que font les Juifs, Holoferne demande des renseignements à leur sujet (v, 1-4). Achior, chef des Ammonites, lui raconte l’histoire merveilleuse des Juifs en Mésopotamie (v, 5-8), en Chanaan et en Égypte (v, 9-13), au Sinaï (v, 14-19), à l’entrée en Palestine (v, 20). C’est seulement quand ils l’offensent, que leur Dieu les abandonne ; on l’a vu au moment de l’exil, mais ils sont revenus chez eux (v, 21-23) ; Holoferne ne réussira auprès d’eux que si Dieu est irrité contre eux (v, 24-25)."
+    },
+    {
+      "id": "jdt.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "On annonça à Holoferne,[fn:1] chef de l’armée des Assyriens, que les enfants d’Israël se préparaient à la résistance et qu’ils avaient fermé les passages des montagnes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 1. <em>Holoferne</em> ou Oropherne. Ce nom a une origine aryenne comme les noms perses Artapherne, Tissapherne, Datapherne, etc."
+        }
+      ]
+    },
+    {
+      "id": "jdt.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Transporté de fureur et brûlant de colère, il appela tous les princes de Moab et les chefs d’Ammon,"
+    },
+    {
+      "id": "jdt.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et il leur dit : « Dites-moi quel est ce peuple qui occupe les montagnes ; quelles sont leurs villes, quelle en est la force et l’importance ; quelle est leur puissance militaire, quel est leur nombre et quel chef les commande."
+    },
+    {
+      "id": "jdt.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Pourquoi sont-ils les seuls, parmi tous les peuples de l’Occident,[fn:1] qui nous ont méprisés et ne sont pas sortis au-devant de nous pour nous recevoir en paix ? »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>De l’Occident</em>, Vulgate, de l’Orient ; mais tous les peuples qu’Holoferne venait de soumettre étaient pour les Assyriens des Occidentaux, comme portent les LXX, l’italique et le syriaque."
+        }
+      ]
+    },
+    {
+      "id": "jdt.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Alors Achior, chef de tous les fils d’Ammon, lui répondit : « Si tu daignes m’écouter, mon seigneur, je dirai devant toi la vérité sur ce peuple qui habite dans les montagnes, et aucune parole fausse ne sortira de ma bouche."
+    },
+    {
+      "id": "jdt.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ce peuple est de la race des Chaldéens."
+    },
+    {
+      "id": "jdt.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Il vint habiter d’abord en Mésopotamie, parce qu’ils ne voulaient pas suivre les dieux de leurs pères, qui étaient dans le pays des Chaldéens."
+    },
+    {
+      "id": "jdt.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ayant donc abandonné les rites de leurs ancêtres,[fn:1] qui rendaient honneur à une multitude de dieux,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. LXX. « <em>Ils s’étaient écartés de la voie de leurs pères et ils adoraient le Dieu du ciel, le seul Dieu qu’ils reconnussent : c’est pourquoi leurs pères les chassèrent de devant la face de leurs dieux ; étant ainsi chassés, ils s’enfuirent en Mésopotamie où ils demeurèrent pendant longtemps</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "ils adorèrent le seul Dieu du ciel, qui leur avait ordonné de sortir de leur pays et d’aller demeurer en Chanaan[fn:1]. La famine ayant envahi toute la terre, ils descendirent en Égypte, et là ils se multiplièrent de telle sorte pendant quatre cents ans, qu’ils devinrent une multitude innombrable.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>En Chanaan</em> (Vulg. Charan), d’après le grec et le syriaque. En quittant Ur, la famille d’Abraham s’arrêta bien à Haran, mais le but du voyage était la terre de Chanaan, où Dieu l’appelait ; comp. <a class=\"xr\" href=\"/bible/act-7-2\">Act. vii, 2 sv.</a> et <a class=\"xr\" href=\"/bible/gen-11-31\">Gen. xi, 31</a>, <a class=\"xr\" href=\"/bible/gen-15-31\">xv, 7</a>."
+        }
+      ]
+    },
+    {
+      "id": "jdt.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Traités durement par le roi d’Égypte et forcés de bâtir ses villes avec du mortier et de la brique, ils invoquèrent le Seigneur, leur Dieu, qui frappa de différentes plaies tout le pays d’Égypte."
+    },
+    {
+      "id": "jdt.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Les Égyptiens les chassèrent de chez eux, et la plaie cessa de les frapper ; mais ils voulurent les prendre de nouveau et en faire encore une fois leurs esclaves."
+    },
+    {
+      "id": "jdt.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Alors les Israélites s’enfuirent et Dieu ouvrit devant eux la mer, en sorte que les eaux devinrent solides comme une muraille de chaque côté, et qu’ils purent passer en marchant à pied sec au fond de la mer.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12-21. Le texte des LXX est moins développé."
+        }
+      ]
+    },
+    {
+      "id": "jdt.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "L’innombrable armée des Égyptiens les y ayant poursuivis, elle fut ensevelie sous les eaux, au point qu’il n’en resta pas un seul qui pût transmettre à la postérité le récit de cet événement."
+    },
+    {
+      "id": "jdt.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Lorsque les Israélites furent sortis de la mer Rouge, ils occupèrent les déserts du mont Sinaï, dans lesquels aucun homme ne put jamais habiter, ni aucun fils d’homme fixer son séjour."
+    },
+    {
+      "id": "jdt.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Là les fontaines amères se changèrent en eaux douces pour les désaltérer, et durant quarante ans ils reçurent du ciel leur nourriture."
+    },
+    {
+      "id": "jdt.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Partout où ils s’avancèrent sans arc et sans flèche, sans bouclier et sans épée, leur Dieu combattit pour eux et remporta la victoire."
+    },
+    {
+      "id": "jdt.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et nul n’a jamais triomphé de ce peuple, si ce n’est quand il s’est éloigné du service du Seigneur, son Dieu."
+    },
+    {
+      "id": "jdt.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mais toutes les fois qu’ils ont adoré un autre Dieu que lui, ils ont été livrés au pillage, à l’épée et à l’opprobre."
+    },
+    {
+      "id": "jdt.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et toutes les fois qu’ils se sont repentis d’avoir abandonné le service de leur Dieu, le Dieu du ciel leur a donné la force de résister à leurs ennemis."
+    },
+    {
+      "id": "jdt.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Enfin ils ont vaincu les rois des Chananéens, des Jébuséens, des Phérézéens, des Héthéens, des Hévéens, des Amorrhéens et tous les puissants d’Hésebon, et ils ont pris possession de leurs terres et de leurs villes."
+    },
+    {
+      "id": "jdt.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Tant qu’ils ne péchèrent pas en présence de leur Dieu, le bonheur fut avec eux ; car leur Dieu hait l’iniquité."
+    },
+    {
+      "id": "jdt.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "En effet, avant ces dernières années même, s’étant éloignés de la voie où Dieu leur avait commandé de marcher, ils furent taillés en pièces dans les combats par plusieurs nations, et beaucoup d’entre eux ont été emmenés captifs dans une terre étrangère."
+    },
+    {
+      "id": "jdt.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Mais depuis peu, étant revenus au Seigneur, leur Dieu, ils se sont réunis après cette dispersion, ils ont occupé toutes ces montagnes, et ils possèdent de nouveau Jérusalem, où est leur sanctuaire."
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. v, 26 — vi, 21 : Colère d’Holoferne, sort fait à Achior. — Colère de l’entourage d’Holoferne (v, 26-29). Colère d’Holoferne ; il déclare à Achior qu’il aura le même sort que les Israélites et que pour cette fin on va l’envoyer au milieu d’eux (vi, 1-6). Exécution ; Achior est abandonné, lié à un arbre (vi, 7-9). Il est recueilli par les Israélites, auxquels il raconte ce qui s’est passé (vi, 10-13). Prière des Israélites (vi, 14, 15). Ils réconfortent Achior, et leur chef le reçoit dans sa maison (vi, 16-21)."
+    },
+    {
+      "id": "jdt.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Maintenant donc, mon seigneur, prends des informations : s’ils sont coupables de quelque iniquité devant leur Dieu, montons contre eux, car leur Dieu te les livrera certainement, et ils seront assujettis au joug de ta puissance."
+    },
+    {
+      "id": "jdt.5.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Mais si ce peuple n’a point offensé son Dieu, nous ne pourrons pas tenir devant eux, car leur Dieu les défendra, et nous deviendrons un objet de moquerie pour toute la terre. »"
+    },
+    {
+      "id": "jdt.5.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Lorsqu’Achior eut cessé de parler, tous les grands d’Holoferne, en proie à la colère, songeaient à le tuer, se disant les uns aux autres : «"
+    },
+    {
+      "id": "jdt.5.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Quel est cet homme qui ose dire que les enfants d’Israël peuvent résister au roi Nabuchodonosor et à ses armées, eux, des gens sans armes, sans force, étrangers à l’art de la guerre ?"
+    },
+    {
+      "id": "jdt.5.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Afin donc de faire voir à Achior qu’il nous trompe, gravissons ces montagnes, et lorsque les plus forts d’entre eux seront entre nos mains, nous le passerons avec eux au fil de l’épée :"
+    },
+    {
+      "id": "jdt.5.29",
+      "type": "verse",
+      "num": 29,
+      "text": "afin que toutes les nations sachent que Nabuchodonosor est le Dieu de la terre, et qu’il n’y en a point d’autre que lui. »"
+    },
+    {
+      "id": "jdt.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "jdt.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Lorsqu’ils eurent cessé de parler, Holoferne, transporté de fureur, dit à Achior :[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VI, 1. Les LXX ajoutent, après <em>dit à Achior</em> : « devant tout le peuple des Philistins et devant les fils de Moab. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "« Puisque, t’érigeant en prophète,[fn:1] tu nous annonces que le peuple d’Israël sera défendu par son Dieu, je veux te montrer qu’il n’y a pas de Dieu que Nabuchodonosor.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2, 3. Ces vers. sont plus développés dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Lorsque nous les aurons tous frappés comme un seul homme, tu périras toi-même par l’épée des Assyriens, et tout Israël sera anéanti avec toi."
+    },
+    {
+      "id": "jdt.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Tu connaîtras ainsi que Nabuchodonosor est le maître de toute la terre. Et alors l’épée de mes soldats traversera tes flancs, tu tomberas percé parmi les blessés d’Israël, et tu ne respireras plus, jusqu’à ce que tu sois exterminé avec eux."
+    },
+    {
+      "id": "jdt.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Si tu crois que ta prophétie soit véritable, que ton visage cesse d’être abattu ; et que la pâleur qui le couvre s’éloigne de toi, si tu t’imagines que mes paroles ne puissent s’accomplir."
+    },
+    {
+      "id": "jdt.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mais pour que tu saches bien que tu périras avec eux, dès ce moment tu seras associé à ce peuple, afin que, lorsque mon épée leur fera subir le châtiment qu’ils méritent, tu tombes avec eux sous ma vengeance. »"
+    },
+    {
+      "id": "jdt.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Alors Holoferne donna ordre à ses serviteurs de saisir Achior, de le conduire vers Béthulie[fn:1] et de le livrer aux mains des enfants d’Israël.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Béthulie</em> (Maison de la montée, située sur une hauteur, hébr. Beth-’elyôn, Béthélion, forme quelquefois employée), identifiée par les uns avec le bourg fortifié actuel de Sanour, au sud de la plaine d’Esdrelon, à sept kilomètres au sud de Tell-Dothan (Dothaïn), et par d’autres avec Kirbeth-Scheïkh-Schibel, éminence à six kilomètres au nord de Dothaïn."
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Les serviteurs d’Holoferne, s’étant saisis de lui, traversèrent la plaine ; mais lorsqu’ils furent près de la montagne, les frondeurs sortirent contre eux.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. LXX : « <em>Les serviteurs le prirent et l’emmenèrent hors du camp dans la campagne, et au milieu de la plaine ils passèrent dans la montagne, et ils vinrent aux fontaines qui sont au-dessous de Béthulie. Les hommes de cette ville, les ayant vus du haut de la montagne, prirent, les armes et sortirent de la ville, se répandant sur le haut de la montagne. Tous les frondeurs s’opposèrent à leur montée et lançaient des pierres sur eux</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Les Assyriens se détournèrent en côtoyant la montagne, lièrent Achior à un arbre par les mains et les pieds et, l’ayant laissé là, ils revinrent vers leur maître."
+    },
+    {
+      "id": "jdt.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Alors les enfants d’Israël, descendant de Béthulie, vinrent à lui et, l’ayant délié, ils le conduisirent à Béhtulie ; puis ils l’amenèrent au milieu du peuple, et lui demandèrent pourquoi les Assyriens l’avaient abandonné ainsi garrotté.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10-13. Variantes secondaires dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "— En ces jours-là, Ozias, fils de Micha, de la tribu de Siméon, et Charmi, nommé aussi Gothoniel, étaient les chefs qui commandaient dans la ville. —[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Dans les LXX, <em>Micha, Chabri, fils de Gothoniel, et Charmi, fils de Melchiel</em>."
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Achior raconta donc, au milieu des anciens et en présence de tout le peuple, tout ce qu’il avait répondu aux questions d’Holoferne, comment les gens d’Holoferne avaient voulu le tuer à cause de ce qu’il avait dit,"
+    },
+    {
+      "id": "jdt.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "et comment Holoferne lui-même avait ordonné, dans sa colère, qu’on le livrât pour cela entre les mains des Israélites, afin qu’après sa victoire sur les enfants d’Israël, il fit aussi mourir Achior par divers supplices, parce qu’il avait dit que le Dieu du ciel était leur défenseur."
+    },
+    {
+      "id": "jdt.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Achior ayant achevé son récit, tout le peuple se prosterna le visage contre terre, adorant le Seigneur, et, mêlant leurs gémissements et leurs larmes, ils répandirent d’un même cœur leurs prières devant le Seigneur,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14, 15. Récension abrégée dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "en disant : « Seigneur, Dieu du ciel et de la terre, voyez leur orgueil et considérez notre abaissement ; tournez vos regards sur la face de vos saints, et montrez que vous n’abandonnez pas ceux qui mettent en vous leur confiance, et que vous abaissez ceux qui présument d’eux-mêmes et s’enorgueillissent de leur puissance. »"
+    },
+    {
+      "id": "jdt.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Lorsque le peuple eut cessé de pleurer et qu’il eut passé tout le jour en prières, ils consolèrent Achior,"
+    },
+    {
+      "id": "jdt.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "en disant : « Le Dieu de nos pères, dont tu as proclamé la puissance, t’accordera en retour de voir plutôt leur ruine.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17, 18. Les Septante se contentent de dire que les Israélites consolèrent Achior, sans donner les paroles de consolation qu’on lit dans la Vulgate."
+        }
+      ]
+    },
+    {
+      "id": "jdt.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et lorsque le Seigneur, notre Dieu, aura donné cette délivrance à ses serviteurs, que Dieu soit encore avec toi au milieu de nous, afin que, selon qu’il te plaira, tu vives avec nous, toi et tous les tiens. »"
+    },
+    {
+      "id": "jdt.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Quand l’assemblée se fut séparée, Ozias reçut Achior dans sa maison et lui offrit un grand festin."
+    },
+    {
+      "id": "jdt.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Il y invita les anciens, et, le jeûne étant passé, ils mangèrent ensemble.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Omis dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.7",
+      "type": "chapter",
+      "label": "7",
+      "text": "Chapitre 7"
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE. [VII, i — XV, 8.] SIÈGE ET DÉLIVRANCE DE BÉTHULIE."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. vii, 1-25 : Siège de Béthulie. — L’arrivée des troupes, terreur des Israélites (vii, 1-5). Holoferne fait couper l’aqueduc de la source principale et, sur le conseil des Ammonites et des Moabites, occuper les autres sources (vii, 0-10). Détresse des habitants, ils réclament la reddition (vii, 11-17). Leur prière vers le ciel (vii, 18-21). Ozias demande un délai de cinq jours (vii, 22-25)."
+    },
+    {
+      "id": "jdt.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Le lendemain, Holoferne donna l’ordre à ses troupes de monter contre Béthulie."
+    },
+    {
+      "id": "jdt.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Son armée était forte de cent vingt mille hommes de pied et de vingt-deux mille cavaliers, sans compter les hommes propres à la guerre qu’il avait faits prisonniers et les jeunes gens qu’il avait amenés des provinces et des villes.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VII, 1, 2, LXX : « <em>De monter contre Béthulie, d’occuper les pentes de la montagne et d’attaquer les fils d’Israël. Le même jour tous leurs chefs levèrent le camp et avec eux leurs gens de guerre au nombre de 170.000 hommes de pied et 12.000 cavaliers, sans compter les bagages et les hommes qui étaient à pied parmi eux, en très grande multitude</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Tous ensemble se préparèrent au combat contre les enfants d’Israël et, marchant le long de la montagne jusqu’au sommet qui regarde Dothaïn, ils campèrent depuis le lieu appelé Belma, jusqu’à Chelmon, qui est vis-à-vis d’Esdrelon.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. LXX : « <em>Ils campèrent dans la vallée, près de Béthulie, près de la source, et ils se répandirent en largeur, vers Dothaïn, jusqu’à Belmaina, et en longueur, depuis Béthulie jusqu’à Cyamon, qui est vis-à-vis d’Esdrelon</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quand les enfants d’Israël aperçurent cette multitude, ils se prosternèrent contre terre et, se couvrant la tête de cendres, ils prièrent tous ensemble le Dieu d’Israël de faire éclater sa miséricorde sur son peuple.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. LXX : « <em>Quand les enfants d’Israël virent cette multitude, ils furent profondément troublés et se dirent les uns aux autres : “Ces hommes vont dévorer la face de la terre, car ni les hautes montagnes, ni les hautes vallées, ni les collines ne pourront porter leur poids.” Alors chaque homme prit des armes de guerre et, quand ils eurent allumé des hauts feux sur leurs tours, ils demeurèrent et firent la garde toute cette nuit</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Puis, ayant pris leurs armes de guerre, ils occupèrent les lieux où de petits sentiers permettaient de passer entre les montagnes, et ils y faisaient la garde jour et nuit."
+    },
+    {
+      "id": "jdt.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "En parcourant les environs, Holoferne découvrit une fontaine en dehors de la ville, du côté du midi, laquelle y conduisait ses eaux par un aqueduc, et il fit couper cet aqueduc.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6-9. D’après les LXX, Holoferne, le second jour, fait avancer sa cavalerie contre les Israélites ; en même temps il fait occuper toutes leurs sources, puis revient à son camp. Le conseil des Iduméens (au lieu des Ammonites) et des Moabites porte uniquement sur la source qui jaillit au pied de la montagne et à laquelle tous les habitants de Béthulie puisent de l’eau. D’ailleurs, les ennemis d’Israël promettent de faire bonne garde sur les sommets voisins pour empêcher le ravitaillement."
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Cependant il y avait, non loin des murs, d’autres sources où les assiégés venaient puiser à la dérobée un peu d’eau, plutôt, ce semble, pour soulager leur soif que pour l’apaiser."
+    },
+    {
+      "id": "jdt.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais les fils d’Ammon et de Moab vinrent trouver Holoferne, en disant : « Les enfants d’Israël n’ont confiance ni dans leurs lances ni dans leurs flèches ; mais ces montagnes les défendent et ces collines suspendues sur des précipices font leur force."
+    },
+    {
+      "id": "jdt.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Afin donc que vous puissiez triompher d’eux sans livrer bataille, placez près des sources des gardes qui les empêchent d’y puiser de l’eau ; vous les ferez périr ainsi sans coup férir, ou bien, épuisés par la soif, ils rendront leur ville, qu’ils regardent comme imprenable parce qu’elle est placée sur les montagnes. »"
+    },
+    {
+      "id": "jdt.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Le conseil plut à Holoferne et à ses officiers, et il fit mettre un poste de cent hommes autour de chaque fontaine.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Les LXX ajoutent ici : « <em>Un détachement des fils d’Ammon décampa, et avec eux cinq mille des fils d’Assur ; ils campèrent dans la vallée et s’emparèrent des eaux et des sources où puisaient les enfants d’Israël. Les fils d’Ésaü montèrent et allèrent camper sur les montagnes vis-à-vis de Dothaïn, et ils envoyèrent quelques-uns d’entre eux au midi et à l’orient, vis-à-vis d’Ecrebel qui est près de Chus, situé près du terrent de Mochmor Le reste de l’armée des Assyriens demeura campé dans la plaine et ils couvraient toute la face de la terre, leurs tentes et leurs bagages formaient un camp immense, car ils étaient en quantité énorme</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Cette garde ayant été faite pendant vingt jours, toutes les citernes et les[fn:1] toutes les citernes et les réservoirs d’eau furent à sec pour tous les habitants de Béthulie, de sorte qu’il ne restait pas dans la ville de quoi rassasier leur soif même un seul jour, car on distribuait chaque jour au peuple l’eau par mesure.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. La garde des sources fut faite pendant <em>vingt jours</em>, mais le siège dura en tout trente-quatre jours, d’après le texte grec qui décrit bien plus longuement les extrémités du siège."
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Alors tous les hommes et les femmes, les jeunes gens et les enfants se rassemblèrent auprès d’Ozias, et d’une commune voix[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12-17. Les LXX ne présentent que des variantes secondaires."
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "tous lui dirent : « Que Dieu soit juge entre toi et nous, car tu as agi pour notre malheur en refusant de faire des propositions de paix aux Assyriens ; et c’est pour cela que Dieu nous a livrés entre leurs mains."
+    },
+    {
+      "id": "jdt.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "C’est pourquoi il n’y a personne qui vienne à notre secours, alors que la soif et une grande misère nous font tomber en défaillance sous leurs regards."
+    },
+    {
+      "id": "jdt.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Maintenant donc, assemble tous ceux qui sont dans la ville, afin que nous nous rendions tous volontairement aux gens d’Holoferne."
+    },
+    {
+      "id": "jdt.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car il vaut mieux pour nous avoir la vie sauve et bénir Dieu dans la captivité, que de mourir et d’être en opprobre à tous les hommes, après avoir vu nos femmes et nos enfants périr sous nos yeux."
+    },
+    {
+      "id": "jdt.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Prenant aujourd’hui à témoin le ciel et la terre, et le Dieu de nos pères, qui nous châtie selon nos péchés, nous te conjurons de livrer incessamment la ville entre les mains des soldats d’Holoferne, afin que nous trouvions une prompte mort par le tranchant du glaive, au lieu d’une mort lente dans les ardeurs de la soif. »"
+    },
+    {
+      "id": "jdt.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Lorsqu’ils eurent ainsi parlé, il se fit des lamentations et de grands cris dans toute l’assemblée, et tous d’une voix, pendant de nombreuses heures, ils crièrent vers Dieu, en disant :"
+    },
+    {
+      "id": "jdt.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "« Nous avons péché avec nos pères, nous avons été infidèles, nous avons commis l’iniquité.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19-21. Les LXX n’ont pas ces versets contenant les lamentations du peuple."
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Vous, qui êtes miséricordieux, ayez pitié de nous ; ou bien tirez vengeance de nos crimes en nous châtiant vous-même, et ne livrez pas ceux qui vous glorifient à un peuple qui ne vous connaît point,"
+    },
+    {
+      "id": "jdt.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "afin qu’on ne dise pas parmi les nations : Où est leur Dieu ? »"
+    },
+    {
+      "id": "jdt.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Après s’être fatigués à force de crier et de pleurer, ils se turent."
+    },
+    {
+      "id": "jdt.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Alors Ozias se leva, baigné de larmes, et dit : « Ayez bon courage, mes frères, et attendons pendant cinq jours la miséricorde du Seigneur.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. D’après un passage du texte grec (viii, 29), Ozias espérait que Dieu enverrait une pluie abondante pour remplir les citernes et les réservoirs : la ville, située sur un rocher, lui paraissait autrement imprenable."
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car peut-être mettra-t-il fin à sa colère et donnera-t-il gloire à son nom.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "24. Ce verset manque dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ces cinq jours passés, si le secours n’est pas venu, nous ferons ce que vous nous avez proposé. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. Les LXX ajoutent : « <em>Et il renvoya le peuple, chacun à son poste, et ils s’en allèrent aux murs et aux tours de la ville. Il renvoya aussi les femmes et les enfants à leurs maisons, et il y avait une grande affliction dans la ville</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.8",
+      "type": "chapter",
+      "label": "8",
+      "text": "Chapitre 8"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. viii, 1-34 : Intervention de Judith. — Judith, son origine, son histoire, sa renommée (viii, 1-8). Informée de ce qu’Ozias a fait, elle le blâme devant deux anciens (viii, 9) : on a péché en fixant des limites à Dieu (viii, 10-13) ; il faut implorer sa miséricorde, et, parce qu’on ne l’a pas abandonné, espérer en son intervention (viii, 14-20). Qu’on ranime les courages en rappelant comment les pères ont été mis à l’épreuve, et que ceux-là seuls ont été frappés qui n’ont pas su la supporter (viii, 21-27). Les anciens approuvent les paroles de Judith (viii, 28, 29). Elle leur demande crédit et soutien pour l’œuvre qu’elle médite (viii, 30-34)."
+    },
+    {
+      "id": "jdt.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ces paroles furent rapportées à Judith, une veuve, fille de Mérari, fils d’Idox, fils de Joseph, fils d’Ozias, fils d’Elaï, fils de Jamnor, fils de Gédéon, fils de Raphaïm, fils d’Achitob, fils de Melchias, fils d’Enan, fils de Nathanias, fils de Salathiel, fils de Siméon, fils d’Israël.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VIII, 1. <em>Judith</em>, forme féminine dérivée de Juda (honoré, comp. <a class=\"xr\" href=\"/bible/gen-29-35\">Gen. xxix, 35</a>). Parmi les ancêtres de Judith, les LXX n’ont que 12 noms. — <em>Fils d’Israël</em> (Jacob), corrigé d’après les divers textes grecs et la Peschito : comp. <a class=\"xr\" href=\"/bible/jdt-9-2\">ix, 2</a>. La plupart des commentateurs voient une erreur de copiste dans le Ruben de la Vulgate."
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Son mari, appelé Manassès, était mort au temps de la moisson de l’orge.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2-8. Les LXX ne présentent que des variantes secondaires. 2. <em>De sa tribu et de sa famille</em>, ajoutent les LXX au nom de Manassès."
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Comme il surveillait les moissonneurs, qui liaient les gerbes dans les champs, l’ardeur du soleil le frappa à la tête, et il mourut dans Béthulie, sa ville, et il y fut inhumé avec ses pères.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Les LXX ajoutent : « <em>dans la plaine qui sépare Dothaïn de Belamon (Belma)</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Il y avait déjà trois ans et six mois que Judith était restée veuve.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Les LXX ont <em>quatre</em> au lieu de six mois."
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Elle s’était construit, sur le toit de sa maison, une chambre retirée, où elle demeurait enfermée avec ses servantes."
+    },
+    {
+      "id": "jdt.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Les reins couverts d’un cilice, elle jeûnait tous les jours de sa vie, excepté les jours de sabbat et de nouvelle lune et les fêtes de la maison d’Israël."
+    },
+    {
+      "id": "jdt.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Elle était très belle de figure, et son mari lui avait laissé de grandes richesses, de nombreux serviteurs et des domaines remplis de troupeaux de bœufs et de brebis."
+    },
+    {
+      "id": "jdt.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Elle était en grande estime auprès de tous, parce qu’elle craignait beaucoup le Seigneur, et il n’y avait personne qui dit d’elle une parole de blâme."
+    },
+    {
+      "id": "jdt.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ayant donc appris qu’Ozias avait promis de livrer la ville passé le cinquième jour, elle envoya vers les anciens du peuple Chabri et Charmi.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. D’après les LXX, Ozias est aussi convoqué, et la Vulg. elle-même le suppose présent au vers. 28."
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ils se rendirent auprès d’elle, et elle leur dit :« Comment Ozias a-t-il pu dire qu’il livrerait la ville aux Assyriens, si dans cinq jours, il ne vous arrive pas de secours ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Le discours de Judith dans les LXX, tout en présentant le même sens général que celui de la Vulgate, a des différences de détail assez nombreuses. Ainsi il commence de cette façon : « <em>Écoutez-moi, vous qui êtes les chefs des habitants de Béthulie ; car il n’est pas bien de parler comme vous l’avez fait aujourd’hui devant le peuple, en faisant le serment que vous avez prononcé entre Dieu et tous, en promettant de rendre (dans cinq jours) la ville à nos ennemis, si dans cet intervalle le Seigneur ne vient à notre secours</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et qui êtes-vous, pour mettre ainsi le Seigneur à l’épreuve ?"
+    },
+    {
+      "id": "jdt.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ce n’est pas là une parole qui attire la miséricorde, mais plutôt qui excite la colère et allume la fureur."
+    },
+    {
+      "id": "jdt.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Vous avez fixé au Seigneur un terme dans lequel il doit exercer sa miséricorde, et vous lui avez marqué un jour selon votre bon plaisir !"
+    },
+    {
+      "id": "jdt.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Mais parce que le Seigneur est patient, faisons pénitence de cette faute, et implorons son pardon en versant des larmes."
+    },
+    {
+      "id": "jdt.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car Dieu ne menace point à la manière de l’homme, et il ne s’enflamme point de colère comme un fils d’homme."
+    },
+    {
+      "id": "jdt.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Humilions donc nos âmes devant lui, et mettons en nous un esprit d’humilité, comme il convient à ses serviteurs."
+    },
+    {
+      "id": "jdt.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Prions le Seigneur avec larmes de nous faire sentir, en la manière qu’il lui plaira, les effets de sa miséricorde, afin que, comme l’orgueil de nos ennemis a jeté le trouble dans notre cœur, ainsi notre humilité nous devienne un sujet de gloire."
+    },
+    {
+      "id": "jdt.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car nous n’avons pas imité les péchés de nos pères qui ont abandonné leur Dieu et adoré des dieux étrangers."
+    },
+    {
+      "id": "jdt.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "C’est à cause de ce crime qu’ils ont été livrés au glaive, au pillage et à la moquerie de leurs ennemis ; mais nous, nous ne connaissons pas d’autres Dieu que lui."
+    },
+    {
+      "id": "jdt.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Attendons humblement sa consolation, et il vengera notre sang sur nos ennemis qui nous affligent ; il humiliera toutes les nations qui s’élèvent contre nous, et il les couvrira de confusion, lui, le Seigneur notre Dieu.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Après ce vers. on lit dans les LXX : « <em>Si nous sommes pris, toute la Judée sera dévastée, notre sanctuaire sera dépouillé, et [Dieu] en vengera la profanation dans notre sang. Et le meurtre de nos frères, et la servitude du pays, et la désolation de notre héritage, il les fera retomber sur nos têtes parmi les païens chez lesquels nous serons en esclavage, et nous serons objet de sarcasme et de mépris pour ceux qui nous posséderont. Car notre servitude ne tournera pas à</em>notrefaveur, mais le Seigneur la fera tourner ànotredéshonneur. Maintenant donc, donnons un exemple ànos frères, car leur vie dépend de nous, le sanctuaire, le temple et l’autel reposent sur nous. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et maintenant, mes frères, puisque vous êtes les anciens du peuple de Dieu, et que leur vie dépend de vous, relevez leurs cœurs par vos paroles, pour qu’ils se souviennent que nos pères ont été éprouvés afin que l’on connût s’ils servaient véritablement leur Dieu."
+    },
+    {
+      "id": "jdt.8.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Ils doivent se rappeler comment Abraham, notre père, a été tenté, et comment, éprouvé par beaucoup de tribulations, il est devenu l’ami de Dieu."
+    },
+    {
+      "id": "jdt.8.23",
+      "type": "verse",
+      "num": 23,
+      "text": "De même Isaac, de même Jacob, de même Moïse et tous ceux qui ont plu à Dieu, ont passé par beaucoup d’afflictions en demeurant fidèles."
+    },
+    {
+      "id": "jdt.8.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Mais ceux qui n’ont pas accepté ces épreuves avec la crainte du Seigneur, et qui ont donné cours à leur impatience et à d’injurieux murmures contre le Seigneur,"
+    },
+    {
+      "id": "jdt.8.25",
+      "type": "verse",
+      "num": 25,
+      "text": "ceux-là, l’exterminateur les a frappés de mort, et les serpents les ont fait périr."
+    },
+    {
+      "id": "jdt.8.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Ne nous laissons donc pas aller à l’impatience à cause des maux que nous souffrons."
+    },
+    {
+      "id": "jdt.8.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Mais estimons que ces tourments, moindres que nos péchés, sont les verges dont le Seigneur nous châtie, comme ses serviteurs, pour nous amender, et croyons que ce n’est pas pour notre perte qu’ils nous ont été envoyés. »"
+    },
+    {
+      "id": "jdt.8.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Ozias et les anciens lui répondirent : « Tout ce que tu as dit est vrai, et il n’y a rien à reprendre dans tes paroles."
+    },
+    {
+      "id": "jdt.8.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Maintenant donc, prie Dieu pour nous, car tu es une femme sainte et craignant Dieu. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "29. Les LXX font parler plus longuement Ozias : « <em>Car ce n’est pas d’aujourd’hui que ta sagesse se manifeste, mais, dès tes premières années, le peuple a connu ton intelligence, et les bonnes dispositions de ton cœur. Mais le peuple souffrait beaucoup de la soif : et ils nous ont forcé de faire ce que nous avons dit, et de nous engager par un serment que nous ne transgresserons point. Maintenant donc, prie pour nous, car tu es une femme pieuse, et le Seigneur enverra la pluie pour remplir nos citernes et nous ne périrons pas de soif</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.8.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Et Judith leur dit : « Comme vous reconnaissez que ce que j’ai pu dire est de Dieu,"
+    },
+    {
+      "id": "jdt.8.31",
+      "type": "verse",
+      "num": 31,
+      "text": "éprouvez si ce que j’ai résolu de faire est aussi de lui, et priez que Dieu me donne la force de réaliser mon dessein."
+    },
+    {
+      "id": "jdt.8.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Vous vous tiendrez cette nuit à la porte, et je sortirai, avec ma compagne ; et priez afin que dans cinq jours, comme vous l’avez dit, le Seigneur regarde son peuple d’Israël."
+    },
+    {
+      "id": "jdt.8.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Mais je ne veux point que vous cherchiez à savoir ce que j’entreprends ; jusqu’à ce que je revienne vous en donner des nouvelles, qu’on ne fasse pas autre chose que de prier pour moi le Seigneur notre Dieu. »"
+    },
+    {
+      "id": "jdt.8.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Ozias, le prince de Juda, lui dit : « Va en paix et que le Seigneur soit avec toi pour tirer vengeance de nos ennemis ! »Et l’ayant quittée, ils s’en allèrent."
+    },
+    {
+      "id": "jdt.9",
+      "type": "chapter",
+      "label": "9",
+      "text": "Chapitre 9"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. ix, 1-19 : Prière de Judith. — Judith dans son oratoire (ix, 1). Elle rappelle les merveilles accomplies par Dieu dans les temps anciens (ix, 2-5), lors de la sortie d’Égypte (ix, 6-8). Elle demande que le roi d’Assyrie soit humilié (ix, 9-12) et que ce soit grâce au projet qu’elle a formé (ix, 13-19)."
+    },
+    {
+      "id": "jdt.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Lorsqu’ils furent partis, Judith entra dans son oratoire, et, revêtue d’un cilice, la tête couverte de cendre,[fn:1] elle se prosterna devant le Seigneur et l’invoqua, en disant :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IX, 1. Après ces mots : <em>la tête couverte de cendres</em>, les LXX ajoutent cette parenthèse : « C’était l’heure du soir où l’on offrait l’encens dans la maison de Dieu à Jérusalem. » — Dans le discours qui suit, il y a d’assez nombreuses différences de détail entre le latin et le grec. Ainsi l’allusion à la sortie d’Égypte développée aux versets 6-10 de la Vulgate est omise dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "« Seigneur, Dieu de mon père Siméon, qui lui avez donné l’épée pour se venger des étrangers qui, entraînés par la passion, avaient violé une vierge et lui avaient fait outrage pour sa confusion ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. Cf. Gen. xxxiv. Les LXX ajoutent : « <em>Tu avais dit : Cela ne sera pas, et ils l’ont fait. C’est pourquoi tu as livré leurs chefs au massacre, et au sang leur lit confus de leur infamie, tu as frappé les serviteurs avec leurs maîtres et les seigneurs sur leurs trônes</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "vous qui avez livré leurs femmes aux ravisseurs, leurs filles à l’esclavage et toutes leurs dépouilles en partage à vos serviteurs brûlants de zèle pour votre cause, assistez-moi, je vous en prie, Seigneur, mon Dieu, secourez une veuve."
+    },
+    {
+      "id": "jdt.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "C’est vous qui avez opéré les merveilles des temps anciens, et qui avez formé le dessein de celles qui ont suivi, et elles se sont accomplies[fn:1] parce que vous l’avez voulu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Et elles se sont accomplies parce que vous l’avez voulu</em>, ou comme vous l’avez voulu. M. à m. cela même s’est accompli que vous avez voulu."
+        }
+      ]
+    },
+    {
+      "id": "jdt.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Toutes vos voies sont tracées d’avance, et vous avez disposé vos jugements par votre prévision."
+    },
+    {
+      "id": "jdt.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Regardez en ce moment le camp des Assyriens, comme vous avez daigné autrefois regarder celui des Égyptiens, lorsqu’ils poursuivaient les armes à la main vos serviteurs, se confiant dans leurs chars, dans leurs cavaliers et dans la multitude de leurs combattants."
+    },
+    {
+      "id": "jdt.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mais vous avez regardé leur camp, et les ténèbres leur ont ôté leur force."
+    },
+    {
+      "id": "jdt.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "L’abîme a retenu leurs pieds, et les eaux les ont engloutis."
+    },
+    {
+      "id": "jdt.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qu’il en soit de même, Seigneur, de ceux-ci, qui se confient dans leur multitude, dans leurs chars, dans leurs javelots, dans leurs boucliers et dans leurs flèches, et qui sont fiers de leurs lances."
+    },
+    {
+      "id": "jdt.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ils ne savent pas que c’est vous qui êtes notre Dieu, vous qui dès le commencement terrassiez les armées et dont le nom est Seigneur."
+    },
+    {
+      "id": "jdt.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Levez votre bras, comme aux siècles passés ; brisez leur puissance par votre puissance ; que leur force tombe devant votre colère, eux qui se promettent de violer votre sanctuaire, de profaner le tabernacle de votre nom et d’abattre de leur épée les cornes de votre autel."
+    },
+    {
+      "id": "jdt.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Faites, Seigneur, que l’orgueil de cet homme soit abattu par sa propre épée."
+    },
+    {
+      "id": "jdt.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qu’il se prenne aux lacs de son regard sur moi, et frappez-le par les douces paroles de mes lèvres."
+    },
+    {
+      "id": "jdt.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Mettez dans mon cœur assez de fermeté pour le mépriser, assez de force pour le perdre."
+    },
+    {
+      "id": "jdt.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ce sera pour votre nom une gloire mémorable qu’il soit abattu par la main d’une femme."
+    },
+    {
+      "id": "jdt.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car votre puissance, Seigneur, n’est point dans le grand nombre, et votre volonté ne dépend pas de la force des chevaux ; et dès le commencement les superbes ne vous ont pas plu, mais vous avez toujours eu pour agréable la prière des hommes humbles et doux."
+    },
+    {
+      "id": "jdt.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dieu du ciel, Créateur des eaux et Seigneur de toute la création, exaucez-moi, malheureuse, qui vous supplie et qui mets ma confiance en votre miséricorde."
+    },
+    {
+      "id": "jdt.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Souvenez-vous, Seigneur, de votre alliance, donnez la parole à ma bouche, la force au dessein qui est dans mon cœur, afin que votre maison conserve la sainteté dont vous l’avez revêtue,"
+    },
+    {
+      "id": "jdt.9.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et que toutes les nations reconnaissent que vous êtes Dieu, et qu’il n’y en a point d’autre que vous. »"
+    },
+    {
+      "id": "jdt.10",
+      "type": "chapter",
+      "label": "10",
+      "text": "Chapitre 10"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. x, 1-20 : Judith chez Holoferne. — Judith se pare de ses plus beaux ornements, prend des provisions et part avec sa servante (x, 1-5). À la porte de la ville, les anciens lui expriment leurs vœux (x, 6-10). Les espions assyriens, ayant reçu ses explications, la conduisent à la tente d’Holoferne (x, 11-16). Admiration des officiers et du prince (x, 17-20)."
+    },
+    {
+      "id": "jdt.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Lorsqu’elle eut achevé sa prière au Seigneur, Judith se leva du lieu où elle était prosternée contre terre devant le Seigneur."
+    },
+    {
+      "id": "jdt.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Elle appela sa servante et, étant descendue dans sa maison, elle ôta son cilice et se dépouilla des vêtements de son veuvage."
+    },
+    {
+      "id": "jdt.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Elle se lava le corps, s’oignit de la myrrhe la plus fine, disposa sa chevelure, mit le turban sur sa tête, revêtit ses vêtements de fête[fn:1], attacha des sandales à ses pieds, prit ses bracelets, son collier, ses pendants d’oreilles, et ses anneaux, en un mot, se para de tous ses ornements.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "X, 3. <em>Revêtit ses vêtements de fête, qu’elle portait</em>, ajoutent les LXX, durant la vie de Manassès, son mari. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Le Seigneur releva encore son éclat, parce que tout cet ajustement avait son principe, non dans la volupté, mais dans la vertu ; c’est pourquoi le Seigneur augmenta sa beauté de telle sorte qu’elle brillât aux yeux de tous d’un éclat incomparable.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Ce verset manque dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Puis elle fit porter à sa servante une outre de vin, un vase d’huile, de la farine grillée, des fruits secs, du pain et du fromage, et elle partit."
+    },
+    {
+      "id": "jdt.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Arrivée, elle et sa servante, à la porte de la ville, elle trouva Ozias et les anciens qui l’attendaient."
+    },
+    {
+      "id": "jdt.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "En la voyant, ils furent ravis d’admiration pour sa beauté."
+    },
+    {
+      "id": "jdt.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cependant ils ne lui adressèrent aucune question, et la laissèrent passer, en disant : « Que le Dieu de nos pères te donne sa grâce ; qu’il affermisse par sa puissance tous les desseins qui sont dans ton cœur, afin que Jérusalem soit glorifiée à cause de toi, et que ton nom figure parmi ceux des saints et des justes. »"
+    },
+    {
+      "id": "jdt.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ceux qui étaient présents répondirent tous d’une seule voix : « Ainsi soit-il ! Ainsi soit-il ! »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. Les LXX ajoutent : « <em>Elle se prosterna devant Dieu et leur dit : Donnez ordre que l’on m’ouvre la porte de la ville ; et je sortirai pour accomplir le dessein dont nous nous sommes entretenus. Ils donnèrent ordre aux jeunes gens de lui ouvrir la porte comme elle avait demandé</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et Judith franchit les portes, elle et sa servante, en priant le Seigneur.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Les LXX ont de plus : « <em>Les hommes de la ville la suivirent du regard jusqu’à ce qu’elle eût descendu la montagne et qu’elle eût traversé la vallée. Apres quoi ils ne la virent plus</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Comme elle descendait la montagne, au lever du jour, les postes avancés des Assyriens la rencontrèrent et l’arrêtèrent, en disant : « D’où viens-tu, et où vas-tu ? »"
+    },
+    {
+      "id": "jdt.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Elle répondit : « Je suis une fille des Hébreux, et je me suis enfuie du milieu d’eux, ayant reconnu qu’ils vous seront livrés en proie, parce qu’ils vous ont méprisés et qu’ils n’ont pas voulu se rendre à vous volontairement, pour trouver grâce devant vous."
+    },
+    {
+      "id": "jdt.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "C’est pourquoi j’ai dit en moi-même : Je me présenterai devant le prince Holoferne, pour lui découvrir leurs secrets et lui indiquer un accès par où il pourra les prendre sans perdre un seul homme de son armée. »"
+    },
+    {
+      "id": "jdt.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Lorsque ces hommes eurent entendu ses paroles, ils considérèrent son visage, et la surprise était dans leurs yeux, tant ils admiraient sa grande beauté :"
+    },
+    {
+      "id": "jdt.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "« Tu as sauvé ta vie, lui dirent-ils, en prenant cette résolution de descendre vers notre seigneur.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. Les LXX ajoutent : « <em>Va donc à sa tente, quelques-uns de nous t’accompagneront jusqu’à ce qu’ils t’aient remise entre ses mains</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tu peux être assurée que, lorsque tu paraîtras devant lui, il te traitera bien et que tu seras très agréable à son cœur. » Puis, l’ayant conduite à la tente d’Holoferne, ils l’annoncèrent.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16 sv. Après les paroles des Assyriens, les LXX ajoutent : « <em>Ils choisirent d’entre eux cent hommes, et ils escortèrent Judith et sa suivante. Et ils les conduisirent à la tente d’Holoferne. Il se forma alors un grand concours dans le camp ; car son arrivée avait été annoncée à haute voix dans les tentes ; et on vint de tous côtés autour d’elle, tandis qu’elle était arrêtée hors de la tente d’Holoferne, jusqu’à ce qu’on la lui eut annoncée. Ils admiraient sa beauté, et par elle ils jugeaient des enfants d’Israël, et se disaient l’un a l’autre : Qui est-ce qui méprisera ce peuple qui a chez soi de telles femmes ? Car il n’est pas avantageux de laisser subsister un seul homme d’entre eux, puisque, si on les laissait échapper, ils seraient capables de séduire toute la terre</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dès qu’elle fut entrée en sa présence, Holoferne fut aussitôt pris par les yeux."
+    },
+    {
+      "id": "jdt.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ses officiers lui dirent : « Qui donc pourrait mépriser le peuple des Hébreux qui a de si belles femmes ? Ne méritent-elles pas bien que, pour les posséder, nous lui fassions la guerre ? »"
+    },
+    {
+      "id": "jdt.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Judith vit Holoferne assis sous son pavillon, dont le tissu de pourpre et d’or était orné d’émeraudes et de pierres précieuses."
+    },
+    {
+      "id": "jdt.11",
+      "type": "chapter",
+      "label": "11",
+      "text": "Chapitre 11"
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. xi, 1-21 : Judith explique à Holoferne la raison de sa venue. — À la demande d’Holoferne (xi, 1-3) Judith déclare qu’elle est envoyée par Dieu pour l’informer du châtiment qui attend les Israélites (xi, 4-9). Elle décrit leur misère et leur extrémité (xi, 10-13), promet de nouveaux renseignements et annonce le triomphe (xi, 14-17). Joie d’Holoferne, ses promesses à Judith (xi, 18-21)."
+    },
+    {
+      "id": "jdt.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Alors Holoferne lui dit : « Rassure-toi et bannis la crainte de ton cœur, car je n’ai jamais fait de mal à quiconque a voulu servir le roi Nabuchodonosor."
+    },
+    {
+      "id": "jdt.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Si ton peuple ne m’avait pas méprisé, je n’aurais pas levé ma lance contre lui."
+    },
+    {
+      "id": "jdt.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Maintenant, dis-moi pourquoi tu t’es éloignée d’eux et tu as pris le parti de venir vers nous ? »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XI, 3. Les LXX ajoutent : « <em>Car tu viens te sauver. Rassure-toi ; la vie te sera conservée cette nuit et dans toute la suite, car il n’y aura personne qui te nuise. Mais on te traitera aussi bien que les autres serviteurs du roi Nabuchodonosor mon maître</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Judith lui répondit : « Accueille les paroles de ta servante, car si tu suis les paroles de ta servante, le Seigneur réalisera pleinement ses desseins sur toi,"
+    },
+    {
+      "id": "jdt.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "aussi vrai que Nabuchodonosor, le roi de la terre, est vivant, et que sa puissance est vivante, cette puissance dont tu es dépositaire pour le châtiment de tous ceux qui sont égarés ; car non seulement les hommes sont amenés par toi à le servir, mais les animaux mêmes des champs lui obéissent."
+    },
+    {
+      "id": "jdt.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "En effet, la sagesse de ton esprit est célèbre dans toutes les nations ; tout le monde sait que dans tout son royaume tu es le seul bon et puissant, et ton gouvernement est vanté dans toutes les provinces."
+    },
+    {
+      "id": "jdt.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "On sait aussi ce qu’a dit Achior, et on n’ignore pas de quelle manière tu as ordonné de le traiter.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. Les LXX ont de plus : « <em>Car les hommes de Bethulie l’ont pris et il leur a rapporté tout ce qu’il a dit devant toi. C’est pourquoi, maître et seigneur, ne rejette pas sa parole ; mais place-la dans ton cœur, car elle est vraie ; car notre nation ne saurait être punie, ni le glaive prévaloir contre eux, si elle ne pèche contre son Dieu. Et maintenant afin que mon seigneur ne soit pas défait ni frustré de son dessein, la mort est déjà tombée sur eux, et leur péché les a dominés, avec lequel ils provoquent Dieu à la colère, toutes les fois qu’ils font ce qu’ils ne doivent pas faire</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Car il est certain que notre Dieu est tellement offensé par les péchés de son peuple, qu’il lui a fait annoncer par ses prophètes qu’il allait le livrer à ses ennemis à cause de ses infidélités."
+    },
+    {
+      "id": "jdt.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et parce que les enfants d’Israël savent qu’ils ont offensé leur Dieu, ils tremblent de frayeur devant toi."
+    },
+    {
+      "id": "jdt.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "En outre, la famine les presse, et, les réservoirs d’eau étant desséchés, ils sont déjà à compter parmi les morts."
+    },
+    {
+      "id": "jdt.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ils ont même pris la résolution de tuer leur bétail et d’en boire le sang.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>De tuer leur bétail</em>. LXX : « et de se nourrir de tout ce que Dieu, dans ses lois, leur a défendu de manger. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Il n’est pas jusqu’aux choses consacrées au Seigneur, leur Dieu, auxquelles Dieu leur a défendu de toucher, le blé, le vin et l’huile des dîmes et des prémices, qu’ils n’aient résolu de faire servir à leur usage, osant se nourrir de choses qu’il ne leur est pas même permis de toucher de leurs mains. Puisqu’ils agissent ainsi, il est certain qu’ils seront livrés à la ruine.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>De toucher de leurs mains</em>. LXX : « Car ils ont envoyé quelques-uns d’entre eux à Jérusalem, — parce que ceux qui y habitent ont fait de même — afin d’obtenir la permission du Sénat. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Voilà ce que je sais, moi, ta servante, et j’ai fui loin d’eux, et le Seigneur m’a envoyée t’en informer."
+    },
+    {
+      "id": "jdt.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car moi, ta servante, je sers Dieu, maintenant même que je suis auprès de toi ; et ta servante sortira du camp pour aller prier Dieu."
+    },
+    {
+      "id": "jdt.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et il me fera connaître quand il doit les châtier pour leur péché, et je viendrai te l’annoncer. Je te conduirai alors à travers la Judée jusqu’à Jérusalem, et tu trouveras tout le peuple d’Israël comme des brebis qui n’ont plus de pasteur, et il n’y aura pas même un chien qui aboie contre toi.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Je le conduirai alors à travers la Judée jusqu’à Jérusalem</em>. Complété d’après les LXX. Vulg. : « Je te conduirai au travers de Jérusalem. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "C’est la prescience de Dieu qui m’a révélé ces choses ;"
+    },
+    {
+      "id": "jdt.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "et comme il est irrité contre eux, j’ai reçu mission de te les annoncer. »"
+    },
+    {
+      "id": "jdt.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Tout ce discours plut à Holoferne et à ses serviteurs. Ils admiraient la sagesse de Judith et se disaient les uns aux autres :"
+    },
+    {
+      "id": "jdt.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "« Il n’existe pas sur la terre de femme qui soit semblable à celle-ci pour la prestance, pour la beauté et pour la sagesse de ses discours. » Holoferne lui dit :"
+    },
+    {
+      "id": "jdt.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "« Dieu a bien fait de t’envoyer devant ce peuple, pour nous le livrer entre les mains."
+    },
+    {
+      "id": "jdt.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Comme ta proposition est bonne, si ton Dieu fait cela pour moi, il sera aussi mon Dieu, et toi, tu seras grande dans la maison de Nabuchodonosor, et ton nom deviendra célèbre dans toute la terre. »"
+    },
+    {
+      "id": "jdt.12",
+      "type": "chapter",
+      "label": "12",
+      "text": "Chapitre 12"
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap. xii, 1 — xiii, 11 : Meurtre d’Holoferne. — Judith dans la tente des trésors, sa nourriture, ses allées et venues (xii, 1-9). Le festin, les désirs d’Holoferne (xii, 10, 11). Message de Vagao, Judith vient et prend part au festin (xii, 12-20). Dans la tente du roi ; le meurtre ; Judith se prépare à emporter la tête d’Holoferne (xiii, 1-11)."
+    },
+    {
+      "id": "jdt.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Alors Holoferne ordonna qu’on fît entrer Judith sous la tente où étaient déposés ses trésors, afin qu’elle y demeurât et il régla ce qu’on devait lui donner de sa table.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XII, i. LXX : « <em>Et il ordonna qu’elle fût servie des mets de sa table et qu’elle bût de son vin</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Judith lui répondit : « Je ne puis manger maintenant des choses que tu commandes qu’on me donne, de peur de me rendre coupable d’un péché ; je mangerai de ce que j’ai apporté pour moi. »"
+    },
+    {
+      "id": "jdt.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Holoferne lui dit : « Quand les vivres que tu as apportés seront épuisés, que ferons-nous pour toi ? »"
+    },
+    {
+      "id": "jdt.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "« Seigneur, répondit Judith, je jure par ta vie que ta servante n’aura pas consommé toutes ces provisions, avant que Dieu ait réalisé par ma main le dessein que j’ai formé. » Et ses serviteurs l’introduisirent dans la tente qu’il avait désignée.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Les LXX ajoutent : « <em>Et elle dormit jusqu’au milieu de la nuit. Elle se leva vers la veille du matin et envoya dire à Holoferne : « Que mon seigneur commande maintenant que ta servante puisse sortir pour la prière</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "En y entrant, elle demanda qu’on lui accordât la faculté de sortir, la nuit et avant le jour, pour aller prier et invoquer le Seigneur."
+    },
+    {
+      "id": "jdt.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et Holoferne ordonna à ses serviteurs de la laisser sortir et entrer à son gré, pendant trois jours pour adorer son Dieu."
+    },
+    {
+      "id": "jdt.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Elle sortait donc chaque nuit dans la vallée de Béthulie, et elle se lavait dans une fontaine.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Se lavait</em>, comme les Israélites avaient coutume de le faire avant la prière."
+        }
+      ]
+    },
+    {
+      "id": "jdt.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Lorsqu’elle était remontée, elle priait le Seigneur, Dieu d’Israël, de diriger sa voie pour la délivrance de son peuple."
+    },
+    {
+      "id": "jdt.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Puis, rentrant dans sa tente, elle y demeurait pure jusqu’à ce qu’elle prît sa nourriture vers le soir.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. Elle y demeurait pure : la Vulg. met la virgule après <em>introiens</em> ; peut-être vaudrait-il mieux la mettre après munda, et traduire : puis, rentrant pure (oupurifiée), elle demeurait dans sa tente, etc."
+        }
+      ]
+    },
+    {
+      "id": "jdt.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Le quatrième jour, Holoferne donna un festin à ses serviteurs, et il dit à Vagao, son eunuque : « Va, et persuade à cette Juive de consentir de bon cœur à habiter avec moi.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Vagao</em>, gr. Bagoas, nom donné par les Perses à tous les eunuques."
+        }
+      ]
+    },
+    {
+      "id": "jdt.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ce serait une honte pour un homme, chez les Assyriens, qu’une femme se moquât de lui et le quittât sans avoir cédé à ses désirs. »"
+    },
+    {
+      "id": "jdt.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Alors Vagao entra chez Judith et lui dit : « Que la bonne fille ne craigne point de venir auprès de mon seigneur, pour être honorée en sa présence, pour manger avec lui et boire du vin avec joie. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. LXX : « <em>Que cette belle jeune fille ne craigne point</em>, etc… » et ils ajoutent : « et pour devenir en ce jour comme une des filles d’Assur qui sont auprès de Nabuchodonosor dans son palais. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "« Qui suis-je, répondit Judith, pour résister à mon seigneur ?"
+    },
+    {
+      "id": "jdt.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tout ce qui est bon et excellent à ses yeux, je le ferai ; et tout ce qu’il préfère sera pour moi le meilleur, tous les jours de ma vie. »"
+    },
+    {
+      "id": "jdt.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et elle se leva et, s’étant parée de ses ornements, elle entra et se présenta devant Holoferne.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. LXX : « <em>Alors, se levant, elle se para de ses habits et de tous ses ornements de femme, et sa servante la précéda et elle étendit par terre pour elle devant Holoferne les fourrures qu’elle avait reçues de Bagoas pour son usage journalier et sur lesquelles elle se couchait pour prendre son repas. Ayant donc mis le pied sur ce tapis, Judith s’y coucha et le cœur d’Holoferne</em> », etc."
+        }
+      ]
+    },
+    {
+      "id": "jdt.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Le cœur d’Holoferne fut agité, parce qu’il brûlait de désir pour elle. Holoferne lui dit :"
+    },
+    {
+      "id": "jdt.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "« Bois donc et mange avec joie, car tu as trouvé grâce devant moi. »"
+    },
+    {
+      "id": "jdt.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Judith répondit : « Je boirai, seigneur, car mon âme est plus honorée en ce jour qu’elle ne l’a été tous les jours de ma vie. »"
+    },
+    {
+      "id": "jdt.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et prenant ce que sa servante lui avait préparé, elle mangea et but devant lui."
+    },
+    {
+      "id": "jdt.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Holoferne fut transporté de joie à cause d’elle, et il but du vin à l’excès, plus qu’il n’en avait jamais bu dans sa vie."
+    },
+    {
+      "id": "jdt.13",
+      "type": "chapter",
+      "label": "13",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "jdt.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quand le soir fut venu, les serviteurs d’Holoferne se hâtèrent de regagner leurs tentes ; et Vagao, ayant fermé les portes de la chambre, s’en alla.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIII, 1. Après ces mots : <em>Bagoas ferma la tente du dehors</em>, les LXX ajoutent : « Il fit sortir de devant son maître tous ceux qui étaient auprès de lui ; et ils s’en allèrent se coucher, car ils étaient tous fatigués, parce que le festin avait passé les bornes ordinaires. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tous étaient appesantis par le vin,"
+    },
+    {
+      "id": "jdt.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et Judith restait seule dans la chambre."
+    },
+    {
+      "id": "jdt.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Holoferne était étendu sur son lit,[fn:1] plongé dans l’assoupissement d’une complète ivresse.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Était étendu</em> ; en gr., était tombé la face sur son lit, non le divan sur lequel il se couchait à table, mais le lit de repos avec baldaquin à filet mentionné x, 19."
+        }
+      ]
+    },
+    {
+      "id": "jdt.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Judith avait dit à sa servante de se tenir dehors devant la chambre, et de faire le guet.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Judith avait dit à sa servante de se tenir dehors et de faire le guet. Les LXX ajoutent : « <em>et d’attendre sa sortie, comme elle le faisait chaque jour ; car elle l’avertit qu’elle sortirai pour sa prière, et elle parla dans les mêmes termes à Bagoas</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Debout devant le lit, Judith pria quelque temps avec larmes, remuant les lèvres en silence :"
+    },
+    {
+      "id": "jdt.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "« Seigneur, Dieu d’Israël, disait-elle, fortifiez-moi, et jetez en ce moment un regard favorable sur l’œuvre de mes mains, afin que, selon votre promesse, vous releviez votre ville de Jérusalem, et que j’achève ce que j’ai cru possible par votre assistance. »"
+    },
+    {
+      "id": "jdt.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ayant dit ces paroles, elle s’approcha de la colonne qui était à la tête du lit d’Holoferne, détacha son épée qui y était suspendue et,"
+    },
+    {
+      "id": "jdt.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "l’ayant tirée du fourreau, elle saisit les cheveux d’Holoferne, en disant : « Seigneur Dieu, fortifiez-moi à cette heure ! »"
+    },
+    {
+      "id": "jdt.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et de deux coups sur la nuque, elle lui trancha la tête. Puis elle détacha le rideau des colonnes et roula par terre le corps décapité ;"
+    },
+    {
+      "type": "heading",
+      "text": "7. Chap. xiii, 12-31 : Retour de Judith à Béthulie. — Judith revient à Béthulie et se fait ouvrir la porte (xiii, 12, 13). Réunion du peuple, récit de Judith, la tête d’Holoferne (xiii, 14-21). Les louanges en l’honneur de Judith (xiii, 22-26)."
+    },
+    {
+      "id": "jdt.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et, sortant sans retard, elle donna la tête d’Holoferne à sa servante, en lui ordonnant de la mettre dans son sac.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Sac de cuir qui avait servi à apporter les provisions."
+        }
+      ]
+    },
+    {
+      "id": "jdt.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Elles partirent ensuite toutes deux, selon leur coutume, comme pour aller prier, et, après avoir traversé le camp et contourné la vallée, elles arrivèrent à la porte de la ville."
+    },
+    {
+      "id": "jdt.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Judith cria de loin aux gardiens des murailles : « Ouvrez la porte, car Dieu est avec nous, et il a signalé sa puissance en faveur d’Israël. »"
+    },
+    {
+      "id": "jdt.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ayant entendu ses paroles, les gardes appelèrent les anciens de la ville.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Après « <em>Ayant entendu ses paroles</em> » les LXX portent : « Les habitants se hâtèrent de descendre à la porte de leur ville, et ils convoquèrent les anciens de la ville. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Aussitôt tous les habitants accoururent vers elle, depuis le plus petit jusqu’au plus grand, car ils commençaient à désespérer de son retour."
+    },
+    {
+      "id": "jdt.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Allumant des flambeaux, ils se rassemblèrent tous autour d’elle. Judith, montant sur un lieu élevé, commanda qu’on fit silence ; lorsque tous se furent tus,"
+    },
+    {
+      "id": "jdt.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "elle leur dit : « Louez le Seigneur, notre Dieu, qui n’a point abandonné ceux qui espéraient en lui."
+    },
+    {
+      "id": "jdt.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Par moi, sa servante, il a accompli ses promesses de miséricorde en faveur de la maison d’Israël, et il a tué cette nuit par ma main l’ennemi de son peuple. »"
+    },
+    {
+      "id": "jdt.13.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Alors, tirant du sac la tête d’Holoferne, elle la leur montra en disant : « Voici la tête d’Holoferne, chef de l’armée des Assyriens, et voici le rideau sous lequel il était couché dans son ivresse, lorsque le Seigneur notre Dieu l’a frappé par la main d’une femme."
+    },
+    {
+      "id": "jdt.13.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Aussi vrai que le Seigneur est vivant, son ange m’a gardée à mon départ, durant mon séjour au milieu d’eux, et à mon retour, et le Seigneur n’a pas permis que sa servante fût souillée ; mais il m’a rendue à vous sans aucune tache de péché, toute joyeuse de sa victoire, de ma conservation et de votre délivrance."
+    },
+    {
+      "id": "jdt.13.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Vous tous, chantez ses louanges, car il est bon, car sa miséricorde dure à jamais ! »"
+    },
+    {
+      "id": "jdt.13.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Tous, adorant le Seigneur, lui dirent : « Le Seigneur t’a bénie dans sa force, car par toi il a réduit à néant tous nos ennemis. »"
+    },
+    {
+      "id": "jdt.13.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ozias, le prince du peuple d’Israël, lui dit : « Ma fille, tu es bénie par le Seigneur, le Dieu très haut, plus que toutes les femmes qui sont sur la terre."
+    },
+    {
+      "id": "jdt.13.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Béni soit le Seigneur, créateur du ciel et de la terre, qui a conduit ta main pour trancher la tête au plus grand de nos ennemis !"
+    },
+    {
+      "id": "jdt.13.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Il a rendu aujourd’hui ton nom si glorieux, que ta louange ne disparaîtra pas de la bouche des hommes, qui se souviendront éternellement de la puissance du Seigneur ; car, en leur faveur, tu n’as pas épargné ta vie en voyant les souffrances et la détresse de ta race, mais tu nous a sauvés de la ruine en marchant dans la droiture en présence de notre Dieu. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. Les mots en italique sont suppléés d’après les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.13.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Et tout le peuple répondit : « Ainsi soit-il ! Ainsi soit-il ! »"
+    },
+    {
+      "id": "jdt.13.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Ensuite on fit venir Achior, et Judith lui dit : « Le Dieu d’Israël, à qui tu as rendu ce témoignage qu’il tire vengeance de ses ennemis, a tranché lui-même cette nuit, par ma main, la tête du chef de tous les infidèles.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "27-31. Ces versets ne sont pas ici dans les LXX, mais ils sont placés au chapitre xiv, entre les vers. 5 et 6, et donnés seulement en résumé."
+        }
+      ]
+    },
+    {
+      "id": "jdt.13.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Et pour te convaincre qu’il en est ainsi, voici la tête d’Holoferne qui, dans l’insolence de son orgueil, méprisait le Dieu d’Israël et t’a menacé de mort, en disant : Lorsque le peuple d’Israël sera vaincu, je te ferai passer au fil de l’épée. »"
+    },
+    {
+      "id": "jdt.13.29",
+      "type": "verse",
+      "num": 29,
+      "text": "À la vue de la tête d’Holoferne, Achior frissonna d’horreur ; il tomba le visage contre terre, et s’évanouit."
+    },
+    {
+      "id": "jdt.13.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Lorsqu’il eut repris ses sens et fut revenu à lui, il se prosterna aux pieds de Judith et lui dit :"
+    },
+    {
+      "id": "jdt.14",
+      "type": "chapter",
+      "label": "14",
+      "text": "Chapitre 14"
+    },
+    {
+      "type": "heading",
+      "text": "8. Chap. xiv, 1 — xv, 8 : La poursuite des Assyriens. — Directions données par Judith (xiv, 1-5). Conversion d’Achior (xiv, 6). Sortie des Israélites (xiv, 7). Prévenus par les avant-postes, les chefs assyriens vont à la tente d’Holoferne et découvrent ce qui est arrivé (xiv, 8-16). Désarroi des chefs et de l’armée, fuite (xiv, 17 — xv, 2). Poursuite générale des Israélites (xv, 3-6). Butin (xv, 7, 8)."
+    },
+    {
+      "id": "jdt.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Alors Judith dit à tout le peuple : « Écoutez-moi, mes frères, suspendez cette tête au haut de nos murailles."
+    },
+    {
+      "id": "jdt.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et, quand le soleil sera levé, que chacun prenne ses armes ;[fn:1] puis sortez avec impétuosité, non pour descendre seulement dans la vallée, mais comme pour faire une attaque générale.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIV, 2. <em>Que chacun prenne ses armes</em>. LXX : « et que chaque homme vaillant sorte de la ville ; placez un chef sur eux, comme si vous deviez descendre dans la plaine vers l’avant-poste des Assyriens ; mais ne descendez pas. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Il faudra bien alors que les avant-postes s’enfuient vers leur général, afin de le réveiller pour le combat."
+    },
+    {
+      "id": "jdt.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et lorsque leurs chefs auront couru à la tente d’Holoferne et qu’ils le trouveront décapité, baigné dans son sang, l’épouvante s’emparera d’eux."
+    },
+    {
+      "id": "jdt.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et lorsque vous les verrez fuir, mettez-vous hardiment à leur poursuite, car le Seigneur les écrasera sous vos yeux. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Après ce second discours de Judith, les LXX ajoutent : « <em>Mais avant que tous fassiez cela, faites-moi venir Achior l’Ammonite afin que, voyant cette tête, il reconnaisse celui qui a méprisé la maison d’Israël et qui l’a envoyé vers nous comme pour l’envoyer à la mort. On fit venir Achior de la maison d’Ozias</em>. » — La suite est le résumé de ce que la Vulgate a placé au chapitre précédent, v, 27-31."
+        }
+      ]
+    },
+    {
+      "id": "jdt.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Alors Achior, voyant la puissance qu’exerçait le Dieu d’Israël, abandonna le culte des nations ; il crut en Dieu, se circoncit, et fut incorporé au peuple d’Israël, ainsi que tous ses descendants, jusqu’au temps présent."
+    },
+    {
+      "id": "jdt.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dès que le jour parut, les habitants de Béthulie suspendirent aux murailles la tête d’Holoferne, et, chaque homme ayant pris ses armes, ils sortirent de la ville avec un grand tumulte et de grands cris."
+    },
+    {
+      "id": "jdt.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Les avant-postes s’en étant aperçus coururent à la tente d’Holoferne."
+    },
+    {
+      "id": "jdt.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ceux qui étaient dans la tente vinrent et firent du bruit à la porte de la chambre à coucher pour l’éveiller, augmentant à dessein le tumulte, afin qu’Holoferne fût tiré de son sommeil par tout ce bruit, sans qu’un des siens eût besoin de le réveiller.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9, 10 manquent dans les LXX."
+        }
+      ]
+    },
+    {
+      "id": "jdt.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car personne n’osait, ni en frappant, ni en entrant, ouvrir la porte de la chambre à coucher du plus grand des Assyriens."
+    },
+    {
+      "id": "jdt.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mais ses généraux, ses commandants et tous les officiers de l’armée du roi des Assyriens étant venus, dirent aux chambellans :"
+    },
+    {
+      "id": "jdt.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "« Entrez et éveillez-le, car ces rats sont sortis de leurs trous et ont osé nous provoquer au combat. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Ces rats</em>, les Israélites qui se tenaient jusque là enfermés dans Béthulie. Comp. <a class=\"xr\" href=\"/bible/1sa-14-11\">I. Sam. xiv, 11</a>. Les LXX ont à la place : « Car ces esclaves ont osé descendre vers nous pour nous livrer le combat, afin que nous les exterminions entièrement. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Alors, Vagao, étant entré dans la chambre, s’arrêta devant le rideau, et il frappa des mains, car il s’imaginait que son maître dormait avec Judith."
+    },
+    {
+      "id": "jdt.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Mais quand, prêtant l’oreille, il n’entendit aucun des mouvements d’un homme qui eût été couché là, il s’approcha du rideau et, l’ayant levé, il aperçut le cadavre d’Holoferne étendu par terre, sans tête, et baigné dans son sang. Aussitôt il jeta un grand cri, en pleurant, et déchira ses vêtements."
+    },
+    {
+      "id": "jdt.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et, étant entré dans la tente de Judith, il ne la trouva pas. Il sortit en toute hâte vers le peuple,"
+    },
+    {
+      "id": "jdt.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et dit : « Une seule femme juive a mis la confusion dans la maison du roi Nabuchodonosor ; voici qu’Holoferne est étendu par terre, et sa tête n’est plus avec son corps ! »"
+    },
+    {
+      "id": "jdt.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "En entendant ces paroles, tous les princes de l’armée des Assyriens déchirèrent leurs vêtements, une crainte et une frayeur extrêmes s’emparèrent d’eux, leurs esprits furent bouleversés,"
+    },
+    {
+      "id": "jdt.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et une clameur indicible retentit au milieu de leur camp."
+    },
+    {
+      "id": "jdt.15",
+      "type": "chapter",
+      "label": "15",
+      "text": "Chapitre 15"
+    },
+    {
+      "id": "jdt.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Lorsque toute l’armée eut appris qu’Holoferne avait eu la tête tranchée, ils perdirent tout sens et toute prudence, et, n’écoutant que la peur et l’effroi, ils cherchèrent leur salut dans la fuite.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XV, 1-4 sont très abrégés dans les LXX : toutefois au vers. 2 les LXX ajoutent : « <em>Ceux qui étaient campés dans les montagnes autour de Béthulie prirent aussi la fuite</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Sans se dire un mot les uns aux autres, la tête basse et laissant là tout, pressés d’échapper aux Hébreux qu’ils entendaient venir sur eux les armes à la main, ils s’enfuirent à travers champs et par les sentiers des montagnes."
+    },
+    {
+      "id": "jdt.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Les enfants d’Israël, les voyant fuir, se mirent à leur poursuite ; ils descendirent en sonnant de la trompette et en poussant de grands cris derrière eux."
+    },
+    {
+      "id": "jdt.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et comme les Assyriens fuyaient dispersés, et en toute hâte, les enfants d’Israël, qui les poursuivaient réunis en un seul corps, taillaient en pièces tous ceux qu’ils pouvaient atteindre."
+    },
+    {
+      "id": "jdt.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "En même temps Ozias envoya des messages dans toutes les villes et dans toutes les campagnes d’Israël.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Les LXX : « <em>Ozias envoya à Bethemasthaim, à Chobai et à Chola, et dans tout le territoire d’Israël des messagers pour annoncer ce qui était arrivé, et afin qu’ils vinssent tous fondre sur les ennemis pour les exterminer. Les enfants d’Israël, ayant appris cet événement, vinrent tous avec une égale ardeur se jeter sur les ennemis et les battirent jusqu’à Choba. Ceux qui étaient venus de Jérusalem et de tout le pays des montagnes, firent de même : car on leur avait aussi annoncé ce qui était arrivé dans le camp de leurs ennemis. Ceux qui étaient en Galaad et dans la Galilée leur portèrent aussi de grands coups, jusqu’à ce qu’ils eussent atteint Damas et son territoire</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ainsi chaque village et chaque ville, ayant fait prendre les armes à l’élite de leurs jeunes gens, les envoyèrent après les Assyriens, et ils les poursuivirent à la pointe de l’épée jusqu’à leur extrême frontière."
+    },
+    {
+      "id": "jdt.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ceux qui étaient restés à Béthulie entrèrent dans le camp des Assyriens, emportèrent le butin que les Assyriens avaient abandonné dans leur fuite, et en revinrent tout chargés."
+    },
+    {
+      "type": "heading",
+      "text": "ÉPILOGUE. [XV, 9 — XVI, 31.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. xv, 9-15 : Triomphe de Judith."
+    },
+    {
+      "id": "jdt.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "D’autre part, ceux qui, après la victoire, retournèrent à Béthulie, amenèrent avec eux tout ce qui avait appartenu aux Assyriens, des bestiaux sans nombre, des animaux de trait et tout leur bagage, en sorte que, tous, depuis le plus petit jusqu’au plus grand, s’enrichirent de leurs dépouilles."
+    },
+    {
+      "id": "jdt.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Joakim, le grand prêtre, vint de Jérusalem à Béthulie, avec tous ses anciens, pour voir Judith."
+    },
+    {
+      "id": "jdt.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Lorsqu’elle sortit pour aller au devant de lui, tous la bénirent d’une seule voix, en disant : « Tu es la gloire de Jérusalem ; tu es la joie d’Israël ; tu es l’honneur de notre peuple ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. LXX : « <em>Entrés chez elle, ils la bénirent</em> », etc."
+        }
+      ]
+    },
+    {
+      "id": "jdt.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car tu as montré une âme virile, et ton cœur a été plein de vaillance. Parce que tu as aimé la chasteté et que, après avoir perdu ton mari, tu n’as pas voulu en connaître un autre, la main du Seigneur t’a revêtue de force, et tu seras bénie éternellement. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11, 12. LXX : « <em>Tu as fait tout cela de ta main, tu as fait beaucoup de bien à Israël. Que Dieu en ait bon plaisir ! Sois bénie à jamais du Seigneur tout-puissant. Et tout le peuple dit : Ainsi soit-il !</em> »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Tout le peuple répondit : « Ainsi soit-il ! Ainsi soit-il ! »"
+    },
+    {
+      "id": "jdt.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Trente jours suffirent à peine au peuple d’Israël pour recueillir les dépouilles des Assyriens."
+    },
+    {
+      "id": "jdt.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tout ce qu’on reconnut avoir appartenu à Holoferne, l’or et l’argent, les vêtements, les pierres précieuses et tous les objets divers, on le donna à Judith, et tout cela lui fut abandonné par le peuple."
+    },
+    {
+      "id": "jdt.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et tout le peuple se réjouit, avec les femmes, les jeunes filles et les jeunes gens, au son des harpes et des cithares.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. À la place du verset 15 de la Vulg., on lit dans les LXX : « <em>Toutes les femmes d’Israël accoururent pour la voir et elles la bénirent ; elles lui formèrent d’entre elles un chœur. Elle prit des thyrses dans sa main, et les donna aux femmes qui l’accompagnaient. Judith et les femmes qui étaient avec elle se couronnèrent d’olivier : elle s’avança à la tête de tout le peuple, conduisant en chœur toutes les femmes ; et tous les hommes d’Israël la suivaient, munis de leurs armes, portant des couronnes et faisant retentir des hymnes</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.16",
+      "type": "chapter",
+      "label": "16",
+      "text": "Chapitre 16"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. xvi, 1-21 : Cantique de Judith. — Il faut chanter le Seigneur tout-puissant et sauveur (xvi, 1-4). Projets des Assyriens (xvi, 5, 6). Leur humiliation par une femme (xvi, 7-11), leur déroute (xvi, 12-14). Il faut rendre grâce au Seigneur, tout-puissant en son domaine universel (xvi, 15-18) et en sa protection (xvi, 19-21)."
+    },
+    {
+      "id": "jdt.16.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Alors Judith chanta ce cantique au Seigneur, en disant :"
+    },
+    {
+      "id": "jdt.16.2",
+      "type": "verse",
+      "num": 2,
+      "text": "« Célébrez[fn:1] le Seigneur au son des tambourins,\nchantez le Seigneur avec les cymbales,\nmodulez en son honneur un cantique nouveau,\nexaltez et acclamez son nom.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XVI, 2. <em>Célébrez</em> : LXX et Vulg. Commencez. Le traducteur primitif paraît avoir lu, au lieu de hallelû, une forme de chalâl, commencer."
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Le Seigneur met fin aux guerres ;\nle Seigneur est son nom ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Citation littérale du cantique de Moïse (<a class=\"xr\" href=\"/bible/exo-15-3\">Exod. xv, 3</a>)."
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Il a dressé son camp au milieu de son peuple,\npour nous délivrer des mains de tous nos ennemis."
+    },
+    {
+      "id": "jdt.16.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Assur est venu des montagnes,\ndu côté de l’Aquilon, avec les myriades de ses guerriers ;\nleur multitude arrêtait les torrents,\net leurs chevaux couvraient les vallées.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. LXX : « <em>Leur multitude encombrait les vallées, et leurs chevaux couvraient les collines</em> » Le même mot hébreu signifie torrent et vallée."
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il se promettait de ravager par le feu mon territoire,\nd’immoler par l’épée mes jeunes gens,\nde faire de mes enfants un butin,\nde mes vierges des captives."
+    },
+    {
+      "id": "jdt.16.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mais le Seigneur tout-puissant l’a couvert d’ignominie ;\nil l’a livré aux mains d’une femme, et elle en a triomphé."
+    },
+    {
+      "id": "jdt.16.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Leur héros n’est point tombé sous les coups des jeunes gens ;\nles fils des braves ne l’ont point frappé ;\nles géants[fn:1] à haute stature ne se sont pas mesurés avec lui.\nC’est Judith, la fille de Mérari,\nqui l’a renversé par la beauté de son visage.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Le terme <em>Titan</em> (LXX, Vulg.) doit correspondre à l’hébr. gibborim, héros."
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Elle s’est dépouillée des vêtements de son veuvage,\nelle s’est parée de ses vêtements de fête,\npour le triomphe des enfants d’Israël ;"
+    },
+    {
+      "id": "jdt.16.10",
+      "type": "verse",
+      "num": 10,
+      "text": "elle a fait couler sur son visage une huile parfumée,\nelle a disposé sous le turban les boucles de sa chevelure.\nElle a revêtu une robe neuve pour le séduire."
+    },
+    {
+      "id": "jdt.16.11",
+      "type": "verse",
+      "num": 11,
+      "text": "L’éclat de sa chaussure a ébloui ses yeux,\nsa beauté a rendu son âme captive,\net elle lui a tranché la tête avec l’épée."
+    },
+    {
+      "id": "jdt.16.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Les Perses ont frémi de sa vaillance, les Mèdes de son audace ;"
+    },
+    {
+      "id": "jdt.16.13",
+      "type": "verse",
+      "num": 13,
+      "text": "le camp des Assyriens a retenti de hurlements,\nquand se sont montrés les miens, exténués et desséchés par la soif."
+    },
+    {
+      "id": "jdt.16.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Des fils de jeunes femmes les ont transpercés\net les ont tués comme des enfants qui s’enfuient :\nils ont péri dans le combat, devant la face du Seigneur mon Dieu."
+    },
+    {
+      "id": "jdt.16.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Chantons un cantique au Seigneur,\nchantons au Seigneur un cantique nouveau :"
+    },
+    {
+      "id": "jdt.16.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Maître souverain, Seigneur, vous êtes grand,\net magnifique dans votre puissance,\net nul ne peut vous surpasser."
+    },
+    {
+      "id": "jdt.16.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Que toutes vos créatures vous servent,\nparce que vous avez parlé, et tout a été fait ;\nvous avez envoyé votre esprit, et tout a été créé,\net nul ne peut résister à votre voix."
+    },
+    {
+      "id": "jdt.16.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Les montagnes, ainsi que les eaux, sont agitées sur leurs bases,\nles pierres se fondent comme la cire, devant votre face ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. Après ce verset, les LXX ajoutent : « <em>Mais vous vous rendez propice envers ceux qui vous craignent. Car c’est peu que de vous offrir des victimes, même d’agréable odeur ; et toute la graisse des holocaustes qui vous sont offerts n’est pas d’un grand prix</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.19",
+      "type": "verse",
+      "num": 19,
+      "text": "mais ceux qui vous craignent\nsont grands devant vous en toutes choses."
+    },
+    {
+      "id": "jdt.16.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Malheur à la nation qui s’élève contre mon peuple !\nCar le Seigneur, le Tout-Puissant, se vengera d’elle,\nil la visitera au jour du jugement,"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. xvi, 22-24 : Actions de grâces à Jérusalem."
+    },
+    {
+      "id": "jdt.16.21",
+      "type": "verse",
+      "num": 21,
+      "text": "il livrera leur chair au feu et aux vers,\nafin qu’ils brûlent et qu’ils éprouvent ce supplice éternellement. »"
+    },
+    {
+      "id": "jdt.16.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Après cette victoire, tout le peuple se rendit à Jérusalem pour adorer le Seigneur et, aussitôt qu’ils furent purifiés, ils offrirent tous les holocaustes et acquittèrent leurs vœux et leurs promesses."
+    },
+    {
+      "id": "jdt.16.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Judith offrit toutes les armes d’Holoferne, que le peuple lui avait données, et le rideau qu’elle avait elle-même enlevé du lit, en anathème d’oubli.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>Elle offrit toutes les armes d’Holoferne</em> : cet usage existait chez les Juifs (<a class=\"xr\" href=\"/bible/1sa-21-9\">I Sam. xxi. 9</a>). — <em>En anathème</em>. hébr. cherem, comme une chose absolument consacrée à Dieu et soustraite à l’usage des hommes. — <em>D’oubli</em> : ce mot qui n’est pas dans les LXX, est diversement expliqué. Selon plusieurs, ces armes déposées dans le Temple, devaient préserver de l’oubli l’événement qu’elles rappelaient ; selon d’autres, au contraire, elles devaient faire oublier les malheurs passes d’Israël."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. xvi, 25-30 : Derniers jours de Judith."
+    },
+    {
+      "id": "jdt.16.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Tout le peuple était dans l’allégresse en face du sanctuaire, et la joie de cette victoire fut célébrée avec Judith pendant trois mois."
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. xvi, 31 : Fête commémorative."
+    },
+    {
+      "id": "jdt.16.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ces jours de fête étant passés, chacun retourna dans sa maison ; Judith fut honorée dans Béthulie, et elle jouit d’un grand renom dans tout le pays d’Israël."
+    },
+    {
+      "id": "jdt.16.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Joignant au courage la chasteté, elle ne connut point d’homme le reste de sa vie, depuis la mort de Manassès, son mari."
+    },
+    {
+      "id": "jdt.16.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Les jours de fête, elle paraissait magnifiquement parée.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "27. Ce verset manque en grec et dans les anciennes versions."
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Après avoir demeuré cent cinq ans dans la maison de son mari et donné la liberté à sa servante,[fn:1] elle mourut et fut inhumée à Béthulie avec son mari ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "28. <em>Demeuré… dans la maison de son mari</em>. LXX : « elle parvint à l’âge avancé de cent cinq ans, dans la maison de son mari. » La vers. syriaque donne aussi ce nombre comme celui des années de la vie entière de Judith. On l’enterra. dit le grec, dans la caverne de Manassès, son époux."
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.29",
+      "type": "verse",
+      "num": 29,
+      "text": "et tout le peuple la pleura pendant sept jours.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "29. Les LXX ajoutent : « <em>Avant de mourir, elle distribua ses biens aux plus proches parents de Manassès et à ses plus proches parents</em>. »"
+        }
+      ]
+    },
+    {
+      "id": "jdt.16.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Dans tout le cours de sa vie et après sa mort, il n’y eut personne, pendant de longues années, qui troubla la paix d’Israël."
+    },
+    {
+      "id": "jdt.16.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Le jour de fête institué en souvenir de cette victoire est compté par les Hébreux au nombre des saints jours, et il est célébré par les Juifs depuis ce temps-là jusqu’aujourd’hui.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "31. Ce verset ne se lit que dans la Vulgate. On ne trouve nulle part mémoire de cette solennité dans l’histoire juive."
+        }
+      ]
+    }
+  ]
+}

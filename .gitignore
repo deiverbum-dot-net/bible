@@ -1,0 +1,10 @@
+__pycache__/
+.DS_Store
+# Texts under copyright: never here
+/aelf/
+/bj/
+/na28/
+/nabre/
+/nov/
+/tob/
+*.db

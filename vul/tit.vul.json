@@ -1,0 +1,303 @@
+{
+  "docId": "tit",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "tit.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "tit.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paulus servus Dei, Apostolus autem Jesu Christi secundum fidem electorum Dei, et agnitionem veritatis, quae secundum pietatem est"
+    },
+    {
+      "id": "tit.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "in spem vitae aeternae, quam promisit qui non mentitur, Deus, ante tempora saecularia:"
+    },
+    {
+      "id": "tit.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "manifestavit autem temporibus suis verbum suum in praedicatione, quae credita est mihi secundum praeceptum Salvatoris nostri Dei:"
+    },
+    {
+      "id": "tit.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Tito dilecto filio secundum communem fidem, gratia, et pax a Deo Patre, et Christo Jesu Salvatore nostro."
+    },
+    {
+      "id": "tit.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Hujus rei gratia reliqui te Cretae, ut ea quae desunt, corrigas, et constituas per civitates presbyteros, sicut et ego disposui tibi,"
+    },
+    {
+      "id": "tit.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "si quis sine crimine est, unius uxoris vir, filios habens fideles, non in accusatione luxuriae, aut non subditos."
+    },
+    {
+      "id": "tit.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Oportet enim episcopum sine crimine esse, sicut Dei dispensatorem: non superbum, non iracundum, non vinolentum, non percussorem, non turpis lucri cupidum:"
+    },
+    {
+      "id": "tit.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "sed hospitalem, benignum, sobrium, justum, sanctum, continentem,"
+    },
+    {
+      "id": "tit.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "amplectentem eum, qui secundum doctrinam est, fidelem sermonem: ut potens sit exhortari in doctrina sana, et eos qui contradicunt, arguere."
+    },
+    {
+      "id": "tit.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Sunt enim multi etiam inobedientes, vaniloqui, et seductores: maxime qui de circumcisione sunt:"
+    },
+    {
+      "id": "tit.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "quos oportet redargui: qui universas domos subvertunt, docentes quae non oportet, turpis lucri gratia."
+    },
+    {
+      "id": "tit.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Dixit quidam ex illis, proprius ipsorum propheta: Cretenses semper mendaces, malae bestiae, ventres pigri."
+    },
+    {
+      "id": "tit.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Testimonium hoc verum est. Quam ob causam increpa illos dure, ut sani sint in fide,"
+    },
+    {
+      "id": "tit.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "non intendentes judaicis fabulis, et mandatis hominum, aversantium se a veritate."
+    },
+    {
+      "id": "tit.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Omnia munda mundis: coinquinatis autem et infidelibus, nihil est mundum, sed inquinatae sunt eorum et mens et conscientia."
+    },
+    {
+      "id": "tit.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Confitentur se nosse Deum, factis autem negant: cum sint abominati, et incredibiles, et ad omne opus bonum reprobi."
+    },
+    {
+      "id": "tit.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "tit.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Tu autem loquere quae decent sanam doctrinam:"
+    },
+    {
+      "id": "tit.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "senes ut sobrii sint, pudici, prudentes, sani in fide, in dilectione, in patientia:"
+    },
+    {
+      "id": "tit.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "anus similiter in habitu sancto, non criminatrices, non multo vino servientes, bene docentes:"
+    },
+    {
+      "id": "tit.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "ut prudentiam doceant adolescentulas, ut viros suos ament, filios suos diligant,"
+    },
+    {
+      "id": "tit.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "prudentes, castas, sobrias, domus curam habentes, benignas, subditas viris suis, ut non blasphemetur verbum Dei."
+    },
+    {
+      "id": "tit.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Juvenes similiter hortare ut sobrii sint."
+    },
+    {
+      "id": "tit.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "In omnibus teipsum praebe exemplum bonorum operum, in doctrina, in integritate, in gravitate,"
+    },
+    {
+      "id": "tit.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "verbum sanum, irreprehensibile: ut is qui ex adverso est, vereatur, nihil habens malum dicere de nobis."
+    },
+    {
+      "id": "tit.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Servos dominis suis subditos esse, in omnibus placentes, non contradicentes,"
+    },
+    {
+      "id": "tit.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "non fraudantes, sed in omnibus fidem bonam ostendentes: ut doctrinam Salvatoris nostri Dei ornent in omnibus."
+    },
+    {
+      "id": "tit.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Apparuit enim gratia Dei Salvatoris nostri omnibus hominibus,"
+    },
+    {
+      "id": "tit.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "erudiens nos, ut abnegantes impietatem, et saecularia desideria, sobrie, et juste, et pie vivamus in hoc saeculo,"
+    },
+    {
+      "id": "tit.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "exspectantes beatam spem, et adventum gloriae magni Dei, et Salvatoris nostri Jesu Christi:"
+    },
+    {
+      "id": "tit.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "qui dedit semetipsum pro nobis, ut nos redimeret ab omni iniquitate, et mundaret sibi populum acceptabilem, sectatorem bonorum operum."
+    },
+    {
+      "id": "tit.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Haec loquere, et exhortare, et argue cum omni imperio. Nemo te contemnat."
+    },
+    {
+      "id": "tit.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "tit.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Admone illos principibus, et potestatibus subditos esse, dicto obedire, ad omne opus bonum paratos esse:"
+    },
+    {
+      "id": "tit.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "neminem blasphemare, non litigiosos esse, sed modestos, omnem ostendentes mansuetudinem ad omnes homines."
+    },
+    {
+      "id": "tit.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Eramus enim aliquando et nos insipientes, increduli, errantes, servientes desideriis, et voluptatibus variis, in malitia et invidia agentes, odibiles, odientes invicem."
+    },
+    {
+      "id": "tit.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Cum autem benignitas et humanitas apparuit Salvatoris nostri Dei,"
+    },
+    {
+      "id": "tit.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "non ex operibus justitiae, quae fecimus nos, sed secundum suam misericordiam salvos nos fecit per lavacrum regenerationis et renovationis Spiritus Sancti,"
+    },
+    {
+      "id": "tit.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "quem effudit in nos abunde per Jesum Christum Salvatorem nostrum:"
+    },
+    {
+      "id": "tit.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "ut justificati gratia ipsius, haeredes simus secundum spem vitae aeternae."
+    },
+    {
+      "id": "tit.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Fidelis sermo est: et de his volo te confirmare: ut curent bonis operibus praeesse qui credunt Deo. Haec sunt bona, et utilia hominibus."
+    },
+    {
+      "id": "tit.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Stultas autem quaestiones, et genealogias, et contentiones, et pugnas legis devita: sunt enim inutiles, et vanae."
+    },
+    {
+      "id": "tit.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Haereticum hominem post unam et secundam correptionem devita:"
+    },
+    {
+      "id": "tit.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "sciens quia subversus est, qui ejusmodi est, et delinquit, cum sit proprio judicio condemnatus."
+    },
+    {
+      "id": "tit.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Cum misero ad te Artemam, aut Tychicum, festina ad me venire Nicopolim: ibi enim statui hiemare."
+    },
+    {
+      "id": "tit.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Zenam legisperitum et Apollo sollicite praemitte, ut nihil illis desit."
+    },
+    {
+      "id": "tit.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Discant autem et nostri bonis operibus praeesse ad usus necessarios: ut non sint infructuosi."
+    },
+    {
+      "id": "tit.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Salutant te qui mecum sunt omnes: saluta eos qui nos amant in fide. Gratia Dei cum omnibus vobis. Amen."
+    }
+  ]
+}

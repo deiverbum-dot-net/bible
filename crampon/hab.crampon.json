@@ -1,0 +1,587 @@
+{
+  "docId": "hab",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "hab.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 2-ii, 4 : Pourquoi voir partout le triomphe et les violences des impies ? — Question anxieuse du prophète (i, 2-4). Les incursions des Chaldéens (i, 5-11). Instances du prophète : pourquoi le méchant dévore-t-il plus juste que lui (i, 12-17). Il attend la réponse (ii, 1) ; Yahweh la lui donne (ii, 2-4)."
+    },
+    {
+      "id": "hab.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sentence dont Habacuc, le prophète, eut la vision."
+    },
+    {
+      "id": "hab.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Jusques à quand, Yahweh, t’implorerai-je,\nsans que tu m’entendes,\ncrierai-je vers toi à la violence,\nsans que tu me délivres ?"
+    },
+    {
+      "id": "hab.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Pourquoi me fais-tu voir l’iniquité,\net contemples-tu la souffrance ?\nLa dévastation et la violence sont devant moi,\nil y a des querelles et la discorde s’élève ;"
+    },
+    {
+      "id": "hab.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "à cause de cela la loi se meurt,\net la justice ne voit plus le jour[fn:1] ;\ncar le méchant circonvient le juste ;\nc’est pourquoi le droit sort faussé.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 4. <em>Et la justice ne voit plus le jour</em> ; m. à m., et la justice ne sort plus à jamais."
+        }
+      ]
+    },
+    {
+      "id": "hab.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Jetez les yeux sur les nations et regardez ;\nsoyez étonnés, stupéfaits.\nCar je vais faire en vos jours une œuvre, que vous ne croiriez pas si on vous la racontait.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5-11. Les Chaldéens paraissent être les impies dont le prophète contemple les déprédations au cœur du pays."
+        }
+      ]
+    },
+    {
+      "id": "hab.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car voici que je suscite les Chaldéens,\npeuple féroce et impétueux,\nqui s’avance vers les larges espaces de la terre,\npour s’emparer de demeures qui ne sont pas à lui."
+    },
+    {
+      "id": "hab.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Il est terrible et formidable,\net c’est de lui-même que vient son droit et sa grandeur."
+    },
+    {
+      "id": "hab.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ses chevaux sont plus légers que les léopards,\nplus ardents que les loups du soir.\nSes cavaliers s’élancent,\nses cavaliers viennent de loin,\nils volent comme l’aigle pressé de dévorer."
+    },
+    {
+      "id": "hab.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Tout ce peuple vient pour exercer la violence ;\nleurs regards avides[fn:1] se portent en avant ;\nil amasse les captifs comme du sable.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Leurs regards avides se Portent en avant</em> ; m. à m., l’avidité (sens douteux) de leur face est en avant."
+        }
+      ]
+    },
+    {
+      "id": "hab.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Lui, il se moque des rois,\net les princes sont sa risée ;\nil se rit de toutes les forteresses,\nil entasse de la poussière et les prend."
+    },
+    {
+      "id": "hab.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Puis l’ouragan s’avance et passe ;\net il se rend coupable ;\nsa force à lui, voilà son Dieu !"
+    },
+    {
+      "id": "hab.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "N’es-tu pas dès le commencement,\nYahweh, mon Dieu, mon saint ?\nNous ne mourrons pas.\nYahweh, tu as établi ce peuple pour le droit,\nô mon Rocher[fn:1], tu l’as affermi pour châtier.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Ô mon rocher</em>, etc. Cette traduction n’est pas au-dessus de tout conteste."
+        }
+      ]
+    },
+    {
+      "id": "hab.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tes yeux sont trop purs pour voir le mal,\net tu ne peux contempler la souffrance.\nPourquoi regarderais-tu les perfides,\net te tairais-tu, quand le méchant dévore un plus juste que lui ?"
+    },
+    {
+      "id": "hab.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tu traiterais donc les hommes comme les poissons de la mer,\ncomme les reptiles[fn:1] qui n’ont point de chef !…",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Comme les reptiles</em>… comme un vil peuple qui n’a aucune organisation."
+        }
+      ]
+    },
+    {
+      "id": "hab.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Il prend le tout à l’hameçon,\nil le tire avec son filet,\nle rassemble dans ses rets ;\net c’est pourquoi il est dans la joie, il jubile."
+    },
+    {
+      "id": "hab.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "C’est pourquoi il sacrifie à son filet[fn:1],\net il offre de l’encens à ses rets ;\ncar par eux sa portion est grasse,\net sa nourriture succulente.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Il sacrifie à son filet</em> : il fait honneur de ses succès, non à Dieu, dont il est l’instrument, mais aux moyens qu’il a employés."
+        }
+      ]
+    },
+    {
+      "id": "hab.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Continuera-t-il donc de vider son filet,\net toujours égorgera-t-il sans pitié les nations !"
+    },
+    {
+      "id": "hab.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii, 5-20 : Malheur au peuple coupable ! — Orgueilleux et insatiable (ii, 5, 6a), avide de conquêtes (ii, 6b-8) et d’agrandissement (ii, 9-11), accablant les vaincus pour ses travaux (ii, 12-14), heureux d’humilier les peuples (ii, 15-17) et asservi à ses faux dieux (ii, 18-20)."
+    },
+    {
+      "id": "hab.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je veux me tenir à mon poste[fn:1],\net me placer sur la tour de garde ;\net j’observerai pour voir ce que me dira Yahweh,\net ce que je répondrai à la remontrance qui me sera faite.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>Mon poste</em> : l’image est empruntée à la sentinelle qui se place sur un lieu élevé pour voir au loin."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et Yahweh me répondit et dit :\nÉcris la vision et grave-la sur les tables[fn:1],\nafin qu’on y lise couramment.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Les tables</em> de bois ou de pierre, où le peuple pourra lire la promesse et trouver un encouragement dans les jours d’épreuve."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car il y a encore une vision pour un temps fixé ;\nelle se hâte vers son terme et ne mentira pas ;\nsi elle tarde, attends-là,\ncar elle arrivera certainement, elle ne manquera pas :"
+    },
+    {
+      "id": "hab.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Celui dont l’âme s’enfle au-dedans de lui n’est pas dans le droit chemin ;\nmais le juste vivra par sa foi.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Contenu de l’oracle. L’orgueilleux (il s’agit surtout des Chaldéens), qui se confie en lui-même et rejette l’autorité de Dieu, n’est pas dans la voie droite et par conséquent périra. Mais le juste, l’Israélite qui, au milieu des épreuves, se sera attaché à Dieu avec une ferme assurance, vivra, et sera sauvé. M. à m., <em>Voici, elle est enflée</em> (terme douteux), son âme n’est pas droite en lui."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et de plus le vin est perfide[fn:1] !\nL’homme arrogant ne subsistera pas,\nlui qui s’est fait un appétit large comme le schéol,\nqui, comme la mort, est insatiable ;\nil rassemble vers lui toutes les nations,\net ramasse à lui tous les peuples.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Et de plus le vin est perfide</em> : membre de phrase dont le sens est ici difficile à saisir et qui est diversement rendu par les versions. Le reste du v. 5 et la 1re partie du v. 6 forment le prélude du chant de menaces qui suit (6b-20)."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Est-ce que ceux-ci, eux tous,\nne prononceront pas à son sujet des sentences,\ndes fables et des énigmes à son adresse ? On dira :\nMalheur à qui amasse ce qui n’est pas à lui,\n— jusques à quand ? —\nà qui met sur soi un fardeau de gages[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Un fardeau de gages</em> : les biens extorqués aux nations, masse pesante de gages illicites."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Tes créanciers[fn:1] ne se lèveront-ils pas soudain,\ntes bourreaux ne se réveilleront-ils pas,\net ne deviendras-tu pas leur proie ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Tes créanciers, nôschekéykâ</em>, avec un jeu de mots sur la racine nâschak, mordre. D’autre traduisent, en effet, ceux qui te mordent."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Parce que tu as dépouillé beaucoup de nations,\ntous les peuples qui restent te dépouilleront,\nà cause du sang humain répandu,\ndes violences faites à la terre,\nà la ville et à tous ses habitants."
+    },
+    {
+      "id": "hab.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Malheur à qui amasse pour sa maison des gains iniques,\nafin de placer son nid bien haut[fn:1],\npour échapper à l’atteinte du malheur !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Placer son nid bien haut</em>, assurer son empire contre toute attaque."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tu as médité la honte de ta maison ;\nen détruisant beaucoup de peuples,\ntu as péché contre toi-même."
+    },
+    {
+      "id": "hab.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car la pierre criera de la muraille,\net la poutre lui répondra de la charpente."
+    },
+    {
+      "id": "hab.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Malheur à qui bâtit une ville dans le sang,\net fonde une cité sur l’injustice !"
+    },
+    {
+      "id": "hab.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "N’est-ce pas, ceci, la volonté de Yahweh des armées :\nque les peuples[fn:1] travaillent pour le feu,\net que les nations se fatiguent pour le néant ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. Les peuples vaincus et condamnés par le Chaldéen au travail de ses grandioses constructions se seront fatigués en vain, car le jour viendra où l’incendie dévorera ces superbes édifices."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car la terre sera remplie[fn:1]\nde la connaissance de la gloire de Yahweh,\ncomme les eaux recouvrent le fond de la mer.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Car la terre sera un jour remplie</em>. Il faut pour cela que Dieu commence par tirer vengeance des puissances terrestres opposées à son règne."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Malheur à qui fait boire son prochain,[fn:1]\nà toi qui lui verses ta fureur jusqu’à l’enivrer,\npour regarder sa nudité !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Qui fait boire</em>. Image empruntée à l’état d’abjecte prostration d’un homme ivre, pour représenter la défaite et la honte d’une nation vaincue. — <em>À toi qui lui verses ta fureur</em>. Au lieu de la 2e pers., la Vulg. continue, à la 3e, envoyant son fiel et l’enivrant."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tu t’es rassasié d’opprobre, au lieu de gloire ;\nbois, toi aussi, et montre ton incirconcision[fn:1] ;\nla coupe de la droite de Yahweh se retournera sur toi ;\nl’ignominie couvrira ta gloire.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Et montre ton incirconcision (hé‘ârêl)</em>. LXX, et sois enivrée (chancelle, hêra‘êl)."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Car la violence faite au Liban retombera sur toi,\nainsi que la destruction des animaux frappés d’épouvante,\nà cause du sang humain répandu,\ndes violences faites à la terre,\nà la ville et à tous ses habitants.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Au Liban</em>. Le Chaldéen n’a pas seulement massacré les hommes et les peuples ; il a détruit aussi les plus belles œuvres de Dieu dans le monde physique, telles que les cèdres et les cyprès du Liban, qu’il abattait en masse pour construire des machines de guerre et des palais, ce qui entraînait la disparition des animaux sauvages, hôtes de ces forêts. — <em>Ainsi que la destruction des animaux frappés d’épouvante</em> ; LXX, et la destruction des animaux te sera cause de terreur."
+        }
+      ]
+    },
+    {
+      "id": "hab.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "À quoi sert l’image taillée,\npour que son auteur la taille,\nl’idole de fonte, et l’oracle de mensonge,\npour que l’auteur de cet ouvrage se confie en lui,\nen façonnant des divinités silencieuses ?"
+    },
+    {
+      "id": "hab.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Malheur à qui dit au bois : « Lève-toi ! »\n« Réveille-toi ! » à la pierre muette.\nEnseignera-t-elle ?…\nVoici qu’elle est plaquée d’or et d’argent,\net il n’y a pas au dedans d’elle un souffle de vie."
+    },
+    {
+      "id": "hab.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Mais Yahweh est dans son saint temple ;\ntais-toi, devant lui, ô terre toute entière !"
+    },
+    {
+      "id": "hab.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iii, 1-19 : Prière du prophète. — Titre (iii, 1). Appel à la miséricorde divine (iii, 2). L’intervention divine : Yahweh vient du Sinaï (iii, 3, 4) ; les fléaux à son service (iii, 5, 6) ; terreur des peuples (iii, 7, 8) ; trouble des éléments (iii, 9-11) ; il en veut aux nations en vue du salut de son peuple (iii, 12, 13) ; il frappe les chefs ennemis (iii, 14, 15) ; émotion du prophète (iii, 16) ; deuil de la nation (iii, 17, 18). Confiance et crainte (iii, 18, 19)."
+    },
+    {
+      "id": "hab.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Prière d’Habacuc le prophète. Sur le mode dithyrambique.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 1. <em>Sur le mode dithyrambique ’al schigiônôth</em> ; LXX, μετὰ ᾠδῆς. Ils ont lu neginóth au lieu de schigionóth, sur les instruments à cordes."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Yahweh, j’ai entendu ce que tu as fait entendre,\nje suis saisi de crainte, Yahweh !\nTon œuvre, dans le cours des âges, fais-la vivre ;\ndans le cours des âges fais-la connaître !\nDans ta colère, souviens-toi d’avoir pitié.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Ton œuvre</em> de jugement et de délivrance ; renouvelle bientôt les merveilles que tu as faites dans le passé. LXX : J’ai considéré tes œuvres, et j’ai été stupéfait ; tu te manifesteras au milieu de deux animaux (ils ont lu schenayîm deux, au lieu de schânîm, années ; et chayyôth, animaux, au lieu de chayyéhû, vivifie-le) ; quand les années seront proches, on le connaîtra ; quand les temps seront venus, tu apparaîtras."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Dieu vient de Théman[fn:1],\net le Saint de la montagne de Pharan (Séla).\nSa majesté a couvert les cieux,\net la terre a été remplie de sa gloire.[fn:2]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Théman</em>, ville et district de l’Idumée, et le mont Pharan sont dans le voisinage du Sinaï, théâtre des grandes manifestations divines, et au sud de la Palestine, d’où viennent les orages."
+        },
+        {
+          "n": 2,
+          "label": "2",
+          "text": "3-15. L’intervention de Dieu décrite sous la forme d’une grande théophanie."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "C’est un éclat comme la lumière du soleil levant ;\ndes rayons[fn:1] partent de ses mains ;\nlà se cache sa puissance.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Des rayons</em>, propr. des cornes. — <em>Là se cache sa puissance</em> ; m à m., là est le voile de sa puissance."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Devant lui marche la mortalité,\net la fièvre brûlante est sur ses pas."
+    },
+    {
+      "id": "hab.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il s’est arrêté et a fait trembler la terre,\nil a regardé et a secoué les nations ;\nles montagnes éternelles se sont brisées,\nles collines antiques se sont affaissées ;\nil suit ses voies d’autrefois[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Il suit ses voies d’autrefois</em>, il renouvelle les prodiges qu’il a opérés jadis en faveur d’Israël."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "J’ai vu dans la détresse[fn:1] les tentes de Cuschan ;\nles pavillons de la terre de Moab frémissent.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>J’ai vu dans la détresse</em>. Traduction incertaine."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Est-ce contre des fleuves que Yahweh s’est irrité ?\nOu bien est-ce contre les fleuves que s’enflamme ta colère,\ncontre la mer que se déchaîne ta fureur,\nlorsque tu montes sur tes chevaux,\nsur tes chars de délivrance ?"
+    },
+    {
+      "id": "hab.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "À nu ton arc se découvre ;\ntes traits sont les serments que tu as prononcés (Séla).\nEn torrents tu fends la terre[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Tes traits</em>, litt, ont été jurés par ta parole ; membre de phrase très obscur et probablement altéré. — <em>En torrents tu fends la terre</em> de la terre entrouvertes tu fais jaillir les torrents."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Les montagnes t’ont vu et tremblent ;\nune trombe d’eau a passé ;\nl’abîme a fait entendre sa voix,\nil tend ses mains en haut."
+    },
+    {
+      "id": "hab.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Le soleil et la lune sont restés dans leur demeure ;\non marche à la clarté de tes flèches\nà la lueur des éclairs de ta lance."
+    },
+    {
+      "id": "hab.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Tu parcours la terre avec fureur,\ntu foules les nations avec colère."
+    },
+    {
+      "id": "hab.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tu es sorti pour la délivrance de ton peuple,\npour la délivrance de ton Oint[fn:1] ;\ntu as brisé le faîte de la maison du méchant,\nmettant à nu les fondements jusqu’en bas (Séla).",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Ton Oint</em> : le peuple élu, Israël ; ou bien encore, la royauté théocratique en général, y compris le Messie, le plus glorieux descendant de la dynastie élue. — <em>En bas</em>, traduction incertaine d’une locution difficile (jusqu’au cou)."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tu as percé de ses propres traits le chef de ses bandes,\nqui se précipitaient pour me disperser,\nen poussant des cris de joie[fn:1], comme s’ils allaient dévorer\nle malheureux dans leur repaire.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>En poussant des cris de joie</em> etc. ; m. à m., dont l’exultation était comme s’ils allaient dévorer."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Tu foules la mer sous les pieds de tes chevaux,\nl’amas des grandes eaux."
+    },
+    {
+      "id": "hab.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "J’ai entendu, et mes entrailles se sont émues ;\nà cette voix mes lèvres frémissent,\nla carie entre dans mes os,\nmes genoux tremblent sous moi,\nde ce que je dois attendre en repos le jour de détresse,\noù l’ennemi[fn:1] montera contre un peuple pour l’opprimer.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Où l’ennemi</em> etc. D’autres : lequel doit se lever sur le peuple qui nous opprime (Van Hoonacker)."
+        }
+      ]
+    },
+    {
+      "id": "hab.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Car alors le figuier ne fleurira pas,\nil n’y aura rien à récolter dans les vignes ;\nle fruit de l’olivier manquera,\net les champs ne donneront pas de nourriture ;\nla brebis disparaîtra de la bergerie,\net il n’y aura plus de bœufs dans les étables."
+    },
+    {
+      "id": "hab.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et moi, je veux me réjouir en Yahweh,\ntressaillir de joie dans le Dieu de mon salut."
+    },
+    {
+      "id": "hab.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Yahweh, le Seigneur, est ma force ;\nil rend mes pieds pareils à ceux des biches,\net me fait marcher sur mes lieux élevés.[fn:1]\nAu chef des chantres, sur mes instruments à cordes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19b. Inscription analogue aux titres des psaumes. La Vulg. l’a, à tort, réunie à ce qui précède."
+        }
+      ]
+    }
+  ]
+}

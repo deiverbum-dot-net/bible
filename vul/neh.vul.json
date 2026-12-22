@@ -1,0 +1,2501 @@
+{
+  "docId": "neh",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "neh.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "neh.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Verba Nehemiae filii Helchiae. Et factum est in mense Casleu, anno vigesimo, et ego eram in Susis castro."
+    },
+    {
+      "id": "neh.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et venit Hanani, unus de fratribus meis, ipse et viri ex Juda: et interrogavi eos de Judaeis qui remanserant, et supererant de captivitate, et Jerusalem."
+    },
+    {
+      "id": "neh.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et dixerunt mihi: Qui remanserunt, et relicti sunt de captivitate ibi in provincia, in afflictione magna sunt, et in opprobrio: et murus Jerusalem dissipatus est, et portae ejus combustae sunt igni."
+    },
+    {
+      "id": "neh.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Cumque audissem verba hujuscemodi, sedi, et flevi, et luxi diebus multis: jejunabam, et orabam ante faciem Dei caeli:"
+    },
+    {
+      "id": "neh.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et dixi: Quaeso, Domine Deus caeli fortis, magne atque terribilis, qui custodis pactum et misericordiam cum his qui te diligunt, et custodiunt mandata tua:"
+    },
+    {
+      "id": "neh.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "fiant aures tuae auscultantes, et oculi tui aperti, ut audias orationem servi tui, quam ego oro coram te hodie nocte et die pro filiis Israël servis tuis: et confiteor pro peccatis filiorum Israël, quibus peccaverunt tibi: ego et domus patris mei peccavimus,"
+    },
+    {
+      "id": "neh.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "vanitate seducti sumus, et non custodivimus mandatum tuum, et caeremonias, et judicia quae praecepisti Moysi famulo tuo."
+    },
+    {
+      "id": "neh.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Memento verbi quod mandasti Moysi servo tuo, dicens: Cum transgressi fueritis, ego dispergam vos in populos:"
+    },
+    {
+      "id": "neh.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et si revertamini ad me, et custodiatis praecepta mea, et faciatis ea: etiamsi abducti fueritis ad extrema caeli, inde congregabo vos, et reducam in locum quem elegi ut habitaret nomen meum ibi."
+    },
+    {
+      "id": "neh.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et ipsi servi tui, et populus tuus, quos redemisti in fortitudine tua magna, et in manu tua valida."
+    },
+    {
+      "id": "neh.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Obsecro, Domine, sit auris tua attendens ad orationem servi tui, et ad orationem servorum tuorum, qui volunt timere nomen tuum: et dirige servum tuum hodie, et da ei misericordiam ante virum hunc. Ego enim eram pincerna regis."
+    },
+    {
+      "id": "neh.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "neh.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Factum est autem in mense Nisan, anno vigesimo Artaxerxis regis: et vinum erat ante eum, et levavi vinum, et dedi regi: et eram quasi languidus ante faciem ejus."
+    },
+    {
+      "id": "neh.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Dixitque mihi rex: Quare vultus tuus tristis est, cum te aegrotum non videam? non est hoc frustra, sed malum nescio quod in corde tuo est. Et timui valde, ac nimis:"
+    },
+    {
+      "id": "neh.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et dixi regi: Rex, in aeternum vive: quare non moereat vultus meus, quia civitas domus sepulchrorum patris mei deserta est, et portae ejus combustae sunt igni?"
+    },
+    {
+      "id": "neh.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et ait mihi rex: Pro qua re postulas? Et oravi Deum caeli,"
+    },
+    {
+      "id": "neh.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et dixi ad regem: Si videtur regi bonum, et si placet servus tuus ante faciem tuam, ut mittas me in Judaeam ad civitatem sepulchri patris mei, et aedificabo eam."
+    },
+    {
+      "id": "neh.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dixitque mihi rex, et regina quae sedebat juxta eum: Usque ad quod tempus erit iter tuum, et quando reverteris? Et placuit ante vultum regis, et misit me: et constitui ei tempus."
+    },
+    {
+      "id": "neh.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et dixi regi: Si regi videtur bonum, epistolas det mihi ad duces regionis trans flumen, ut traducant me, donec veniam in Judaeam:"
+    },
+    {
+      "id": "neh.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et epistolam ad Asaph custodem saltus regis, ut det mihi ligna, ut tegere possim portas turris domus, et muros civitatis, et domum quam ingressus fuero. Et dedit mihi rex juxta manum Dei mei bonam mecum."
+    },
+    {
+      "id": "neh.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et veni ad duces regionis trans flumen, dedique eis epistolas regis. Miserat autem rex mecum principes militum, et equites."
+    },
+    {
+      "id": "neh.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et audierunt Sanaballat Horonites, et Tobias servus Ammanites: et contristati sunt afflictione magna, quod venisset homo qui quaereret prosperitatem filiorum Israël."
+    },
+    {
+      "id": "neh.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et veni Jerusalem, et eram ibi tribus diebus."
+    },
+    {
+      "id": "neh.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et surrexi nocte ego, et viri pauci mecum, et non indicavi cuiquam quid Deus dedisset in corde meo ut facerem in Jerusalem: et jumentum non erat mecum, nisi animal cui sedebam."
+    },
+    {
+      "id": "neh.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et egressus sum per portam vallis nocte, et ante fontem draconis, et ad portam stercoris, et considerabam murum Jerusalem dissipatum, et portas ejus consumptas igni."
+    },
+    {
+      "id": "neh.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et transivi ad portam fontis, et ad aquaeductum regis, et non erat locus jumento cui sedebam ut transiret."
+    },
+    {
+      "id": "neh.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et ascendi per torrentem nocte, et considerabam murum, et reversus veni ad portam vallis, et redii."
+    },
+    {
+      "id": "neh.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Magistratus autem nesciebant quo abiissem, aut quid ego facerem: sed et Judaeis, et sacerdotibus, et optimatibus, et magistratibus, et reliquis qui faciebant opus, usque ad id loci nihil indicaveram."
+    },
+    {
+      "id": "neh.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et dixi eis: Vos nostis afflictionem in qua sumus: quia Jerusalem deserta est, et portae ejus consumptae sunt igni: venite, et aedificemus muros Jerusalem, et non simus ultra opprobrium."
+    },
+    {
+      "id": "neh.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et indicavi eis manum Dei mei, quod esset bona mecum, et verba regis quae locutus esset mihi, et aio: Surgamus, et aedificemus. Et confortatae sunt manus eorum in bono."
+    },
+    {
+      "id": "neh.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Audierunt autem Sanaballat Horonites, et Tobias servus Ammanites, et Gosem Arabs, et subsannaverunt nos, et despexerunt, dixeruntque: Quae est haec res quam facitis? numquid contra regem vos rebellatis?"
+    },
+    {
+      "id": "neh.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et reddidi eis sermonem, dixique ad eos: Deus caeli ipse nos juvat, et nos servi ejus sumus: surgamus et aedificemus: vobis autem non est pars, et justitia, et memoria in Jerusalem."
+    },
+    {
+      "id": "neh.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "neh.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et surrexit Eliasib sacerdos magnus, et fratres ejus sacerdotes, et aedificaverunt portam gregis: ipsi sanctificaverunt eam, et statuerunt valvas ejus, et usque ad turrim centum cubitorum sanctificaverunt eam, usque ad turrim Hananeel."
+    },
+    {
+      "id": "neh.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et juxta eum aedificaverunt viri Jericho: et juxta eum aedificavit Zachur filius Amri."
+    },
+    {
+      "id": "neh.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Portam autem piscium aedificaverunt filii Asnaa: ipsi texerunt eam, et statuerunt valvas ejus, et seras, et vectes. Et juxta eos aedificavit Marimuth filius Uriae, filii Accus."
+    },
+    {
+      "id": "neh.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et juxta eum aedificavit Mosollam filius Barachiae, filii Mesezebel: et juxta eos aedificavit Sadoc filius Baana."
+    },
+    {
+      "id": "neh.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et juxta eos aedificaverunt Thecueni: optimates autem eorum non supposuerunt colla sua in opere Domini sui."
+    },
+    {
+      "id": "neh.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et portam veterem aedificaverunt Jojada filius Phasea, et Mosollam filius Besodia: ipsi texerunt eam, et statuerunt valvas ejus, et seras, et vectes."
+    },
+    {
+      "id": "neh.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et juxta eos aedificaverunt Meltias Gabaonites, et Jadon Meronathites, viri de Gabaon et Maspha, pro duce qui erat in regione trans flumen."
+    },
+    {
+      "id": "neh.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et juxta eum aedificavit Eziel filius Araia aurifex: et juxta eum aedificavit Ananias filius pigmentarii: et dimiserunt Jerusalem usque ad murum plateae latioris."
+    },
+    {
+      "id": "neh.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et juxta eum aedificavit Raphaia filius Hur, princeps vici Jerusalem."
+    },
+    {
+      "id": "neh.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et juxta eum aedificavit Jedaia filius Haromaph contra domum suam: et juxta eum aedificavit Hattus filius Haseboniae."
+    },
+    {
+      "id": "neh.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mediam partem vici aedificavit Melchias filius Herem, et Hasub filius Phahath Moab, et turrim furnorum."
+    },
+    {
+      "id": "neh.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et juxta eum aedificavit Sellum filius Alohes, princeps mediae partis vici Jerusalem, ipse et filiae ejus."
+    },
+    {
+      "id": "neh.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et portam vallis aedificavit Hanun, et habitatores Zanoë: ipsi aedificaverunt eam, et statuerunt valvas ejus, et seras, et vectes, et mille cubitos in muro usque ad portam sterquilinii."
+    },
+    {
+      "id": "neh.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et portam sterquilinii aedificavit Melchias filius Rechab, princeps vici Bethacharam: ipse aedificavit eam, et statuit valvas ejus, et seras, et vectes."
+    },
+    {
+      "id": "neh.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et portam fontis aedificavit Sellum filius Cholhoza, princeps pagi Maspha: ipse aedificavit eam, et texit, et statuit valvas ejus, et seras, et vectes, et muros piscinae Siloë in hortum regis, et usque ad gradus qui descendunt de civitate David."
+    },
+    {
+      "id": "neh.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Post eum aedificavit Nehemias filius Azboc, princeps dimidiae partis vici Bethsur, usque contra sepulchrum David, et usque ad piscinam quae grandi opere constructa est, et usque ad domum fortium."
+    },
+    {
+      "id": "neh.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Post eum aedificaverunt Levitae, Rehum filius Benni: post eum aedificavit Hasebias princeps dimidiae partis vici Ceilae in vico suo."
+    },
+    {
+      "id": "neh.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Post eum aedificaverunt fratres eorum: Bavai filius Enadad, princeps dimidiae partis Ceilae:"
+    },
+    {
+      "id": "neh.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et aedificavit juxta eum Azer filius Josue, princeps Maspha, mensuram secundam, contra ascensum firmissimi anguli."
+    },
+    {
+      "id": "neh.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Post eum in monte aedificavit Baruch filius Zachai mensuram secundam, ab angulo usque ad portam domus Eliasib sacerdotis magni."
+    },
+    {
+      "id": "neh.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Post eum aedificavit Merimuth filius Uriae filii Haccus, mensuram secundam, a porta domus Eliasib, donec extenderetur domus Eliasib."
+    },
+    {
+      "id": "neh.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et post eum aedificaverunt sacerdotes, viri de campestribus Jordanis."
+    },
+    {
+      "id": "neh.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Post eum aedificavit Benjamin et Hasub contra domum suam: et post eum aedificavit Azarias filius Maasiae filii Ananiae contra domum suam."
+    },
+    {
+      "id": "neh.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Post eum aedificavit Bennui filius Henadad mensuram secundam, a domo Azariae usque ad flexuram, et usque ad angulum."
+    },
+    {
+      "id": "neh.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Phalel filius Ozi contra flexuram, et turrim quae eminet de domo regis excelsa, id est, in atrio carceris: post eum Phadaia filius Pharos."
+    },
+    {
+      "id": "neh.3.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Nathinaei autem habitabant in Ophel usque contra portam aquarum ad orientem, et turrim quae prominebat."
+    },
+    {
+      "id": "neh.3.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Post eum aedificaverunt Thecueni mensuram secundam e regione, a turre magna et eminente usque ad murum templi."
+    },
+    {
+      "id": "neh.3.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Sursum autem a porta equorum aedificaverunt sacerdotes, unusquisque contra domum suam."
+    },
+    {
+      "id": "neh.3.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Post eos aedificavit Sadoc filius Emmer contra domum suam. Et post eum aedificavit Semaia filius Secheniae, custos portae orientalis."
+    },
+    {
+      "id": "neh.3.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Post eum aedificavit Hanania filius Selemiae, et Hanun filius Seleph sextus, mensuram secundam: post eum aedificavit Mosollam filius Barachiae, contra gazophylacium suum. Post eum aedificavit Melchias filius aurificis usque ad domum Nathinaeorum, et scruta vendentium contra portam judicialem, et usque ad coenaculum anguli."
+    },
+    {
+      "id": "neh.3.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Et inter coenaculum anguli in porta gregis, aedificaverunt aurifices et negotiatores."
+    },
+    {
+      "id": "neh.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "neh.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Factum est autem, cum audisset Sanaballat quod aedificaremus murum, iratus est valde: et motus nimis subsannavit Judaeos,"
+    },
+    {
+      "id": "neh.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et dixit coram fratribus suis, et frequentia Samaritanorum: Quid Judaei faciunt imbecilles? num dimittent eos gentes? num sacrificabunt, et complebunt in una die? numquid aedificare poterunt lapides de acervis pulveris, qui combusti sunt?"
+    },
+    {
+      "id": "neh.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sed et Tobias Ammanites, proximus ejus, ait: Aedificent: si ascenderit vulpes, transiliet murum eorum lapideum."
+    },
+    {
+      "id": "neh.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Audi, Deus noster, quia facti sumus despectui: converte opprobrium super caput eorum, et da eos in despectionem in terra captivitatis."
+    },
+    {
+      "id": "neh.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ne operias iniquitatem eorum, et peccatum eorum coram facie tua non deleatur, quia irriserunt aedificantes."
+    },
+    {
+      "id": "neh.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Itaque aedificavimus murum, et conjunximus totum usque ad partem dimidiam: et provocatum est cor populi ad operandum."
+    },
+    {
+      "id": "neh.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Factum est autem, cum audisset Sanaballat, et Tobias, et Arabes, et Ammanitae, et Azotii, quod obducta esset cicatrix muri Jerusalem, et quod coepissent interrupta concludi, irati sunt nimis."
+    },
+    {
+      "id": "neh.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et congregati sunt omnes pariter ut venirent, et pugnarent contra Jerusalem, et molirentur insidias."
+    },
+    {
+      "id": "neh.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et oravimus Deum nostrum, et posuimus custodes super murum die ac nocte contra eos."
+    },
+    {
+      "id": "neh.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dixit autem Judas: Debilitata est fortitudo portantis, et humus nimia est, et nos non poterimus aedificare murum."
+    },
+    {
+      "id": "neh.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et dixerunt hostes nostri: Nesciant, et ignorent donec veniamus in medium eorum, et interficiamus eos, et cessare faciamus opus."
+    },
+    {
+      "id": "neh.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Factum est autem venientibus Judaeis qui habitabant juxta eos, et dicentibus nobis per decem vices, ex omnibus locis quibus venerant ad nos,"
+    },
+    {
+      "id": "neh.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "statui in loco post murum per circuitum populum in ordinem cum gladiis suis, et lanceis, et arcubus."
+    },
+    {
+      "id": "neh.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et perspexi atque surrexi: et aio ad optimates et magistratus, et ad reliquam partem vulgi: Nolite timere a facie eorum: Domini magni et terribilis mementote, et pugnate pro fratribus vestris, filiis vestris, et filiabus vestris, et uxoribus vestris, et domibus vestris."
+    },
+    {
+      "id": "neh.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Factum est autem, cum audissent inimici nostri nuntiatum esse nobis, dissipavit Deus consilium eorum. Et reversi sumus omnes ad muros, unusquisque ad opus suum."
+    },
+    {
+      "id": "neh.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et factum est a die illa, media pars juvenum eorum faciebat opus, et media parata erat ad bellum: et lanceae, et scuta, et arcus, et loricae, et principes post eos in omni domo Juda."
+    },
+    {
+      "id": "neh.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Aedificantium in muro, et portantium onera, et imponentium: una manu sua faciebat opus, et altera tenebat gladium:"
+    },
+    {
+      "id": "neh.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "aedificentium enim unusquisque gladio erat accinctus renes. Et aedificabant, et clangebant buccina juxta me."
+    },
+    {
+      "id": "neh.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et dixi ad optimates, et ad magistratus, et ad reliquam partem vulgi: Opus grande est et latum, et nos separati sumus in muro procul alter ab altero:"
+    },
+    {
+      "id": "neh.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "in loco quocumque audieritis clangorem tubae, illuc concurrite ad nos: Deus noster pugnabit pro nobis."
+    },
+    {
+      "id": "neh.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et nos ipsi faciamus opus, et media pars nostrum teneat lanceas ab ascensu aurorae donec egrediantur astra."
+    },
+    {
+      "id": "neh.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "In tempore quoque illo dixi populo: Unusquisque cum puero suo maneat in medio Jerusalem, et sint nobis vices per noctem et diem ad operandum."
+    },
+    {
+      "id": "neh.4.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ego autem et fratres mei, et pueri mei, et custodes, qui erant post me, non deponebamus vestimenta nostra: unusquisque tantum nudabatur ad baptismum."
+    },
+    {
+      "id": "neh.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "neh.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et factus est clamor populi et uxorum ejus magnus adversus fratres suos Judaeos."
+    },
+    {
+      "id": "neh.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et erant qui dicerent: Filii nostri et filiae nostrae multae sunt nimis: accipiamus pro pretio eorum frumentum, et comedamus, et vivamus."
+    },
+    {
+      "id": "neh.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et erant qui dicerent: Agros nostros, et vineas, et domus nostras opponamus, et accipiamus frumentum in fame."
+    },
+    {
+      "id": "neh.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et alii dicebant: Mutuo sumamus pecunias in tributa regis, demusque agros nostros et vineas:"
+    },
+    {
+      "id": "neh.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et nunc sicut carnes fratrum nostrorum, sic carnes nostrae sunt: et sicut filii eorum, ita et filii nostri: ecce nos subjugamus filios nostros et filias nostras in servitutem, et de filiabus nostris sunt famulae, nec habemus unde possint redimi: et agros nostros et vineas nostras alii possident."
+    },
+    {
+      "id": "neh.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et iratus sum nimis cum audissem clamorem eorum secundum verba haec:"
+    },
+    {
+      "id": "neh.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "cogitavitque cor meum mecum, et increpavi optimates et magistratus, et dixi eis: Usurasne singuli a fratribus vestris exigitis? Et congregavi adversum eos concionem magnam,"
+    },
+    {
+      "id": "neh.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et dixi eis: Nos, ut scitis, redemimus fratres nostros Judaeos, qui venditi fuerant gentibus secundum possibilitatem nostram: et vos igitur vendetis fratres vestros, et redimemus eos? Et siluerunt, nec invenerunt quid responderent."
+    },
+    {
+      "id": "neh.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dixique ad eos: Non est bona res quam facitis: quare non in timore Dei nostri ambulastis, ne exprobretur nobis a gentibus inimicis nostris?"
+    },
+    {
+      "id": "neh.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et ego, et fratres mei, et pueri mei commodavimus plurimis pecuniam et frumentum. Non repetamus in commune istud: aes alienum concedamus quod debetur nobis."
+    },
+    {
+      "id": "neh.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Reddite eis hodie agros suos, et vineas suas, et oliveta sua, et domos suas: quin potius et centesimum pecuniae, frumenti, vini et olei, quam exigere soletis ab eis, date pro illis."
+    },
+    {
+      "id": "neh.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et dixerunt: Reddemus, et ab eis nihil quaeremus: sicque faciemus ut loqueris. Et vocavi sacerdotes, et adjuravi eos ut facerent juxta quod dixeram."
+    },
+    {
+      "id": "neh.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Insuper excussi sinum meum, et dixi: Sic excutiat Deus omnem virum qui non compleverit verbum istud, de domo sua, et de laboribus suis: sic excutiatur, et vacuus fiat. Et dixit universa multitudo: Amen: et laudaverunt Deum. Fecit ergo populus sicut erat dictum."
+    },
+    {
+      "id": "neh.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "A die autem illa, qua praeceperat rex mihi ut essem dux in terra Juda, ab anno vigesimo usque ad annum trigesimum secundum Artaxerxis regis per annos duodecim, ego et fratres mei annonas quae ducibus debebantur non comedimus."
+    },
+    {
+      "id": "neh.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Duces autem primi, qui fuerant ante me, gravaverunt populum, et acceperunt ab eis in pane, et vino, et pecunia, quotidie siclos quadraginta: sed et ministri eorum depresserunt populum. Ego autem non feci ita propter timorem Dei:"
+    },
+    {
+      "id": "neh.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "quin potius in opere muri aedificavi, et agrum non emi, et omnes pueri mei congregati ad opus erant."
+    },
+    {
+      "id": "neh.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Judaei quoque et magistratus centum quinquaginta viri, et qui veniebant ad nos de gentibus quae in circuitu nostro sunt, in mensa mea erant."
+    },
+    {
+      "id": "neh.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Parabatur autem mihi per dies singulos bos unus, arietes sex electi, exceptis volatilibus, et inter dies decem vina diversa, et alia multa tribuebam: insuper et annonas ducatus mei non quaesivi: valde enim attenuatus erat populus."
+    },
+    {
+      "id": "neh.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Memento mei, Deus meus, in bonum, secundum omnia quae feci populo huic."
+    },
+    {
+      "id": "neh.6",
+      "type": "chapter",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "neh.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Factum est autem, cum audisset Sanaballat, et Tobias, et Gossem Arabs, et ceteri inimici nostri, quod aedificassem ego murum, et non esset in ipso residua interruptio (usque ad tempus autem illud valvas non posueram in portis),"
+    },
+    {
+      "id": "neh.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "miserunt Sanaballat et Gossem ad me, dicentes: Veni, et percutiamus foedus pariter in viculis in campo Ono. Ipsi autem cogitabant ut facerent mihi malum."
+    },
+    {
+      "id": "neh.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Misi ergo ad eos nuntios, dicens: Opus grande ego facio, et non possum descendere, ne forte negligatur cum venero, et descendero ad vos."
+    },
+    {
+      "id": "neh.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Miserunt autem ad me secundum verbum hoc per quatuor vices: et respondi eis juxta sermonem priorem."
+    },
+    {
+      "id": "neh.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et misit ad me Sanaballat juxta verbum prius quinta vice puerum suum, et epistolam habebat in manu sua scriptam hoc modo:"
+    },
+    {
+      "id": "neh.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "In gentibus auditum est, et Gossem dixit, quod tu et Judaei cogitetis rebellare, et propterea aedifices murum, et levare te velis super eos regem: propter quam causam"
+    },
+    {
+      "id": "neh.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et prophetas posueris, qui praedicent de te in Jerusalem, dicentes: Rex in Judaea est. Auditurus est rex verba haec: idcirco nunc veni, ut ineamus consilium pariter."
+    },
+    {
+      "id": "neh.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et misi ad eos, dicens: Non est factum secundum verba haec, quae tu loqueris: de corde enim tuo tu componis haec."
+    },
+    {
+      "id": "neh.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Omnes enim hi terrebant nos, cogitantes quod cessarent manus nostrae ab opere, et quiesceremus: quam ob causam magis confortavi manus meas."
+    },
+    {
+      "id": "neh.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et ingressus sum domum Semaiae filii Dalaiae filii Metabeel secreto. Qui ait: Tractemus nobiscum in domo Dei in medio templi, et claudamus portas aedis: quia venturi sunt ut interficiant te, et nocte venturi sunt ad occidendum te."
+    },
+    {
+      "id": "neh.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et dixi: Num quisquam similis mei fugit? et quis ut ego ingredietur templum, et vivet? non ingrediar."
+    },
+    {
+      "id": "neh.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et intellexi quod Deus non misisset eum, sed quasi vaticinans locutus esset ad me, et Tobias et Sanaballat conduxissent eum."
+    },
+    {
+      "id": "neh.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Acceperat enim pretium, ut territus facerem, et peccarem, et haberent malum quod exprobrarent mihi."
+    },
+    {
+      "id": "neh.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Memento mei, Domine, pro Tobia et Sanaballat, juxta opera eorum talia: sed et Noadiae prophetae, et ceterorum prophetarum, qui terrebant me."
+    },
+    {
+      "id": "neh.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Completus est autem murus vigesimo quinto die mensis Elul, quinquaginta duobus diebus."
+    },
+    {
+      "id": "neh.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Factum est ergo cum audissent omnes inimici nostri, ut timerent universae gentes quae erant in circuitu nostro, et conciderent intra semetipsos, et scirent quod a Deo factum esset opus hoc."
+    },
+    {
+      "id": "neh.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Sed et in diebus illis multae optimatum Judaeorum epistolae mittebantur ad Tobiam, et a Tobia veniebant ad eos."
+    },
+    {
+      "id": "neh.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Multi enim erant in Judaea habentes juramentum ejus, quia gener erat Secheniae filii Area, et Johanan filius ejus acceperat filiam Mosollam filii Barachiae:"
+    },
+    {
+      "id": "neh.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "sed et laudabant eum coram me, et verba mea nuntiabant ei: et Tobias mittebat epistolas ut terreret me."
+    },
+    {
+      "id": "neh.7",
+      "type": "chapter",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "neh.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Postquam autem aedificatus est murus, et posui valvas, et recensui janitores, et cantores, et Levitas,"
+    },
+    {
+      "id": "neh.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "praecepi Hanani fratri meo, et Hananiae principi domus de Jerusalem (ipse enim quasi vir verax et timens Deum plus ceteris videbatur),"
+    },
+    {
+      "id": "neh.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et dixi eis: Non aperiantur portae Jerusalem usque ad calorem solis. Cumque adhuc assisterent, clausae portae sunt, et oppilatae: et posui custodes de habitatoribus Jerusalem, singulos per vices suas, et unumquemque contra domum suam."
+    },
+    {
+      "id": "neh.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Civitas autem erat lata nimis et grandis, et populus parvus in medio ejus, et non erant domus aedificatae."
+    },
+    {
+      "id": "neh.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Deus autem dedit in corde meo, et congregavi optimates, et magistratus, et vulgus, ut recenserem eos: et inveni librum census eorum qui ascenderant primum, et inventum est scriptum in eo."
+    },
+    {
+      "id": "neh.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Isti filii provinciae, qui ascenderunt de captivitate migrantium, quos transtulerat Nabuchodonosor rex Babylonis, et reversi sunt in Jerusalem et in Judaeam, unusquisque in civitatem suam."
+    },
+    {
+      "id": "neh.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Qui venerunt cum Zorobabel, Josue, Nehemias, Azarias, Raamias, Nahamani, Mardochaeus, Belsam, Mespharath, Begoai, Nahum, Baana. Numerus virorum populi Israël:"
+    },
+    {
+      "id": "neh.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "filii Pharos, duo millia centum septuaginta duo:"
+    },
+    {
+      "id": "neh.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "filii Saphatia, trecenti septuaginta duo:"
+    },
+    {
+      "id": "neh.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "filii Area, sexcenti quinquaginta duo:"
+    },
+    {
+      "id": "neh.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "filii Phahathmoab filiorum Josue et Joab, duo millia octingenti decem et octo:"
+    },
+    {
+      "id": "neh.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "filii Aelam, mille ducenti quinquaginta quatuor:"
+    },
+    {
+      "id": "neh.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "filii Zethua, octingenti quadraginta quinque:"
+    },
+    {
+      "id": "neh.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "filii Zachai, septingenti sexaginta:"
+    },
+    {
+      "id": "neh.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "filii Bannui, sexcenti quadraginta octo:"
+    },
+    {
+      "id": "neh.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "filii Bebai, sexcenti viginti octo:"
+    },
+    {
+      "id": "neh.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "filii Azgad, duo millia trecenti viginti duo:"
+    },
+    {
+      "id": "neh.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "filii Adonicam, sexcenti sexaginta septem:"
+    },
+    {
+      "id": "neh.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "filii Beguai, duo millia sexaginta septem:"
+    },
+    {
+      "id": "neh.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "filii Adin, sexcenti quinquaginta quinque:"
+    },
+    {
+      "id": "neh.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "filii Ater, filii Hezeciae, nonaginta octo:"
+    },
+    {
+      "id": "neh.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "filii Hasem, trecenti viginti octo:"
+    },
+    {
+      "id": "neh.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "filii Besai, trecenti viginti quatuor:"
+    },
+    {
+      "id": "neh.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "filii Hareph, centum duodecim:"
+    },
+    {
+      "id": "neh.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "filii Gabaon, nonaginta quinque:"
+    },
+    {
+      "id": "neh.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "filii Bethlehem et Netupha, centum octoginta octo."
+    },
+    {
+      "id": "neh.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Viri Anathoth, centum viginti octo."
+    },
+    {
+      "id": "neh.7.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Viri Bethazmoth, quadraginta duo."
+    },
+    {
+      "id": "neh.7.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Viri Cariathiarim, Cephira, et Beroth, septingenti quadraginta tres."
+    },
+    {
+      "id": "neh.7.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Viri Rama et Geba, sexcenti viginti unus."
+    },
+    {
+      "id": "neh.7.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Viri Machmas, centum viginti duo."
+    },
+    {
+      "id": "neh.7.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Viri Bethel et Hai, centum viginti tres."
+    },
+    {
+      "id": "neh.7.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Viri Nebo alterius, quinquaginta duo."
+    },
+    {
+      "id": "neh.7.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Viri Aelam alterius, mille ducenti quinquaginta quatuor."
+    },
+    {
+      "id": "neh.7.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Filii Harem, trecenti viginti."
+    },
+    {
+      "id": "neh.7.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Filii Jericho, trecenti quadraginta quinque."
+    },
+    {
+      "id": "neh.7.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Filii Lod Hadid et Ono, septingenti viginti unus."
+    },
+    {
+      "id": "neh.7.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Filii Senaa, tria millia nongenti triginta."
+    },
+    {
+      "id": "neh.7.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Sacerdotes: filii Idaia in domo Josue, nongenti septuaginta tres."
+    },
+    {
+      "id": "neh.7.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Filii Emmer, mille quinquaginta duo."
+    },
+    {
+      "id": "neh.7.41",
+      "type": "verse",
+      "num": 41,
+      "text": "Filii Phashur, mille ducenti quadraginta septem."
+    },
+    {
+      "id": "neh.7.42",
+      "type": "verse",
+      "num": 42,
+      "text": "Filii Arem, mille decem et septem. Levitae:"
+    },
+    {
+      "id": "neh.7.43",
+      "type": "verse",
+      "num": 43,
+      "text": "filii Josue et Cedmihel filiorum"
+    },
+    {
+      "id": "neh.7.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Oduiae, septuaginta quatuor. Cantores:"
+    },
+    {
+      "id": "neh.7.45",
+      "type": "verse",
+      "num": 45,
+      "text": "filii Asaph, centum quadraginta octo."
+    },
+    {
+      "id": "neh.7.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Janitores: filii Sellum, filii Ater, filii Telmon, filii Accub, filii Hatita, filii Sobai: centum triginta octo."
+    },
+    {
+      "id": "neh.7.47",
+      "type": "verse",
+      "num": 47,
+      "text": "Nathinaei: filii Soha, filii Hasupha, filii Tebbaoth,"
+    },
+    {
+      "id": "neh.7.48",
+      "type": "verse",
+      "num": 48,
+      "text": "filii Ceros, filii Siaa, filii Phadon, filii Lebana, filii Hagaba, filii Selmai,"
+    },
+    {
+      "id": "neh.7.49",
+      "type": "verse",
+      "num": 49,
+      "text": "filii Hanan, filii Geddel, filii Gaher,"
+    },
+    {
+      "id": "neh.7.50",
+      "type": "verse",
+      "num": 50,
+      "text": "filii Raaia, filii Rasin, filii Necoda,"
+    },
+    {
+      "id": "neh.7.51",
+      "type": "verse",
+      "num": 51,
+      "text": "filii Gezem, filii Aza, filii Phasea,"
+    },
+    {
+      "id": "neh.7.52",
+      "type": "verse",
+      "num": 52,
+      "text": "filii Besai, filii Munim, filii Nephussim,"
+    },
+    {
+      "id": "neh.7.53",
+      "type": "verse",
+      "num": 53,
+      "text": "filii Bacbuc, filii Hacupha, filii Harhur,"
+    },
+    {
+      "id": "neh.7.54",
+      "type": "verse",
+      "num": 54,
+      "text": "filii Besloth, filii Mahida, filii Harsa,"
+    },
+    {
+      "id": "neh.7.55",
+      "type": "verse",
+      "num": 55,
+      "text": "filii Bercos, filii Sisara, filii Thema,"
+    },
+    {
+      "id": "neh.7.56",
+      "type": "verse",
+      "num": 56,
+      "text": "filii Nasia, filii Hatipha,"
+    },
+    {
+      "id": "neh.7.57",
+      "type": "verse",
+      "num": 57,
+      "text": "filii servorum Salomonis, filii Sothai, filii Sophereth, filii Pharida,"
+    },
+    {
+      "id": "neh.7.58",
+      "type": "verse",
+      "num": 58,
+      "text": "filii Jahala, filii Darcon, filii Jeddel,"
+    },
+    {
+      "id": "neh.7.59",
+      "type": "verse",
+      "num": 59,
+      "text": "filii Saphatia, filii Hatil, filii Phochereth, qui erat ortus ex Sabaim filio Amon."
+    },
+    {
+      "id": "neh.7.60",
+      "type": "verse",
+      "num": 60,
+      "text": "Omnes Nathinaei, et filii servorum Salomonis, trecenti nonaginta duo."
+    },
+    {
+      "id": "neh.7.61",
+      "type": "verse",
+      "num": 61,
+      "text": "Hi sunt autem qui ascenderunt de Thelmela, Thelharsa, Cherub, Addon, et Emmer: et non potuerunt indicare domum patrum suorum, et semen suum, utrum ex Israël essent,"
+    },
+    {
+      "id": "neh.7.62",
+      "type": "verse",
+      "num": 62,
+      "text": "filii Dalaia, filii Tobia, filii Necoda, sexcenti quadraginta duo."
+    },
+    {
+      "id": "neh.7.63",
+      "type": "verse",
+      "num": 63,
+      "text": "Et de sacerdotibus, filii Habia, filii Accos, filii Berzellai, qui accepit de filiabus Berzellai Galaaditis uxorem, et vocatus est nomine eorum."
+    },
+    {
+      "id": "neh.7.64",
+      "type": "verse",
+      "num": 64,
+      "text": "Hi quaesierunt scripturam suam in censu, et non invenerunt: et ejecti sunt de sacerdotio."
+    },
+    {
+      "id": "neh.7.65",
+      "type": "verse",
+      "num": 65,
+      "text": "Dixitque Athersatha eis ut non manducarent de Sanctis sanctorum, donec staret sacerdos doctus et eruditus."
+    },
+    {
+      "id": "neh.7.66",
+      "type": "verse",
+      "num": 66,
+      "text": "Omnis multitudo quasi vir unus quadraginta duo millia trecenti sexaginta,"
+    },
+    {
+      "id": "neh.7.67",
+      "type": "verse",
+      "num": 67,
+      "text": "absque servis et ancillis eorum, qui erant septem millia trecenti triginta septem, et inter eos cantores et cantatrices, ducenti quadraginta quinque."
+    },
+    {
+      "id": "neh.7.68",
+      "type": "verse",
+      "num": 68,
+      "text": "Equi eorum, septingenti triginta sex: muli eorum, ducenti quadraginta quinque:"
+    },
+    {
+      "id": "neh.7.69",
+      "type": "verse",
+      "num": 69,
+      "text": "cameli eorum, quadringenti triginta quinque: asini, sex millia septingenti viginti."
+    },
+    {
+      "id": "neh.7.70",
+      "type": "verse",
+      "num": 70,
+      "text": "Nonnulli autem de principibus familiarum dederunt in opus. Athersatha dedit in thesaurum auri drachmas mille, phialas quinquaginta, tunicas sacerdotales quingentas triginta."
+    },
+    {
+      "id": "neh.7.71",
+      "type": "verse",
+      "num": 71,
+      "text": "Et de principibus familiarum dederunt in thesaurum operis, auri drachmas viginti millia, et argenti mnas duo millia ducentas."
+    },
+    {
+      "id": "neh.7.72",
+      "type": "verse",
+      "num": 72,
+      "text": "Et quod dedit reliquus populus, auri drachmas viginti millia, et argenti mnas duo millia, et tunicas sacerdotales sexaginta septem."
+    },
+    {
+      "id": "neh.7.73",
+      "type": "verse",
+      "num": 73,
+      "text": "Habitaverunt autem sacerdotes, et Levitae, et janitores, et cantores, et reliquum vulgus, et Nathinaei, et omnis Israël, in civitatibus suis."
+    },
+    {
+      "id": "neh.8",
+      "type": "chapter",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "neh.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et venerat mensis septimus: filii autem Israël erant in civitatibus suis. Congregatusque est omnis populus quasi vir unus ad plateam quae est ante portam aquarum: et dixerunt Esdrae scribae ut afferret librum legis Moysi, quam praeceperat Dominus Israëli."
+    },
+    {
+      "id": "neh.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Attulit ergo Esdras sacerdos legem coram multitudine virorum et mulierum, cunctisque qui poterant intelligere, in die prima mensis septimi."
+    },
+    {
+      "id": "neh.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et legit in eo aperte in platea quae erat ante portam aquarum, de mane usque ad mediam diem, in conspectu virorum et mulierum, et sapientium: et aures omnis populi erant erectae ad librum."
+    },
+    {
+      "id": "neh.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Stetit autem Esdras scriba super gradum ligneum, quem fecerat ad loquendum: et steterunt juxta eum Mathathias, et Semeia, et Ania, et Uria, et Helcia, et Maasia, ad dexteram ejus: et ad sinistram, Phadaia, Misaël, et Melchia, et Hasum, et Hasbadana, Zacharia, et Mosollam."
+    },
+    {
+      "id": "neh.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et aperuit Esdras librum coram omni populo: super universum quippe populum eminebat: et cum aperuisset eum, stetit omnis populus."
+    },
+    {
+      "id": "neh.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et benedixit Esdras Domino Deo magno: et respondit omnis populus: Amen, amen, elevans manus suas: et incurvati sunt, et adoraverunt Deum proni in terram."
+    },
+    {
+      "id": "neh.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Porro Josue, et Bani, et Serebia, Jamin, Accub, Septhai, Odia, Maasia, Celita, Azarias, Jozabed, Hanan, Phalaia, Levitae, silentium faciebant in populo ad audiendam legem: populus autem stabat in gradu suo."
+    },
+    {
+      "id": "neh.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et legerunt in libro legis Dei distincte, et aperte ad intelligendum: et intellexerunt cum legeretur."
+    },
+    {
+      "id": "neh.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dixit autem Nehemias (ipse est Athersatha) et Esdras sacerdos et scriba, et Levitae interpretantes universo populo: Dies sanctificatus est Domino Deo nostro: nolite lugere, et nolite flere. Flebat enim omnis populus cum audiret verba legis."
+    },
+    {
+      "id": "neh.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et dixit eis: Ite, comedite pinguia, et bibite mulsum, et mittite partes his qui non praeparaverunt sibi, quia sanctus dies Domini est: et nolite contristari: gaudium etenim Domini est fortitudo nostra."
+    },
+    {
+      "id": "neh.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Levitae autem silentium faciebant in omni populo, dicentes: Tacete, quia dies sanctus est, et nolite dolere."
+    },
+    {
+      "id": "neh.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Abiit itaque omnis populus ut comederet, et biberet, et mitteret partes, et faceret laetitiam magnam: quia intellexerant verba quae docuerat eos."
+    },
+    {
+      "id": "neh.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et in die secundo congregati sunt principes familiarum universi populi, sacerdotes et Levitae, ad Esdram scribam, ut interpretaretur eis verba legis."
+    },
+    {
+      "id": "neh.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et invenerunt scriptum in lege praecepisse Dominum in manu Moysi ut habitent filii Israël in tabernaculis in die solemni, mense septimo:"
+    },
+    {
+      "id": "neh.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et ut praedicent, et divulgent vocem in universis urbibus suis, et in Jerusalem, dicentes: Egredimini in montem, et afferte frondes olivae, et frondes ligni pulcherrimi, frondes myrti, et ramos palmarum, et frondes ligni nemorosi, ut fiant tabernacula, sicut scriptum est."
+    },
+    {
+      "id": "neh.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et egressus est populus, et attulerunt. Feceruntque sibi tabernacula unusquisque in domate suo: et in atriis suis, et in atriis domus Dei, et in platea portae aquarum, et in platea portae Ephraim."
+    },
+    {
+      "id": "neh.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Fecit ergo universa ecclesia eorum qui redierant de captivitate, tabernacula, et habitaverunt in tabernaculis: non enim fecerant a diebus Josue filii Nun taliter filii Israël usque ad diem illum. Et fuit laetitia magna nimis."
+    },
+    {
+      "id": "neh.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Legit autem in libro legis Dei per dies singulos, a die primo usque ad diem novissimum. Et fecerunt solemnitatem septem diebus, et in die octavo collectam juxta ritum."
+    },
+    {
+      "id": "neh.9",
+      "type": "chapter",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "neh.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "In die autem vigesimo quarto mensis hujus, convenerunt filii Israël in jejunio et in saccis, et humus super eos."
+    },
+    {
+      "id": "neh.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et separatum est semen filiorum Israël ab omni filio alienigena: et steterunt, et confitebantur peccata sua, et iniquitates patrum suorum."
+    },
+    {
+      "id": "neh.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et consurrexerunt ad standum: et legerunt in volumine legis Domini Dei sui, quater in die, et quater confitebantur, et adorabant Dominum Deum suum."
+    },
+    {
+      "id": "neh.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Surrexerunt autem super gradum Levitarum Josue, et Bani, et Cedmihel, Sabania, Bonni, Sarebias, Bani, et Chanani: et clamaverunt voce magna ad Dominum Deum suum."
+    },
+    {
+      "id": "neh.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et dixerunt Levitae Josue, et Cedmihel, Bonni, Hasebnia, Serebia, Odaia, Sebnia, Phathathia: Surgite, benedicite Domino Deo vestro ab aeterno usque in aeternum: et benedicant nomini gloriae tuae excelso in omni benedictione et laude."
+    },
+    {
+      "id": "neh.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Tu ipse, Domine, solus, tu fecisti caelum, et caelum caelorum, et omnem exercitum eorum: terram, et universa quae in ea sunt: maria, et omnia quae in eis sunt: et tu vivificas omnia haec, et exercitus caeli te adorat."
+    },
+    {
+      "id": "neh.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Tu ipse, Domine Deus, qui elegisti Abram, et eduxisti eum de igne Chaldaeorum, et posuisti nomen ejus Abraham:"
+    },
+    {
+      "id": "neh.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et invenisti cor ejus fidele coram te, et percussisti cum eo foedus ut dares ei terram Chananaei, Hethaei, et Amorrhaei, et Pherezaei, et Jebusaei, et Gergesaei, ut dares semini ejus: et implesti verba tua, quoniam justus es."
+    },
+    {
+      "id": "neh.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et vidisti afflictionem patrum nostrorum in Aegypto, clamoremque eorum audisti super mare Rubrum."
+    },
+    {
+      "id": "neh.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et dedisti signa atque portenta in Pharaone, et in universis servis ejus, et in omni populo terrae illius: cognovisti enim quia superbe egerant contra eos: et fecisti tibi nomen, sicut et in hac die."
+    },
+    {
+      "id": "neh.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et mare divisisti ante eos, et transierunt per medium maris in sicco: persecutores autem eorum projecisti in profundum, quasi lapidem in aquas validas."
+    },
+    {
+      "id": "neh.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et in columna nubis ductor eorum fuisti per diem, et in columna ignis per noctem, ut appareret eis via per quam ingrediebantur."
+    },
+    {
+      "id": "neh.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ad montem quoque Sinai descendisti, et locutus es cum eis de caelo, et dedisti eis judicia recta, et legem veritatis, caeremonias, et praecepta bona:"
+    },
+    {
+      "id": "neh.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et sabbatum sanctificatum tuum ostendisti eis: et mandata, et caeremonias, et legem praecepisti eis in manu Moysi servi tui."
+    },
+    {
+      "id": "neh.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Panem quoque de caelo dedisti eis in fame eorum, et aquam de petra eduxisti eis sitientibus, et dixisti eis ut ingrederentur et possiderent terram, super quam levasti manum tuam ut traderes eis."
+    },
+    {
+      "id": "neh.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ipsi vero et patres nostri superbe egerunt, et induraverunt cervices suas, et non audierunt mandata tua."
+    },
+    {
+      "id": "neh.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et noluerunt audire, et non sunt recordati mirabilium tuorum quae feceras eis. Et induraverunt cervices suas, et dederunt caput ut converterentur ad servitutem suam, quasi per contentionem. Tu autem, Deus propitius, clemens, et misericors, longanimis, et multae miserationis, non dereliquisti eos,"
+    },
+    {
+      "id": "neh.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et quidem cum fecissent sibi vitulum conflatilem, et dixissent: Iste est deus tuus, qui eduxit te de Aegypto: feceruntque blasphemias magnas:"
+    },
+    {
+      "id": "neh.9.19",
+      "type": "verse",
+      "num": 19,
+      "text": "tu autem in misericordiis tuis multis non dimisisti eos in deserto: columna nubis non recessit ab eis per diem ut duceret eos in viam, et columna ignis per noctem ut ostenderet eis iter per quod ingrederentur."
+    },
+    {
+      "id": "neh.9.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et spiritum tuum bonum dedisti, qui doceret eos: et manna tuum non prohibuisti ab ore eorum, et aquam dedisti eis in siti."
+    },
+    {
+      "id": "neh.9.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Quadraginta annis pavisti eos in deserto, nihilque eis defuit: vestimenta eorum non inveteraverunt, et pedes eorum non sunt attriti."
+    },
+    {
+      "id": "neh.9.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et dedisti eis regna, et populos, et partitus es eis sortes: et possederunt terram Sehon, et terram regis Hesebon, et terram Og regis Basan."
+    },
+    {
+      "id": "neh.9.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et multiplicasti filios eorum sicut stellas caeli, et adduxisti eos ad terram de qua dixeras patribus eorum ut ingrederentur et possiderent."
+    },
+    {
+      "id": "neh.9.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et venerunt filii, et possederunt terram, et humiliasti coram eis habitatores terrae Chananaeos, et dedisti eos in manu eorum, et reges eorum, et populos terrae, ut facerent eis sicut placebant illis."
+    },
+    {
+      "id": "neh.9.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ceperunt itaque urbes munitas et humum pinguem, et possederunt domos plenas cunctis bonis: cisternas ab aliis fabricatas, vineas, et oliveta, et ligna pomifera multa: et comederunt, et saturati sunt, et impinguati sunt, et abundaverunt deliciis in bonitate tua magna."
+    },
+    {
+      "id": "neh.9.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Provocaverunt autem te ad iracundiam, et recesserunt a te, et projecerunt legem tuam post terga sua: et prophetas tuos occiderunt, qui contestabantur eos ut reverterentur ad te: feceruntque blasphemias grandes."
+    },
+    {
+      "id": "neh.9.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et dedisti eos in manu hostium suorum, et afflixerunt eos. Et in tempore tribulationis suae clamaverunt ad te, et tu de caelo audisti, et secundum miserationes tuas multas dedisti eis salvatores, qui salvarent eos de manu hostium suorum."
+    },
+    {
+      "id": "neh.9.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Cumque requievissent, reversi sunt ut facerent malum in conspectu tuo, et dereliquisti eos in manu inimicorum suorum, et possederunt eos. Conversique sunt, et clamaverunt ad te: tu autem de caelo exaudisti, et liberasti eos in misericordiis tuis, multis temporibus."
+    },
+    {
+      "id": "neh.9.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Et contestatus es eos ut reverterentur ad legem tuam. Ipsi vero superbe egerunt, et non audierunt mandata tua, et in judiciis tuis peccaverunt, quae faciet homo, et vivet in eis: et dederunt humerum recedentem, et cervicem suam induraverunt, nec audierunt."
+    },
+    {
+      "id": "neh.9.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Et protraxisti super eos annos multos, et contestatus es eos in spiritu tuo per manum prophetarum tuorum: et non audierunt, et tradidisti eos in manu populorum terrarum."
+    },
+    {
+      "id": "neh.9.31",
+      "type": "verse",
+      "num": 31,
+      "text": "In misericordiis autem tuis plurimis non fecisti eos in consumptionem, nec dereliquisti eos: quoniam Deus miserationum et clemens es tu."
+    },
+    {
+      "id": "neh.9.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Nunc itaque Deus noster magne, fortis et terribilis, custodiens pactum et misericordiam, ne avertas a facie tua omnem laborem, qui invenit nos, reges nostros, et principes nostros, et sacerdotes nostros, et prophetas nostros, et patres nostros, et omnem populum tuum a diebus regis Assur usque in diem hanc."
+    },
+    {
+      "id": "neh.9.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Et tu justus es in omnibus quae venerunt super nos: quia veritatem fecisti, nos autem impie egimus."
+    },
+    {
+      "id": "neh.9.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Reges nostri, principes nostri, sacerdotes nostri et patres nostri non fecerunt legem tuam, et non attenderunt mandata tua, et testimonia tua quae testificatus es in eis."
+    },
+    {
+      "id": "neh.9.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Et ipsi in regnis suis, et in bonitate tua multa quam dederas eis, et in terra latissima et pingui quam tradideras in conspectu eorum, non servierunt tibi, nec reversi sunt a studiis suis pessimis."
+    },
+    {
+      "id": "neh.9.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Ecce nos ipsi hodie servi sumus: et terra quam dedisti patribus nostris ut comederent panem ejus, et quae bona sunt ejus, et nos ipsi servi sumus in ea."
+    },
+    {
+      "id": "neh.9.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Et fruges ejus multiplicantur regibus quos posuisti super nos propter peccata nostra: et corporibus nostris dominantur, et jumentis nostris secundum voluntatem suam: et in tribulatione magna sumus."
+    },
+    {
+      "id": "neh.9.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Super omnibus ergo his nos ipsi percutimus foedus, et scribimus: et signant principes nostri, Levitae nostri, et sacerdotes nostri."
+    },
+    {
+      "id": "neh.10",
+      "type": "chapter",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "neh.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Signatores autem fuerunt Nehemias, Athersatha filius Hachelai, et Sedecias,"
+    },
+    {
+      "id": "neh.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Saraias, Azarias, Jeremias,"
+    },
+    {
+      "id": "neh.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Pheshur, Amarias, Melchias,"
+    },
+    {
+      "id": "neh.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Hattus, Sebenia, Melluch,"
+    },
+    {
+      "id": "neh.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Harem, Merimuth, Obdias,"
+    },
+    {
+      "id": "neh.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Daniel, Genthon, Baruch,"
+    },
+    {
+      "id": "neh.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mosollam, Abia, Miamin,"
+    },
+    {
+      "id": "neh.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Maazia, Belgai, Semeia: hi sacerdotes."
+    },
+    {
+      "id": "neh.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Porro Levitae, Josue filius Azaniae, Bennui de filiis Henadad, Cedmihel,"
+    },
+    {
+      "id": "neh.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et fratres eorum, Sebenia, Odaia, Celita, Phalaia, Hanan,"
+    },
+    {
+      "id": "neh.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Micha, Rohob, Hasebia,"
+    },
+    {
+      "id": "neh.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Zachur, Serebia, Sabania,"
+    },
+    {
+      "id": "neh.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Odaia, Bani, Baninu."
+    },
+    {
+      "id": "neh.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Capita populi, Pharos, Phahathmoab, Aelam, Zethu, Bani,"
+    },
+    {
+      "id": "neh.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Bonni, Azgad, Bebai,"
+    },
+    {
+      "id": "neh.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Adonia, Begoai, Adin,"
+    },
+    {
+      "id": "neh.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ater, Hezecia, Azur,"
+    },
+    {
+      "id": "neh.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Odaia, Hasum, Besai,"
+    },
+    {
+      "id": "neh.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Hareph, Anathoth, Nebai,"
+    },
+    {
+      "id": "neh.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Megphias, Mosollam, Hazir,"
+    },
+    {
+      "id": "neh.10.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mesizabel, Sadoc, Jeddua,"
+    },
+    {
+      "id": "neh.10.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Pheltia, Hanan, Anaia,"
+    },
+    {
+      "id": "neh.10.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Osee, Hanania, Hasub,"
+    },
+    {
+      "id": "neh.10.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Alohes, Phalea, Sobec,"
+    },
+    {
+      "id": "neh.10.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Rehum, Hasebna, Maasia,"
+    },
+    {
+      "id": "neh.10.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Echaia, Hanan, Anan,"
+    },
+    {
+      "id": "neh.10.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Melluch, Haran, Baana."
+    },
+    {
+      "id": "neh.10.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Et reliqui de populo, sacerdotes, Levitae, janitores, et cantores, Nathinaei, et omnes qui se separaverunt de populis terrarum ad legem Dei, uxores eorum, filii eorum, et filiae eorum,"
+    },
+    {
+      "id": "neh.10.29",
+      "type": "verse",
+      "num": 29,
+      "text": "omnes qui poterant sapere spondentes pro fratribus suis, optimates eorum, et qui veniebant ad pollicendum et jurandum ut ambularent in lege Dei, quam dederat in manu Moysi servi Dei: ut facerent et custodirent universa mandata Domini Dei nostri, et judicia ejus et caeremonias ejus:"
+    },
+    {
+      "id": "neh.10.30",
+      "type": "verse",
+      "num": 30,
+      "text": "et ut non daremus filias nostras populo terrae, et filias eorum non acciperemus filiis nostris."
+    },
+    {
+      "id": "neh.10.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Populi quoque terrae, qui important venalia, et omnia ad usum, per diem sabbati ut vendant, non accipiemus ab eis in sabbato et in die sanctificato. Et dimittemus annum septimum, et exactionem universae manus."
+    },
+    {
+      "id": "neh.10.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et statuemus super nos praecepta, ut demus tertiam partem sicli per annum ad opus domus Dei nostri,"
+    },
+    {
+      "id": "neh.10.33",
+      "type": "verse",
+      "num": 33,
+      "text": "ad panes propositionis, et ad sacrificium sempiternum, et in holocaustum sempiternum in sabbatis, in calendis, in solemnitatibus, et in sanctificatis, et pro peccato: ut exoretur pro Israël, et in omnem usum domus Dei nostri."
+    },
+    {
+      "id": "neh.10.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Sortes ergo misimus super oblationem lignorum inter sacerdotes, et Levitas, et populum, ut inferrentur in domum Dei nostri per domos patrum nostrorum, per tempora, a temporibus anni usque ad annum: ut arderent super altare Domini Dei nostri, sicut scriptum est in lege Moysi:"
+    },
+    {
+      "id": "neh.10.35",
+      "type": "verse",
+      "num": 35,
+      "text": "et ut afferremus primogenita terrae nostrae, et primitiva universi fructus omnis ligni, ab anno in annum, in domo Domini:"
+    },
+    {
+      "id": "neh.10.36",
+      "type": "verse",
+      "num": 36,
+      "text": "et primitiva filiorum nostrorum et pecorum nostrorum, sicut scriptum est in lege, et primitiva boum nostrorum et ovium nostrarum, ut offerrentur in domo Dei nostri, sacerdotibus qui ministrant in domo Dei nostri:"
+    },
+    {
+      "id": "neh.10.37",
+      "type": "verse",
+      "num": 37,
+      "text": "et primitias ciborum nostrorum, et libaminum nostrorum, et poma omnis ligni, vindemiae quoque et olei, afferemus sacerdotibus ad gazophylacium Dei nostri, et decimam partem terrae nostrae Levitis. Ipsi Levitae decimas accipient ex omnibus civitatibus operum nostrorum."
+    },
+    {
+      "id": "neh.10.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Erit autem sacerdos filius Aaron cum Levitis in decimis Levitarum, et Levitae offerent decimam partem decimae suae in domo Dei nostri ad gazophylacium in domum thesauri."
+    },
+    {
+      "id": "neh.10.39",
+      "type": "verse",
+      "num": 39,
+      "text": "Ad gazophylacium enim deportabunt filii Israël, et filii Levi, primitias frumenti, vini, et olei: et ibi erunt vasa sanctificata, et sacerdotes, et cantores, et janitores, et ministri: et non dimittemus domum Dei nostri."
+    },
+    {
+      "id": "neh.11",
+      "type": "chapter",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "neh.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Habitaverunt autem principes populi in Jerusalem: reliqua vero plebs misit sortem, ut tollerent unam partem de decem qui habitaturi essent in Jerusalem civitate sancta, novem vero partes in civitatibus."
+    },
+    {
+      "id": "neh.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Benedixit autem populus omnibus viris qui se sponte obtulerant ut habitarent in Jerusalem."
+    },
+    {
+      "id": "neh.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Hi sunt itaque principes provinciae qui habitaverunt in Jerusalem, et in civitatibus Juda. Habitavit autem unusquisque in possessione sua, in urbibus suis, Israël, sacerdotes, Levitae, Nathinaei, et filii servorum Salomonis."
+    },
+    {
+      "id": "neh.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et in Jerusalem habitaverunt de filiis Juda, et de filiis Benjamin: de filiis Juda, Athaias filius Aziam, filii Zachariae, filii Amariae, filii Saphatiae, filii Melaleel: de filiis Phares,"
+    },
+    {
+      "id": "neh.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Maasia filius Baruch, filius Cholhoza, filius Hazia, filius Adaia, filius Jojarib, filius Zachariae, filius Silonitis:"
+    },
+    {
+      "id": "neh.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "omnes hi filii Phares, qui habitaverunt in Jerusalem, quadringenti sexaginta octo viri fortes."
+    },
+    {
+      "id": "neh.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Hi sunt autem filii Benjamin: Sellum filius Mosollam, filius Joëd, filius Phadaia, filius Colaia, filius Masia, filius Etheel, filius Isaia,"
+    },
+    {
+      "id": "neh.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et post eum Gebbai, Sellai, nongenti viginti octo,"
+    },
+    {
+      "id": "neh.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et Joël filius Zechri praepositus eorum, et Judas filius Senua super civitatem secundus."
+    },
+    {
+      "id": "neh.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et de sacerdotibus, Idaia filius Joarib, Jachin,"
+    },
+    {
+      "id": "neh.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Saraia filius Helciae, filius Mosollam, filius Sadoc, filius Meraioth, filius Achitob princeps domus Dei,"
+    },
+    {
+      "id": "neh.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "et fratres eorum facientes opera templi: octingenti viginti duo. Et Adaia filius Jeroham, filius Phelelia, filius Amsi, filius Zachariae, filius Pheshur, filius Melchiae,"
+    },
+    {
+      "id": "neh.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "et fratres ejus principes patrum: ducenti quadraginta duo. Et Amassai filius Azreel, filius Ahazi, filius Mosollamoth, filius Emmer,"
+    },
+    {
+      "id": "neh.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et fratres eorum potentes nimis: centum viginti octo, et praepositus eorum Zabdiel filius potentium."
+    },
+    {
+      "id": "neh.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et de Levitis, Semeia filius Hasub, filius Azaricam, filius Hasabia, filius Boni,"
+    },
+    {
+      "id": "neh.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et Sabathai et Jozabed, super omnia opera quae erant forinsecus in domo Dei, a principibus Levitarum."
+    },
+    {
+      "id": "neh.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et Mathania filius Micha, filius Zebedei, filius Asaph, princeps ad laudandum et ad confitendum in oratione, et Becbecia secundus de fratribus ejus, et Abda filius Samua, filius Galal, filius Idithun:"
+    },
+    {
+      "id": "neh.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "omnes Levitae in civitate sancta ducenti octoginta quatuor."
+    },
+    {
+      "id": "neh.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et janitores, Accub, Telmon, et fratres eorum, qui custodiebant ostia: centum septuaginta duo."
+    },
+    {
+      "id": "neh.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et reliqui ex Israël sacerdotes et Levitae in universis civitatibus Juda, unusquisque in possessione sua."
+    },
+    {
+      "id": "neh.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et Nathinaei, qui habitabant in Ophel, et Siaha, et Gaspha de Nathinaeis."
+    },
+    {
+      "id": "neh.11.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et episcopus Levitarum in Jerusalem, Azzi filius Bani, filius Hasabiae, filius Mathaniae, filius Michae. De filiis Asaph, cantores in ministerio domus Dei."
+    },
+    {
+      "id": "neh.11.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Praeceptum quippe regis super eos erat, et ordo in cantoribus per dies singulos,"
+    },
+    {
+      "id": "neh.11.24",
+      "type": "verse",
+      "num": 24,
+      "text": "et Phathahia filius Mesezebel, de filiis Zara filii Juda in manu regis, juxta omne verbum populi,"
+    },
+    {
+      "id": "neh.11.25",
+      "type": "verse",
+      "num": 25,
+      "text": "et in domibus per omnes regiones eorum. De filiis Juda habitaverunt in Cariatharbe et in filiabus ejus: et in Dibon, et in filiabus ejus: et in Cabseel, et in viculis ejus:"
+    },
+    {
+      "id": "neh.11.26",
+      "type": "verse",
+      "num": 26,
+      "text": "et in Jesue, et in Molada, et in Bethphaleth,"
+    },
+    {
+      "id": "neh.11.27",
+      "type": "verse",
+      "num": 27,
+      "text": "et in Hasersual, et in Bersabee, et in filiabus ejus,"
+    },
+    {
+      "id": "neh.11.28",
+      "type": "verse",
+      "num": 28,
+      "text": "et in Siceleg, et in Mochona, et in filiabus ejus,"
+    },
+    {
+      "id": "neh.11.29",
+      "type": "verse",
+      "num": 29,
+      "text": "et in Remmon, et in Saraa, et in Jerimuth,"
+    },
+    {
+      "id": "neh.11.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Zanoa, Odollam, et in villis earum, Lachis et regionibus ejus, et Azeca, et filiabus ejus. Et manserunt in Bersabee usque ad vallem Ennom."
+    },
+    {
+      "id": "neh.11.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Filii autem Benjamin, a Geba, Mechmas, et Hai, et Bethel, et filiabus ejus"
+    },
+    {
+      "id": "neh.11.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Anathoth, Nob, Anania,"
+    },
+    {
+      "id": "neh.11.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Asor, Rama, Gethaim,"
+    },
+    {
+      "id": "neh.11.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Hadid, Seboim, et Neballat, Lod,"
+    },
+    {
+      "id": "neh.11.35",
+      "type": "verse",
+      "num": 35,
+      "text": "et Ono valle artificum."
+    },
+    {
+      "id": "neh.11.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Et de Levitis portiones Judae et Benjamin."
+    },
+    {
+      "id": "neh.12",
+      "type": "chapter",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "neh.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Hi sunt autem sacerdotes et Levitae, qui ascenderunt cum Zorobabel filio Salathiel, et Josue: Saraia, Jeremias, Esdras,"
+    },
+    {
+      "id": "neh.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Amaria, Melluch, Hattus,"
+    },
+    {
+      "id": "neh.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sebenias, Rheum, Merimuth,"
+    },
+    {
+      "id": "neh.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Addo, Genthon, Abia,"
+    },
+    {
+      "id": "neh.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Miamin, Madia, Belga,"
+    },
+    {
+      "id": "neh.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Semeia, et Jojarib, Idaia, Sellum, Amoc, Helcias,"
+    },
+    {
+      "id": "neh.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Idaia. Isti principes sacerdotum, et fratres eorum in diebus Josue."
+    },
+    {
+      "id": "neh.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Porro Levitae, Jesua, Bennui, Cedmihel, Sarebia, Juda, Mathanias, super hymnos ipsi et fratres eorum:"
+    },
+    {
+      "id": "neh.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et Becbecia atque Hanni, et fratres eorum, unusquisque in officio suo."
+    },
+    {
+      "id": "neh.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Josue autem genuit Joacim, et Joacim genuit Eliasib, et Eliasib genuit Jojada,"
+    },
+    {
+      "id": "neh.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et Jojada genuit Jonathan, et Jonathan genuit Jeddoa."
+    },
+    {
+      "id": "neh.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "In diebus autem Joacim erant sacerdotes et principes familiarum: Saraiae, Maraia: Jeremiae, Hanania:"
+    },
+    {
+      "id": "neh.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Esdrae, Mosollam: Amariae, Johanan:"
+    },
+    {
+      "id": "neh.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Milicho, Jonathan: Sebeniae, Joseph:"
+    },
+    {
+      "id": "neh.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Haram, Edna: Maraioth, Helci:"
+    },
+    {
+      "id": "neh.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Adaiae, Zacharia: Genthon, Mosollam:"
+    },
+    {
+      "id": "neh.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Abiae, Zechri: Miamin et Moadiae, Phelti:"
+    },
+    {
+      "id": "neh.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Belgae, Sammua: Semaiae, Jonathan:"
+    },
+    {
+      "id": "neh.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Jojarib, Mathanai: Jodaiae, Azzi:"
+    },
+    {
+      "id": "neh.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Sellai, Celai: Amoc, Heber:"
+    },
+    {
+      "id": "neh.12.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Helciae, Hasebia: Idaiae, Nathanaël."
+    },
+    {
+      "id": "neh.12.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Levitae in diebus Eliasib, et Jojada, et Johanan, et Jeddoa, scripti principes familiarum, et sacerdotes in regno Darii Persae."
+    },
+    {
+      "id": "neh.12.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Filii Levi principes familiarum, scripti in libro verborum dierum, et usque ad dies Jonathan, filii Eliasib."
+    },
+    {
+      "id": "neh.12.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et principes Levitarum, Hasebia, Serebia, et Josue filius Cedmihel: et fratres eorum per vices suas, ut laudarent et confiterentur juxta praeceptum David viri Dei, et observarent aeque per ordinem."
+    },
+    {
+      "id": "neh.12.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Mathania, et Becbecia, Obedia, Mosollam, Telmon, Accub, custodes portarum et vestibulorum ante portas."
+    },
+    {
+      "id": "neh.12.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Hi in diebus Joacim filii Josue, filii Josedec, et in diebus Nehemiae ducis, et Esdrae sacerdotis scribaeque."
+    },
+    {
+      "id": "neh.12.27",
+      "type": "verse",
+      "num": 27,
+      "text": "In dedicatione autem muri Jerusalem, requisierunt Levitas de omnibus locis suis ut adducerent eos in Jerusalem, et facerent dedicationem et laetitiam in actione gratiarum, et cantico, et in cymbalis, psalteriis, et citharis."
+    },
+    {
+      "id": "neh.12.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Congregati sunt autem filii cantorum de campestribus circa Jerusalem, et de villis Nethuphathi,"
+    },
+    {
+      "id": "neh.12.29",
+      "type": "verse",
+      "num": 29,
+      "text": "et de domo Galgal, et de regionibus Geba et Azmaveth: quoniam villas aedificaverunt sibi cantores in circuitu Jerusalem."
+    },
+    {
+      "id": "neh.12.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Et mundati sunt sacerdotes et Levitae, et mundaverunt populum, et portas, et murum."
+    },
+    {
+      "id": "neh.12.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Ascendere autem feci principes Juda super murum, et statui duos magnos choros laudantium. Et ierunt ad dexteram super murum ad portam sterquilinii."
+    },
+    {
+      "id": "neh.12.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et ivit post eos Osaias, et media pars principum Juda,"
+    },
+    {
+      "id": "neh.12.33",
+      "type": "verse",
+      "num": 33,
+      "text": "et Azarias, Esdras, et Mosollam, Judas, et Benjamin, et Semeia, et Jeremias."
+    },
+    {
+      "id": "neh.12.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Et de filiis sacerdotum in tubis, Zacharias filius Jonathan, filius Semeiae, filius Mathaniae, filius Michaiae, filius Zechur, filius Asaph,"
+    },
+    {
+      "id": "neh.12.35",
+      "type": "verse",
+      "num": 35,
+      "text": "et fratres ejus Semeia, et Azareel, Malalai, Galalai, Maai, Nathanaël, et Judas, et Hanani, in vasis cantici David viri Dei: et Esdras scriba ante eos in porta fontis."
+    },
+    {
+      "id": "neh.12.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Et contra eos ascenderunt in gradibus civitatis David in ascensu muri super domum David, et usque ad portam aquarum ad orientem."
+    },
+    {
+      "id": "neh.12.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Et chorus secundus gratias referentium ibat ex adverso, et ego post eum, et media pars populi super murum, et super turrim furnorum, et usque ad murum latissimum,"
+    },
+    {
+      "id": "neh.12.38",
+      "type": "verse",
+      "num": 38,
+      "text": "et super portam Ephraim, et super portam antiquam, et super portam piscium et turrim Hananeel, et turrim Emath, et usque ad portam gregis: et steterunt in porta custodiae,"
+    },
+    {
+      "id": "neh.12.39",
+      "type": "verse",
+      "num": 39,
+      "text": "steteruntque duo chori laudantium in domo Dei, et ego, et dimidia pars magistratuum mecum."
+    },
+    {
+      "id": "neh.12.40",
+      "type": "verse",
+      "num": 40,
+      "text": "Et sacerdotes, Eliachim, Maasia, Miamin, Michea, Elioënai, Zacharia, Hanania in tubis,"
+    },
+    {
+      "id": "neh.12.41",
+      "type": "verse",
+      "num": 41,
+      "text": "et Maasia, et Semeia, et Eleazar, et Azzi, et Johanan, et Melchia, et Aelam, et Ezer. Et clare cecinerunt cantores, et Jezraia praepositus:"
+    },
+    {
+      "id": "neh.12.42",
+      "type": "verse",
+      "num": 42,
+      "text": "et immolaverunt in die illa victimas magnas, et laetati sunt: Deus enim laetificaverat eos laetitia magna: sed et uxores eorum et liberi gavisi sunt, et audita est laetitia Jerusalem procul."
+    },
+    {
+      "id": "neh.12.43",
+      "type": "verse",
+      "num": 43,
+      "text": "Recensuerunt quoque in die illa viros super gazophylacia thesauri ad libamina, et ad primitias, et ad decimas, ut introferrent per eos principes civitatis in decore gratiarum actionis, sacerdotes et Levitas: quia laetificatus est Juda in sacerdotibus et Levitis adstantibus."
+    },
+    {
+      "id": "neh.12.44",
+      "type": "verse",
+      "num": 44,
+      "text": "Et custodierunt observationem Dei sui, et observationem expiationis, et cantores, et janitores juxta praeceptum David, et Salomonis filii ejus,"
+    },
+    {
+      "id": "neh.12.45",
+      "type": "verse",
+      "num": 45,
+      "text": "quia in diebus David et Asaph ab exordio erant principes constituti cantorum in carmine laudantium et confitentium Deo."
+    },
+    {
+      "id": "neh.12.46",
+      "type": "verse",
+      "num": 46,
+      "text": "Et omnis Israël in diebus Zorobabel et in diebus Nehemiae, dabant partes cantoribus et janitoribus per dies singulos, et sanctificabant Levitas, et Levitae sanctificabant filios Aaron."
+    },
+    {
+      "id": "neh.13",
+      "type": "chapter",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "neh.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "In die autem illo, lectum est in volumine Moysi, audiente populo: et inventum est scriptum in eo, quod non debeant introire Ammonites et Moabites in ecclesiam Dei usque in aeternum:"
+    },
+    {
+      "id": "neh.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "eo quod non occurrerint filiis Israël cum pane et aqua, et conduxerint adversum eos Balaam ad maledicendum eis: et convertit Deus noster maledictionem in benedictionem."
+    },
+    {
+      "id": "neh.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Factum est autem, cum audissent legem, separaverunt omnem alienigenam ab Israël."
+    },
+    {
+      "id": "neh.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et super hoc erat Eliasib sacerdos, qui fuerat praepositus in gazophylacio domus Dei nostri, et proximus Tobiae."
+    },
+    {
+      "id": "neh.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Fecit ergo sibi gazophylacium grande, et ibi erant ante eum reponentes munera, et thus, et vasa, et decimam frumenti, vini, et olei, partes Levitarum, et cantorum, et janitorum, et primitias sacerdotales."
+    },
+    {
+      "id": "neh.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "In omnibus autem his non fui in Jerusalem, quia anno trigesimo secundo Artaxerxis regis Babylonis veni ad regem, et in fine dierum rogavi regem."
+    },
+    {
+      "id": "neh.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et veni in Jerusalem, et intellexi malum quod fecerat Eliasib Tobiae, ut faceret ei thesaurum in vestibulis domus Dei."
+    },
+    {
+      "id": "neh.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et malum mihi visum est valde. Et projeci vasa domus Tobiae foras de gazophylacio:"
+    },
+    {
+      "id": "neh.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "praecepique et emundaverunt gazophylacia: et retuli ibi vasa domus Dei, sacrificium, et thus."
+    },
+    {
+      "id": "neh.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et cognovi quod partes Levitarum non fuissent datae, et fugisset unusquisque in regionem suam de Levitis, et cantoribus, et de his qui ministrabant:"
+    },
+    {
+      "id": "neh.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et egi causam adversus magistratus, et dixi: Quare dereliquimus domum Dei? et congregavi eos, et feci stare in stationibus suis."
+    },
+    {
+      "id": "neh.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et omnis Juda apportabat decimam frumenti, vini, et olei, in horrea."
+    },
+    {
+      "id": "neh.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et constituimus super horrea Selemiam sacerdotem, et Sadoc scribam, et Phadaiam de Levitis, et juxta eos Hanan filium Zachur, filium Mathaniae: quoniam fideles comprobati sunt, et ipsis creditae sunt partes fratrum suorum."
+    },
+    {
+      "id": "neh.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Memento mei, Deus meus, pro hoc, et ne deleas miserationes meas quas feci in domo Dei mei, et in caeremoniis ejus."
+    },
+    {
+      "id": "neh.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "In diebus illis vidi in Juda calcantes torcularia in sabbato, portantes acervos, et onerantes super asinos vinum, et uvas, et ficus, et omne onus, et inferentes in Jerusalem, die sabbati. Et contestatus sum ut in die qua vendere liceret, venderent."
+    },
+    {
+      "id": "neh.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et Tyrii habitaverunt in ea, inferentes pisces, et omnia venalia: et vendebant in sabbatis filiis Juda in Jerusalem."
+    },
+    {
+      "id": "neh.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et objurgavi optimates Juda, et dixi eis: Quae est haec res mala quam vos facitis, et profanatis diem sabbati?"
+    },
+    {
+      "id": "neh.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "numquid non haec fecerunt patres nostri, et adduxit Deus noster super nos omne malum hoc, et super civitatem hanc? et vos additis iracundiam super Israël violando sabbatum."
+    },
+    {
+      "id": "neh.13.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Factum est autem, cum quievissent portae Jerusalem in die sabbati, dixi: et clauserunt januas, et praecepi ut non aperirent eas usque post sabbatum: et de pueris meis constitui super portas, ut nullus inferret onus in die sabbati."
+    },
+    {
+      "id": "neh.13.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et manserunt negotiatores, et vendentes universa venalia, foris Jerusalem semel et bis."
+    },
+    {
+      "id": "neh.13.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et contestatus sum eos, et dixi eis: Quare manetis ex adverso muri? si secundo hoc feceritis, manum mittam in vos. Itaque ex tempore illo non venerunt in sabbato."
+    },
+    {
+      "id": "neh.13.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dixi quoque Levitis ut mundarentur, et venirent ad custodiendas portas, et sanctificandam diem sabbati: et pro hoc ergo memento mei, Deus meus, et parce mihi secundum multitudinem miserationum tuarum."
+    },
+    {
+      "id": "neh.13.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Sed et in diebus illis vidi Judaeos ducentes uxores Azotidas, Ammonitidas, et Moabitidas."
+    },
+    {
+      "id": "neh.13.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Et filii eorum ex media parte loquebantur azotice, et nesciebant loqui judaice, et loquebantur juxta linguam populi et populi."
+    },
+    {
+      "id": "neh.13.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Et objurgavi eos, et maledixi. Et cecidi ex eis viros, et decalvavi eos, et adjuravi in Deo ut non darent filias suas filiis eorum, et non acciperent de filiabus eorum filiis suis et sibimetipsis, dicens:"
+    },
+    {
+      "id": "neh.13.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Numquid non in hujuscemodi re peccavit Salomon rex Israël? et certe in gentibus multis non erat rex similis ei, et dilectus Deo suo erat, et posuit eum Deus regem super omnem Israël: et ipsum ergo duxerunt ad peccatum mulieres alienigenae."
+    },
+    {
+      "id": "neh.13.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Numquid et nos inobedientes faciemus omne malum grande hoc ut praevaricemur in Deo nostro, et ducamus uxores peregrinas?"
+    },
+    {
+      "id": "neh.13.28",
+      "type": "verse",
+      "num": 28,
+      "text": "De filiis autem Jojada filii Eliasib sacerdotis magni, gener erat Sanaballat Horonites, quem fugavi a me."
+    },
+    {
+      "id": "neh.13.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Recordare, Domine Deus meus, adversum eos qui polluunt sacerdotium, jusque sacerdotale et Leviticum."
+    },
+    {
+      "id": "neh.13.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Igitur mundavi eos ab omnibus alienigenis, et constitui ordines sacerdotum et Levitarum, unumquemque in ministerio suo:"
+    },
+    {
+      "id": "neh.13.31",
+      "type": "verse",
+      "num": 31,
+      "text": "et in oblatione lignorum in temporibus constitutis, et in primitivis: memento mei, Deus meus, in bonum. Amen."
+    }
+  ]
+}

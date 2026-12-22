@@ -1,0 +1,309 @@
+{
+  "docId": "nah",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "nah.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "nah.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Onus Ninive. Liber visionis Nahum Elcesaei."
+    },
+    {
+      "id": "nah.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Deus aemulator, et ulciscens Dominus: ulciscens Dominus, et habens furorem: ulciscens Dominus in hostes suos, et irascens ipse inimicis suis."
+    },
+    {
+      "id": "nah.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Dominus patiens, et magnus fortitudine, et mundans non faciet innocentem. Dominus in tempestate et turbine viae ejus, et nebulae pulvis pedum ejus."
+    },
+    {
+      "id": "nah.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Increpans mare, et exsiccans illud, et omnia flumina ad desertum deducens. Infirmatus est Basan et Carmelus, et flos Libani elanguit."
+    },
+    {
+      "id": "nah.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Montes commoti sunt ab eo, et colles desolati sunt: et contremuit terra a facie ejus, et orbis, et omnes habitantes in eo."
+    },
+    {
+      "id": "nah.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ante faciem indignationis ejus quis stabit? et quis resistet in ira furoris ejus? Indignatio ejus effusa est ut ignis, et petrae dissolutae sunt ab eo."
+    },
+    {
+      "id": "nah.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Bonus Dominus, et confortans in die tribulationis, et sciens sperantes in se."
+    },
+    {
+      "id": "nah.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et in diluvio praetereunte consummationem faciet loci ejus, et inimicos ejus persequentur tenebrae."
+    },
+    {
+      "id": "nah.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quid cogitatis contra Dominum? Consummationem ipse faciet: non consurget duplex tribulatio,"
+    },
+    {
+      "id": "nah.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "quia sicut spinae se invicem complectuntur, sic convivium eorum pariter potantium; consumentur quasi stipula ariditate plena."
+    },
+    {
+      "id": "nah.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ex te exibit cogitans contra Dominum malitiam, mente pertractans praevaricationem."
+    },
+    {
+      "id": "nah.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Haec dicit Dominus: Si perfecti fuerint, et ita plures, sic quoque attondentur, et pertransibit: afflixi te, et non affligam te ultra."
+    },
+    {
+      "id": "nah.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et nunc conteram virgam ejus de dorso tuo, et vincula tua disrumpam."
+    },
+    {
+      "id": "nah.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et praecipiet super te Dominus; non seminabitur ex nomine tuo amplius: de domo Dei tui interficiam sculptile, et conflatile; ponam sepulchrum tuum, quia inhonoratus es."
+    },
+    {
+      "id": "nah.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ecce super montes pedes evangelizantis, et annuntiantis pacem. Celebra, Juda, festivitates tuas, et redde vota tua, quia non adjiciet ultra ut pertranseat in te Belial: universus interiit."
+    },
+    {
+      "id": "nah.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "nah.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ascendit qui dispergat coram te, qui custodiat obsidionem: contemplare viam, conforta lumbos, robora virtutem valde."
+    },
+    {
+      "id": "nah.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Quia reddidit Dominus superbiam Jacob, sicut superbiam Israël; quia vastatores dissipaverunt eos, et propagines eorum corruperunt."
+    },
+    {
+      "id": "nah.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Clypeus fortium ejus ignitus, viri exercitus in coccineis; igneae habenae currus in die praeparationis ejus, et agitatores consopiti sunt."
+    },
+    {
+      "id": "nah.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "In itineribus conturbati sunt; quadrigae collisae sunt in plateis: aspectus eorum quasi lampades, quasi fulgura discurrentia."
+    },
+    {
+      "id": "nah.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Recordabitur fortium suorum; ruent in itineribus suis: velociter ascendent muros ejus, et praeparabitur umbraculum."
+    },
+    {
+      "id": "nah.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Portae fluviorum apertae sunt, et templum ad solum dirutum."
+    },
+    {
+      "id": "nah.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et miles captivus abductus est, et ancillae ejus minabantur gementes ut columbae, murmurantes in cordibus suis."
+    },
+    {
+      "id": "nah.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et Ninive quasi piscina aquarum aquae ejus; ipsi vero fugerunt. State, state! et non est qui revertatur."
+    },
+    {
+      "id": "nah.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Diripite argentum, diripite aurum: et non est finis divitiarum ex omnibus vasis desiderabilibus."
+    },
+    {
+      "id": "nah.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dissipata est, et scissa, et dilacerata; et cor tabescens, et dissolutio geniculorum, et defectio in cunctis renibus, et facies omnium eorum sicut nigredo ollae."
+    },
+    {
+      "id": "nah.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ubi est habitaculum leonum, et pascua catulorum leonum, ad quam ivit leo ut ingrederetur illuc catulus leonis, et non est qui exterreat?"
+    },
+    {
+      "id": "nah.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Leo cepit sufficienter catulis suis, et necavit leaenis suis, et implevit praeda speluncas suas, et cubile suum rapina."
+    },
+    {
+      "id": "nah.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ecce ego ad te, dicit Dominus exercituum, et succendam usque ad fumum quadrigas tuas, et leunculos tuos comedet gladius, et exterminabo de terra praedam tuam, et non audietur ultra vox nuntiorum tuorum."
+    },
+    {
+      "id": "nah.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "nah.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Vae civitas sanguinum, universa mendacii dilaceratione plena! non recedet a te rapina."
+    },
+    {
+      "id": "nah.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Vox flagelli, et vox impetus rotae, et equi frementis, et quadrigae ferventis, et equitis ascendentis,"
+    },
+    {
+      "id": "nah.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et micantis gladii, et fulgurantis hastae, et multitudinis interfectae, et gravis ruinae; nec est finis cadaverum, et corruent in corporibus suis."
+    },
+    {
+      "id": "nah.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Propter multitudinem fornicationum meretricis speciosae, et gratae, et habentis maleficia, quae vendidit gentes in fornicationibus suis, et familias in maleficiis suis."
+    },
+    {
+      "id": "nah.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ecce ego ad te, dicit Dominus exercituum, et revelabo pudenda tua in facie tua; et ostendam gentibus nuditatem tuam, et regnis ignominiam tuam."
+    },
+    {
+      "id": "nah.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et projiciam super te abominationes, et contumeliis te afficiam, et ponam te in exemplum."
+    },
+    {
+      "id": "nah.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et erit: omnis qui viderit te resiliet a te, et dicet: Vastata est Ninive. Quis commovebit super te caput? unde quaeram consolatorem tibi?"
+    },
+    {
+      "id": "nah.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Numquid melior es Alexandria populorum, quae habitat in fluminibus? aquae in circuitu ejus; cujus divitiae, mare; aquae, muri ejus."
+    },
+    {
+      "id": "nah.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Aethiopia fortitudo ejus, et Aegyptus, et non est finis; Africa et Libyes fuerunt in auxilio tuo."
+    },
+    {
+      "id": "nah.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Sed et ipsa in transmigrationem ducta est in captivitatem: parvuli ejus elisi sunt in capite omnium viarum, et super inclytos ejus miserunt sortem, et omnes optimates ejus confixi sunt in compedibus."
+    },
+    {
+      "id": "nah.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et tu ergo inebriaberis, et eris despecta: et tu quaeres auxilium ab inimico."
+    },
+    {
+      "id": "nah.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Omnes munitiones tuae sicut ficus cum grossis suis: si concussae fuerint, cadent in os comedentis."
+    },
+    {
+      "id": "nah.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ecce populus tuus mulieres in medio tui: inimicis tuis adapertione pandentur portae terrae tuae, devorabit ignis vectes tuos."
+    },
+    {
+      "id": "nah.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Aquam propter obsidionem hauri tibi: exstrue munitiones tuas, intra in lutum, et calca, subigens tene laterem."
+    },
+    {
+      "id": "nah.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ibi comedet te ignis, peribis gladio, devorabit te ut bruchus: congregare ut bruchus, multiplicare ut locusta."
+    },
+    {
+      "id": "nah.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Plures fecisti negotiationes tuas quam stellae sint caeli; bruchus expansus est, et avolavit."
+    },
+    {
+      "id": "nah.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Custodes tui quasi locustae, et parvuli tui quasi locustae locustarum, quae considunt in sepibus in die frigoris: sol ortus est, et avolaverunt, et non est cognitus locus earum ubi fuerint."
+    },
+    {
+      "id": "nah.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Dormitaverunt pastores tui, rex Assur, sepelientur principes tui: latitavit populus tuus in montibus, et non est qui congreget."
+    },
+    {
+      "id": "nah.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Non est obscura contritio tua; pessima est plaga tua. Omnes qui audierunt auditionem tuam compresserunt manum super te: quia super quem non transiit malitia tua semper?"
+    }
+  ]
+}

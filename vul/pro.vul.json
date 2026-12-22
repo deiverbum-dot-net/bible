@@ -1,0 +1,5657 @@
+{
+  "docId": "pro",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "pro.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "pro.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Parabolae Salomonis, filii David, regis Israël,"
+    },
+    {
+      "id": "pro.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "ad sciendam sapientiam et disciplinam;"
+    },
+    {
+      "id": "pro.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "ad intelligenda verba prudentiae, et suscipiendam eruditionem doctrinae, justitiam, et judicium, et aequitatem:"
+    },
+    {
+      "id": "pro.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "ut detur parvulis astutia, adolescenti scientia et intellectus."
+    },
+    {
+      "id": "pro.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Audiens sapiens, sapientior erit, et intelligens gubernacula possidebit."
+    },
+    {
+      "id": "pro.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Animadvertet parabolam et interpretationem, verba sapientum et aenigmata eorum."
+    },
+    {
+      "id": "pro.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Timor Domini principium sapientiae; sapientiam atque doctrinam stulti despiciunt."
+    },
+    {
+      "id": "pro.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Audi, fili mi, disciplinam patris tui, et ne dimittas legem matris tuae:"
+    },
+    {
+      "id": "pro.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "ut addatur gratia capiti tuo, et torques collo tuo."
+    },
+    {
+      "id": "pro.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Fili mi, si te lactaverint peccatores, ne acquiescas eis."
+    },
+    {
+      "id": "pro.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Si dixerint: Veni nobiscum, insidiemur sanguini; abscondamus tendiculas contra insontem frustra;"
+    },
+    {
+      "id": "pro.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "deglutiamus eum sicut infernus viventem, et integrum quasi descendentem in lacum;"
+    },
+    {
+      "id": "pro.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "omnem pretiosam substantiam reperiemus; implebimus domos nostras spoliis:"
+    },
+    {
+      "id": "pro.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "sortem mitte nobiscum, marsupium unum sit omnium nostrum:"
+    },
+    {
+      "id": "pro.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "fili mi, ne ambules cum eis; prohibe pedem tuum a semitis eorum:"
+    },
+    {
+      "id": "pro.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "pedes enim illorum ad malum currunt, et festinant ut effundant sanguinem."
+    },
+    {
+      "id": "pro.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Frustra autem jacitur rete ante oculos pennatorum."
+    },
+    {
+      "id": "pro.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ipsi quoque contra sanguinem suum insidiantur, et moliuntur fraudes contra animas suas."
+    },
+    {
+      "id": "pro.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Sic semitae omnis avari: animas possidentium rapiunt."
+    },
+    {
+      "id": "pro.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Sapientia foris praedicat; in plateis dat vocem suam:"
+    },
+    {
+      "id": "pro.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "in capite turbarum clamitat; in foribus portarum urbis profert verba sua, dicens:"
+    },
+    {
+      "id": "pro.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Usquequo, parvuli, diligitis infantiam, et stulti ea quae sibi sunt noxia cupient, et imprudentes odibunt scientiam?"
+    },
+    {
+      "id": "pro.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "convertimini ad correptionem meam. En proferam vobis spiritum meum, et ostendam vobis verba mea."
+    },
+    {
+      "id": "pro.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Quia vocavi, et renuistis; extendi manum meam, et non fuit qui aspiceret:"
+    },
+    {
+      "id": "pro.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "despexistis omne consilium meum, et increpationes meas neglexistis."
+    },
+    {
+      "id": "pro.1.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Ego quoque in interitu vestro ridebo, et subsannabo cum vobis id quod timebatis advenerit."
+    },
+    {
+      "id": "pro.1.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Cum irruerit repentina calamitas, et interitus quasi tempestas ingruerit; quando venerit super vos tribulatio et angustia:"
+    },
+    {
+      "id": "pro.1.28",
+      "type": "verse",
+      "num": 28,
+      "text": "tunc invocabunt me, et non exaudiam; mane consurgent, et non invenient me:"
+    },
+    {
+      "id": "pro.1.29",
+      "type": "verse",
+      "num": 29,
+      "text": "eo quod exosam habuerint disciplinam, et timorem Domini non susceperint,"
+    },
+    {
+      "id": "pro.1.30",
+      "type": "verse",
+      "num": 30,
+      "text": "nec acquieverint consilio meo, et detraxerint universae correptioni meae."
+    },
+    {
+      "id": "pro.1.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Comedent igitur fructus viae suae, suisque consiliis saturabuntur."
+    },
+    {
+      "id": "pro.1.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Aversio parvulorum interficiet eos, et prosperitas stultorum perdet illos."
+    },
+    {
+      "id": "pro.1.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Qui autem me audierit, absque terrore requiescet, et abundantia perfruetur, timore malorum sublato."
+    },
+    {
+      "id": "pro.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "pro.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fili mi, si susceperis sermones meos, et mandata mea absconderis penes te:"
+    },
+    {
+      "id": "pro.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "ut audiat sapientiam auris tua, inclina cor tuum ad cognoscendam prudentiam."
+    },
+    {
+      "id": "pro.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si enim sapientiam invocaveris, et inclinaveris cor tuum prudentiae;"
+    },
+    {
+      "id": "pro.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "si quaesieris eam quasi pecuniam, et sicut thesauros effoderis illam:"
+    },
+    {
+      "id": "pro.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "tunc intelliges timorem Domini, et scientiam Dei invenies,"
+    },
+    {
+      "id": "pro.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "quia Dominus dat sapientiam, et ex ore ejus prudentia et scientia."
+    },
+    {
+      "id": "pro.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Custodiet rectorum salutem, et proteget gradientes simpliciter,"
+    },
+    {
+      "id": "pro.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "servans semitas justitiae, et vias sanctorum custodiens."
+    },
+    {
+      "id": "pro.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Tunc intelliges justitiam, et judicium, et aequitatem, et omnem semitam bonam."
+    },
+    {
+      "id": "pro.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Si intraverit sapientia cor tuum, et scientia animae tuae placuerit,"
+    },
+    {
+      "id": "pro.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "consilium custodiet te, et prudentia servabit te:"
+    },
+    {
+      "id": "pro.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "ut eruaris a via mala, et ab homine qui perversa loquitur;"
+    },
+    {
+      "id": "pro.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "qui relinquunt iter rectum, et ambulant per vias tenebrosas;"
+    },
+    {
+      "id": "pro.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "qui laetantur cum malefecerint, et exsultant in rebus pessimis;"
+    },
+    {
+      "id": "pro.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "quorum viae perversae sunt, et infames gressus eorum."
+    },
+    {
+      "id": "pro.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ut eruaris a muliere aliena, et ab extranea quae mollit sermones suos,"
+    },
+    {
+      "id": "pro.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "et relinquit ducem pubertatis suae,"
+    },
+    {
+      "id": "pro.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et pacti Dei sui oblita est. Inclinata est enim ad mortem domus ejus, et ad inferos semitae ipsius."
+    },
+    {
+      "id": "pro.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Omnes qui ingrediuntur ad eam non revertentur, nec apprehendent semitas vitae."
+    },
+    {
+      "id": "pro.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ut ambules in via bona, et calles justorum custodias:"
+    },
+    {
+      "id": "pro.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "qui enim recti sunt habitabunt in terra, et simplices permanebunt in ea;"
+    },
+    {
+      "id": "pro.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "impii vero de terra perdentur, et qui inique agunt auferentur ex ea."
+    },
+    {
+      "id": "pro.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "pro.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fili mi, ne obliviscaris legis meae, et praecepta mea cor tuum custodiat:"
+    },
+    {
+      "id": "pro.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "longitudinem enim dierum, et annos vitae, et pacem, apponent tibi."
+    },
+    {
+      "id": "pro.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Misericordia et veritas te non deserant; circumda eas gutturi tuo, et describe in tabulis cordis tui:"
+    },
+    {
+      "id": "pro.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "et invenies gratiam, et disciplinam bonam, coram Deo et hominibus."
+    },
+    {
+      "id": "pro.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Habe fiduciam in Domino ex toto corde tuo, et ne innitaris prudentiae tuae."
+    },
+    {
+      "id": "pro.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "In omnibus viis tuis cogita illum, et ipse diriget gressus tuos."
+    },
+    {
+      "id": "pro.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ne sis sapiens apud temetipsum; time Deum, et recede a malo:"
+    },
+    {
+      "id": "pro.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "sanitas quippe erit umbilico tuo, et irrigatio ossium tuorum."
+    },
+    {
+      "id": "pro.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Honora Dominum de tua substantia, et de primitiis omnium frugum tuarum da ei:"
+    },
+    {
+      "id": "pro.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et implebuntur horrea tua saturitate, et vino torcularia tua redundabunt."
+    },
+    {
+      "id": "pro.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Disciplinam Domini, fili mi, ne abjicias, nec deficias cum ab eo corriperis:"
+    },
+    {
+      "id": "pro.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "quem enim diligit Dominus, corripit, et quasi pater in filio complacet sibi."
+    },
+    {
+      "id": "pro.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Beatus homo qui invenit sapientiam, et qui affluit prudentia."
+    },
+    {
+      "id": "pro.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Melior est acquisitio ejus negotiatione argenti, et auri primi et purissimi fructus ejus."
+    },
+    {
+      "id": "pro.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Pretiosior est cunctis opibus, et omnia quae desiderantur huic non valent comparari."
+    },
+    {
+      "id": "pro.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Longitudo dierum in dextera ejus, et in sinistra illius divitiae et gloria."
+    },
+    {
+      "id": "pro.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Viae ejus viae pulchrae, et omnes semitae illius pacificae."
+    },
+    {
+      "id": "pro.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Lignum vitae est his qui apprehenderint eam, et qui tenuerit eam beatus."
+    },
+    {
+      "id": "pro.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Dominus sapientia fundavit terram; stabilivit caelos prudentia."
+    },
+    {
+      "id": "pro.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Sapientia illius eruperunt abyssi, et nubes rore concrescunt."
+    },
+    {
+      "id": "pro.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Fili mi, ne effluant haec ab oculis tuis. Custodi legem atque consilium,"
+    },
+    {
+      "id": "pro.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "et erit vita animae tuae, et gratia faucibus tuis."
+    },
+    {
+      "id": "pro.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Tunc ambulabis fiducialiter in via tua, et pes tuus non impinget."
+    },
+    {
+      "id": "pro.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Si dormieris, non timebis; quiesces, et suavis erit somnus tuus."
+    },
+    {
+      "id": "pro.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ne paveas repentino terrore, et irruentes tibi potentias impiorum."
+    },
+    {
+      "id": "pro.3.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Dominus enim erit in latere tuo, et custodiet pedem tuum, ne capiaris."
+    },
+    {
+      "id": "pro.3.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Noli prohibere benefacere eum qui potest: si vales, et ipse benefac."
+    },
+    {
+      "id": "pro.3.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Ne dicas amico tuo: Vade, et revertere: cras dabo tibi: cum statim possis dare."
+    },
+    {
+      "id": "pro.3.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Ne moliaris amico tuo malum, cum ille in te habeat fiduciam."
+    },
+    {
+      "id": "pro.3.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Ne contendas adversus hominem frustra, cum ipse tibi nihil mali fecerit."
+    },
+    {
+      "id": "pro.3.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Ne aemuleris hominem injustum, nec imiteris vias ejus:"
+    },
+    {
+      "id": "pro.3.32",
+      "type": "verse",
+      "num": 32,
+      "text": "quia abominatio Domini est omnis illusor, et cum simplicibus sermocinatio ejus."
+    },
+    {
+      "id": "pro.3.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Egestas a Domino in domo impii; habitacula autem justorum benedicentur."
+    },
+    {
+      "id": "pro.3.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Ipse deludet illusores, et mansuetis dabit gratiam."
+    },
+    {
+      "id": "pro.3.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Gloriam sapientes possidebunt; stultorum exaltatio ignominia."
+    },
+    {
+      "id": "pro.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "pro.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Audite, filii, disciplinam patris, et attendite ut sciatis prudentiam."
+    },
+    {
+      "id": "pro.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Donum bonum tribuam vobis: legem meam ne derelinquatis."
+    },
+    {
+      "id": "pro.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Nam et ego filius fui patris mei, tenellus et unigenitus coram matre mea."
+    },
+    {
+      "id": "pro.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et docebat me, atque dicebat: Suscipiat verba mea cor tuum; custodi praecepta mea, et vives."
+    },
+    {
+      "id": "pro.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Posside sapientiam, posside prudentiam: ne obliviscaris, neque declines a verbis oris mei."
+    },
+    {
+      "id": "pro.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ne dimittas eam, et custodiet te: dilige eam, et conservabit te."
+    },
+    {
+      "id": "pro.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Principium sapientiae: posside sapientiam, et in omni possessione tua acquire prudentiam."
+    },
+    {
+      "id": "pro.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Arripe illam, et exaltabit te; glorificaberis ab ea cum eam fueris amplexatus."
+    },
+    {
+      "id": "pro.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dabit capiti tuo augmenta gratiarum, et corona inclyta proteget te."
+    },
+    {
+      "id": "pro.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Audi, fili mi, et suscipe verba mea, ut multiplicentur tibi anni vitae."
+    },
+    {
+      "id": "pro.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Viam sapientiae monstrabo tibi; ducam te per semitas aequitatis:"
+    },
+    {
+      "id": "pro.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "quas cum ingressus fueris, non arctabuntur gressus tui, et currens non habebis offendiculum."
+    },
+    {
+      "id": "pro.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tene disciplinam, ne dimittas eam; custodi illam, quia ipsa est vita tua."
+    },
+    {
+      "id": "pro.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ne delecteris in semitis impiorum, nec tibi placeat malorum via."
+    },
+    {
+      "id": "pro.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Fuge ab ea, nec transeas per illam; declina, et desere eam."
+    },
+    {
+      "id": "pro.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Non enim dormiunt nisi malefecerint, et rapitur somnus ab eis nisi supplantaverint."
+    },
+    {
+      "id": "pro.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Comedunt panem impietatis, et vinum iniquitatis bibunt."
+    },
+    {
+      "id": "pro.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Justorum autem semita quasi lux splendens procedit, et crescit usque ad perfectam diem."
+    },
+    {
+      "id": "pro.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Via impiorum tenebrosa; nesciunt ubi corruant."
+    },
+    {
+      "id": "pro.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Fili mi, ausculta sermones meos, et ad eloquia mea inclina aurem tuam."
+    },
+    {
+      "id": "pro.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Ne recedant ab oculis tuis: custodi ea in medio cordis tui:"
+    },
+    {
+      "id": "pro.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "vita enim sunt invenientibus ea, et universae carni sanitas."
+    },
+    {
+      "id": "pro.4.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Omni custodia serva cor tuum, quia ex ipso vita procedit."
+    },
+    {
+      "id": "pro.4.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Remove a te os pravum, et detrahentia labia sint procul a te."
+    },
+    {
+      "id": "pro.4.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Oculi tui recta videant, et palpebrae tuae praecedant gressus tuos."
+    },
+    {
+      "id": "pro.4.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Dirige semitam pedibus tuis, et omnes viae tuae stabilientur."
+    },
+    {
+      "id": "pro.4.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Ne declines ad dexteram neque ad sinistram; averte pedem tuum a malo: vias enim quae a dextris sunt novit Dominus: perversae vero sunt quae a sinistris sunt. Ipse autem rectos faciet cursus tuos, itinera autem tua in pace producet."
+    },
+    {
+      "id": "pro.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "pro.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fili mi, attende ad sapientiam meam, et prudentiae meae inclina aurem tuam:"
+    },
+    {
+      "id": "pro.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "ut custodias cogitationes, et disciplinam labia tua conservent. Ne attendas fallaciae mulieris;"
+    },
+    {
+      "id": "pro.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "favus enim distillans labia meretricis, et nitidius oleo guttur ejus:"
+    },
+    {
+      "id": "pro.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "novissima autem illius amara quasi absinthium, et acuta quasi gladius biceps."
+    },
+    {
+      "id": "pro.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Pedes ejus descendunt in mortem, et ad inferos gressus illius penetrant."
+    },
+    {
+      "id": "pro.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Per semitam vitae non ambulant; vagi sunt gressus ejus et investigabiles."
+    },
+    {
+      "id": "pro.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Nunc ergo fili mi, audi me, et ne recedas a verbis oris mei."
+    },
+    {
+      "id": "pro.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Longe fac ab ea viam tuam, et ne appropinques foribus domus ejus."
+    },
+    {
+      "id": "pro.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ne des alienis honorem tuum, et annos tuos crudeli:"
+    },
+    {
+      "id": "pro.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "ne forte impleantur extranei viribus tuis, et labores tui sint in domo aliena,"
+    },
+    {
+      "id": "pro.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et gemas in novissimis, quando consumpseris carnes tuas et corpus tuum, et dicas:"
+    },
+    {
+      "id": "pro.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Cur detestatus sum disciplinam, et increpationibus non acquievit cor meum,"
+    },
+    {
+      "id": "pro.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "nec audivi vocem docentium me, et magistris non inclinavi aurem meam?"
+    },
+    {
+      "id": "pro.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "pene fui in omni malo, in medio ecclesiae et synagogae."
+    },
+    {
+      "id": "pro.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Bibe aquam de cisterna tua, et fluenta putei tui;"
+    },
+    {
+      "id": "pro.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "deriventur fontes tui foras, et in plateis aquas tuas divide."
+    },
+    {
+      "id": "pro.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Habeto eas solus, nec sint alieni participes tui."
+    },
+    {
+      "id": "pro.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sit vena tua benedicta, et laetare cum muliere adolescentiae tuae."
+    },
+    {
+      "id": "pro.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Cerva carissima, et gratissimus hinnulus: ubera ejus inebrient te in omni tempore; in amore ejus delectare jugiter."
+    },
+    {
+      "id": "pro.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Quare seduceris, fili mi, ab aliena, et foveris in sinu alterius?"
+    },
+    {
+      "id": "pro.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Respicit Dominus vias hominis, et omnes gressus ejus considerat."
+    },
+    {
+      "id": "pro.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Iniquitates suas capiunt impium, et funibus peccatorum suorum constringitur."
+    },
+    {
+      "id": "pro.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ipse morietur, quia non habuit disciplinam, et in multitudine stultitiae suae decipietur."
+    },
+    {
+      "id": "pro.6",
+      "type": "chapter",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "pro.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fili mi, si spoponderis pro amico tuo, defixisti apud extraneum manum tuam:"
+    },
+    {
+      "id": "pro.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "illaqueatus es verbis oris tui, et captus propriis sermonibus."
+    },
+    {
+      "id": "pro.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Fac ergo quod dico, fili mi, et temetipsum libera, quia incidisti in manum proximi tui. Discurre, festina, suscita amicum tuum."
+    },
+    {
+      "id": "pro.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ne dederis somnum oculis tuis, nec dormitent palpebrae tuae."
+    },
+    {
+      "id": "pro.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Eruere quasi damula de manu, et quasi avis de manu aucupis."
+    },
+    {
+      "id": "pro.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Vade ad formicam, o piger, et considera vias ejus, et disce sapientiam."
+    },
+    {
+      "id": "pro.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quae cum non habeat ducem, nec praeceptorem, nec principem,"
+    },
+    {
+      "id": "pro.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "parat in aestate cibum sibi, et congregat in messe quod comedat."
+    },
+    {
+      "id": "pro.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Usquequo, piger, dormies? quando consurges e somno tuo?"
+    },
+    {
+      "id": "pro.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Paululum dormies, paululum dormitabis, paululum conseres manus ut dormias;"
+    },
+    {
+      "id": "pro.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et veniet tibi quasi viator egestas, et pauperies quasi vir armatus. Si vero impiger fueris, veniet ut fons messis tua, et egestas longe fugiet a te."
+    },
+    {
+      "id": "pro.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Homo apostata, vir inutilis, graditur ore perverso;"
+    },
+    {
+      "id": "pro.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "annuit oculis, terit pede, digito loquitur,"
+    },
+    {
+      "id": "pro.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "pravo corde machinatur malum, et omni tempore jurgia seminat."
+    },
+    {
+      "id": "pro.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Huic extemplo veniet perditio sua, et subito conteretur, nec habebit ultra medicinam."
+    },
+    {
+      "id": "pro.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Sex sunt quae odit Dominus, et septimum detestatur anima ejus:"
+    },
+    {
+      "id": "pro.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "oculos sublimes, linguam mendacem, manus effundentes innoxium sanguinem,"
+    },
+    {
+      "id": "pro.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "cor machinans cogitationes pessimas, pedes veloces ad currendum in malum,"
+    },
+    {
+      "id": "pro.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "proferentem mendacia testem fallacem, et eum qui seminat inter fratres discordias."
+    },
+    {
+      "id": "pro.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Conserva, fili mi, praecepta patris tui, et ne dimittas legem matris tuae."
+    },
+    {
+      "id": "pro.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Liga ea in corde tuo jugiter, et circumda gutturi tuo."
+    },
+    {
+      "id": "pro.6.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Cum ambulaveris, gradiantur tecum; cum dormieris, custodiant te: et evigilans loquere cum eis."
+    },
+    {
+      "id": "pro.6.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quia mandatum lucerna est, et lex lux, et via vitae increpatio disciplinae:"
+    },
+    {
+      "id": "pro.6.24",
+      "type": "verse",
+      "num": 24,
+      "text": "ut custodiant te a muliere mala, et a blanda lingua extraneae."
+    },
+    {
+      "id": "pro.6.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Non concupiscat pulchritudinem ejus cor tuum, nec capiaris nutibus illius:"
+    },
+    {
+      "id": "pro.6.26",
+      "type": "verse",
+      "num": 26,
+      "text": "pretium enim scorti vix est unius panis, mulier autem viri pretiosam animam capit."
+    },
+    {
+      "id": "pro.6.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Numquid potest homo abscondere ignem in sinu suo, ut vestimenta illius non ardeant?"
+    },
+    {
+      "id": "pro.6.28",
+      "type": "verse",
+      "num": 28,
+      "text": "aut ambulare super prunas, ut non comburantur plantae ejus?"
+    },
+    {
+      "id": "pro.6.29",
+      "type": "verse",
+      "num": 29,
+      "text": "sic qui ingreditur ad mulierem proximi sui, non erit mundus cum tetigerit eam."
+    },
+    {
+      "id": "pro.6.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Non grandis est culpa cum quis furatus fuerit: furatur enim ut esurientem impleat animam;"
+    },
+    {
+      "id": "pro.6.31",
+      "type": "verse",
+      "num": 31,
+      "text": "deprehensus quoque reddet septuplum, et omnem substantiam domus suae tradet."
+    },
+    {
+      "id": "pro.6.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Qui autem adulter est, propter cordis inopiam perdet animam suam;"
+    },
+    {
+      "id": "pro.6.33",
+      "type": "verse",
+      "num": 33,
+      "text": "turpitudinem et ignominiam congregat sibi, et opprobrium illius non delebitur:"
+    },
+    {
+      "id": "pro.6.34",
+      "type": "verse",
+      "num": 34,
+      "text": "quia zelus et furor viri non parcet in die vindictae,"
+    },
+    {
+      "id": "pro.6.35",
+      "type": "verse",
+      "num": 35,
+      "text": "nec acquiescet cujusquam precibus, nec suscipiet pro redemptione dona plurima."
+    },
+    {
+      "id": "pro.7",
+      "type": "chapter",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "pro.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fili mi, custodi sermones meos, et praecepta mea reconde tibi. Fili,"
+    },
+    {
+      "id": "pro.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "serva mandata mea, et vives; et legem meam quasi pupillam oculi tui:"
+    },
+    {
+      "id": "pro.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "liga eam in digitis tuis, scribe illam in tabulis cordis tui."
+    },
+    {
+      "id": "pro.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Dic sapientiae: Soror mea es, et prudentiam voca amicam tuam:"
+    },
+    {
+      "id": "pro.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "ut custodiant te a muliere extranea, et ab aliena quae verba sua dulcia facit."
+    },
+    {
+      "id": "pro.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "De fenestra enim domus meae per cancellos prospexi,"
+    },
+    {
+      "id": "pro.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et video parvulos; considero vecordem juvenem,"
+    },
+    {
+      "id": "pro.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "qui transit per plateam juxta angulum et prope viam domus illius graditur:"
+    },
+    {
+      "id": "pro.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "in obscuro, advesperascente die, in noctis tenebris et caligine."
+    },
+    {
+      "id": "pro.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et ecce occurrit illi mulier ornatu meretricio, praeparata ad capiendas animas: garrula et vaga,"
+    },
+    {
+      "id": "pro.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "quietis impatiens, nec valens in domo consistere pedibus suis;"
+    },
+    {
+      "id": "pro.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "nunc foris, nunc in plateis, nunc juxta angulos insidians."
+    },
+    {
+      "id": "pro.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Apprehensumque deosculatur juvenem, et procaci vultu blanditur, dicens:"
+    },
+    {
+      "id": "pro.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Victimas pro salute vovi; hodie reddidi vota mea:"
+    },
+    {
+      "id": "pro.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "idcirco egressa sum in occursum tuum, desiderans te videre, et reperi."
+    },
+    {
+      "id": "pro.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Intexui funibus lectulum meum; stravi tapetibus pictis ex Aegypto:"
+    },
+    {
+      "id": "pro.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "aspersi cubile meum myrrha, et aloë, et cinnamomo."
+    },
+    {
+      "id": "pro.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Veni, inebriemur uberibus, et fruamur cupitis amplexibus donec illucescat dies."
+    },
+    {
+      "id": "pro.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Non est enim vir in domo sua: abiit via longissima:"
+    },
+    {
+      "id": "pro.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "sacculum pecuniae secum tulit; in die plenae lunae reversurus est in domum suam."
+    },
+    {
+      "id": "pro.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Irretivit eum multis sermonibus, et blanditiis labiorum protraxit illum."
+    },
+    {
+      "id": "pro.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Statim eam sequitur quasi bos ductus ad victimam, et quasi agnus lasciviens, et ignorans quod ad vincula stultus trahatur:"
+    },
+    {
+      "id": "pro.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "donec transfigat sagitta jecur ejus, velut si avis festinet ad laqueum, et nescit quod de periculo animae illius agitur."
+    },
+    {
+      "id": "pro.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Nunc ergo, fili mi, audi me, et attende verbis oris mei."
+    },
+    {
+      "id": "pro.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ne abstrahatur in viis illius mens tua, neque decipiaris semitis ejus;"
+    },
+    {
+      "id": "pro.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "multos enim vulneratos dejecit, et fortissimi quique interfecti sunt ab ea."
+    },
+    {
+      "id": "pro.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Viae inferi domus ejus, penetrantes in interiora mortis."
+    },
+    {
+      "id": "pro.8",
+      "type": "chapter",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "pro.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Numquid non sapientia clamitat, et prudentia dat vocem suam?"
+    },
+    {
+      "id": "pro.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "In summis excelsisque verticibus supra viam, in mediis semitis stans,"
+    },
+    {
+      "id": "pro.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "juxta portas civitatis, in ipsis foribus loquitur, dicens:"
+    },
+    {
+      "id": "pro.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "O viri, ad vos clamito, et vox mea ad filios hominum."
+    },
+    {
+      "id": "pro.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Intelligite, parvuli, astutiam, et insipientes, animadvertite."
+    },
+    {
+      "id": "pro.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Audite, quoniam de rebus magnis locutura sum, et aperientur labia mea ut recta praedicent."
+    },
+    {
+      "id": "pro.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Veritatem meditabitur guttur meum, et labia mea detestabuntur impium."
+    },
+    {
+      "id": "pro.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Justi sunt omnes sermones mei: non est in eis pravum quid, neque perversum;"
+    },
+    {
+      "id": "pro.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "recti sunt intelligentibus, et aequi invenientibus scientiam."
+    },
+    {
+      "id": "pro.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Accipite disciplinam meam, et non pecuniam; doctrinam magis quam aurum eligite:"
+    },
+    {
+      "id": "pro.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "melior est enim sapientia cunctis pretiosissimis, et omne desiderabile ei non potest comparari."
+    },
+    {
+      "id": "pro.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ego sapientia, habito in consilio, et eruditis intersum cogitationibus."
+    },
+    {
+      "id": "pro.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Timor Domini odit malum: arrogantiam, et superbiam, et viam pravam, et os bilingue, detestor."
+    },
+    {
+      "id": "pro.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Meum est consilium et aequitas; mea est prudentia, mea est fortitudo."
+    },
+    {
+      "id": "pro.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Per me reges regnant, et legum conditores justa decernunt;"
+    },
+    {
+      "id": "pro.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "per me principes imperant, et potentes decernunt justitiam."
+    },
+    {
+      "id": "pro.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ego diligentes me diligo, et qui mane vigilant ad me, invenient me."
+    },
+    {
+      "id": "pro.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mecum sunt divitiae et gloria, opes superbae et justitia."
+    },
+    {
+      "id": "pro.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Melior est enim fructus meus auro et lapide pretioso, et genimina mea argento electo."
+    },
+    {
+      "id": "pro.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "In viis justitiae ambulo, in medio semitarum judicii:"
+    },
+    {
+      "id": "pro.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "ut ditem diligentes me, et thesauros eorum repleam."
+    },
+    {
+      "id": "pro.8.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dominus possedit me in initio viarum suarum antequam quidquam faceret a principio."
+    },
+    {
+      "id": "pro.8.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ab aeterno ordinata sum, et ex antiquis antequam terra fieret."
+    },
+    {
+      "id": "pro.8.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Nondum erant abyssi, et ego jam concepta eram: necdum fontes aquarum eruperant,"
+    },
+    {
+      "id": "pro.8.25",
+      "type": "verse",
+      "num": 25,
+      "text": "necdum montes gravi mole constiterant: ante colles ego parturiebar."
+    },
+    {
+      "id": "pro.8.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Adhuc terram non fecerat, et flumina, et cardines orbis terrae."
+    },
+    {
+      "id": "pro.8.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Quando praeparabat caelos, aderam; quando certa lege et gyro vallabat abyssos;"
+    },
+    {
+      "id": "pro.8.28",
+      "type": "verse",
+      "num": 28,
+      "text": "quando aethera firmabat sursum, et librabat fontes aquarum;"
+    },
+    {
+      "id": "pro.8.29",
+      "type": "verse",
+      "num": 29,
+      "text": "quando circumdabat mari terminum suum, et legem ponebat aquis, ne transirent fines suos; quando appendebat fundamenta terrae:"
+    },
+    {
+      "id": "pro.8.30",
+      "type": "verse",
+      "num": 30,
+      "text": "cum eo eram, cuncta componens. Et delectabar per singulos dies, ludens coram eo omni tempore,"
+    },
+    {
+      "id": "pro.8.31",
+      "type": "verse",
+      "num": 31,
+      "text": "ludens in orbe terrarum; et deliciae meae esse cum filiis hominum."
+    },
+    {
+      "id": "pro.8.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Nunc ergo, filii, audite me: beati qui custodiunt vias meas."
+    },
+    {
+      "id": "pro.8.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Audite disciplinam, et estote sapientes, et nolite abjicere eam."
+    },
+    {
+      "id": "pro.8.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Beatus homo qui audit me, et qui vigilat ad fores meas quotidie, et observat ad postes ostii mei."
+    },
+    {
+      "id": "pro.8.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Qui me invenerit, inveniet vitam, et hauriet salutem a Domino."
+    },
+    {
+      "id": "pro.8.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Qui autem in me peccaverit, laedet animam suam; omnes qui me oderunt diligunt mortem."
+    },
+    {
+      "id": "pro.9",
+      "type": "chapter",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "pro.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sapientia aedificavit sibi domum: excidit columnas septem."
+    },
+    {
+      "id": "pro.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Immolavit victimas suas, miscuit vinum, et proposuit mensam suam."
+    },
+    {
+      "id": "pro.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Misit ancillas suas ut vocarent ad arcem et ad moenia civitatis."
+    },
+    {
+      "id": "pro.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Si quis est parvulus, veniat ad me. Et insipientibus locuta est:"
+    },
+    {
+      "id": "pro.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Venite, comedite panem meum, et bibite vinum quod miscui vobis."
+    },
+    {
+      "id": "pro.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Relinquite infantiam, et vivite, et ambulate per vias prudentiae."
+    },
+    {
+      "id": "pro.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Qui erudit derisorem, ipse injuriam sibi facit, et qui arguit impium, sibi maculam generat."
+    },
+    {
+      "id": "pro.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Noli arguere derisorem, ne oderit te: argue sapientem, et diliget te."
+    },
+    {
+      "id": "pro.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Da sapienti occasionem, et addetur ei sapientia; doce justum, et festinabit accipere."
+    },
+    {
+      "id": "pro.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Principium sapientiae timor Domini, et scientia sanctorum prudentia."
+    },
+    {
+      "id": "pro.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Per me enim multiplicabuntur dies tui, et addentur tibi anni vitae."
+    },
+    {
+      "id": "pro.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Si sapiens fueris, tibimetipsi eris; si autem illusor, solus portabis malum."
+    },
+    {
+      "id": "pro.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mulier stulta et clamosa, plenaque illecebris, et nihil omnino sciens,"
+    },
+    {
+      "id": "pro.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "sedit in foribus domus suae, super sellam in excelso urbis loco,"
+    },
+    {
+      "id": "pro.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "ut vocaret transeuntes per viam, et pergentes itinere suo:"
+    },
+    {
+      "id": "pro.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Qui est parvulus declinet ad me. Et vecordi locuta est:"
+    },
+    {
+      "id": "pro.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Aquae furtivae dulciores sunt, et panis absconditus suavior."
+    },
+    {
+      "id": "pro.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et ignoravit quod ibi sint gigantes, et in profundis inferni convivae ejus."
+    },
+    {
+      "id": "pro.10",
+      "type": "chapter",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "pro.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Filius sapiens laetificat patrem, filius vero stultus moestitia est matris suae."
+    },
+    {
+      "id": "pro.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Nil proderunt thesauri impietatis, justitia vero liberabit a morte."
+    },
+    {
+      "id": "pro.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Non affliget Dominus fame animam justi, et insidias impiorum subvertet."
+    },
+    {
+      "id": "pro.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Egestatem operata est manus remissa; manus autem fortium divitias parat. Qui nititur mendaciis, hic pascit ventos; idem autem ipse sequitur aves volantes."
+    },
+    {
+      "id": "pro.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Qui congregat in messe, filius sapiens est; qui autem stertit aestate, filius confusionis."
+    },
+    {
+      "id": "pro.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Benedictio Domini super caput justi; os autem impiorum operit iniquitas."
+    },
+    {
+      "id": "pro.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Memoria justi cum laudibus, et nomen impiorum putrescet."
+    },
+    {
+      "id": "pro.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sapiens corde praecepta suscipit; stultus caeditur labiis."
+    },
+    {
+      "id": "pro.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui ambulat simpliciter ambulat confidenter; qui autem depravat vias suas manifestus erit."
+    },
+    {
+      "id": "pro.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Qui annuit oculo dabit dolorem; et stultus labiis verberabitur."
+    },
+    {
+      "id": "pro.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Vena vitae os justi, et os impiorum operit iniquitatem."
+    },
+    {
+      "id": "pro.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Odium suscitat rixas, et universa delicta operit caritas."
+    },
+    {
+      "id": "pro.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "In labiis sapientis invenitur sapientia, et virga in dorso ejus qui indiget corde."
+    },
+    {
+      "id": "pro.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Sapientes abscondunt scientiam; os autem stulti confusioni proximum est."
+    },
+    {
+      "id": "pro.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Substantia divitis, urbs fortitudinis ejus; pavor pauperum egestas eorum."
+    },
+    {
+      "id": "pro.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Opus justi ad vitam, fructus autem impii ad peccatum."
+    },
+    {
+      "id": "pro.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Via vitae custodienti disciplinam; qui autem increpationes relinquit, errat."
+    },
+    {
+      "id": "pro.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Abscondunt odium labia mendacia; qui profert contumeliam, insipiens est."
+    },
+    {
+      "id": "pro.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "In multiloquio non deerit peccatum, qui autem moderatur labia sua prudentissimus est."
+    },
+    {
+      "id": "pro.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Argentum electum lingua justi; cor autem impiorum pro nihilo."
+    },
+    {
+      "id": "pro.10.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Labia justi erudiunt plurimos; qui autem indocti sunt in cordis egestate morientur."
+    },
+    {
+      "id": "pro.10.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Benedictio Domini divites facit, nec sociabitur eis afflictio."
+    },
+    {
+      "id": "pro.10.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quasi per risum stultus operatur scelus, sapientia autem est viro prudentia."
+    },
+    {
+      "id": "pro.10.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Quod timet impius veniet super eum; desiderium suum justus dabitur."
+    },
+    {
+      "id": "pro.10.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Quasi tempestas transiens non erit impius; justus autem quasi fundamentum sempiternum."
+    },
+    {
+      "id": "pro.10.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Sicut acetum dentibus, et fumus oculis, sic piger his qui miserunt eum."
+    },
+    {
+      "id": "pro.10.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Timor Domini apponet dies, et anni impiorum breviabuntur."
+    },
+    {
+      "id": "pro.10.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Exspectatio justorum laetitia, spes autem impiorum peribit."
+    },
+    {
+      "id": "pro.10.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Fortitudo simplicis via Domini, et pavor his qui operantur malum."
+    },
+    {
+      "id": "pro.10.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Justus in aeternum non commovebitur, impii autem non habitabunt super terram."
+    },
+    {
+      "id": "pro.10.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Os justi parturiet sapientiam; lingua pravorum peribit."
+    },
+    {
+      "id": "pro.10.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Labia justi considerant placita, et os impiorum perversa."
+    },
+    {
+      "id": "pro.11",
+      "type": "chapter",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "pro.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Statera dolosa abominatio est apud Dominum, et pondus aequum voluntas ejus."
+    },
+    {
+      "id": "pro.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ubi fuerit superbia, ibi erit et contumelia; ubi autem est humilitas, ibi et sapientia."
+    },
+    {
+      "id": "pro.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Simplicitas justorum diriget eos, et supplantatio perversorum vastabit illos."
+    },
+    {
+      "id": "pro.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Non proderunt divitiae in die ultionis; justitia autem liberabit a morte."
+    },
+    {
+      "id": "pro.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Justitia simplicis diriget viam ejus, et in impietate sua corruet impius."
+    },
+    {
+      "id": "pro.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Justitia rectorum liberabit eos, et in insidiis suis capientur iniqui."
+    },
+    {
+      "id": "pro.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mortuo homine impio, nulla erit ultra spes, et exspectatio sollicitorum peribit."
+    },
+    {
+      "id": "pro.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Justus de angustia liberatus est, et tradetur impius pro eo."
+    },
+    {
+      "id": "pro.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Simulator ore decipit amicum suum; justi autem liberabuntur scientia."
+    },
+    {
+      "id": "pro.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "In bonis justorum exsultabit civitas, et in perditione impiorum erit laudatio."
+    },
+    {
+      "id": "pro.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Benedictione justorum exaltabitur civitas, et ore impiorum subvertetur."
+    },
+    {
+      "id": "pro.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Qui despicit amicum suum indigens corde est; vir autem prudens tacebit."
+    },
+    {
+      "id": "pro.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qui ambulat fraudulenter, revelat arcana; qui autem fidelis est animi, celat amici commissum."
+    },
+    {
+      "id": "pro.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ubi non est gubernator, populus corruet; salus autem, ubi multa consilia."
+    },
+    {
+      "id": "pro.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Affligetur malo qui fidem facit pro extraneo; qui autem cavet laqueos securus erit."
+    },
+    {
+      "id": "pro.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mulier gratiosa inveniet gloriam, et robusti habebunt divitias."
+    },
+    {
+      "id": "pro.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Benefacit animae suae vir misericors; qui autem crudelis est, etiam propinquos abjicit."
+    },
+    {
+      "id": "pro.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Impius facit opus instabile, seminanti autem justitiam merces fidelis."
+    },
+    {
+      "id": "pro.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Clementia praeparat vitam, et sectatio malorum mortem."
+    },
+    {
+      "id": "pro.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Abominabile Domino cor pravum, et voluntas ejus in iis qui simpliciter ambulant."
+    },
+    {
+      "id": "pro.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Manus in manu non erit innocens malus; semen autem justorum salvabitur."
+    },
+    {
+      "id": "pro.11.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Circulus aureus in naribus suis, mulier pulchra et fatua."
+    },
+    {
+      "id": "pro.11.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Desiderium justorum omne bonum est; praestolatio impiorum furor."
+    },
+    {
+      "id": "pro.11.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Alii dividunt propria, et ditiores fiunt; alii rapiunt non sua, et semper in egestate sunt."
+    },
+    {
+      "id": "pro.11.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Anima quae benedicit impinguabitur, et qui inebriat, ipse quoque inebriabitur."
+    },
+    {
+      "id": "pro.11.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Qui abscondit frumenta maledicetur in populis; benedictio autem super caput vendentium."
+    },
+    {
+      "id": "pro.11.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Bene consurgit diluculo qui quaerit bona; qui autem investigator malorum est, opprimetur ab eis."
+    },
+    {
+      "id": "pro.11.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Qui confidit in divitiis suis corruet: justi autem quasi virens folium germinabunt."
+    },
+    {
+      "id": "pro.11.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Qui conturbat domum suam possidebit ventos, et qui stultus est serviet sapienti."
+    },
+    {
+      "id": "pro.11.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Fructus justi lignum vitae, et qui suscipit animas sapiens est."
+    },
+    {
+      "id": "pro.11.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Si justus in terra recipit, quanto magis impius et peccator!"
+    },
+    {
+      "id": "pro.12",
+      "type": "chapter",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "pro.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Qui diligit disciplinam diligit scientiam; qui autem odit increpationes insipiens est."
+    },
+    {
+      "id": "pro.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Qui bonus est hauriet gratiam a Domino; qui autem confidit in cogitationibus suis impie agit."
+    },
+    {
+      "id": "pro.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Non roborabitur homo ex impietate, et radix justorum non commovebitur."
+    },
+    {
+      "id": "pro.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mulier diligens corona est viro suo; et putredo in ossibus ejus, quae confusione res dignas gerit."
+    },
+    {
+      "id": "pro.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cogitationes justorum judicia, et consilia impiorum fraudulenta."
+    },
+    {
+      "id": "pro.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Verba impiorum insidiantur sanguini; os justorum liberabit eos."
+    },
+    {
+      "id": "pro.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Verte impios, et non erunt; domus autem justorum permanebit."
+    },
+    {
+      "id": "pro.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Doctrina sua noscetur vir; qui autem vanus et excors est patebit contemptui."
+    },
+    {
+      "id": "pro.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Melior est pauper et sufficiens sibi quam gloriosus et indigens pane."
+    },
+    {
+      "id": "pro.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Novit justus jumentorum suorum animas; viscera autem impiorum crudelia."
+    },
+    {
+      "id": "pro.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Qui operatur terram suam satiabitur panibus; qui autem sectatur otium stultissimus est. Qui suavis est in vini demorationibus, in suis munitionibus relinquit contumeliam."
+    },
+    {
+      "id": "pro.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Desiderium impii munimentum est pessimorum; radix autem justorum proficiet."
+    },
+    {
+      "id": "pro.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Propter peccata labiorum ruina proximat malo; effugiet autem justus de angustia."
+    },
+    {
+      "id": "pro.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "De fructu oris sui unusquisque replebitur bonis, et juxta opera manuum suarum retribuetur ei."
+    },
+    {
+      "id": "pro.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Via stulti recta in oculis ejus; qui autem sapiens est audit consilia."
+    },
+    {
+      "id": "pro.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Fatuus statim indicat iram suam; qui autem dissimulat injuriam callidus est."
+    },
+    {
+      "id": "pro.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Qui quod novit loquitur, index justitiae est; qui autem mentitur, testis est fraudulentus."
+    },
+    {
+      "id": "pro.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Est qui promittit, et quasi gladio pungitur conscientiae: lingua autem sapientium sanitas est."
+    },
+    {
+      "id": "pro.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Labium veritatis firmum erit in perpetuum; qui autem testis est repentinus, concinnat linguam mendacii."
+    },
+    {
+      "id": "pro.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Dolus in corde cogitantium mala; qui autem pacis ineunt consilia, sequitur eos gaudium."
+    },
+    {
+      "id": "pro.12.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Non contristabit justum quidquid ei acciderit: impii autem replebuntur malo."
+    },
+    {
+      "id": "pro.12.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Abominatio est Domino labia mendacia; qui autem fideliter agunt placent ei."
+    },
+    {
+      "id": "pro.12.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Homo versatus celat scientiam, et cor insipientium provocat stultitiam."
+    },
+    {
+      "id": "pro.12.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Manus fortium dominabitur; quae autem remissa est, tributis serviet."
+    },
+    {
+      "id": "pro.12.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Moeror in corde viri humiliabit illum, et sermone bono laetificabitur."
+    },
+    {
+      "id": "pro.12.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Qui negligit damnum propter amicum, justus est; iter autem impiorum decipiet eos."
+    },
+    {
+      "id": "pro.12.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Non inveniet fraudulentus lucrum, et substantia hominis erit auri pretium."
+    },
+    {
+      "id": "pro.12.28",
+      "type": "verse",
+      "num": 28,
+      "text": "In semita justitiae vita; iter autem devium ducit ad mortem."
+    },
+    {
+      "id": "pro.13",
+      "type": "chapter",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "pro.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Filius sapiens doctrina patris; qui autem illusor est non audit cum arguitur."
+    },
+    {
+      "id": "pro.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "De fructu oris sui homo satiabitur bonis: anima autem praevaricatorum iniqua."
+    },
+    {
+      "id": "pro.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Qui custodit os suum custodit animam suam; qui autem inconsideratus est ad loquendum, sentiet mala."
+    },
+    {
+      "id": "pro.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Vult et non vult piger; anima autem operantium impinguabitur."
+    },
+    {
+      "id": "pro.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Verbum mendax justus detestabitur; impius autem confundit, et confundetur."
+    },
+    {
+      "id": "pro.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Justitia custodit innocentis viam, impietas autem peccatorem supplantat."
+    },
+    {
+      "id": "pro.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Est quasi dives, cum nihil habeat, et est quasi pauper, cum in multis divitiis sit."
+    },
+    {
+      "id": "pro.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Redemptio animae viri divitiae suae; qui autem pauper est, increpationem non sustinet."
+    },
+    {
+      "id": "pro.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Lux justorum laetificat: lucerna autem impiorum extinguetur."
+    },
+    {
+      "id": "pro.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Inter superbos semper jurgia sunt; qui autem agunt omnia cum consilio, reguntur sapientia."
+    },
+    {
+      "id": "pro.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Substantia festinata minuetur; quae autem paulatim colligitur manu, multiplicabitur."
+    },
+    {
+      "id": "pro.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Spes quae differtur affligit animam; lignum vitae desiderium veniens."
+    },
+    {
+      "id": "pro.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qui detrahit alicui rei, ipse se in futurum obligat; qui autem timet praeceptum, in pace versabitur. Animae dolosae errant in peccatis: justi autem misericordes sunt, et miserantur."
+    },
+    {
+      "id": "pro.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Lex sapientis fons vitae, ut declinet a ruina mortis."
+    },
+    {
+      "id": "pro.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Doctrina bona dabit gratiam; in itinere contemptorum vorago."
+    },
+    {
+      "id": "pro.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Astutus omnia agit cum consilio; qui autem fatuus est aperit stultitiam."
+    },
+    {
+      "id": "pro.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Nuntius impii cadet in malum; legatus autem fidelis, sanitas."
+    },
+    {
+      "id": "pro.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Egestas et ignominia ei qui deserit disciplinam; qui autem acquiescit arguenti glorificabitur."
+    },
+    {
+      "id": "pro.13.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Desiderium si compleatur delectat animam; detestantur stulti eos qui fugiunt mala."
+    },
+    {
+      "id": "pro.13.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Qui cum sapientibus graditur sapiens erit; amicus stultorum similis efficietur."
+    },
+    {
+      "id": "pro.13.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Peccatores persequitur malum, et justis retribuentur bona."
+    },
+    {
+      "id": "pro.13.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Bonus reliquit haeredes filios et nepotes, et custoditur justo substantia peccatoris."
+    },
+    {
+      "id": "pro.13.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Multi cibi in novalibus patrum, et aliis congregantur absque judicio."
+    },
+    {
+      "id": "pro.13.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Qui parcit virgae odit filium suum; qui autem diligit illum instanter erudit."
+    },
+    {
+      "id": "pro.13.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Justus comedit et replet animam suam; venter autem impiorum insaturabilis."
+    },
+    {
+      "id": "pro.14",
+      "type": "chapter",
+      "text": "Chapitre 14"
+    },
+    {
+      "id": "pro.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sapiens mulier aedificat domum suam; insipiens exstructam quoque manibus destruet."
+    },
+    {
+      "id": "pro.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ambulans recto itinere, et timens Deum, despicitur ab eo qui infami graditur via."
+    },
+    {
+      "id": "pro.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "In ore stulti virga superbiae; labia autem sapientium custodiunt eos."
+    },
+    {
+      "id": "pro.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ubi non sunt boves, praesepe vacuum est; ubi autem plurimae segetes, ibi manifesta est fortitudo bovis."
+    },
+    {
+      "id": "pro.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Testis fidelis non mentitur; profert autem mendacium dolosus testis."
+    },
+    {
+      "id": "pro.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quaerit derisor sapientiam, et non invenit; doctrina prudentium facilis."
+    },
+    {
+      "id": "pro.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vade contra virum stultum, et nescit labia prudentiae."
+    },
+    {
+      "id": "pro.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sapientia callidi est intelligere viam suam, et imprudentia stultorum errans."
+    },
+    {
+      "id": "pro.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Stultus illudet peccatum, et inter justos morabitur gratia."
+    },
+    {
+      "id": "pro.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Cor quod novit amaritudinem animae suae, in gaudio ejus non miscebitur extraneus."
+    },
+    {
+      "id": "pro.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Domus impiorum delebitur: tabernacula vero justorum germinabunt."
+    },
+    {
+      "id": "pro.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Est via quae videtur homini justa, novissima autem ejus deducunt ad mortem."
+    },
+    {
+      "id": "pro.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Risus dolore miscebitur, et extrema gaudii luctus occupat."
+    },
+    {
+      "id": "pro.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Viis suis replebitur stultus, et super eum erit vir bonus."
+    },
+    {
+      "id": "pro.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Innocens credit omni verbo; astutus considerat gressus suos. Filio doloso nihil erit boni; servo autem sapienti prosperi erunt actus, et dirigetur via ejus."
+    },
+    {
+      "id": "pro.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Sapiens timet, et declinat a malo; stultus transilit, et confidit."
+    },
+    {
+      "id": "pro.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Impatiens operabitur stultitiam, et vir versutus odiosus est."
+    },
+    {
+      "id": "pro.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Possidebunt parvuli stultitiam, et exspectabunt astuti scientiam."
+    },
+    {
+      "id": "pro.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Jacebunt mali ante bonos, et impii ante portas justorum."
+    },
+    {
+      "id": "pro.14.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Etiam proximo suo pauper odiosus erit: amici vero divitum multi."
+    },
+    {
+      "id": "pro.14.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Qui despicit proximum suum peccat; qui autem miseretur pauperis beatus erit. Qui credit in Domino misericordiam diligit."
+    },
+    {
+      "id": "pro.14.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Errant qui operantur malum; misericordia et veritas praeparant bona."
+    },
+    {
+      "id": "pro.14.23",
+      "type": "verse",
+      "num": 23,
+      "text": "In omni opere erit abundantia; ubi autem verba sunt plurima, ibi frequenter egestas."
+    },
+    {
+      "id": "pro.14.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Corona sapientium divitiae eorum; fatuitas stultorum imprudentia."
+    },
+    {
+      "id": "pro.14.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Liberat animas testis fidelis, et profert mendacia versipellis."
+    },
+    {
+      "id": "pro.14.26",
+      "type": "verse",
+      "num": 26,
+      "text": "In timore Domini fiducia fortitudinis, et filiis ejus erit spes."
+    },
+    {
+      "id": "pro.14.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Timor Domini fons vitae, ut declinent a ruina mortis."
+    },
+    {
+      "id": "pro.14.28",
+      "type": "verse",
+      "num": 28,
+      "text": "In multitudine populi dignitas regis, et in paucitate plebis ignominia principis."
+    },
+    {
+      "id": "pro.14.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Qui patiens est multa gubernatur prudentia; qui autem impatiens est exaltat stultitiam suam."
+    },
+    {
+      "id": "pro.14.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Vita carnium sanitas cordis; putredo ossium invidia."
+    },
+    {
+      "id": "pro.14.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Qui calumniatur egentem exprobrat factori ejus; honorat autem eum qui miseretur pauperis."
+    },
+    {
+      "id": "pro.14.32",
+      "type": "verse",
+      "num": 32,
+      "text": "In malitia sua expelletur impius: sperat autem justus in morte sua."
+    },
+    {
+      "id": "pro.14.33",
+      "type": "verse",
+      "num": 33,
+      "text": "In corde prudentis requiescit sapientia, et indoctos quosque erudiet."
+    },
+    {
+      "id": "pro.14.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Justitia elevat gentem; miseros autem facit populos peccatum."
+    },
+    {
+      "id": "pro.14.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Acceptus est regi minister intelligens; iracundiam ejus inutilis sustinebit."
+    },
+    {
+      "id": "pro.15",
+      "type": "chapter",
+      "text": "Chapitre 15"
+    },
+    {
+      "id": "pro.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Responsio mollis frangit iram; sermo durus suscitat furorem."
+    },
+    {
+      "id": "pro.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Lingua sapientium ornat scientiam; os fatuorum ebullit stultitiam."
+    },
+    {
+      "id": "pro.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "In omni loco, oculi Domini contemplantur bonos et malos."
+    },
+    {
+      "id": "pro.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Lingua placabilis lignum vitae; quae autem immoderata est conteret spiritum."
+    },
+    {
+      "id": "pro.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Stultus irridet disciplinam patris sui; qui autem custodit increpationes astutior fiet. In abundanti justitia virtus maxima est: cogitationes autem impiorum eradicabuntur."
+    },
+    {
+      "id": "pro.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Domus justi plurima fortitudo, et in fructibus impii conturbatio."
+    },
+    {
+      "id": "pro.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Labia sapientium disseminabunt scientiam; cor stultorum dissimile erit."
+    },
+    {
+      "id": "pro.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Victimae impiorum abominabiles Domino; vota justorum placabilia."
+    },
+    {
+      "id": "pro.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Abominatio est Domino via impii; qui sequitur justitiam diligitur ab eo."
+    },
+    {
+      "id": "pro.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Doctrina mala deserenti viam vitae; qui increpationes odit, morietur."
+    },
+    {
+      "id": "pro.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Infernus et perditio coram Domino; quanto magis corda filiorum hominum!"
+    },
+    {
+      "id": "pro.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Non amat pestilens eum qui se corripit, nec ad sapientes graditur."
+    },
+    {
+      "id": "pro.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Cor gaudens exhilarat faciem; in moerore animi dejicitur spiritus."
+    },
+    {
+      "id": "pro.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Cor sapientis quaerit doctrinam, et os stultorum pascitur imperitia."
+    },
+    {
+      "id": "pro.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Omnes dies pauperis, mali; secura mens quasi juge convivium."
+    },
+    {
+      "id": "pro.15.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Melius est parum cum timore Domini, quam thesauri magni et insatiabiles."
+    },
+    {
+      "id": "pro.15.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Melius est vocari ad olera cum caritate, quam ad vitulum saginatum cum odio."
+    },
+    {
+      "id": "pro.15.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Vir iracundus provocat rixas; qui patiens est mitigat suscitatas."
+    },
+    {
+      "id": "pro.15.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Iter pigrorum quasi sepes spinarum; via justorum absque offendiculo."
+    },
+    {
+      "id": "pro.15.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Filius sapiens laetificat patrem, et stultus homo despicit matrem suam."
+    },
+    {
+      "id": "pro.15.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Stultitia gaudium stulto, et vir prudens dirigit gressus suos."
+    },
+    {
+      "id": "pro.15.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Dissipantur cogitationes ubi non est consilium; ubi vero sunt plures consiliarii, confirmantur."
+    },
+    {
+      "id": "pro.15.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Laetatur homo in sententia oris sui, et sermo opportunus est optimus."
+    },
+    {
+      "id": "pro.15.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Semita vitae super eruditum, ut declinet de inferno novissimo."
+    },
+    {
+      "id": "pro.15.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Domum superborum demolietur Dominus, et firmos faciet terminos viduae."
+    },
+    {
+      "id": "pro.15.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Abominatio Domini cogitationes malae, et purus sermo pulcherrimus firmabitur ab eo."
+    },
+    {
+      "id": "pro.15.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Conturbat domum suam qui sectatur avaritiam; qui autem odit munera, vivet. Per misericordiam et fidem purgantur peccata: per timorem autem Domini declinat omnis a malo."
+    },
+    {
+      "id": "pro.15.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Mens justi meditatur obedientiam; os impiorum redundat malis."
+    },
+    {
+      "id": "pro.15.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Longe est Dominus ab impiis, et orationes justorum exaudiet."
+    },
+    {
+      "id": "pro.15.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Lux oculorum laetificat animam; fama bona impinguat ossa."
+    },
+    {
+      "id": "pro.15.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Auris quae audit increpationes vitae in medio sapientium commorabitur."
+    },
+    {
+      "id": "pro.15.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Qui abjicit disciplinam despicit animam suam; qui autem acquiescit increpationibus possessor est cordis."
+    },
+    {
+      "id": "pro.15.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Timor Domini disciplina sapientiae, et gloriam praecedit humilitas."
+    },
+    {
+      "id": "pro.16",
+      "type": "chapter",
+      "text": "Chapitre 16"
+    },
+    {
+      "id": "pro.16.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Hominis est animam praeparare, et Domini gubernare linguam."
+    },
+    {
+      "id": "pro.16.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Omnes viae hominis patent oculis ejus; spirituum ponderator est Dominus."
+    },
+    {
+      "id": "pro.16.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Revela Domino opera tua, et dirigentur cogitationes tuae."
+    },
+    {
+      "id": "pro.16.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Universa propter semetipsum operatus est Dominus; impium quoque ad diem malum."
+    },
+    {
+      "id": "pro.16.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Abominatio Domini est omnis arrogans; etiamsi manus ad manum fuerit, non est innocens. Initium viae bonae facere justitiam; accepta est autem apud Deum magis quam immolare hostias."
+    },
+    {
+      "id": "pro.16.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Misericordia et veritate redimitur iniquitas, et in timore Domini declinatur a malo."
+    },
+    {
+      "id": "pro.16.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Cum placuerint Domino viae hominis, inimicos quoque ejus convertet ad pacem."
+    },
+    {
+      "id": "pro.16.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Melius est parum cum justitia quam multi fructus cum iniquitate."
+    },
+    {
+      "id": "pro.16.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Cor hominis disponit viam suam, sed Domini est dirigere gressus ejus."
+    },
+    {
+      "id": "pro.16.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Divinatio in labiis regis; in judicio non errabit os ejus."
+    },
+    {
+      "id": "pro.16.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Pondus et statera judicia Domini sunt, et opera ejus omnes lapides sacculi."
+    },
+    {
+      "id": "pro.16.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Abominabiles regi qui agunt impie, quoniam justitia firmatur solium."
+    },
+    {
+      "id": "pro.16.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Voluntas regum labia justa; qui recta loquitur diligetur."
+    },
+    {
+      "id": "pro.16.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Indignatio regis nuntii mortis, et vir sapiens placabit eam."
+    },
+    {
+      "id": "pro.16.15",
+      "type": "verse",
+      "num": 15,
+      "text": "In hilaritate vultus regis vita, et clementia ejus quasi imber serotinus."
+    },
+    {
+      "id": "pro.16.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Posside sapientiam, quia auro melior est, et acquire prudentiam, quia pretiosior est argento."
+    },
+    {
+      "id": "pro.16.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Semita justorum declinat mala; custos animae suae servat viam suam."
+    },
+    {
+      "id": "pro.16.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Contritionem praecedit superbia, et ante ruinam exaltatur spiritus."
+    },
+    {
+      "id": "pro.16.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Melius est humiliari cum mitibus quam dividere spolia cum superbis."
+    },
+    {
+      "id": "pro.16.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Eruditus in verbo reperiet bona, et qui sperat in Domino beatus est."
+    },
+    {
+      "id": "pro.16.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Qui sapiens est corde appellabitur prudens, et qui dulcis eloquio majora percipiet."
+    },
+    {
+      "id": "pro.16.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Fons vitae eruditio possidentis; doctrina stultorum fatuitas."
+    },
+    {
+      "id": "pro.16.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Cor sapientis erudiet os ejus, et labiis ejus addet gratiam."
+    },
+    {
+      "id": "pro.16.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Favus mellis composita verba; dulcedo animae sanitas ossium."
+    },
+    {
+      "id": "pro.16.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Est via quae videtur homini recta, et novissima ejus ducunt ad mortem."
+    },
+    {
+      "id": "pro.16.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Anima laborantis laborat sibi, quia compulit eum os suum."
+    },
+    {
+      "id": "pro.16.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Vir impius fodit malum, et in labiis ejus ignis ardescit."
+    },
+    {
+      "id": "pro.16.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Homo perversus suscitat lites, et verbosus separat principes."
+    },
+    {
+      "id": "pro.16.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Vir iniquus lactat amicum suum, et ducit eum per viam non bonam."
+    },
+    {
+      "id": "pro.16.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Qui attonitis oculis cogitat prava, mordens labia sua perficit malum."
+    },
+    {
+      "id": "pro.16.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Corona dignitatis senectus, quae in viis justitiae reperietur."
+    },
+    {
+      "id": "pro.16.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Melior est patiens viro forti, et qui dominatur animo suo expugnatore urbium."
+    },
+    {
+      "id": "pro.16.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Sortes mittuntur in sinum, sed a Domino temperantur."
+    },
+    {
+      "id": "pro.17",
+      "type": "chapter",
+      "text": "Chapitre 17"
+    },
+    {
+      "id": "pro.17.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Melior est buccella sicca cum gaudio quam domus plena victimis cum jurgio."
+    },
+    {
+      "id": "pro.17.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Servus sapiens dominabitur filiis stultis, et inter fratres haereditatem dividet."
+    },
+    {
+      "id": "pro.17.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sicut igne probatur argentum et aurum camino, ita corda probat Dominus."
+    },
+    {
+      "id": "pro.17.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Malus obedit linguae iniquae, et fallax obtemperat labiis mendacibus."
+    },
+    {
+      "id": "pro.17.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Qui despicit pauperem exprobrat factori ejus, et qui ruina laetatur alterius non erit impunitus."
+    },
+    {
+      "id": "pro.17.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Corona senum filii filiorum, et gloria filiorum patres eorum."
+    },
+    {
+      "id": "pro.17.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Non decent stultum verba composita, nec principem labium mentiens."
+    },
+    {
+      "id": "pro.17.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Gemma gratissima exspectatio praestolantis; quocumque se vertit, prudenter intelligit."
+    },
+    {
+      "id": "pro.17.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui celat delictum quaerit amicitias; qui altero sermone repetit, separat foederatos."
+    },
+    {
+      "id": "pro.17.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Plus proficit correptio apud prudentem, quam centum plagae apud stultum."
+    },
+    {
+      "id": "pro.17.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Semper jurgia quaerit malus: angelus autem crudelis mittetur contra eum."
+    },
+    {
+      "id": "pro.17.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Expedit magis ursae occurrere raptis foetibus, quam fatuo confidenti in stultitia sua."
+    },
+    {
+      "id": "pro.17.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qui reddit mala pro bonis, non recedet malum de domo ejus."
+    },
+    {
+      "id": "pro.17.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Qui dimittit aquam caput est jurgiorum, et antequam patiatur contumeliam judicium deserit."
+    },
+    {
+      "id": "pro.17.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Qui justificat impium, et qui condemnat justum, abominabilis est uterque apud Deum."
+    },
+    {
+      "id": "pro.17.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Quid prodest stulto habere divitias, cum sapientiam emere non possit? Qui altum facit domum suam quaerit ruinam, et qui evitat discere incidet in mala."
+    },
+    {
+      "id": "pro.17.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Omni tempore diligit qui amicus est, et frater in angustiis comprobatur."
+    },
+    {
+      "id": "pro.17.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Stultus homo plaudet manibus, cum spoponderit pro amico suo."
+    },
+    {
+      "id": "pro.17.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Qui meditatur discordias diligit rixas, et qui exaltat ostium quaerit ruinam."
+    },
+    {
+      "id": "pro.17.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Qui perversi cordis est non inveniet bonum, et qui vertit linguam incidet in malum."
+    },
+    {
+      "id": "pro.17.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Natus est stultus in ignominiam suam; sed nec pater in fatuo laetabitur."
+    },
+    {
+      "id": "pro.17.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Animus gaudens aetatem floridam facit; spiritus tristis exsiccat ossa."
+    },
+    {
+      "id": "pro.17.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Munera de sinu impius accipit, ut pervertat semitas judicii."
+    },
+    {
+      "id": "pro.17.24",
+      "type": "verse",
+      "num": 24,
+      "text": "In facie prudentis lucet sapientia; oculi stultorum in finibus terrae."
+    },
+    {
+      "id": "pro.17.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ira patris filius stultus, et dolor matris quae genuit eum."
+    },
+    {
+      "id": "pro.17.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Non est bonum damnum inferre justo, nec percutere principem qui recta judicat."
+    },
+    {
+      "id": "pro.17.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Qui moderatur sermones suos doctus et prudens est, et pretiosi spiritus vir eruditus."
+    },
+    {
+      "id": "pro.17.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Stultus quoque, si tacuerit, sapiens reputabitur, et si compresserit labia sua, intelligens."
+    },
+    {
+      "id": "pro.18",
+      "type": "chapter",
+      "text": "Chapitre 18"
+    },
+    {
+      "id": "pro.18.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Occasiones quaerit qui vult recedere ab amico: omni tempore erit exprobrabilis."
+    },
+    {
+      "id": "pro.18.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Non recipit stultus verba prudentiae, nisi ea dixeris quae versantur in corde ejus."
+    },
+    {
+      "id": "pro.18.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Impius, cum in profundum venerit peccatorum, contemnit; sed sequitur eum ignominia et opprobrium."
+    },
+    {
+      "id": "pro.18.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Aqua profunda verba ex ore viri, et torrens redundans fons sapientiae."
+    },
+    {
+      "id": "pro.18.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Accipere personam impii non est bonum, ut declines a veritate judicii."
+    },
+    {
+      "id": "pro.18.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Labia stulti miscent se rixis, et os ejus jurgia provocat."
+    },
+    {
+      "id": "pro.18.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Os stulti contritio ejus, et labia ipsius ruina animae ejus."
+    },
+    {
+      "id": "pro.18.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Verba bilinguis quasi simplicia, et ipsa perveniunt usque ad interiora ventris. Pigrum dejicit timor; animae autem effeminatorum esurient."
+    },
+    {
+      "id": "pro.18.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui mollis et dissolutus est in opere suo frater est sua opera dissipantis."
+    },
+    {
+      "id": "pro.18.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Turris fortissima nomen Domini; ad ipsum currit justus, et exaltabitur."
+    },
+    {
+      "id": "pro.18.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Substantia divitis urbs roboris ejus, et quasi murus validus circumdans eum."
+    },
+    {
+      "id": "pro.18.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Antequam conteratur, exaltatur cor hominis, et antequam glorificetur, humiliatur."
+    },
+    {
+      "id": "pro.18.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qui prius respondet quam audiat, stultum se esse demonstrat, et confusione dignum."
+    },
+    {
+      "id": "pro.18.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Spiritus viri sustentat imbecillitatem suam; spiritum vero ad irascendum facilem quis poterit sustinere?"
+    },
+    {
+      "id": "pro.18.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Cor prudens possidebit scientiam, et auris sapientium quaerit doctrinam."
+    },
+    {
+      "id": "pro.18.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Donum hominis dilatat viam ejus, et ante principes spatium ei facit."
+    },
+    {
+      "id": "pro.18.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Justus prior est accusator sui: venit amicus ejus, et investigabit eum."
+    },
+    {
+      "id": "pro.18.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Contradictiones comprimit sors, et inter potentes quoque dijudicat."
+    },
+    {
+      "id": "pro.18.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Frater qui adjuvatur a fratre quasi civitas firma, et judicia quasi vectes urbium."
+    },
+    {
+      "id": "pro.18.20",
+      "type": "verse",
+      "num": 20,
+      "text": "De fructu oris viri replebitur venter ejus, et genimina labiorum ipsius saturabunt eum."
+    },
+    {
+      "id": "pro.18.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mors et vita in manu linguae; qui diligunt eam comedent fructus ejus."
+    },
+    {
+      "id": "pro.18.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Qui invenit mulierem bonam invenit bonum, et hauriet jucunditatem a Domino. Qui expellit mulierem bonam expellit bonum; qui autem tenet adulteram stultus est et impius."
+    },
+    {
+      "id": "pro.18.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Cum obsecrationibus loquetur pauper, et dives effabitur rigide."
+    },
+    {
+      "id": "pro.18.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Vir amabilis ad societatem magis amicus erit quam frater."
+    },
+    {
+      "id": "pro.19",
+      "type": "chapter",
+      "text": "Chapitre 19"
+    },
+    {
+      "id": "pro.19.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Melior est pauper qui ambulat in simplicitate sua quam dives torquens labia sua, et insipiens."
+    },
+    {
+      "id": "pro.19.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ubi non est scientia animae, non est bonum, et qui festinus est pedibus offendet."
+    },
+    {
+      "id": "pro.19.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Stultitia hominis supplantat gressus ejus, et contra Deum fervet animo suo."
+    },
+    {
+      "id": "pro.19.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Divitiae addunt amicos plurimos; a paupere autem et hi quos habuit separantur."
+    },
+    {
+      "id": "pro.19.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Testis falsus non erit impunitus, et qui mendacia loquitur non effugiet."
+    },
+    {
+      "id": "pro.19.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Multi colunt personam potentis, et amici sunt dona tribuentis."
+    },
+    {
+      "id": "pro.19.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Fratres hominis pauperis oderunt eum; insuper et amici procul recesserunt ab eo. Qui tantum verba sectatur nihil habebit;"
+    },
+    {
+      "id": "pro.19.8",
+      "type": "verse",
+      "num": 8,
+      "text": "qui autem possessor est mentis diligit animam suam, et custos prudentiae inveniet bona."
+    },
+    {
+      "id": "pro.19.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Falsus testis non erit impunitus, et qui loquitur mendacia peribit."
+    },
+    {
+      "id": "pro.19.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Non decent stultum deliciae, nec servum dominari principibus."
+    },
+    {
+      "id": "pro.19.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Doctrina viri per patientiam noscitur, et gloria ejus est iniqua praetergredi."
+    },
+    {
+      "id": "pro.19.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Sicut fremitus leonis, ita et regis ira, et sicut ros super herbam, ita et hilaritas ejus."
+    },
+    {
+      "id": "pro.19.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Dolor patris filius stultus, et tecta jugiter perstillantia litigiosa mulier."
+    },
+    {
+      "id": "pro.19.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Domus et divitiae dantur a parentibus; a Domino autem proprie uxor prudens."
+    },
+    {
+      "id": "pro.19.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Pigredo immittit soporem, et anima dissoluta esuriet."
+    },
+    {
+      "id": "pro.19.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Qui custodit mandatum custodit animam suam; qui autem negligit viam suam mortificabitur."
+    },
+    {
+      "id": "pro.19.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Foeneratur Domino qui miseretur pauperis, et vicissitudinem suam reddet ei."
+    },
+    {
+      "id": "pro.19.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Erudi filium tuum; ne desperes: ad interfectionem autem ejus ne ponas animam tuam."
+    },
+    {
+      "id": "pro.19.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Qui impatiens est sustinebit damnum, et cum rapuerit, aliud apponet."
+    },
+    {
+      "id": "pro.19.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Audi consilium, et suscipe disciplinam, ut sis sapiens in novissimis tuis."
+    },
+    {
+      "id": "pro.19.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Multae cogitationes in corde viri; voluntas autem Domini permanebit."
+    },
+    {
+      "id": "pro.19.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Homo indigens misericors est, et melior est pauper quam vir mendax."
+    },
+    {
+      "id": "pro.19.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Timor Domini ad vitam, et in plenitudine commorabitur absque visitatione pessima."
+    },
+    {
+      "id": "pro.19.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Abscondit piger manum suam sub ascella, nec ad os suum applicat eam."
+    },
+    {
+      "id": "pro.19.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Pestilente flagellato stultus sapientior erit; si autem corripueris sapientem, intelliget disciplinam."
+    },
+    {
+      "id": "pro.19.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Qui affligit patrem, et fugat matrem, ignominiosus est et infelix."
+    },
+    {
+      "id": "pro.19.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Non cesses, fili, audire doctrinam, nec ignores sermones scientiae."
+    },
+    {
+      "id": "pro.19.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Testis iniquus deridet judicium, et os impiorum devorat iniquitatem."
+    },
+    {
+      "id": "pro.19.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Parata sunt derisoribus judicia, et mallei percutientes stultorum corporibus."
+    },
+    {
+      "id": "pro.20",
+      "type": "chapter",
+      "text": "Chapitre 20"
+    },
+    {
+      "id": "pro.20.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Luxuriosa res vinum, et tumultuosa ebrietas: quicumque his delectatur non erit sapiens."
+    },
+    {
+      "id": "pro.20.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Sicut rugitus leonis, ita et terror regis: qui provocat eum peccat in animam suam."
+    },
+    {
+      "id": "pro.20.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Honor est homini qui separat se a contentionibus; omnes autem stulti miscentur contumeliis."
+    },
+    {
+      "id": "pro.20.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Propter frigus piger arare noluit; mendicabit ergo aestate, et non dabitur illi."
+    },
+    {
+      "id": "pro.20.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Sicut aqua profunda, sic consilium in corde viri; sed homo sapiens exhauriet illud."
+    },
+    {
+      "id": "pro.20.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Multi homines misericordes vocantur; virum autem fidelem quis inveniet?"
+    },
+    {
+      "id": "pro.20.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Justus qui ambulat in simplicitate sua beatos post se filios derelinquet."
+    },
+    {
+      "id": "pro.20.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Rex qui sedet in solio judicii dissipat omne malum intuitu suo."
+    },
+    {
+      "id": "pro.20.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quis potest dicere: Mundum est cor meum; purus sum a peccato?"
+    },
+    {
+      "id": "pro.20.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Pondus et pondus, mensura et mensura: utrumque abominabile est apud Deum."
+    },
+    {
+      "id": "pro.20.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ex studiis suis intelligitur puer, si munda et recta sint opera ejus."
+    },
+    {
+      "id": "pro.20.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Aurem audientem, et oculum videntem: Dominus fecit utrumque."
+    },
+    {
+      "id": "pro.20.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Noli diligere somnum, ne te egestas opprimat: aperi oculos tuos, et saturare panibus."
+    },
+    {
+      "id": "pro.20.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Malum est, malum est, dicit omnis emptor; et cum recesserit, tunc gloriabitur."
+    },
+    {
+      "id": "pro.20.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Est aurum et multitudo gemmarum, et vas pretiosum labia scientiae."
+    },
+    {
+      "id": "pro.20.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tolle vestimentum ejus qui fidejussor extitit alieni, et pro extraneis aufer pignus ab eo."
+    },
+    {
+      "id": "pro.20.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Suavis est homini panis mendacii, et postea implebitur os ejus calculo."
+    },
+    {
+      "id": "pro.20.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Cogitationes consiliis roborantur, et gubernaculis tractanda sunt bella."
+    },
+    {
+      "id": "pro.20.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ei qui revelat mysteria, et ambulat fraudulenter, et dilatat labia sua, ne commiscearis."
+    },
+    {
+      "id": "pro.20.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Qui maledicit patri suo et matri, extinguetur lucerna ejus in mediis tenebris:"
+    },
+    {
+      "id": "pro.20.21",
+      "type": "verse",
+      "num": 21,
+      "text": "haereditas ad quam festinatur in principio, in novissimo benedictione carebit."
+    },
+    {
+      "id": "pro.20.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Ne dicas: Reddam malum: exspecta Dominum, et liberabit te."
+    },
+    {
+      "id": "pro.20.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Abominatio est apud Dominum pondus et pondus; statera dolosa non est bona."
+    },
+    {
+      "id": "pro.20.24",
+      "type": "verse",
+      "num": 24,
+      "text": "A Domino diriguntur gressus viri: quis autem hominum intelligere potest viam suam?"
+    },
+    {
+      "id": "pro.20.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Ruina est homini devorare sanctos, et post vota retractare."
+    },
+    {
+      "id": "pro.20.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Dissipat impios rex sapiens, et incurvat super eos fornicem."
+    },
+    {
+      "id": "pro.20.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Lucerna Domini spiraculum hominis, quae investigat omnia secreta ventris."
+    },
+    {
+      "id": "pro.20.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Misericordia et veritas custodiunt regem, et roboratur clementia thronus ejus."
+    },
+    {
+      "id": "pro.20.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Exsultatio juvenum fortitudo eorum, et dignitas senum canities."
+    },
+    {
+      "id": "pro.20.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Livor vulneris absterget mala, et plagae in secretioribus ventris."
+    },
+    {
+      "id": "pro.21",
+      "type": "chapter",
+      "text": "Chapitre 21"
+    },
+    {
+      "id": "pro.21.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sicut divisiones aquarum, ita cor regis in manu Domini: quocumque voluerit, inclinabit illud."
+    },
+    {
+      "id": "pro.21.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Omnis via viri recta sibi videtur: appendit autem corda Dominus."
+    },
+    {
+      "id": "pro.21.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Facere misericordiam et judicium magis placet Domino quam victimae."
+    },
+    {
+      "id": "pro.21.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Exaltatio oculorum est dilatatio cordis; lucerna impiorum peccatum."
+    },
+    {
+      "id": "pro.21.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cogitationes robusti semper in abundantia; omnis autem piger semper in egestate est."
+    },
+    {
+      "id": "pro.21.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Qui congregat thesauros lingua mendacii vanus et excors est, et impingetur ad laqueos mortis."
+    },
+    {
+      "id": "pro.21.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Rapinae impiorum detrahent eos, quia noluerunt facere judicium."
+    },
+    {
+      "id": "pro.21.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Perversa via viri aliena est; qui autem mundus est, rectum opus ejus."
+    },
+    {
+      "id": "pro.21.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Melius est sedere in angulo domatis, quam cum muliere litigiosa, et in domo communi."
+    },
+    {
+      "id": "pro.21.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Anima impii desiderat malum: non miserebitur proximo suo."
+    },
+    {
+      "id": "pro.21.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mulctato pestilente, sapientior erit parvulus, et si sectetur sapientem, sumet scientiam."
+    },
+    {
+      "id": "pro.21.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Excogitat justus de domo impii, ut detrahat impios a malo."
+    },
+    {
+      "id": "pro.21.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qui obturat aurem suam ad clamorem pauperis, et ipse clamabit, et non exaudietur."
+    },
+    {
+      "id": "pro.21.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Munus absconditum extinguit iras, et donum in sinu indignationem maximam."
+    },
+    {
+      "id": "pro.21.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Gaudium justo est facere judicium, et pavor operantibus iniquitatem."
+    },
+    {
+      "id": "pro.21.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Vir qui erraverit a via doctrinae in coetu gigantum commorabitur."
+    },
+    {
+      "id": "pro.21.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Qui diligit epulas in egestate erit; qui amat vinum et pinguia non ditabitur."
+    },
+    {
+      "id": "pro.21.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Pro justo datur impius, et pro rectis iniquus."
+    },
+    {
+      "id": "pro.21.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Melius est habitare in terra deserta quam cum muliere rixosa et iracunda."
+    },
+    {
+      "id": "pro.21.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Thesaurus desiderabilis, et oleum in habitaculo justi: et imprudens homo dissipabit illud."
+    },
+    {
+      "id": "pro.21.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Qui sequitur justitiam et misericordiam inveniet vitam, justitiam, et gloriam."
+    },
+    {
+      "id": "pro.21.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Civitatem fortium ascendit sapiens, et destruxit robur fiduciae ejus."
+    },
+    {
+      "id": "pro.21.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Qui custodit os suum et linguam suam custodit ab angustiis animam suam."
+    },
+    {
+      "id": "pro.21.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Superbus et arrogans vocatur indoctus, qui in ira operatur superbiam."
+    },
+    {
+      "id": "pro.21.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Desideria occidunt pigrum: noluerunt enim quidquam manus ejus operari."
+    },
+    {
+      "id": "pro.21.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Tota die concupiscit et desiderat; qui autem justus est, tribuet, et non cessabit."
+    },
+    {
+      "id": "pro.21.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Hostiae impiorum abominabiles, quia offeruntur ex scelere."
+    },
+    {
+      "id": "pro.21.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Testis mendax peribit; vir obediens loquetur victoriam."
+    },
+    {
+      "id": "pro.21.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Vir impius procaciter obfirmat vultum suum; qui autem rectus est corrigit viam suam."
+    },
+    {
+      "id": "pro.21.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Non est sapientia, non est prudentia, non est consilium contra Dominum."
+    },
+    {
+      "id": "pro.21.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Equus paratur ad diem belli; Dominus autem salutem tribuit."
+    },
+    {
+      "id": "pro.22",
+      "type": "chapter",
+      "text": "Chapitre 22"
+    },
+    {
+      "id": "pro.22.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Melius est nomen bonum quam divitiae multae; super argentum et aurum gratia bona."
+    },
+    {
+      "id": "pro.22.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Dives et pauper obviaverunt sibi: utriusque operator est Dominus."
+    },
+    {
+      "id": "pro.22.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Callidus vidit malum, et abscondit se; innocens pertransiit, et afflictus est damno."
+    },
+    {
+      "id": "pro.22.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Finis modestiae timor Domini, divitiae, et gloria, et vita."
+    },
+    {
+      "id": "pro.22.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Arma et gladii in via perversi; custos autem animae suae longe recedit ab eis."
+    },
+    {
+      "id": "pro.22.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Proverbium est: adolescens juxta viam suam; etiam cum senuerit, non recedet ab ea."
+    },
+    {
+      "id": "pro.22.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dives pauperibus imperat, et qui accipit mutuum servus est foenerantis."
+    },
+    {
+      "id": "pro.22.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Qui seminat iniquitatem metet mala, et virga irae suae consummabitur."
+    },
+    {
+      "id": "pro.22.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui pronus est ad misericordiam benedicetur: de panibus enim suis dedit pauperi. Victoriam et honorem acquiret qui dat munera; animam autem aufert accipientium."
+    },
+    {
+      "id": "pro.22.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ejice derisorem, et exibit cum eo jurgium, cessabuntque causae et contumeliae."
+    },
+    {
+      "id": "pro.22.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Qui diligit cordis munditiam, propter gratiam labiorum suorum habebit amicum regem."
+    },
+    {
+      "id": "pro.22.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Oculi Domini custodiunt scientiam, et supplantantur verba iniqui."
+    },
+    {
+      "id": "pro.22.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Dicit piger: Leo est foris; in medio platearum occidendus sum."
+    },
+    {
+      "id": "pro.22.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Fovea profunda os alienae: cui iratus est Dominus, incidet in eam."
+    },
+    {
+      "id": "pro.22.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Stultitia colligata est in corde pueri, et virga disciplinae fugabit eam."
+    },
+    {
+      "id": "pro.22.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Qui calumniatur pauperem ut augeat divitias suas, dabit ipse ditiori, et egebit."
+    },
+    {
+      "id": "pro.22.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Inclina aurem tuam, et audi verba sapientium: appone autem cor ad doctrinam meam,"
+    },
+    {
+      "id": "pro.22.18",
+      "type": "verse",
+      "num": 18,
+      "text": "quae pulchra erit tibi cum servaveris eam in ventre tuo, et redundabit in labiis tuis:"
+    },
+    {
+      "id": "pro.22.19",
+      "type": "verse",
+      "num": 19,
+      "text": "ut sit in Domino fiducia tua, unde et ostendi eam tibi hodie."
+    },
+    {
+      "id": "pro.22.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ecce descripsi eam tibi tripliciter, in cogitationibus et scientia:"
+    },
+    {
+      "id": "pro.22.21",
+      "type": "verse",
+      "num": 21,
+      "text": "ut ostenderem tibi firmitatem et eloquia veritatis, respondere ex his illis qui miserunt te."
+    },
+    {
+      "id": "pro.22.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Non facias violentiam pauperi quia pauper est, neque conteras egenum in porta:"
+    },
+    {
+      "id": "pro.22.23",
+      "type": "verse",
+      "num": 23,
+      "text": "quia judicabit Dominus causam ejus, et configet eos qui confixerunt animam ejus."
+    },
+    {
+      "id": "pro.22.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Noli esse amicus homini iracundo, neque ambules cum viro furioso:"
+    },
+    {
+      "id": "pro.22.25",
+      "type": "verse",
+      "num": 25,
+      "text": "ne forte discas semitas ejus, et sumas scandalum animae tuae."
+    },
+    {
+      "id": "pro.22.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Noli esse cum his qui defigunt manus suas, et qui vades se offerunt pro debitis:"
+    },
+    {
+      "id": "pro.22.27",
+      "type": "verse",
+      "num": 27,
+      "text": "si enim non habes unde restituas, quid causae est ut tollat operimentum de cubili tuo?"
+    },
+    {
+      "id": "pro.22.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Ne transgrediaris terminos antiquos, quos posuerunt patres tui."
+    },
+    {
+      "id": "pro.22.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Vidisti virum velocem in opere suo? coram regibus stabit, nec erit ante ignobiles."
+    },
+    {
+      "id": "pro.23",
+      "type": "chapter",
+      "text": "Chapitre 23"
+    },
+    {
+      "id": "pro.23.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quando sederis ut comedas cum principe, diligenter attende quae apposita sunt ante faciem tuam."
+    },
+    {
+      "id": "pro.23.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et statue cultrum in gutture tuo: si tamen habes in potestate animam tuam."
+    },
+    {
+      "id": "pro.23.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ne desideres de cibis ejus, in quo est panis mendacii."
+    },
+    {
+      "id": "pro.23.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Noli laborare ut diteris, sed prudentiae tuae pone modum."
+    },
+    {
+      "id": "pro.23.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ne erigas oculos tuos ad opes quas non potes habere, quia facient sibi pennas quasi aquilae, et volabunt in caelum."
+    },
+    {
+      "id": "pro.23.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ne comedas cum homine invido, et ne desideres cibos ejus:"
+    },
+    {
+      "id": "pro.23.7",
+      "type": "verse",
+      "num": 7,
+      "text": "quoniam in similitudinem arioli et conjectoris aestimat quod ignorat. Comede et bibe, dicet tibi; et mens ejus non est tecum."
+    },
+    {
+      "id": "pro.23.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cibos quos comederas evomes, et perdes pulchros sermones tuos."
+    },
+    {
+      "id": "pro.23.9",
+      "type": "verse",
+      "num": 9,
+      "text": "In auribus insipientium ne loquaris, qui despicient doctrinam eloquii tui."
+    },
+    {
+      "id": "pro.23.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ne attingas parvulorum terminos, et agrum pupillorum ne introëas:"
+    },
+    {
+      "id": "pro.23.11",
+      "type": "verse",
+      "num": 11,
+      "text": "propinquus enim illorum fortis est, et ipse judicabit contra te causam illorum."
+    },
+    {
+      "id": "pro.23.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ingrediatur ad doctrinam cor tuum, et aures tuae ad verba scientiae."
+    },
+    {
+      "id": "pro.23.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Noli subtrahere a puero disciplinam: si enim percusseris eum virga, non morietur."
+    },
+    {
+      "id": "pro.23.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tu virga percuties eum, et animam ejus de inferno liberabis."
+    },
+    {
+      "id": "pro.23.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Fili mi, si sapiens fuerit animus tuus, gaudebit tecum cor meum:"
+    },
+    {
+      "id": "pro.23.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et exsultabunt renes mei, cum locuta fuerint rectum labia tua."
+    },
+    {
+      "id": "pro.23.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Non aemuletur cor tuum peccatores, sed in timore Domini esto tota die:"
+    },
+    {
+      "id": "pro.23.18",
+      "type": "verse",
+      "num": 18,
+      "text": "quia habebis spem in novissimo, et praestolatio tua non auferetur."
+    },
+    {
+      "id": "pro.23.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Audi, fili mi, et esto sapiens, et dirige in via animum tuum."
+    },
+    {
+      "id": "pro.23.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Noli esse in conviviis potatorum, nec in comessationibus eorum qui carnes ad vescendum conferunt:"
+    },
+    {
+      "id": "pro.23.21",
+      "type": "verse",
+      "num": 21,
+      "text": "quia vacantes potibus et dantes symbola consumentur, et vestietur pannis dormitatio."
+    },
+    {
+      "id": "pro.23.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Audi patrem tuum, qui genuit te, et ne contemnas cum senuerit mater tua."
+    },
+    {
+      "id": "pro.23.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Veritatem eme, et noli vendere sapientiam, et doctrinam, et intelligentiam."
+    },
+    {
+      "id": "pro.23.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Exsultat gaudio pater justi; qui sapientem genuit, laetabitur in eo."
+    },
+    {
+      "id": "pro.23.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Gaudeat pater tuus et mater tua, et exsultet quae genuit te."
+    },
+    {
+      "id": "pro.23.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Praebe, fili mi, cor tuum mihi, et oculi tui vias meas custodiant."
+    },
+    {
+      "id": "pro.23.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Fovea enim profunda est meretrix, et puteus angustus aliena."
+    },
+    {
+      "id": "pro.23.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Insidiatur in via quasi latro, et quos incautos viderit, interficiet."
+    },
+    {
+      "id": "pro.23.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Cui vae? cujus patri vae? cui rixae? cui foveae? cui sine causa vulnera? cui suffusio oculorum?"
+    },
+    {
+      "id": "pro.23.30",
+      "type": "verse",
+      "num": 30,
+      "text": "nonne his qui commorantur in vino, et student calicibus epotandis?"
+    },
+    {
+      "id": "pro.23.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Ne intuearis vinum quando flavescit, cum splenduerit in vitro color ejus: ingreditur blande,"
+    },
+    {
+      "id": "pro.23.32",
+      "type": "verse",
+      "num": 32,
+      "text": "sed in novissimo mordebit ut coluber, et sicut regulus venena diffundet."
+    },
+    {
+      "id": "pro.23.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Oculi tui videbunt extraneas, et cor tuum loquetur perversa."
+    },
+    {
+      "id": "pro.23.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Et eris sicut dormiens in medio mari, et quasi sopitus gubernator, amisso clavo."
+    },
+    {
+      "id": "pro.23.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Et dices: Verberaverunt me, sed non dolui; traxerunt me, et ego non sensi. Quando evigilabo, et rursus vina reperiam?"
+    },
+    {
+      "id": "pro.24",
+      "type": "chapter",
+      "text": "Chapitre 24"
+    },
+    {
+      "id": "pro.24.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ne aemuleris viros malos, nec desideres esse cum eis:"
+    },
+    {
+      "id": "pro.24.2",
+      "type": "verse",
+      "num": 2,
+      "text": "quia rapinas meditatur mens eorum, et fraudes labia eorum loquuntur."
+    },
+    {
+      "id": "pro.24.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sapientia aedificabitur domus, et prudentia roborabitur."
+    },
+    {
+      "id": "pro.24.4",
+      "type": "verse",
+      "num": 4,
+      "text": "In doctrina replebuntur cellaria, universa substantia pretiosa et pulcherrima."
+    },
+    {
+      "id": "pro.24.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Vir sapiens fortis est, et vir doctus robustus et validus:"
+    },
+    {
+      "id": "pro.24.6",
+      "type": "verse",
+      "num": 6,
+      "text": "quia cum dispositione initur bellum, et erit salus ubi multa consilia sunt."
+    },
+    {
+      "id": "pro.24.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Excelsa stulto sapientia; in porta non aperiet os suum."
+    },
+    {
+      "id": "pro.24.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Qui cogitat mala facere stultus vocabitur:"
+    },
+    {
+      "id": "pro.24.9",
+      "type": "verse",
+      "num": 9,
+      "text": "cogitatio stulti peccatum est, et abominatio hominum detractor."
+    },
+    {
+      "id": "pro.24.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Si desperaveris lassus in die angustiae, imminuetur fortitudo tua."
+    },
+    {
+      "id": "pro.24.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Erue eos qui ducuntur ad mortem, et qui trahuntur ad interitum, liberare ne cesses."
+    },
+    {
+      "id": "pro.24.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Si dixeris: Vires non suppetunt; qui inspector est cordis ipse intelligit: et servatorem animae tuae nihil fallit, reddetque homini juxta opera sua."
+    },
+    {
+      "id": "pro.24.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Comede, fili mi, mel, quia bonum est, et favum dulcissimum gutturi tuo."
+    },
+    {
+      "id": "pro.24.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Sic et doctrina sapientiae animae tuae: quam cum inveneris, habebis in novissimis spem, et spes tua non peribit."
+    },
+    {
+      "id": "pro.24.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ne insidieris, et quaeras impietatem in domo justi, neque vastes requiem ejus."
+    },
+    {
+      "id": "pro.24.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Septies enim cadet justus, et resurget: impii autem corruent in malum."
+    },
+    {
+      "id": "pro.24.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Cum ceciderit inimicus tuus ne gaudeas, et in ruina ejus ne exsultet cor tuum:"
+    },
+    {
+      "id": "pro.24.18",
+      "type": "verse",
+      "num": 18,
+      "text": "ne forte videat Dominus, et displiceat ei, et auferat ab eo iram suam."
+    },
+    {
+      "id": "pro.24.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ne contendas cum pessimis, nec aemuleris impios:"
+    },
+    {
+      "id": "pro.24.20",
+      "type": "verse",
+      "num": 20,
+      "text": "quoniam non habent futurorum spem mali, et lucerna impiorum extinguetur."
+    },
+    {
+      "id": "pro.24.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Time Dominum, fili mi, et regem, et cum detractoribus non commiscearis:"
+    },
+    {
+      "id": "pro.24.22",
+      "type": "verse",
+      "num": 22,
+      "text": "quoniam repente consurget perditio eorum, et ruinam utriusque quis novit?"
+    },
+    {
+      "id": "pro.24.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Haec quoque sapientibus. Cognoscere personam in judicio non est bonum."
+    },
+    {
+      "id": "pro.24.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Qui dicunt impio: Justus es: maledicent eis populi, et detestabuntur eos tribus."
+    },
+    {
+      "id": "pro.24.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Qui arguunt eum laudabuntur, et super ipsos veniet benedictio."
+    },
+    {
+      "id": "pro.24.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Labia deosculabitur qui recta verba respondet."
+    },
+    {
+      "id": "pro.24.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Praepara foris opus tuum, et diligenter exerce agrum tuum, ut postea aedifices domum tuam."
+    },
+    {
+      "id": "pro.24.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Ne sis testis frustra contra proximum tuum, nec lactes quemquam labiis tuis."
+    },
+    {
+      "id": "pro.24.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Ne dicas: Quomodo fecit mihi, sic faciam ei; reddam unicuique secundum opus suum."
+    },
+    {
+      "id": "pro.24.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Per agrum hominis pigri transivi, et per vineam viri stulti:"
+    },
+    {
+      "id": "pro.24.31",
+      "type": "verse",
+      "num": 31,
+      "text": "et ecce totum repleverant urticae, et operuerant superficiem ejus spinae, et maceria lapidum destructa erat."
+    },
+    {
+      "id": "pro.24.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Quod cum vidissem, posui in corde meo, et exemplo didici disciplinam."
+    },
+    {
+      "id": "pro.24.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Parum, inquam, dormies, modicum dormitabis; pauxillum manus conseres ut quiescas:"
+    },
+    {
+      "id": "pro.24.34",
+      "type": "verse",
+      "num": 34,
+      "text": "et veniet tibi quasi cursor egestas, et mendicitas quasi vir armatus."
+    },
+    {
+      "id": "pro.25",
+      "type": "chapter",
+      "text": "Chapitre 25"
+    },
+    {
+      "id": "pro.25.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Hae quoque parabolae Salomonis, quas transtulerunt viri Ezechiae regis Juda."
+    },
+    {
+      "id": "pro.25.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Gloria Dei est celare verbum, et gloria regum investigare sermonem."
+    },
+    {
+      "id": "pro.25.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Caelum sursum, et terra deorsum, et cor regum inscrutabile."
+    },
+    {
+      "id": "pro.25.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Aufer rubiginem de argento, et egredietur vas purissimum."
+    },
+    {
+      "id": "pro.25.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Aufer impietatem de vultu regis, et firmabitur justitia thronus ejus."
+    },
+    {
+      "id": "pro.25.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ne gloriosus appareas coram rege, et in loco magnorum ne steteris."
+    },
+    {
+      "id": "pro.25.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Melius est enim ut dicatur tibi: Ascende huc, quam ut humilieris coram principe."
+    },
+    {
+      "id": "pro.25.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Quae viderunt oculi tui ne proferas in jurgio cito, ne postea emendare non possis, cum dehonestaveris amicum tuum."
+    },
+    {
+      "id": "pro.25.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Causam tuam tracta cum amico tuo, et secretum extraneo ne reveles:"
+    },
+    {
+      "id": "pro.25.10",
+      "type": "verse",
+      "num": 10,
+      "text": "ne forte insultet tibi cum audierit, et exprobrare non cesset. Gratia et amicitia liberant: quas tibi serva, ne exprobrabilis fias."
+    },
+    {
+      "id": "pro.25.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mala aurea in lectis argenteis, qui loquitur verbum in tempore suo."
+    },
+    {
+      "id": "pro.25.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Inauris aurea, et margaritum fulgens, qui arguit sapientem et aurem obedientem."
+    },
+    {
+      "id": "pro.25.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Sicut frigus nivis in die messis, ita legatus fidelis ei qui misit eum: animam ipsius requiescere facit."
+    },
+    {
+      "id": "pro.25.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Nubes, et ventus, et pluviae non sequentes, vir gloriosus et promissa non complens."
+    },
+    {
+      "id": "pro.25.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Patientia lenietur princeps, et lingua mollis confringet duritiam."
+    },
+    {
+      "id": "pro.25.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mel invenisti: comede quod sufficit tibi, ne forte satiatus evomas illud."
+    },
+    {
+      "id": "pro.25.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Subtrahe pedem tuum de domo proximi tui, nequando satiatus oderit te."
+    },
+    {
+      "id": "pro.25.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Jaculum, et gladius, et sagitta acuta, homo qui loquitur contra proximum suum falsum testimonium."
+    },
+    {
+      "id": "pro.25.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Dens putridus, et pes lassus, qui sperat super infideli in die angustiae,"
+    },
+    {
+      "id": "pro.25.20",
+      "type": "verse",
+      "num": 20,
+      "text": "et amittit pallium in die frigoris. Acetum in nitro, qui cantat carmina cordi pessimo. Sicut tinea vestimento, et vermis ligno, ita tristitia viri nocet cordi."
+    },
+    {
+      "id": "pro.25.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Si esurierit inimicus tuus, ciba illum; si sitierit, da ei aquam bibere:"
+    },
+    {
+      "id": "pro.25.22",
+      "type": "verse",
+      "num": 22,
+      "text": "prunas enim congregabis super caput ejus, et Dominus reddet tibi."
+    },
+    {
+      "id": "pro.25.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ventus aquilo dissipat pluvias, et facies tristis linguam detrahentem."
+    },
+    {
+      "id": "pro.25.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Melius est sedere in angulo domatis quam cum muliere litigiosa et in domo communi."
+    },
+    {
+      "id": "pro.25.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Aqua frigida animae sitienti, et nuntius bonus de terra longinqua."
+    },
+    {
+      "id": "pro.25.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Fons turbatus pede et vena corrupta, justus cadens coram impio."
+    },
+    {
+      "id": "pro.25.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Sicut qui mel multum comedit non est ei bonum, sic qui scrutator est majestatis opprimetur a gloria."
+    },
+    {
+      "id": "pro.25.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Sicut urbs patens et absque murorum ambitu, ita vir qui non potest in loquendo cohibere spiritum suum."
+    },
+    {
+      "id": "pro.26",
+      "type": "chapter",
+      "text": "Chapitre 26"
+    },
+    {
+      "id": "pro.26.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quomodo nix in aestate, et pluviae in messe, sic indecens est stulto gloria."
+    },
+    {
+      "id": "pro.26.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Sicut avis ad alia transvolans, et passer quolibet vadens, sic maledictum frustra prolatum in quempiam superveniet."
+    },
+    {
+      "id": "pro.26.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Flagellum equo, et camus asino, et virga in dorso imprudentium."
+    },
+    {
+      "id": "pro.26.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ne respondeas stulto juxta stultitiam suam, ne efficiaris ei similis."
+    },
+    {
+      "id": "pro.26.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Responde stulto juxta stultitiam suam, ne sibi sapiens esse videatur."
+    },
+    {
+      "id": "pro.26.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Claudus pedibus, et iniquitatem bibens, qui mittit verba per nuntium stultum."
+    },
+    {
+      "id": "pro.26.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quomodo pulchras frustra habet claudus tibias, sic indecens est in ore stultorum parabola."
+    },
+    {
+      "id": "pro.26.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sicut qui mittit lapidem in acervum Mercurii, ita qui tribuit insipienti honorem."
+    },
+    {
+      "id": "pro.26.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quomodo si spina nascatur in manu temulenti, sic parabola in ore stultorum."
+    },
+    {
+      "id": "pro.26.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Judicium determinat causas, et qui imponit stulto silentium iras mitigat."
+    },
+    {
+      "id": "pro.26.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Sicut canis qui revertitur ad vomitum suum, sic imprudens qui iterat stultitiam suam."
+    },
+    {
+      "id": "pro.26.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Vidisti hominem sapientem sibi videri? magis illo spem habebit insipiens."
+    },
+    {
+      "id": "pro.26.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Dicit piger: Leo est in via, et leaena in itineribus."
+    },
+    {
+      "id": "pro.26.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Sicut ostium vertitur in cardine suo, ita piger in lectulo suo."
+    },
+    {
+      "id": "pro.26.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Abscondit piger manum sub ascella sua, et laborat si ad os suum eam converterit."
+    },
+    {
+      "id": "pro.26.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Sapientior sibi piger videtur septem viris loquentibus sententias."
+    },
+    {
+      "id": "pro.26.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Sicut qui apprehendit auribus canem, sic qui transit impatiens et commiscetur rixae alterius."
+    },
+    {
+      "id": "pro.26.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sicut noxius est qui mittit sagittas et lanceas in mortem,"
+    },
+    {
+      "id": "pro.26.19",
+      "type": "verse",
+      "num": 19,
+      "text": "ita vir fraudulenter nocet amico suo, et cum fuerit deprehensus dicit: Ludens feci."
+    },
+    {
+      "id": "pro.26.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Cum defecerint ligna extinguetur ignis, et susurrone subtracto, jurgia conquiescent."
+    },
+    {
+      "id": "pro.26.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Sicut carbones ad prunas, et ligna ad ignem, sic homo iracundus suscitat rixas."
+    },
+    {
+      "id": "pro.26.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Verba susurronis quasi simplicia, et ipsa perveniunt ad intima ventris."
+    },
+    {
+      "id": "pro.26.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quomodo si argento sordido ornare velis vas fictile, sic labia tumentia cum pessimo corde sociata."
+    },
+    {
+      "id": "pro.26.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Labiis suis intelligitur inimicus, cum in corde tractaverit dolos."
+    },
+    {
+      "id": "pro.26.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Quando submiserit vocem suam, ne credideris ei, quoniam septem nequitiae sunt in corde illius."
+    },
+    {
+      "id": "pro.26.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Qui operit odium fraudulenter, revelabitur malitia ejus in consilio."
+    },
+    {
+      "id": "pro.26.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Qui fodit foveam incidet in eam, et qui volvit lapidem revertetur ad eum."
+    },
+    {
+      "id": "pro.26.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Lingua fallax non amat veritatem, et os lubricum operatur ruinas."
+    },
+    {
+      "id": "pro.27",
+      "type": "chapter",
+      "text": "Chapitre 27"
+    },
+    {
+      "id": "pro.27.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ne glorieris in crastinum, ignorans quid superventura pariat dies."
+    },
+    {
+      "id": "pro.27.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Laudet te alienus, et non os tuum; extraneus, et non labia tua."
+    },
+    {
+      "id": "pro.27.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Grave est saxum, et onerosa arena, sed ira stulti utroque gravior."
+    },
+    {
+      "id": "pro.27.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ira non habet misericordiam nec erumpens furor, et impetum concitati ferre quis poterit?"
+    },
+    {
+      "id": "pro.27.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Melior est manifesta correptio quam amor absconditus."
+    },
+    {
+      "id": "pro.27.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Meliora sunt vulnera diligentis quam fraudulenta oscula odientis."
+    },
+    {
+      "id": "pro.27.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Anima saturata calcabit favum, et anima esuriens etiam amarum pro dulci sumet."
+    },
+    {
+      "id": "pro.27.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sicut avis transmigrans de nido suo, sic vir qui derelinquit locum suum."
+    },
+    {
+      "id": "pro.27.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Unguento et variis odoribus delectatur cor, et bonis amici consiliis anima dulcoratur."
+    },
+    {
+      "id": "pro.27.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Amicum tuum et amicum patris tui ne dimiseris, et domum fratris tui ne ingrediaris in die afflictionis tuae. Melior est vicinus juxta quam frater procul."
+    },
+    {
+      "id": "pro.27.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Stude sapientiae, fili mi, et laetifica cor meum, ut possis exprobranti respondere sermonem."
+    },
+    {
+      "id": "pro.27.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Astutus videns malum, absconditus est: parvuli transeuntes sustinuerunt dispendia."
+    },
+    {
+      "id": "pro.27.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tolle vestimentum ejus qui spopondit pro extraneo, et pro alienis aufer ei pignus."
+    },
+    {
+      "id": "pro.27.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Qui benedicit proximo suo voce grandi, de nocte consurgens maledicenti similis erit."
+    },
+    {
+      "id": "pro.27.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Tecta perstillantia in die frigoris et litigiosa mulier comparantur."
+    },
+    {
+      "id": "pro.27.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Qui retinet eam quasi qui ventum teneat, et oleum dexterae suae vocabit."
+    },
+    {
+      "id": "pro.27.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ferrum ferro exacuitur, et homo exacuit faciem amici sui."
+    },
+    {
+      "id": "pro.27.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Qui servat ficum comedet fructus ejus, et qui custos est domini sui glorificabitur."
+    },
+    {
+      "id": "pro.27.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Quomodo in aquis resplendent vultus prospicientium, sic corda hominum manifesta sunt prudentibus."
+    },
+    {
+      "id": "pro.27.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Infernus et perditio numquam implentur: similiter et oculi hominum insatiabiles."
+    },
+    {
+      "id": "pro.27.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Quomodo probatur in conflatorio argentum et in fornace aurum, sic probatur homo ore laudantis. Cor iniqui inquirit mala, cor autem rectum inquirit scientiam."
+    },
+    {
+      "id": "pro.27.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Si contuderis stultum in pila quasi ptisanas feriente desuper pilo, non auferetur ab eo stultitia ejus."
+    },
+    {
+      "id": "pro.27.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Diligenter agnosce vultum pecoris tui, tuosque greges considera:"
+    },
+    {
+      "id": "pro.27.24",
+      "type": "verse",
+      "num": 24,
+      "text": "non enim habebis jugiter potestatem, sed corona tribuetur in generationem et generationem."
+    },
+    {
+      "id": "pro.27.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Aperta sunt prata, et apparuerunt herbae virentes, et collecta sunt foena de montibus."
+    },
+    {
+      "id": "pro.27.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Agni ad vestimentum tuum, et haedi ad agri pretium."
+    },
+    {
+      "id": "pro.27.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Sufficiat tibi lac caprarum in cibos tuos, et in necessaria domus tuae, et ad victum ancillis tuis."
+    },
+    {
+      "id": "pro.28",
+      "type": "chapter",
+      "text": "Chapitre 28"
+    },
+    {
+      "id": "pro.28.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fugit impius nemine persequente; justus autem, quasi leo confidens, absque terrore erit."
+    },
+    {
+      "id": "pro.28.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Propter peccata terrae multi principes ejus; et propter hominis sapientiam, et horum scientiam quae dicuntur, vita ducis longior erit."
+    },
+    {
+      "id": "pro.28.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Vir pauper calumnians pauperes similis est imbri vehementi in quo paratur fames."
+    },
+    {
+      "id": "pro.28.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Qui derelinquunt legem laudant impium; qui custodiunt, succenduntur contra eum."
+    },
+    {
+      "id": "pro.28.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Viri mali non cogitant judicium; qui autem inquirunt Dominum animadvertunt omnia."
+    },
+    {
+      "id": "pro.28.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Melior est pauper ambulans in simplicitate sua quam dives in pravis itineribus."
+    },
+    {
+      "id": "pro.28.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Qui custodit legem filius sapiens est; qui autem comessatores pascit confundit patrem suum."
+    },
+    {
+      "id": "pro.28.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Qui coacervat divitias usuris et foenore, liberali in pauperes congregat eas."
+    },
+    {
+      "id": "pro.28.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui declinat aures suas ne audiat legem, oratio ejus erit execrabilis."
+    },
+    {
+      "id": "pro.28.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Qui decipit justos in via mala, in interitu suo corruet, et simplices possidebunt bona ejus."
+    },
+    {
+      "id": "pro.28.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Sapiens sibi videtur vir dives; pauper autem prudens scrutabitur eum."
+    },
+    {
+      "id": "pro.28.12",
+      "type": "verse",
+      "num": 12,
+      "text": "In exsultatione justorum multa gloria est; regnantibus impiis, ruinae hominum."
+    },
+    {
+      "id": "pro.28.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qui abscondit scelera sua non dirigetur; qui autem confessus fuerit et reliquerit ea, misericordiam consequetur."
+    },
+    {
+      "id": "pro.28.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Beatus homo qui semper est pavidus; qui vero mentis est durae corruet in malum."
+    },
+    {
+      "id": "pro.28.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Leo rugiens et ursus esuriens, princeps impius super populum pauperem."
+    },
+    {
+      "id": "pro.28.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Dux indigens prudentia multos opprimet per calumniam; qui autem odit avaritiam, longi fient dies ejus."
+    },
+    {
+      "id": "pro.28.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Hominem qui calumniatur animae sanguinem, si usque ad lacum fugerit, nemo sustinet."
+    },
+    {
+      "id": "pro.28.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Qui ambulat simpliciter salvus erit; qui perversis graditur viis concidet semel."
+    },
+    {
+      "id": "pro.28.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Qui operatur terram suam satiabitur panibus; qui autem sectatur otium replebitur egestate."
+    },
+    {
+      "id": "pro.28.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Vir fidelis multum laudabitur; qui autem festinat ditari non erit innocens."
+    },
+    {
+      "id": "pro.28.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Qui cognoscit in judicio faciem non bene facit; iste et pro buccella panis deserit veritatem."
+    },
+    {
+      "id": "pro.28.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Vir qui festinat ditari, et aliis invidet, ignorat quod egestas superveniet ei."
+    },
+    {
+      "id": "pro.28.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Qui corripit hominem gratiam postea inveniet apud eum, magis quam ille qui per linguae blandimenta decipit."
+    },
+    {
+      "id": "pro.28.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Qui subtrahit aliquid a patre suo et a matre, et dicit hoc non esse peccatum, particeps homicidae est."
+    },
+    {
+      "id": "pro.28.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Qui se jactat et dilatat, jurgia concitat; qui vero sperat in Domino sanabitur."
+    },
+    {
+      "id": "pro.28.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Qui confidit in corde suo stultus est; qui autem graditur sapienter, ipse salvabitur."
+    },
+    {
+      "id": "pro.28.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Qui dat pauperi non indigebit; qui despicit deprecantem sustinebit penuriam."
+    },
+    {
+      "id": "pro.28.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Cum surrexerint impii, abscondentur homines; cum illi perierint, multiplicabuntur justi."
+    },
+    {
+      "id": "pro.29",
+      "type": "chapter",
+      "text": "Chapitre 29"
+    },
+    {
+      "id": "pro.29.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Viro qui corripientem dura cervice contemnit, repentinus ei superveniet interitus, et eum sanitas non sequetur."
+    },
+    {
+      "id": "pro.29.2",
+      "type": "verse",
+      "num": 2,
+      "text": "In multiplicatione justorum laetabitur vulgus; cum impii sumpserint principatum, gemet populus."
+    },
+    {
+      "id": "pro.29.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Vir qui amat sapientiam laetificat patrem suum; qui autem nutrit scorta perdet substantiam."
+    },
+    {
+      "id": "pro.29.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Rex justus erigit terram; vir avarus destruet eam."
+    },
+    {
+      "id": "pro.29.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Homo qui blandis fictisque sermonibus loquitur amico suo rete expandit gressibus ejus."
+    },
+    {
+      "id": "pro.29.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Peccantem virum iniquum involvet laqueus, et justus laudabit atque gaudebit."
+    },
+    {
+      "id": "pro.29.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Novit justus causam pauperum; impius ignorat scientiam."
+    },
+    {
+      "id": "pro.29.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Homines pestilentes dissipant civitatem; sapientes vero avertunt furorem."
+    },
+    {
+      "id": "pro.29.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Vir sapiens si cum stulto contenderit, sive irascatur, sive rideat, non inveniet requiem."
+    },
+    {
+      "id": "pro.29.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Viri sanguinum oderunt simplicem; justi autem quaerunt animam ejus."
+    },
+    {
+      "id": "pro.29.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Totum spiritum suum profert stultus; sapiens differt, et reservat in posterum."
+    },
+    {
+      "id": "pro.29.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Princeps qui libenter audit verba mendacii, omnes ministros habet impios."
+    },
+    {
+      "id": "pro.29.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Pauper et creditor obviaverunt sibi: utriusque illuminator est Dominus."
+    },
+    {
+      "id": "pro.29.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Rex qui judicat in veritate pauperes, thronus ejus in aeternum firmabitur."
+    },
+    {
+      "id": "pro.29.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Virga atque correptio tribuit sapientiam; puer autem qui dimittitur voluntati suae confundit matrem suam."
+    },
+    {
+      "id": "pro.29.16",
+      "type": "verse",
+      "num": 16,
+      "text": "In multiplicatione impiorum multiplicabuntur scelera, et justi ruinas eorum videbunt."
+    },
+    {
+      "id": "pro.29.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Erudi filium tuum, et refrigerabit te, et dabit delicias animae tuae."
+    },
+    {
+      "id": "pro.29.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Cum prophetia defecerit, dissipabitur populus; qui vero custodit legem beatus est."
+    },
+    {
+      "id": "pro.29.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Servus verbis non potest erudiri, quia quod dicis intelligit, et respondere contemnit."
+    },
+    {
+      "id": "pro.29.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Vidisti hominem velocem ad loquendum? stultitia magis speranda est quam illius correptio."
+    },
+    {
+      "id": "pro.29.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Qui delicate a pueritia nutrit servum suum postea sentiet eum contumacem."
+    },
+    {
+      "id": "pro.29.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Vir iracundus provocat rixas, et qui ad indignandum facilis est erit ad peccandum proclivior."
+    },
+    {
+      "id": "pro.29.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Superbum sequitur humilitas, et humilem spiritu suscipiet gloria."
+    },
+    {
+      "id": "pro.29.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Qui cum fure participat odit animam suam; adjurantem audit, et non indicat."
+    },
+    {
+      "id": "pro.29.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Qui timet hominem cito corruet; qui sperat in Domino sublevabitur."
+    },
+    {
+      "id": "pro.29.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Multi requirunt faciem principis, et judicium a Domino egreditur singulorum."
+    },
+    {
+      "id": "pro.29.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Abominantur justi virum impium, et abominantur impii eos qui in recta sunt via. Verbum custodiens filius extra perditionem erit."
+    },
+    {
+      "id": "pro.30",
+      "type": "chapter",
+      "text": "Chapitre 30"
+    },
+    {
+      "id": "pro.30.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Verba Congregantis, filii Vomentis. Visio quam locutus est vir cum quo est Deus, et qui Deo secum morante confortatus, ait:"
+    },
+    {
+      "id": "pro.30.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Stultissimus sum virorum, et sapientia hominum non est mecum."
+    },
+    {
+      "id": "pro.30.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Non didici sapientiam, et non novi scientiam sanctorum."
+    },
+    {
+      "id": "pro.30.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quis ascendit in caelum, atque descendit? quis continuit spiritum in manibus suis? quis colligavit aquas quasi in vestimento? quis suscitavit omnes terminos terrae? quod nomen est ejus, et quod nomen filii ejus, si nosti?"
+    },
+    {
+      "id": "pro.30.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Omnis sermo Dei ignitus: clypeus est sperantibus in se."
+    },
+    {
+      "id": "pro.30.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ne addas quidquam verbis illius, et arguaris, inveniarisque mendax."
+    },
+    {
+      "id": "pro.30.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Duo rogavi te: ne deneges mihi antequam moriar:"
+    },
+    {
+      "id": "pro.30.8",
+      "type": "verse",
+      "num": 8,
+      "text": "vanitatem et verba mendacia longe fac a me; mendicitatem et divitias ne dederis mihi: tribue tantum victui meo necessaria,"
+    },
+    {
+      "id": "pro.30.9",
+      "type": "verse",
+      "num": 9,
+      "text": "ne forte satiatus illiciar ad negandum, et dicam: Quis est Dominus? aut egestate compulsus, furer, et perjurem nomen Dei mei."
+    },
+    {
+      "id": "pro.30.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ne accuses servum ad dominum suum, ne forte maledicat tibi, et corruas."
+    },
+    {
+      "id": "pro.30.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Generatio quae patri suo maledicit, et quae matri suae non benedicit;"
+    },
+    {
+      "id": "pro.30.12",
+      "type": "verse",
+      "num": 12,
+      "text": "generatio quae sibi munda videtur, et tamen non est lota a sordibus suis;"
+    },
+    {
+      "id": "pro.30.13",
+      "type": "verse",
+      "num": 13,
+      "text": "generatio cujus excelsi sunt oculi, et palpebrae ejus in alta surrectae;"
+    },
+    {
+      "id": "pro.30.14",
+      "type": "verse",
+      "num": 14,
+      "text": "generatio quae pro dentibus gladios habet, et commandit molaribus suis, ut comedat inopes de terra, et pauperes ex hominibus."
+    },
+    {
+      "id": "pro.30.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Sanguisugae duae sunt filiae, dicentes: Affer, affer. Tria sunt insaturabilia, et quartum quod numquam dicit: Sufficit."
+    },
+    {
+      "id": "pro.30.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Infernus, et os vulvae, et terra quae non satiatur aqua: ignis vero numquam dicit: Sufficit."
+    },
+    {
+      "id": "pro.30.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Oculum qui subsannat patrem, et qui despicit partum matris suae, effodiant eum corvi de torrentibus, et comedant eum filii aquilae!"
+    },
+    {
+      "id": "pro.30.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Tria sunt difficilia mihi, et quartum penitus ignoro:"
+    },
+    {
+      "id": "pro.30.19",
+      "type": "verse",
+      "num": 19,
+      "text": "viam aquilae in caelo, viam colubri super petram, viam navis in medio mari, et viam viri in adolescentia."
+    },
+    {
+      "id": "pro.30.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Talis est et via mulieris adulterae, quae comedit, et tergens os suum dicit: Non sum operata malum."
+    },
+    {
+      "id": "pro.30.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Per tria movetur terra, et quartum non potest sustinere:"
+    },
+    {
+      "id": "pro.30.22",
+      "type": "verse",
+      "num": 22,
+      "text": "per servum, cum regnaverit; per stultum, cum saturatus fuerit cibo;"
+    },
+    {
+      "id": "pro.30.23",
+      "type": "verse",
+      "num": 23,
+      "text": "per odiosam mulierem, cum in matrimonio fuerit assumpta; et per ancillam, cum fuerit haeres dominae suae."
+    },
+    {
+      "id": "pro.30.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Quatuor sunt minima terrae, et ipsa sunt sapientiora sapientibus:"
+    },
+    {
+      "id": "pro.30.25",
+      "type": "verse",
+      "num": 25,
+      "text": "formicae, populus infirmus, qui praeparat in messe cibum sibi;"
+    },
+    {
+      "id": "pro.30.26",
+      "type": "verse",
+      "num": 26,
+      "text": "lepusculus, plebs invalida, qui collocat in petra cubile suum;"
+    },
+    {
+      "id": "pro.30.27",
+      "type": "verse",
+      "num": 27,
+      "text": "regem locusta non habet, et egreditur universa per turmas suas;"
+    },
+    {
+      "id": "pro.30.28",
+      "type": "verse",
+      "num": 28,
+      "text": "stellio manibus nititur, et moratur in aedibus regis."
+    },
+    {
+      "id": "pro.30.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Tria sunt quae bene gradiuntur, et quartum quod incedit feliciter:"
+    },
+    {
+      "id": "pro.30.30",
+      "type": "verse",
+      "num": 30,
+      "text": "leo, fortissimus bestiarum, ad nullius pavebit occursum;"
+    },
+    {
+      "id": "pro.30.31",
+      "type": "verse",
+      "num": 31,
+      "text": "gallus succinctus lumbos; et aries; nec est rex, qui resistat ei."
+    },
+    {
+      "id": "pro.30.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Est qui stultus apparuit postquam elevatus est in sublime; si enim intellexisset, ori suo imposuisset manum."
+    },
+    {
+      "id": "pro.30.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Qui autem fortiter premit ubera ad eliciendum lac exprimit butyrum; et qui vehementer emungit elicit sanguinem; et qui provocat iras producit discordias."
+    },
+    {
+      "id": "pro.31",
+      "type": "chapter",
+      "text": "Chapitre 31"
+    },
+    {
+      "id": "pro.31.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Verba Lamuelis regis. Visio qua erudivit eum mater sua."
+    },
+    {
+      "id": "pro.31.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Quid, dilecte mi? quid, dilecte uteri mei? quid, dilecte votorum meorum?"
+    },
+    {
+      "id": "pro.31.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ne dederis mulieribus substantiam tuam, et divitias tuas ad delendos reges."
+    },
+    {
+      "id": "pro.31.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Noli regibus, o Lamuel, noli regibus dare vinum, quia nullum secretum est ubi regnat ebrietas;"
+    },
+    {
+      "id": "pro.31.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et ne forte bibant, et obliviscantur judiciorum, et mutent causam filiorum pauperis."
+    },
+    {
+      "id": "pro.31.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Date siceram moerentibus, et vinum his qui amaro sunt animo."
+    },
+    {
+      "id": "pro.31.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Bibant, et obliviscantur egestatis suae, et doloris sui non recordentur amplius."
+    },
+    {
+      "id": "pro.31.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Aperi os tuum muto, et causis omnium filiorum qui pertranseunt."
+    },
+    {
+      "id": "pro.31.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Aperi os tuum, decerne quod justum est, et judica inopem et pauperem."
+    },
+    {
+      "id": "pro.31.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mulierem fortem quis inveniet? procul et de ultimis finibus pretium ejus."
+    },
+    {
+      "id": "pro.31.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Confidit in ea cor viri sui, et spoliis non indigebit."
+    },
+    {
+      "id": "pro.31.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Reddet ei bonum, et non malum, omnibus diebus vitae suae."
+    },
+    {
+      "id": "pro.31.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quaesivit lanam et linum, et operata est consilia manuum suarum."
+    },
+    {
+      "id": "pro.31.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Facta est quasi navis institoris, de longe portans panem suum."
+    },
+    {
+      "id": "pro.31.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et de nocte surrexit, deditque praedam domesticis suis, et cibaria ancillis suis."
+    },
+    {
+      "id": "pro.31.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Consideravit agrum, et emit eum; de fructu manuum suarum plantavit vineam."
+    },
+    {
+      "id": "pro.31.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Accinxit fortitudine lumbos suos, et roboravit brachium suum."
+    },
+    {
+      "id": "pro.31.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Gustavit, et vidit quia bona est negotiatio ejus; non extinguetur in nocte lucerna ejus."
+    },
+    {
+      "id": "pro.31.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Manum suam misit ad fortia, et digiti ejus apprehenderunt fusum."
+    },
+    {
+      "id": "pro.31.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Manum suam aperuit inopi, et palmas suas extendit ad pauperem."
+    },
+    {
+      "id": "pro.31.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Non timebit domui suae a frigoribus nivis; omnes enim domestici ejus vestiti sunt duplicibus."
+    },
+    {
+      "id": "pro.31.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Stragulatam vestem fecit sibi; byssus et purpura indumentum ejus."
+    },
+    {
+      "id": "pro.31.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Nobilis in portis vir ejus, quando sederit cum senatoribus terrae."
+    },
+    {
+      "id": "pro.31.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Sindonem fecit, et vendidit, et cingulum tradidit Chananaeo."
+    },
+    {
+      "id": "pro.31.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Fortitudo et decor indumentum ejus, et ridebit in die novissimo."
+    },
+    {
+      "id": "pro.31.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Os suum aperuit sapientiae, et lex clementiae in lingua ejus."
+    },
+    {
+      "id": "pro.31.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Consideravit semitas domus suae, et panem otiosa non comedit."
+    },
+    {
+      "id": "pro.31.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Surrexerunt filii ejus, et beatissimam praedicaverunt; vir ejus, et laudavit eam."
+    },
+    {
+      "id": "pro.31.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Multae filiae congregaverunt divitias; tu supergressa es universas."
+    },
+    {
+      "id": "pro.31.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Fallax gratia, et vana est pulchritudo: mulier timens Dominum, ipsa laudabitur."
+    },
+    {
+      "id": "pro.31.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Date ei de fructu manuum suarum, et laudent eam in portis opera ejus."
+    }
+  ]
+}

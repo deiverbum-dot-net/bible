@@ -1,0 +1,1404 @@
+{
+  "docId": "ecc",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "ecc.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "ecc.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Verba Ecclesiastae, filii David, regis Jerusalem."
+    },
+    {
+      "id": "ecc.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Vanitas vanitatum, dixit Ecclesiastes; vanitas vanitatum, et omnia vanitas."
+    },
+    {
+      "id": "ecc.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quid habet amplius homo de universo labore suo quo laborat sub sole?"
+    },
+    {
+      "id": "ecc.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Generatio praeterit, et generatio advenit; terra autem in aeternum stat."
+    },
+    {
+      "id": "ecc.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Oritur sol et occidit, et ad locum suum revertitur; ibique renascens,"
+    },
+    {
+      "id": "ecc.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "gyrat per meridiem, et flectitur ad aquilonem. Lustrans universa in circuitu pergit spiritus, et in circulos suos revertitur."
+    },
+    {
+      "id": "ecc.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Omnia flumina intrant in mare, et mare non redundat; ad locum unde exeunt flumina revertuntur ut iterum fluant."
+    },
+    {
+      "id": "ecc.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cunctae res difficiles; non potest eas homo explicare sermone. Non saturatur oculus visu, nec auris auditu impletur."
+    },
+    {
+      "id": "ecc.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quid est quod fuit? Ipsum quod futurum est. Quid est quod factum est? Ipsum quod faciendum est."
+    },
+    {
+      "id": "ecc.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Nihil sub sole novum, nec valet quisquam dicere: Ecce hoc recens est: jam enim praecessit in saeculis quae fuerunt ante nos."
+    },
+    {
+      "id": "ecc.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Non est priorum memoria; sed nec eorum quidem quae postea futura sunt erit recordatio apud eos qui futuri sunt in novissimo."
+    },
+    {
+      "id": "ecc.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ego Ecclesiastes fui rex Israël in Jerusalem;"
+    },
+    {
+      "id": "ecc.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "et proposui in animo meo quaerere et investigare sapienter de omnibus quae fiunt sub sole. Hanc occupationem pessimam dedit Deus filiis hominum, ut occuparentur in ea."
+    },
+    {
+      "id": "ecc.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Vidi cuncta quae fiunt sub sole, et ecce universa vanitas et afflictio spiritus."
+    },
+    {
+      "id": "ecc.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Perversi difficile corriguntur, et stultorum infinitus est numerus."
+    },
+    {
+      "id": "ecc.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Locutus sum in corde meo, dicens: Ecce magnus effectus sum, et praecessi omnes sapientia qui fuerunt ante me in Jerusalem; et mens mea contemplata est multa sapienter, et didici."
+    },
+    {
+      "id": "ecc.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dedique cor meum ut scirem prudentiam atque doctrinam, erroresque et stultitiam; et agnovi quod in his quoque esset labor et afflictio spiritus:"
+    },
+    {
+      "id": "ecc.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "eo quod in multa sapientia multa sit indignatio; et qui addit scientiam, addit et laborem."
+    },
+    {
+      "id": "ecc.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "ecc.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Dixi ego in corde meo: Vadam, et affluam deliciis, et fruar bonis; et vidi quod hoc quoque esset vanitas."
+    },
+    {
+      "id": "ecc.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Risum reputavi errorem, et gaudio dixi: Quid frustra deciperis?"
+    },
+    {
+      "id": "ecc.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Cogitavi in corde meo abstrahere a vino carnem meam, ut animam meam transferrem ad sapientiam, devitaremque stultitiam, donec viderem quid esset utile filiis hominum, quo facto opus est sub sole numero dierum vitae suae."
+    },
+    {
+      "id": "ecc.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Magnificavi opera mea, aedificavi mihi domos, et plantavi vineas;"
+    },
+    {
+      "id": "ecc.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "feci hortos et pomaria, et consevi ea cuncti generis arboribus;"
+    },
+    {
+      "id": "ecc.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et exstruxi mihi piscinas aquarum, ut irrigarem silvam lignorum germinantium."
+    },
+    {
+      "id": "ecc.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Possedi servos et ancillas, multamque familiam habui: armenta quoque, et magnos ovium greges, ultra omnes qui fuerunt ante me in Jerusalem;"
+    },
+    {
+      "id": "ecc.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "coacervavi mihi argentum et aurum, et substantias regum ac provinciarum; feci mihi cantores et cantatrices, et delicias filiorum hominum, scyphos, et urceos in ministerio ad vina fundenda;"
+    },
+    {
+      "id": "ecc.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et supergressus sum opibus omnes qui ante me fuerunt in Jerusalem: sapientia quoque perseveravit mecum."
+    },
+    {
+      "id": "ecc.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et omnia quae desideraverunt oculi mei non negavi eis, nec prohibui cor meum quin omni voluptate frueretur, et oblectaret se in his quae praeparaveram; et hanc ratus sum partem meam si uterer labore meo."
+    },
+    {
+      "id": "ecc.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Cumque me convertissem ad universa opera quae fecerant manus meae, et ad labores in quibus frustra sudaveram, vidi in omnibus vanitatem et afflictionem animi, et nihil permanere sub sole."
+    },
+    {
+      "id": "ecc.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Transivi ad contemplandam sapientiam, erroresque, et stultitiam. (Quid est, inquam, homo, ut sequi possit regem, factorem suum?)"
+    },
+    {
+      "id": "ecc.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et vidi quod tantum praecederet sapientia stultitiam, quantum differt lux a tenebris."
+    },
+    {
+      "id": "ecc.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Sapientis oculi in capite ejus; stultus in tenebris ambulat: et didici quod unus utriusque esset interitus."
+    },
+    {
+      "id": "ecc.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et dixi in corde meo: Si unus et stulti et meus occasus erit, quid mihi prodest quod majorem sapientiae dedi operam? Locutusque cum mente mea, animadverti quod hoc quoque esset vanitas."
+    },
+    {
+      "id": "ecc.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Non enim erit memoria sapientis similiter ut stulti in perpetuum, et futura tempora oblivione cuncta pariter operient: moritur doctus similiter ut indoctus."
+    },
+    {
+      "id": "ecc.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et idcirco taeduit me vitae meae, videntem mala universa esse sub sole, et cuncta vanitatem et afflictionem spiritus."
+    },
+    {
+      "id": "ecc.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Rursus detestatus sum omnem industriam meam, qua sub sole studiosissime laboravi, habiturus haeredem post me,"
+    },
+    {
+      "id": "ecc.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "quem ignoro utrum sapiens an stultus futurus sit, et dominabitur in laboribus meis, quibus desudavi et sollicitus fui: et est quidquam tam vanum?"
+    },
+    {
+      "id": "ecc.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Unde cessavi, renuntiavitque cor meum ultra laborare sub sole."
+    },
+    {
+      "id": "ecc.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Nam cum alius laboret in sapientia, et doctrina, et sollicitudine, homini otioso quaesita dimittit; et hoc ergo vanitas et magnum malum."
+    },
+    {
+      "id": "ecc.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Quid enim proderit homini de universo labore suo, et afflictione spiritus, qua sub sole cruciatus est?"
+    },
+    {
+      "id": "ecc.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Cuncti dies ejus doloribus et aerumnis pleni sunt, nec per noctem mente requiescit. Et hoc nonne vanitas est?"
+    },
+    {
+      "id": "ecc.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Nonne melius est comedere et bibere, et ostendere animae suae bona de laboribus suis? et hoc de manu Dei est."
+    },
+    {
+      "id": "ecc.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Quis ita devorabit et deliciis affluet ut ego?"
+    },
+    {
+      "id": "ecc.2.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Homini bono in conspectu suo dedit Deus sapientiam, et scientiam, et laetitiam; peccatori autem dedit afflictionem et curam superfluam, ut addat, et congreget, et tradat ei qui placuit Deo; sed et hoc vanitas est, et cassa sollicitudo mentis."
+    },
+    {
+      "id": "ecc.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "ecc.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Omnia tempus habent, et suis spatiis transeunt universa sub caelo."
+    },
+    {
+      "id": "ecc.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tempus nascendi, et tempus moriendi; tempus plantandi, et tempus evellendi quod plantatum est."
+    },
+    {
+      "id": "ecc.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Tempus occidendi, et tempus sanandi; tempus destruendi, et tempus aedificandi."
+    },
+    {
+      "id": "ecc.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Tempus flendi, et tempus ridendi; tempus plangendi, et tempus saltandi."
+    },
+    {
+      "id": "ecc.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Tempus spargendi lapides, et tempus colligendi, tempus amplexandi, et tempus longe fieri ab amplexibus."
+    },
+    {
+      "id": "ecc.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Tempus acquirendi, et tempus perdendi; tempus custodiendi, et tempus abjiciendi."
+    },
+    {
+      "id": "ecc.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Tempus scindendi, et tempus consuendi; tempus tacendi, et tempus loquendi."
+    },
+    {
+      "id": "ecc.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Tempus dilectionis, et tempus odii; tempus belli, et tempus pacis."
+    },
+    {
+      "id": "ecc.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quid habet amplius homo de labore suo?"
+    },
+    {
+      "id": "ecc.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Vidi afflictionem quam dedit Deus filiis hominum, ut distendantur in ea."
+    },
+    {
+      "id": "ecc.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Cuncta fecit bona in tempore suo, et mundum tradidit disputationi eorum, ut non inveniat homo opus quod operatus est Deus ab initio usque ad finem."
+    },
+    {
+      "id": "ecc.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et cognovi quod non esset melius nisi laetari, et facere bene in vita sua;"
+    },
+    {
+      "id": "ecc.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "omnis enim homo qui comedit et bibit, et videt bonum de labore suo, hoc donum Dei est."
+    },
+    {
+      "id": "ecc.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Didici quod omnia opera quae fecit Deus perseverent in perpetuum; non possumus eis quidquam addere, nec auferre, quae fecit Deus ut timeatur."
+    },
+    {
+      "id": "ecc.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Quod factum est, ipsum permanet; quae futura sunt jam fuerunt, et Deus instaurat quod abiit."
+    },
+    {
+      "id": "ecc.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Vidi sub sole in loco judicii impietatem, et in loco justitiae iniquitatem:"
+    },
+    {
+      "id": "ecc.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "et dixi in corde meo: Justum et impium judicabit Deus, et tempus omnis rei tunc erit."
+    },
+    {
+      "id": "ecc.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Dixi in corde meo de filiis hominum, ut probaret eos Deus, et ostenderet similes esse bestiis."
+    },
+    {
+      "id": "ecc.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Idcirco unus interitus est hominis et jumentorum, et aequa utriusque conditio. Sicut moritur homo, sic et illa moriuntur. Similiter spirant omnia, et nihil habet homo jumento amplius: cuncta subjacent vanitati,"
+    },
+    {
+      "id": "ecc.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "et omnia pergunt ad unum locum. De terra facta sunt, et in terram pariter revertuntur."
+    },
+    {
+      "id": "ecc.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Quis novit si spiritus filiorum Adam ascendat sursum, et si spiritus jumentorum descendat deorsum?"
+    },
+    {
+      "id": "ecc.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et deprehendi nihil esse melius quam laetari hominem in opere suo, et hanc esse partem illius. Quis enim eum adducet ut post se futura cognoscat?"
+    },
+    {
+      "id": "ecc.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "ecc.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Verti me ad alia, et vidi calumnias quae sub sole geruntur, et lacrimas innocentium, et neminem consolatorem, nec posse resistere eorum violentiae, cunctorum auxilio destitutos,"
+    },
+    {
+      "id": "ecc.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et laudavi magis mortuos quam viventes;"
+    },
+    {
+      "id": "ecc.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et feliciorem utroque judicavi qui necdum natus est, nec vidit mala quae sub sole fiunt."
+    },
+    {
+      "id": "ecc.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Rursum contemplatus sum omnes labores hominum, et industrias animadverti patere invidiae proximi; et in hoc ergo vanitas et cura superflua est."
+    },
+    {
+      "id": "ecc.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Stultus complicat manus suas, et comedit carnes suas, dicens:"
+    },
+    {
+      "id": "ecc.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Melior est pugillus cum requie, quam plena utraque manus cum labore et afflictione animi."
+    },
+    {
+      "id": "ecc.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Considerans, reperi et aliam vanitatem sub sole."
+    },
+    {
+      "id": "ecc.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Unus est, et secundum non habet, non filium, non fratrem, et tamen laborare non cessat, nec satiantur oculi ejus divitiis; nec recogitat, dicens: Cui laboro, et fraudo animam meam bonis? In hoc quoque vanitas est et afflictio pessima."
+    },
+    {
+      "id": "ecc.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Melius est ergo duos esse simul quam unum; habent enim emolumentum societatis suae."
+    },
+    {
+      "id": "ecc.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Si unus ceciderit, ab altero fulcietur. Vae soli, quia cum ceciderit, non habet sublevantem se."
+    },
+    {
+      "id": "ecc.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et si dormierint duo, fovebuntur mutuo; unus quomodo calefiet?"
+    },
+    {
+      "id": "ecc.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et si quispiam praevaluerit contra unum, duo resistunt ei; funiculus triplex difficile rumpitur."
+    },
+    {
+      "id": "ecc.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Melior est puer pauper et sapiens, rege sene et stulto, qui nescit praevidere in posterum."
+    },
+    {
+      "id": "ecc.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Quod de carcere catenisque interdum quis egrediatur ad regnum; et alius, natus in regno, inopia consumatur."
+    },
+    {
+      "id": "ecc.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Vidi cunctos viventes qui ambulant sub sole cum adolescente secundo, qui consurget pro eo."
+    },
+    {
+      "id": "ecc.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Infinitus numerus est populi omnium qui fuerunt ante eum, et qui postea futuri sunt non laetabuntur in eo; sed et hoc vanitas et afflictio spiritus."
+    },
+    {
+      "id": "ecc.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Custodi pedem tuum ingrediens domum Dei, et appropinqua ut audias. Multo enim melior est obedientia quam stultorum victimae, qui nesciunt quid faciunt mali."
+    },
+    {
+      "id": "ecc.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "ecc.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ne temere quid loquaris, neque cor tuum sit velox ad proferendum sermonem coram Deo. Deus enim in caelo, et tu super terram; idcirco sint pauci sermones tui."
+    },
+    {
+      "id": "ecc.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Multas curas sequuntur somnia, et in multis sermonibus invenietur stultitia."
+    },
+    {
+      "id": "ecc.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si quid vovisti Deo, ne moreris reddere: displicet enim ei infidelis et stulta promissio, sed quodcumque voveris redde:"
+    },
+    {
+      "id": "ecc.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "multoque melius est non vovere, quam post votum promissa non reddere."
+    },
+    {
+      "id": "ecc.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ne dederis os tuum ut peccare facias carnem tuam, neque dicas coram angelo: Non est providentia: ne forte iratus Deus contra sermones tuos dissipet cuncta opera manuum tuarum."
+    },
+    {
+      "id": "ecc.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ubi multa sunt somnia, plurimae sunt vanitates, et sermones innumeri; tu vero Deum time."
+    },
+    {
+      "id": "ecc.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Si videris calumnias egenorum, et violenta judicia, et subverti justitiam in provincia, non mireris super hoc negotio: quia excelso excelsior est alius, et super hos quoque eminentiores sunt alii;"
+    },
+    {
+      "id": "ecc.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et insuper universae terrae rex imperat servienti."
+    },
+    {
+      "id": "ecc.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Avarus non implebitur pecunia, et qui amat divitias fructum non capiet ex eis; et hoc ergo vanitas."
+    },
+    {
+      "id": "ecc.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ubi multae sunt opes, multi et qui comedunt eas. Et quid prodest possessori, nisi quod cernit divitias oculis suis?"
+    },
+    {
+      "id": "ecc.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Dulcis est somnus operanti, sive parum sive multum comedat; saturitas autem divitis non sinit eum dormire."
+    },
+    {
+      "id": "ecc.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Est et alia infirmitas pessima quam vidi sub sole: divitiae conservatae in malum domini sui."
+    },
+    {
+      "id": "ecc.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Pereunt enim in afflictione pessima: generavit filium qui in summa egestate erit."
+    },
+    {
+      "id": "ecc.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Sicut egressus est nudus de utero matris suae, sic revertetur, et nihil auferet secum de labore suo."
+    },
+    {
+      "id": "ecc.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Miserabilis prorsus infirmitas: quomodo venit, sic revertetur. Quid ergo prodest ei quod laboravit in ventum?"
+    },
+    {
+      "id": "ecc.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "cunctis diebus vitae suae comedit in tenebris, et in curis multis, et in aerumna atque tristitia."
+    },
+    {
+      "id": "ecc.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Hoc itaque visum est mihi bonum, ut comedat quis et bibat, et fruatur laetitia ex labore suo quo laboravit ipse sub sole, numero dierum vitae suae quos dedit ei Deus; et haec est pars illius."
+    },
+    {
+      "id": "ecc.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et omni homini cui dedit Deus divitias atque substantiam, potestatemque ei tribuit ut comedat ex eis, et fruatur parte sua, et laetetur de labore suo: hoc est donum Dei."
+    },
+    {
+      "id": "ecc.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Non enim satis recordabitur dierum vitae suae, eo quod Deus occupet deliciis cor ejus."
+    },
+    {
+      "id": "ecc.6",
+      "type": "chapter",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "ecc.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Est et aliud malum quod vidi sub sole, et quidem frequens apud homines:"
+    },
+    {
+      "id": "ecc.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "vir cui dedit Deus divitias, et substantiam, et honorem, et nihil deest animae suae ex omnibus quae desiderat; nec tribuit ei potestatem Deus ut comedat ex eo, sed homo extraneus vorabit illud: hoc vanitas et miseria magna est."
+    },
+    {
+      "id": "ecc.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si genuerit quispiam centum liberos, et vixerit multos annos, et plures dies aetatis habuerit, et anima illius non utatur bonis substantiae suae, sepulturaque careat: de hoc ergo pronuntio quod melior illo sit abortivus."
+    },
+    {
+      "id": "ecc.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Frustra enim venit, et pergit ad tenebras, et oblivione delebitur nomen ejus."
+    },
+    {
+      "id": "ecc.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Non vidit solem, neque cognovit distantiam boni et mali."
+    },
+    {
+      "id": "ecc.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Etiam si duobus millibus annis vixerit, et non fuerit perfruitus bonis, nonne ad unum locum properant omnia?"
+    },
+    {
+      "id": "ecc.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Omnis labor hominis in ore ejus; sed anima ejus non implebitur."
+    },
+    {
+      "id": "ecc.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Quid habet amplius sapiens a stulto? et quid pauper, nisi ut pergat illuc ubi est vita?"
+    },
+    {
+      "id": "ecc.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Melius est videre quod cupias, quam desiderare quod nescias. Sed et hoc vanitas est, et praesumptio spiritus."
+    },
+    {
+      "id": "ecc.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Qui futurus est, jam vocatum est nomen ejus; et scitur quod homo sit, et non possit contra fortiorem se in judicio contendere."
+    },
+    {
+      "id": "ecc.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Verba sunt plurima, multamque in disputando habentia vanitatem."
+    },
+    {
+      "id": "ecc.7",
+      "type": "chapter",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "ecc.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quid necesse est homini majora se quaerere, cum ignoret quid conducat sibi in vita sua, numero dierum peregrinationis suae, et tempore quod velut umbra praeterit? aut quis ei poterit indicare quod post eum futurum sub sole sit?"
+    },
+    {
+      "id": "ecc.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Melius est nomen bonum quam unguenta pretiosa, et dies mortis die nativitatis."
+    },
+    {
+      "id": "ecc.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Melius est ire ad domum luctus quam ad domum convivii; in illa enim finis cunctorum admonetur hominum, et vivens cogitat quid futurum sit."
+    },
+    {
+      "id": "ecc.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Melior est ira risu, quia per tristitiam vultus corrigitur animus delinquentis."
+    },
+    {
+      "id": "ecc.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cor sapientium ubi tristitia est, et cor stultorum ubi laetitia."
+    },
+    {
+      "id": "ecc.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Melius est a sapiente corripi, quam stultorum adulatione decipi;"
+    },
+    {
+      "id": "ecc.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "quia sicut sonitus spinarum ardentium sub olla, sic risus stulti. Sed et hoc vanitas."
+    },
+    {
+      "id": "ecc.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Calumnia conturbat sapientem, et perdet robur cordis illius."
+    },
+    {
+      "id": "ecc.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Melior est finis orationis quam principium. Melior est patiens arrogante."
+    },
+    {
+      "id": "ecc.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ne sis velox ad irascendum, quia ira in sinu stulti requiescit."
+    },
+    {
+      "id": "ecc.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ne dicas: Quid putas causae est quod priora tempora meliora fuere quam nunc sunt? stulta enim est hujuscemodi interrogatio."
+    },
+    {
+      "id": "ecc.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Utilior est sapientia cum divitiis, et magis prodest videntibus solem."
+    },
+    {
+      "id": "ecc.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Sicut enim protegit sapientia, sic protegit pecunia; hoc autem plus habet eruditio et sapientia, quod vitam tribuunt possessori suo."
+    },
+    {
+      "id": "ecc.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Considera opera Dei, quod nemo possit corrigere quem ille despexerit."
+    },
+    {
+      "id": "ecc.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "In die bona fruere bonis, et malam diem praecave; sicut enim hanc, sic et illam fecit Deus, ut non inveniat homo contra eum justas querimonias."
+    },
+    {
+      "id": "ecc.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Haec quoque vidi in diebus vanitatis meae: justus perit in justitia sua, et impius multo vivit tempore in malitia sua."
+    },
+    {
+      "id": "ecc.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Noli esse justus multum, neque plus sapias quam necesse est, ne obstupescas."
+    },
+    {
+      "id": "ecc.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ne impie agas multum, et noli esse stultus, ne moriaris in tempore non tuo."
+    },
+    {
+      "id": "ecc.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Bonum est te sustentare justum: sed et ab illo ne subtrahas manum tuam; quia qui timet Deum nihil negligit."
+    },
+    {
+      "id": "ecc.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Sapientia confortavit sapientem super decem principes civitatis;"
+    },
+    {
+      "id": "ecc.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "non est enim homo justus in terra qui faciat bonum et non peccet."
+    },
+    {
+      "id": "ecc.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Sed et cunctis sermonibus qui dicuntur ne accomodes cor tuum, ne forte audias servum tuum maledicentem tibi;"
+    },
+    {
+      "id": "ecc.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "scit enim conscientia tua quia et tu crebro maledixisti aliis."
+    },
+    {
+      "id": "ecc.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Cuncta tentavi in sapientia. Dixi: Sapiens efficiar: et ipsa longius recessit a me,"
+    },
+    {
+      "id": "ecc.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "multo magis quam erat. Et alta profunditas, quis inveniet eam?"
+    },
+    {
+      "id": "ecc.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Lustravi universa animo meo, ut scirem et considerarem, et quaererem sapientiam, et rationem, et ut cognoscerem impietatem stulti, et errorem imprudentium:"
+    },
+    {
+      "id": "ecc.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "et inveni amariorem morte mulierem, quae laqueus venatorum est, et sagena cor ejus; vincula sunt manus illius. Qui placet Deo effugiet illam; qui autem peccator est capietur ab illa."
+    },
+    {
+      "id": "ecc.7.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Ecce hoc inveni, dixit Ecclesiastes, unum et alterum ut invenirem rationem,"
+    },
+    {
+      "id": "ecc.7.29",
+      "type": "verse",
+      "num": 29,
+      "text": "quam adhuc quaerit anima mea, et non inveni. Virum de mille unum reperi; mulierem ex omnibus non inveni."
+    },
+    {
+      "id": "ecc.7.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Solummodo hoc inveni, quod fecerit Deus hominem rectum, et ipse se infinitis miscuerit quaestionibus. Quis talis ut sapiens est? et quis cognovit solutionem verbi?"
+    },
+    {
+      "id": "ecc.8",
+      "type": "chapter",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "ecc.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sapientia hominis lucet in vultu ejus, et potentissimus faciem illius commutabit."
+    },
+    {
+      "id": "ecc.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ego os regis observo, et praecepta juramenti Dei."
+    },
+    {
+      "id": "ecc.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ne festines recedere a facie ejus, neque permaneas in opere malo: quia omne quod voluerit faciet."
+    },
+    {
+      "id": "ecc.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et sermo illius potestate plenus est, nec dicere ei quisquam potest: Quare ita facis?"
+    },
+    {
+      "id": "ecc.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Qui custodit praeceptum non experietur quidquam mali. Tempus et responsionem cor sapientis intelligit."
+    },
+    {
+      "id": "ecc.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Omni negotio tempus est, et opportunitas: et multa hominis afflictio,"
+    },
+    {
+      "id": "ecc.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "quia ignorat praeterita, et futura nullo scire potest nuntio."
+    },
+    {
+      "id": "ecc.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Non est in hominis potestate prohibere spiritum, nec habet potestatem in die mortis: nec sinitur quiescere ingruente bello, neque salvabit impietas impium."
+    },
+    {
+      "id": "ecc.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Omnia haec consideravi, et dedi cor meum in cunctis operibus quae fiunt sub sole. Interdum dominatur homo homini in malum suum."
+    },
+    {
+      "id": "ecc.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Vidi impios sepultos, qui etiam cum adhuc viverent in loco sancto erant, et laudabantur in civitate quasi justorum operum. Sed et hoc vanitas est."
+    },
+    {
+      "id": "ecc.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Etenim quia non profertur cito contra malos sententia, absque timore ullo filii hominum perpetrant mala."
+    },
+    {
+      "id": "ecc.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Attamen peccator ex eo quod centies facit malum, et per patientiam sustentatur; ego cognovi quod erit bonum timentibus Deum, qui verentur faciem ejus."
+    },
+    {
+      "id": "ecc.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Non sit bonum impio, nec prolongentur dies ejus, sed quasi umbra transeant qui non timent faciem Domini."
+    },
+    {
+      "id": "ecc.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Est et alia vanitas quae fit super terram: sunt justi quibus mala proveniunt quasi opera egerint impiorum: et sunt impii qui ita securi sunt quasi justorum facta habeant. Sed et hoc vanissimum judico."
+    },
+    {
+      "id": "ecc.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Laudavi igitur laetitiam; quod non esset homini bonum sub sole, nisi quod comederet, et biberet, atque gauderet, et hoc solum secum auferret de labore suo, in diebus vitae suae quos dedit ei Deus sub sole."
+    },
+    {
+      "id": "ecc.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et apposui cor meum ut scirem sapientiam, et intelligerem distentionem quae versatur in terra. Est homo qui diebus et noctibus somnum non capit oculis."
+    },
+    {
+      "id": "ecc.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et intellexi quod omnium operum Dei nullam possit homo invenire rationem eorum quae fiunt sub sole; et quanto plus laboraverit ad quaerendum, tanto minus inveniat: etiam si dixerit sapiens se nosse, non poterit reperire."
+    },
+    {
+      "id": "ecc.9",
+      "type": "chapter",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "ecc.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Omnia haec tractavi in corde meo, ut curiose intelligerem. Sunt justi atque sapientes, et opera eorum in manu Dei; et tamen nescit homo utrum amore an odio dignus sit."
+    },
+    {
+      "id": "ecc.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Sed omnia in futurum servantur incerta, eo quod universa aeque eveniant justo et impio, bono et malo, mundo et immundo, immolanti victimas et sacrificia contemnenti. Sicut bonus, sic et peccator; ut perjurus, ita et ille qui verum dejerat."
+    },
+    {
+      "id": "ecc.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Hoc est pessimum inter omnia quae sub sole fiunt: quia eadem cunctis eveniunt. Unde et corda filiorum hominum implentur malitia et contemptu in vita sua, et post haec ad inferos deducentur."
+    },
+    {
+      "id": "ecc.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nemo est qui semper vivat, et qui hujus rei habeat fiduciam; melior est canis vivus leone mortuo."
+    },
+    {
+      "id": "ecc.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Viventes enim sciunt se esse morituros; mortui vero nihil noverunt amplius, nec habent ultra mercedem, quia oblivioni tradita est memoria eorum."
+    },
+    {
+      "id": "ecc.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Amor quoque, et odium, et invidiae simul perierunt; nec habent partem in hoc saeculo, et in opere quod sub sole geritur."
+    },
+    {
+      "id": "ecc.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vade ergo, et comede in laetitia panem tuum, et bibe cum gaudio vinum tuum, quia Deo placent opera tua."
+    },
+    {
+      "id": "ecc.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Omni tempore sint vestimenta tua candida, et oleum de capite tuo non deficiat."
+    },
+    {
+      "id": "ecc.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Perfruere vita cum uxore quam diligis, cunctis diebus vitae instabilitatis tuae, qui dati sunt tibi sub sole omni tempore vanitatis tuae: haec est enim pars in vita et in labore tuo quo laboras sub sole."
+    },
+    {
+      "id": "ecc.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quodcumque facere potest manus tua, instanter operare, quia nec opus, nec ratio, nec sapientia, nec scientia erunt apud inferos, quo tu properas."
+    },
+    {
+      "id": "ecc.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Verti me ad aliud, et vidi sub sole nec velocium esse cursum, nec fortium bellum, nec sapientium panem, nec doctorum divitias, nec artificum gratiam; sed tempus casumque in omnibus."
+    },
+    {
+      "id": "ecc.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Nescit homo finem suum; sed sicut pisces capiuntur hamo, et sicut aves laqueo comprehenduntur, sic capiuntur homines in tempore malo, cum eis extemplo supervenerit."
+    },
+    {
+      "id": "ecc.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Hanc quoque sub sole vidi sapientiam, et probavi maximam:"
+    },
+    {
+      "id": "ecc.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "civitas parva, et pauci in ea viri; venit contra eam rex magnus, et vallavit eam, exstruxitque munitiones per gyrum, et perfecta est obsidio."
+    },
+    {
+      "id": "ecc.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Inventusque est in ea vir pauper et sapiens, et liberavit urbem per sapientiam suam; et nullus deinceps recordatus est hominis illius pauperis."
+    },
+    {
+      "id": "ecc.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et dicebam ego meliorem esse sapientiam fortitudine. Quomodo ergo sapientia pauperis contempta est, et verba ejus non sunt audita?"
+    },
+    {
+      "id": "ecc.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Verba sapientium audiuntur in silentio, plus quam clamor principis inter stultos."
+    },
+    {
+      "id": "ecc.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Melior est sapientia quam arma bellica; et qui in uno peccaverit, multa bona perdet."
+    },
+    {
+      "id": "ecc.10",
+      "type": "chapter",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "ecc.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Muscae morientes perdunt suavitatem unguenti. Pretiosior est sapientia et gloria, parva et ad tempus stultitia."
+    },
+    {
+      "id": "ecc.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cor sapientis in dextera ejus, et cor stulti in sinistra illius."
+    },
+    {
+      "id": "ecc.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sed et in via stultus ambulans, cum ipse insipiens sit, omnes stultos aestimat."
+    },
+    {
+      "id": "ecc.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Si spiritus potestatem habentis ascenderit super te, locum tuum ne demiseris, quia curatio faciet cessare peccata maxima."
+    },
+    {
+      "id": "ecc.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Est malum quod vidi sub sole, quasi per errorem egrediens a facie principis:"
+    },
+    {
+      "id": "ecc.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "positum stultum in dignitate sublimi, et divites sedere deorsum."
+    },
+    {
+      "id": "ecc.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vidi servos in equis, et principes ambulantes super terram quasi servos."
+    },
+    {
+      "id": "ecc.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Qui fodit foveam incidet in eam, et qui dissipat sepem mordebit eum coluber."
+    },
+    {
+      "id": "ecc.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui transfert lapides affligetur in eis, et qui scindit ligna vulnerabitur ab eis."
+    },
+    {
+      "id": "ecc.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Si retusum fuerit ferrum, et hoc non ut prius, sed hebetatum fuerit, multo labore exacuetur, et post industriam sequetur sapientia."
+    },
+    {
+      "id": "ecc.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Si mordeat serpens in silentio, nihil eo minus habet qui occulte detrahit."
+    },
+    {
+      "id": "ecc.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Verba oris sapientis gratia, et labia insipientis praecipitabunt eum;"
+    },
+    {
+      "id": "ecc.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "initium verborum ejus stultitia, et novissimum oris illius error pessimus."
+    },
+    {
+      "id": "ecc.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Stultus verba multiplicat. Ignorat homo quid ante se fuerit; et quid post se futurum sit, quis ei poterit indicare?"
+    },
+    {
+      "id": "ecc.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Labor stultorum affliget eos, qui nesciunt in urbem pergere."
+    },
+    {
+      "id": "ecc.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Vae tibi, terra, cujus rex puer est, et cujus principes mane comedunt."
+    },
+    {
+      "id": "ecc.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Beata terra cujus rex nobilis est, et cujus principes vescuntur in tempore suo, ad reficiendum, et non ad luxuriam."
+    },
+    {
+      "id": "ecc.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "In pigritiis humiliabitur contignatio, et in infirmitate manuum perstillabit domus."
+    },
+    {
+      "id": "ecc.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "In risum faciunt panem et vinum ut epulentur viventes; et pecuniae obediunt omnia."
+    },
+    {
+      "id": "ecc.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "In cogitatione tua regi ne detrahas, et in secreto cubiculi tui ne maledixeris diviti: quia et aves caeli portabunt vocem tuam, et qui habet pennas annuntiabit sententiam."
+    },
+    {
+      "id": "ecc.11",
+      "type": "chapter",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "ecc.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Mitte panem tuum super transeuntes aquas, quia post tempora multa invenies illum."
+    },
+    {
+      "id": "ecc.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Da partem septem necnon et octo, quia ignoras quid futurum sit mali super terram."
+    },
+    {
+      "id": "ecc.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si repletae fuerint nubes, imbrem super terram effundent. Si ceciderit lignum ad austrum aut ad aquilonem, in quocumque loco ceciderit, ibi erit."
+    },
+    {
+      "id": "ecc.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Qui observat ventum non seminat; et qui considerat nubes numquam metet."
+    },
+    {
+      "id": "ecc.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quomodo ignoras quae sit via spiritus, et qua ratione compingantur ossa in ventre praegnantis, sic nescis opera Dei, qui fabricator est omnium."
+    },
+    {
+      "id": "ecc.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mane semina semen tuum, et vespere ne cesset manus tua: quia nescis quid magis oriatur, hoc aut illud; et si utrumque simul, melius erit."
+    },
+    {
+      "id": "ecc.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dulce lumen, et delectabile est oculis videre solem."
+    },
+    {
+      "id": "ecc.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Si annis multis vixerit homo, et in his omnibus laetatus fuerit, meminisse debet tenebrosi temporis, et dierum multorum, qui cum venerint, vanitatis arguentur praeterita."
+    },
+    {
+      "id": "ecc.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Laetare ergo, juvenis, in adolescentia tua, et in bono sit cor tuum in diebus juventutis tuae: et ambula in viis cordis tui, et in intuitu oculorum tuorum, et scito quod pro omnibus his adducet te Deus in judicium."
+    },
+    {
+      "id": "ecc.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Aufer iram a corde tuo, et amove malitiam a carne tua: adolescentia enim et voluptas vana sunt."
+    },
+    {
+      "id": "ecc.12",
+      "type": "chapter",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "ecc.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Memento Creatoris tui in diebus juventutis tuae, antequam veniat tempus afflictionis, et appropinquent anni de quibus dicas: Non mihi placent;"
+    },
+    {
+      "id": "ecc.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "antequam tenebrescat sol, et lumen, et luna, et stellae, et revertantur nubes post pluviam;"
+    },
+    {
+      "id": "ecc.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "quando commovebuntur custodes domus, et nutabunt viri fortissimi, et otiosae erunt molentes in minuto numero, et tenebrescent videntes per foramina;"
+    },
+    {
+      "id": "ecc.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "et claudent ostia in platea, in humilitate vocis molentis, et consurgent ad vocem volucris, et obsurdescent omnes filiae carminis:"
+    },
+    {
+      "id": "ecc.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "excelsa quoque timebunt, et formidabunt in via. Florebit amygdalus, impinguabitur locusta, et dissipabitur capparis, quoniam ibit homo in domum aeternitatis suae, et circuibunt in platea plangentes."
+    },
+    {
+      "id": "ecc.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Antequam rumpatur funiculus argenteus, et recurrat vitta aurea, et conteratur hydria super fontem, et confringatur rota super cisternam,"
+    },
+    {
+      "id": "ecc.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et revertatur pulvis in terram suam unde erat, et spiritus redeat ad Deum, qui dedit illum."
+    },
+    {
+      "id": "ecc.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Vanitas vanitatum, dixit Ecclesiastes, et omnia vanitas."
+    },
+    {
+      "id": "ecc.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Cumque esset sapientissimus Ecclesiastes, docuit populum, et enarravit quae fecerat; et investigans composuit parabolas multas."
+    },
+    {
+      "id": "ecc.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quaesivit verba utilia, et conscripsit sermones rectissimos ac veritate plenos."
+    },
+    {
+      "id": "ecc.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Verba sapientium sicut stimuli, et quasi clavi in altum defixi, quae per magistrorum consilium data sunt a pastore uno."
+    },
+    {
+      "id": "ecc.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "His amplius, fili mi, ne requiras. Faciendi plures libros nullus est finis; frequensque meditatio, carnis afflictio est."
+    },
+    {
+      "id": "ecc.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Finem loquendi pariter omnes audiamus. Deum time, et mandata ejus observa: hoc est enim omnis homo,"
+    },
+    {
+      "id": "ecc.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et cuncta quae fiunt adducet Deus in judicium pro omni errato, sive bonum, sive malum illud sit."
+    }
+  ]
+}

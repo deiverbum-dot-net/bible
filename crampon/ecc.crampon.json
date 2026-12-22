@@ -1,0 +1,1975 @@
+{
+  "docId": "ecc",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "ecc.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "INTRODUCTION. [I, 2 — 11.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap i. 1-3 : Titre du livre. Position du problème."
+    },
+    {
+      "id": "ecc.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paroles de l’Ecclésiaste, fils de David, roi dans Jérusalem.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 1. Sans prétendre résoudre la question du caractère poétique de l’Ecclésiaste, nous avons divisé le texte en stiques, afin de rendre le parallélisme plus sensible ; nous avons suivi généralement les divisions de la Bible des LXX (édition Barclay Swete). — <em>Ecclésiaste</em>, hébreu qôhéleth, celui qui préside une assemblée et y enseigne."
+        }
+      ]
+    },
+    {
+      "id": "ecc.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Vanité des vanités ! dit l’Ecclésiaste,\nvanité des vanités !\nTout est vanité."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. i, 4-11 : Considérations préalables : le perpétuel recommencement des choses."
+    },
+    {
+      "id": "ecc.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quel avantage revient-il à l’homme\nde toute la peine qu’il se donne sous le soleil ?"
+    },
+    {
+      "id": "ecc.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Une génération passe, une génération vient,\net la terre subsiste toujours."
+    },
+    {
+      "id": "ecc.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Le soleil se lève, le soleil se couche,\net il se hâte de retourner à sa demeure,\nd’où il se lève de nouveau."
+    },
+    {
+      "id": "ecc.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Allant vers le midi, tournant vers le nord,\nle vent se retourne encore,\net reprend les mêmes circuits."
+    },
+    {
+      "id": "ecc.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Tous les fleuves vont à la mer,\net la mer n’est point remplie ;\nvers le lieu où ils se dirigent,\nils continuent à aller."
+    },
+    {
+      "id": "ecc.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Toutes choses sont en travail,\nau-delà de ce qu’on peut dire ;\nl’œil n’est pas rassasié de voir,\net l’oreille ne se lasse pas d’entendre.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Ne se lasse pas d’entendre.</em> M. à m., ne se remplit pas à entendre."
+        }
+      ]
+    },
+    {
+      "id": "ecc.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ce qui a été, c’est ce qui sera,\net ce qui s’est fait, c’est ce qui se fera ;\net il n’y a rien de nouveau sous le soleil."
+    },
+    {
+      "id": "ecc.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "S’il est une chose dont on dise : « Vois, c’est nouveau ! »,\ncette chose a déjà existé dans les siècles qui nous ont précédés."
+    },
+    {
+      "type": "heading",
+      "text": "I. — SAGESSE ET PLAISIRS. [I, 12 — II, 26.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 12-18 : Vanité de la sagesse."
+    },
+    {
+      "id": "ecc.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "On ne se souvient pas de ce qui est ancien,\net ce qui arrivera dans la suite\nne laissera pas de souvenir chez ceux qui vivront plus tard.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. D’autres : <em>On ne se souvient pas des anciens, et des descendants qui existeront il n’y aura pas de souvenir chez ceux qui existeront ensuite.</em>"
+        }
+      ]
+    },
+    {
+      "id": "ecc.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Moi, l’Ecclésiaste, j’ai été roi d’Israël à Jérusalem,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12 et sv. <em>J’ai été roi.</em> Dans ce passage, on trouve beaucoup de traits qui rappellent ce qui est dit de Salomon dans les livres des Rois et des Paralipomènes. Aussi de nombreux auteurs voient-ils dans ce passage une confirmation des données du titre (vers. 1) et concluent-ils que l’on doit attribuer l’Ecclésiaste à Salomon. D’autres, il est vrai, même parmi les catholiques, voient dans ce texte comme dans Sag. vi-ix, une description symbolique, de laquelle on ne peut rien conclure quant à l’auteur du livre."
+        }
+      ]
+    },
+    {
+      "id": "ecc.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "et j’ai appliqué mon cœur à rechercher et à sonder par la sagesse\ntout ce qui se fait sous les cieux :\nc’est une occupation pénible\nà laquelle Dieu impose aux enfants des hommes de se livrer."
+    },
+    {
+      "id": "ecc.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "J’ai examiné toutes les œuvres qui se font sous le soleil :\net voici, tout est vanité et poursuite du vent."
+    },
+    {
+      "id": "ecc.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ce qui est courbé ne peut se redresser,\net ce qui manque ne peut être compté."
+    },
+    {
+      "id": "ecc.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Je me suis dit en moi-même :[fn:1]\nVoici que j’ai accumulé et amassé de la sagesse,\nplus que tous ceux qui ont été avant moi à Jérusalem,\net mon cœur a possédé amplement sagesse et science.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Je me suis dit en moi-même.</em>M. à m.J’ai parlé avec mon cœur en disant."
+        }
+      ]
+    },
+    {
+      "id": "ecc.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "J’ai appliqué mon esprit à connaître la sagesse,\net à connaître la sottise et la folie ;\nj’ai compris que cela aussi est poursuite du vent."
+    },
+    {
+      "id": "ecc.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car avec beaucoup de sagesse on a beaucoup de chagrin,\net celui qui augmente sa science augmente sa douleur."
+    },
+    {
+      "id": "ecc.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii, 1-11. Vanité des plaisirs. — Thèse (ii, 1, 2). Expérience (ii, 3-10). Conclusion (ii, 11)."
+    },
+    {
+      "id": "ecc.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "J’ai dit dans mon cœur : « Viens donc,\nje t’éprouverai par la joie ; goûte le plaisir ! »\nEt voici, cela est encore une vanité."
+    },
+    {
+      "id": "ecc.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "J’ai dit du rire : « Insensé ! »\net de la joie : « Que produit-elle ? »"
+    },
+    {
+      "id": "ecc.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Je m’appliquai dans mon cœur à livrer ma chair au vin,\ntandis que mon cœur me conduirait avec sagesse,\net à m’attacher à la folie,\njusqu’à ce que je visse ce qu’il est bon pour les enfants des hommes,\nde faire sous le ciel durant les jours de leur vie."
+    },
+    {
+      "id": "ecc.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "J’exécutai de grands ouvrages,\nje me bâtis des maisons,\nje me plantai des vignes ;"
+    },
+    {
+      "id": "ecc.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Je me fis des jardins et des vergers,\net j’y plantai des arbres à fruit de toute espèce ;"
+    },
+    {
+      "id": "ecc.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "je me fis des réservoirs d’eau,\npour arroser des bosquets où croissaient les arbres."
+    },
+    {
+      "id": "ecc.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "J’achetai des serviteurs et des servantes,\net j’eus leurs enfants nés dans la maison ;\nj’eus aussi des troupeaux de bœufs et de brebis,\nplus que tous ceux qui furent avant moi dans Jérusalem."
+    },
+    {
+      "id": "ecc.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je m’amassai aussi de l’argent et de l’or,\net les richesses des rois et des provinces ;\nje me procurai des chanteurs et des chanteuses,\net les délices des enfants des hommes,\ndes femmes en abondance.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 8. <em>Des femmes en abondance,</em> sens douteux, texte incertain."
+        }
+      ]
+    },
+    {
+      "id": "ecc.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Je devins grand et je l’emportai\nsur tous ceux qui étaient avant moi dans Jérusalem ;\net même ma sagesse demeura avec moi."
+    },
+    {
+      "id": "ecc.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tout ce que mes yeux désiraient,\nje ne les en ai pas privés ;\nje n’ai refusé à mon cœur aucune joie ;\ncar mon cœur prenait plaisir à tout mon travail,\net ce fut ma part de tout mon travail."
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. ii, 12-17 : Fin du sage et de l’insensé."
+    },
+    {
+      "id": "ecc.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Puis j’ai considéré toutes mes œuvres que mes mains avaient faites,\net le labeur que leur exécution m’avait coûté ;\net voici, tout est vanité et poursuite du vent,\net il n’y a aucun profit sous le soleil."
+    },
+    {
+      "id": "ecc.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Alors j’ai tourné mes regards vers la sagesse\npour la comparer avec la sottise et la folie.\nCar quel est l’homme qui pourrait venir après le roi,\nlui à qui on a conféré cette dignité depuis longtemps ?"
+    },
+    {
+      "id": "ecc.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et j’ai vu que la sagesse a autant d’avantage sur la folie,\nque la lumière sur les ténèbres :"
+    },
+    {
+      "id": "ecc.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Le sage a ses yeux à la tête,\net l’insensé marche dans les ténèbres.\nEt j’ai aussi reconnu qu’un même sort les atteindra tous deux."
+    },
+    {
+      "id": "ecc.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et j’ai dit dans mon cœur :\n« Le même sort que celui de l’insensé m’atteindra moi aussi ;\nà quoi bon donc toute ma sagesse ? »\nEt j’ai dit dans mon cœur\nque cela encore est une vanité."
+    },
+    {
+      "id": "ecc.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car la mémoire du sage\nn’est pas plus éternelle que celle de l’insensé ;\ndès les jours qui suivent,\ntous deux sont également oubliés.\nEh quoi ! Le sage meurt aussi bien que l’insensé !"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. ii, 18-23 : Chacun doit laisser à d’autres le fruit de son travail."
+    },
+    {
+      "id": "ecc.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et j’ai haï la vie, car ce qui se fait sous le soleil est mauvais à mes yeux,\ncar tout est vanité et poursuite du vent."
+    },
+    {
+      "id": "ecc.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et j’ai haï tout mon travail,\nque j’ai fait sous le soleil,\net que je laisserai à l’homme qui viendra après moi."
+    },
+    {
+      "id": "ecc.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et qui sait s’il sera sage ou insensé ?\nCependant il sera maître de mon travail,\ndans lequel j’ai mis ma peine et ma sagesse sous le soleil.\nC’est encore là une vanité."
+    },
+    {
+      "id": "ecc.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et j’en suis venu à livrer mon cœur au découragement,\nà cause de tout le travail que j’ai fait sous le soleil."
+    },
+    {
+      "id": "ecc.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Car, qu’un homme qui a déployé dans son travail\nsagesse, intelligence et habileté,\nen laisse le fruit en partage\nà un homme qui n’y a pas travaillé :\nc’est encore là une vanité et un grand mal."
+    },
+    {
+      "id": "ecc.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "En effet, que revient-il à l’homme de tout son travail,\net du souci de son cœur,\nqui le fatiguent sous le soleil ?"
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. ii, 24-26 : Conclusion."
+    },
+    {
+      "id": "ecc.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Tous ses jours ne sont que douleur,\nses occupations que chagrins ;\nla nuit même son cœur ne se repose pas :\nc’est encore là une vanité."
+    },
+    {
+      "id": "ecc.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Il n’y a rien de meilleur pour l’homme\nque de manger et de boire,\net de faire jouir son âme du bien-être,\nau milieu de son travail ;\nmais j’ai vu que cela aussi vient de la main de Dieu."
+    },
+    {
+      "id": "ecc.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Qui, en effet, peut sans lui[fn:1] manger et jouir du bien-être ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. <em>Sans lui,</em> d’après Hébr. et LXX. Vulg., car qui mangera et goûtera les délices plus que je ne l’ai fait ?"
+        }
+      ]
+    },
+    {
+      "id": "ecc.2.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Car à l’homme qui est bon devant lui,\nil donne la sagesse, la science et la joie ;\nmais au pécheur, il donne le soin\nde recueillir et d’amasser,\nafin de donner à celui qui est bon devant Dieu.\nC’est encore là une vanité et la poursuite du vent."
+    },
+    {
+      "id": "ecc.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "II. — VANITÉ DES EFFORTS DE L’HOMME. [III, 1-22.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. iii, 1-15 : L’homme est livré aux événements : qu’il jouisse du bien-être que Dieu lui accorde."
+    },
+    {
+      "id": "ecc.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Il y a un temps fixé pour tout,\nun temps pour toute chose sous le ciel :"
+    },
+    {
+      "id": "ecc.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "un temps pour naître, et un temps pour mourir ;\nun temps pour planter, et un temps pour arracher ce qui a été planté ;"
+    },
+    {
+      "id": "ecc.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "un temps pour tuer, et un temps pour guérir ;\nun temps pour abattre, et un temps pour bâtir ;"
+    },
+    {
+      "id": "ecc.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "un temps pour pleurer, et un temps pour rire ;\nun temps pour se lamenter, et un temps pour danser ;"
+    },
+    {
+      "id": "ecc.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "un temps pour jeter des pierres, et un temps pour en ramasser ;\nun temps pour embrasser, et un temps pour s’abstenir d’embrassements."
+    },
+    {
+      "id": "ecc.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "un temps pour chercher, et un temps pour perdre ;\nun temps pour garder, et un temps pour jeter ;"
+    },
+    {
+      "id": "ecc.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "un temps pour déchirer, et un temps pour coudre ;\nun temps pour se taire, et un temps pour parler ;"
+    },
+    {
+      "id": "ecc.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "un temps pour aimer, et un temps pour haïr ;\nun temps pour la guerre, et un temps pour la paix."
+    },
+    {
+      "id": "ecc.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quel est l’avantage, pour celui qui travaille, de la peine qu’il se donne ?"
+    },
+    {
+      "id": "ecc.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "J’ai examiné le labeur auquel Dieu\nimpose aux enfants des hommes de se livrer :"
+    },
+    {
+      "id": "ecc.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Dieu a fait toute chose belle en son temps,\nil a mis aussi dans leur cœur l’éternité,\nmais sans que l’homme puisse comprendre l’œuvre\nque Dieu fait, du commencement jusqu’à la fin.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 11. <em>Dieu a fait toute chose belle,</em> appropriée. — <em>Il a mis dans leur cœur l’éternité,</em> ou mieux la durée indéterminée, « leur donnant la capacité de s’élever au-dessus du moment présent pour envisager l’ensemble des événements, soit de la vie des individus soit de la vie des peuples, avec le désir de les comprendre et de les expliquer » (Podechard). Vulg., il a abandonne le monde à leurs discussions. — <em>Mais sans que</em> etc. L’œuvre de Dieu constitue une énigme indéchiffrable."
+        }
+      ]
+    },
+    {
+      "id": "ecc.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et j’ai reconnu qu’il n’y a rien de meilleur pour eux\nque de se réjouir et se donner du bien-être pendant leur vie,"
+    },
+    {
+      "id": "ecc.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "et en même temps que si un homme mange et boit,\net jouit du bien-être au milieu de son travail,\nc’est là un don de Dieu."
+    },
+    {
+      "id": "ecc.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "J’ai reconnu que tout ce que Dieu fait durera toujours,\nqu’il n’y a rien à y ajouter ni rien à en retrancher :\nDieu agit ainsi afin qu’on le craigne."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. iii, 16, 17 : L’homme livré à la tyrannie des chefs."
+    },
+    {
+      "id": "ecc.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ce qui se fait existait déjà,\net ce qui se fera a déjà été :\nDieu ramène ce qui est passé.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Dieu ramène ce qui est passé</em> ; m. à m., recherche ce qui a été chassé."
+        }
+      ]
+    },
+    {
+      "id": "ecc.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "J’ai encore vu sous le soleil,\nqu’au siège même du droit il y a la méchanceté,\net au lieu de la justice, il y a l’iniquité."
+    },
+    {
+      "id": "ecc.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "J’ai dit dans mon cœur :\n« Dieu jugera le juste et le méchant,\ncar il y a là un temps pour toute chose,\net pour toute œuvre. »"
+    },
+    {
+      "id": "ecc.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "J’ai dit dans mon cœur\nau sujet des enfants des hommes :\n« Cela arrive ainsi, afin que Dieu les éprouve,[fn:1] et qu’ils voient qu’ils sont quant à eux-mêmes semblables aux bêtes. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Les éprouve.</em> D’autres, les fasse connaître. — <em>Et qu’ils voient.</em> La plupart des versions ont lu le Hiphil au lieu du Qal : et montre."
+        }
+      ]
+    },
+    {
+      "id": "ecc.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Car le sort des enfants des hommes\nest le sort de la bête :\nils ont un même sort ; comme l’un meurt, l’autre meurt aussi,\nil n’y a qu’un même souffle[fn:1] pour tous ;\nl’avantage de l’homme sur la bête est nul,\ncar tout est vanité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>Souffle</em> ; il s’agit du souffle de vie. De même au verset 21."
+        }
+      ]
+    },
+    {
+      "id": "ecc.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Tout va dans un même lieu ;\ntout est sorti de la poussière,\net tout retourne à la poussière."
+    },
+    {
+      "id": "ecc.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Qui connaît le souffle des enfants des hommes, qui monte en haut,\net le souffle de la bête, qui descend en bas vers la terre ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Qui connaît le souffle des hommes, qui monte en haut</em> etc. Cette traduction, qui suit la ponctuation massorétique, a contre elle toutes les versions anciennes et le contexte. Au lieu du hé article, c’est le hé interrogatif qu’il faut lire. Qui sait si le souffle de vie des hommes monte en haut, et si le souffle de la bête descend en bas vers la terre ?"
+        }
+      ]
+    },
+    {
+      "id": "ecc.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et j’ai vu qu’il n’y a rien de mieux pour l’homme\nque de se réjouir dans ses œuvres :\nc’est là sa part.\nCar qui lui donnera de découvrir ce qui arrivera après lui ?"
+    },
+    {
+      "id": "ecc.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "III. — ANOMALIES DIVERSES DANS LA SOCIÉTÉ. [IV, 1 — V, 8.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. iv, 1-8 : Oppression des faibles ; travail inspiré par la jalousie ; travail sans but."
+    },
+    {
+      "id": "ecc.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je me suis tourné et j’ai vu\ntoutes les oppressions qui se commettent sous le soleil :\net voici que les opprimés sont dans les larmes,\net personne ne les console !\nIls sont en butte à la violence de leurs oppresseurs,\net personne ne les console ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 1. <em>Ils sont en butte</em> etc. M. à m., et de la main de leurs oppresseurs procède la force (la violence)."
+        }
+      ]
+    },
+    {
+      "id": "ecc.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et j’ai proclamé les morts qui sont déjà morts\nplus heureux que les vivants qui sont encore vivants,"
+    },
+    {
+      "id": "ecc.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et plus heureux que les uns et les autres\ncelui qui n’est pas encore arrivé à l’existence,\nqui n’a pas vu les mauvaises actions\nqui se commettent sous le soleil."
+    },
+    {
+      "id": "ecc.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "J’ai vu que tout travail\net que toute habileté dans un ouvrage\nn’est que jalousie contre un homme de la part de son prochain :\ncela encore est vanité et poursuite du vent."
+    },
+    {
+      "id": "ecc.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "L’insensé se croise les mains,\net mange sa propre chair."
+    },
+    {
+      "id": "ecc.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mieux vaut une main pleine de repos,\nque les deux pleines de labeur et de poursuite du vent."
+    },
+    {
+      "id": "ecc.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Je me suis tourné et j’ai vu\nune autre vanité sous le soleil."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. iv, 9-12 : Sentences : inconvénients de la vie solitaire."
+    },
+    {
+      "id": "ecc.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Tel homme est seul et n’a pas de second,\nil n’a ni fils ni frère,\net pourtant il n’y a pas de fin à tout son travail,\net ses yeux ne sont jamais rassasiés de richesses :\n« Pour qui donc est-ce que je travaille,\net que je prive mon âme de jouissance ? »\nCela encore est vanité, et mauvaise occupation."
+    },
+    {
+      "id": "ecc.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Mieux vaut vivre[fn:1] à deux que solitaire ;\nil y a pour les deux un bon salaire dans leur travail ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Mieux vaut</em> etc. ; m. à m., Deux sont mieux qu’un seul."
+        }
+      ]
+    },
+    {
+      "id": "ecc.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "car s’ils tombent, l’un peut relever son compagnon.\nMais malheur à celui qui est seul,\net qui tombe sans avoir un second pour le relever !"
+    },
+    {
+      "id": "ecc.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "De même, si deux couchent ensemble, ils se réchauffent ;\nmais un homme seul, comment aurait-il chaud !"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iv, 13-16 : Vanité des espoirs fondés sur un changement de règne."
+    },
+    {
+      "id": "ecc.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et si quelqu’un maîtrise celui qui est seul,\nles deux pourront lui résister,\net le fil triplé ne rompt pas facilement."
+    },
+    {
+      "id": "ecc.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mieux vaut un jeune homme pauvre et sage\nqu’un roi vieux et insensé\nqui ne sait plus écouter les avis ;"
+    },
+    {
+      "id": "ecc.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "car il sort de prison pour régner,\nquoiqu’il soit né pauvre dans son royaume."
+    },
+    {
+      "id": "ecc.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "J’ai vu tous les vivants qui marchent sous le soleil\nprès du jeune homme[fn:1] qui s’élevait à la place du vieux roi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Près du jeune homme</em> ; m. à m., près du jeune homme second."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. iv, 17 — v, 6 : Sentences concernant le culte."
+    },
+    {
+      "id": "ecc.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Il n’y avait pas de fin à toute cette foule,\nà tous ceux à la tête desquels il était.\nEt cependant les descendants ne se réjouiront pas à son sujet.\nCela encore est vanité et poursuite du vent."
+    },
+    {
+      "id": "ecc.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Prends garde à ton pied quand tu vas à la maison de Dieu ;\ns’approcher[fn:1] pour écouter vaut mieux que d’offrir des victimes à la manière des insensés ;\ncar leur ignorance les conduit à faire mal.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>S’approcher</em> etc. ; m à m. et s’approcher, pour écouter vaut mieux que le donner des insensés un sacrifice ; car ils ne savent que faire le mal. LXX Et sois près pour écouter ; car ton sacrifice sera meilleur que le don des insensés."
+        }
+      ]
+    },
+    {
+      "id": "ecc.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "ecc.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ne sois pas pressé d’ouvrir la bouche,\net que ton cœur ne se hâte pas\nd’exprimer une parole devant Dieu ;\ncar Dieu est au ciel, et toi sur la terre :\nque tes paroles soient donc peu nombreuses !"
+    },
+    {
+      "id": "ecc.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Car de la multitude des occupations naissent les songes,\net de la multitude des paroles, des propos d’insensé."
+    },
+    {
+      "id": "ecc.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Lorsque tu fais un vœu à Dieu,\nne tarde pas à l’accomplir, car il n’y a pas de faveur pour les insensés :\nce que tu voues, accomplis-le."
+    },
+    {
+      "id": "ecc.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mieux vaut pour toi ne pas vouer,\nque vouer et ne pas accomplir."
+    },
+    {
+      "id": "ecc.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ne permets pas à ta bouche de faire pécher ta chair,\net ne dis pas en présence de l’envoyé[fn:1] de Dieu\nque c’est une inadvertance :\npourquoi Dieu s’irriterait-il au sujet de tes paroles,\net détruirait-il les œuvres de tes mains ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 5. <em>L’envoyé</em> de Dieu, le prêtre. LXX et d’autres versions, devant la face de Dieu."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. v, 7, 8 : Princes et rois."
+    },
+    {
+      "id": "ecc.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car, comme il y a des vanités dans la multitude des occupations,\nil y en a aussi dans beaucoup de paroles ;\nc’est pourquoi crains Dieu.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Sens et texte douteux."
+        }
+      ]
+    },
+    {
+      "id": "ecc.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Si tu vois dans une province le pauvre opprimé,\nle droit et la justice violés,\nne t’étonne point de la chose ;\ncar un plus grand veille sur un grand,\net de plus grands encore veillent sur eux."
+    },
+    {
+      "type": "heading",
+      "text": "IV. — VANITÉ DES RICHESSES. [V, 9 — VII, 12.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. v, 9-19 : Troubles divers dans la jouissance des richesses. — Parasites (v, 9-11) ; perte des biens (v, 12-16). Jouir du bien-être que Dieu accorde (v, 17-19)."
+    },
+    {
+      "id": "ecc.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Un avantage pour le pays à tous égards,\nc’est un roi qui donne ses soins à l’agriculture."
+    },
+    {
+      "id": "ecc.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Celui qui aime l’argent n’est pas rassasié par l’argent,\net celui qui aime les richesses n’en goûte pas le fruit ;\nc’est encore là une vanité."
+    },
+    {
+      "id": "ecc.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quand les biens se multiplient, ceux qui les mangent se multiplient aussi ;\net quel avantage en revient-il à leurs possesseurs, sinon qu’ils les voient de leurs yeux ?"
+    },
+    {
+      "id": "ecc.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Le sommeil du travailleur est doux,\nqu’il ait peu ou beaucoup à manger ;\nmais la satiété du riche ne le laisse pas dormir."
+    },
+    {
+      "id": "ecc.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Il est un mal grave que j’ai vu sous le soleil :\ndes richesses conservées pour son malheur par celui qui les possède :"
+    },
+    {
+      "id": "ecc.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ces richesses se perdent par quelque fâcheux événement,\net, s’il a engendré un fils, il ne lui reste rien entre les mains."
+    },
+    {
+      "id": "ecc.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tel qu’il est sorti du sein de sa mère,\nil s’en retournera nu, comme il était venu ;\net il ne recevra rien pour son travail,\nqu’il puisse emporter dans sa main :"
+    },
+    {
+      "id": "ecc.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "C’est encore là un grave mal,\nqu’il s’en aille comme il est venu :\net quel avantage lui revient-il d’avoir travaillé pour le vent ?"
+    },
+    {
+      "id": "ecc.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "De plus, toute sa vie[fn:1] il mange dans les ténèbres ;\nil a beaucoup de chagrin, de souffrance et d’irritation.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Toute sa vie</em> ; m. à m., tous ses jours etc, LXX : Tous ses jours se passent dans les ténèbres, le deuil, la grande colère, la souffrance et l’irritation."
+        }
+      ]
+    },
+    {
+      "id": "ecc.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Voici donc ce que j’ai vu :\nc’est qu’il est bon et séant pour l’homme de manger et de boire,\net de jouir du bien-être dans tout son travail,\nauquel il se livre sous le soleil,\ndurant les jours de vie\nque Dieu lui donne ;\ncar c’est là sa part."
+    },
+    {
+      "id": "ecc.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "De plus, pour tout homme à qui Dieu donne richesses et biens,\navec pouvoir d’en manger, d’en prendre sa part\net de se réjouir de son travail,\nc’est là un don de Dieu."
+    },
+    {
+      "id": "ecc.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Car alors il ne songe guère aux jours de sa vie,\nparce que Dieu répand la joie dans son cœur."
+    },
+    {
+      "id": "ecc.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. vi, 1-12 : Malheur de celui qui meurt sans avoir joui de ses biens. — Le sort de l’avorton est préférable (vi, 1-5). Mort pareille pour tous (vi, 6-9). Vanité des désirs, tout étant réglé d’avance (vi, 10-12)."
+    },
+    {
+      "id": "ecc.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Il est un mal que j’ai vu sous le soleil,\net ce mal est grand sur l’homme :"
+    },
+    {
+      "id": "ecc.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tel homme à qui Dieu a donné\nrichesses, trésors et gloire,\net qui ne manque pour son âme\nde rien de ce qu’il peut désirer ;\nmais Dieu ne lui permet pas d’en jouir,[fn:1] car c’est un étranger qui en jouit :\nvoilà une vanité et un mal grave.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VI. 2. <em>D’en jouir,</em> litt. d’en manger."
+        }
+      ]
+    },
+    {
+      "id": "ecc.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quand un homme aurait engendré cent fils,\neût vécu de nombreuses années,\net que les jours de ses années se seraient multipliés,\nsi son âme ne s’est pas rassasiée de bonheur,\net qu’il n’ait pas même eu de sépulture,\nje dis qu’un avorton est plus heureux que lui."
+    },
+    {
+      "id": "ecc.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car il est venu en vain,\nil s’en va dans les ténèbres,\net les ténèbres couvriront son nom ;"
+    },
+    {
+      "id": "ecc.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "il n’a même ni vu ni connu le soleil,\nil a plus de repos que cet homme.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Il a plus de repos.</em> Vulg., il n’a pas connu la différence du bien et du mal."
+        }
+      ]
+    },
+    {
+      "id": "ecc.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et quand il vivrait deux fois mille ans,\nsans jouir du bonheur,[fn:1]\ntout ne va-t-il pas au même lieu ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Sans jouir du bonheur</em> ; m. à m., sans voir le bonheur."
+        }
+      ]
+    },
+    {
+      "id": "ecc.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Tout le travail de l’homme est pour sa bouche ;\nmais ses désirs ne sont jamais satisfaits."
+    },
+    {
+      "id": "ecc.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Car quel avantage a le sage sur l’insensé ?\nQuel avantage a le pauvre qui sait se conduire devant les vivants ?"
+    },
+    {
+      "id": "ecc.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ce que les yeux voient\nest préférable à la divagation des désirs.\nCela encore est vanité et poursuite du vent."
+    },
+    {
+      "id": "ecc.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "De toute chose qui arrive, le nom est déjà prononcé ;\non sait ce que sera un homme,\net il ne peut contester avec qui est plus fort que lui."
+    },
+    {
+      "id": "ecc.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car il y a beaucoup de paroles qui ne font qu’accroître la vanité :\nquel avantage en revient-il à l’homme ?"
+    },
+    {
+      "id": "ecc.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Car qui sait, en effet, ce qui est bon pour l’homme dans la vie,\npendant les jours de sa vie de vanité,\nqu’il passe comme une ombre ?\nEt qui peut indiquer à l’homme\nce qui sera après lui sous le soleil ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. de l’hébreu correspond à vii, 1 de la Vulgate qui, de ce fait, se trouve dans tout le chap. vii en retard d’un vers, sur l’hébreu."
+        }
+      ]
+    },
+    {
+      "id": "ecc.7",
+      "type": "chapter",
+      "label": "7",
+      "text": "Chapitre 7"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. vii, 1-7 : Sentences concernant le sérieux de la vie."
+    },
+    {
+      "id": "ecc.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Une bonne renommée vaut mieux qu’un bon parfum,\net le jour de la mort que le jour de la naissance."
+    },
+    {
+      "id": "ecc.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Mieux vaut aller à la maison de deuil\nqu’aller à la maison de festin,\ncar dans la première apparaît la fin de tout homme,\net le vivant y applique son cœur."
+    },
+    {
+      "id": "ecc.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Mieux vaut la tristesse que le rire,\ncar un visage triste fait du bien au cœur."
+    },
+    {
+      "id": "ecc.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Le cœur des sages est dans la maison de deuil,\net le cœur des insensés dans la maison de joie."
+    },
+    {
+      "id": "ecc.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Mieux vaut entendre la réprimande du sage\nque d’entendre la chanson des insensés."
+    },
+    {
+      "id": "ecc.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car semblable au pétillement des épines sous la chaudière\nest le rire des insensés :\nc’est là encore une vanité."
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. vii, 8, 9 : Sentences concernant la patience."
+    },
+    {
+      "id": "ecc.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car l’oppression rend insensé le sage,\net les présents corrompent le cœur."
+    },
+    {
+      "id": "ecc.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mieux vaut la fin d’une chose[fn:1] que son commencement ;\nmieux vaut un esprit patient qu’un esprit hautain.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VII, 8. <em>La fin d’une chose</em> ; Vulg., d’un discours (finis orationis)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. vii, 10-12 : Sentences concernant la sagesse."
+    },
+    {
+      "id": "ecc.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ne te hâte pas dans ton esprit de t’irriter,\ncar l’irritation repose dans le sein des insensés."
+    },
+    {
+      "id": "ecc.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ne dis pas : « D’où vient que les jours anciens\nétaient meilleurs que ceux-ci ? »\nCar ce n’est pas par sagesse que tu interroges à ce sujet."
+    },
+    {
+      "id": "ecc.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "La sagesse est bonne avec un patrimoine,\net profitable à ceux qui voient le soleil.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. D’autres : <em>La sagesse vaut mieux qu’un héritage, et même plus pour ceux qui voient le soleil,</em> les vivants."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "V. — VERTU ET BONHEUR. [VII, 13 — IX, 10.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. vii, 13-17 : Incertitude de l’avenir pour le juste comme pour le méchant."
+    },
+    {
+      "id": "ecc.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Car telle la protection de l’argent, telle la protection de la sagesse ;\nmais un avantage du savoir,\nc’est que la sagesse fait vivre ceux qui la possèdent."
+    },
+    {
+      "id": "ecc.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Regarde l’œuvre de Dieu :\nqui pourra redresser ce qu’il a courbé ?"
+    },
+    {
+      "id": "ecc.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Au jour du bonheur, sois joyeux,\net au jour du malheur, réfléchis :\nDieu a fait l’un comme l’autre,\nafin que l’homme ne découvre point ce qui doit lui arriver."
+    },
+    {
+      "id": "ecc.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Tout ceci, je l’ai vu au jour de ma vanité :\nil y a tel juste qui périt dans sa justice,\net il y a tel méchant qui prolonge sa vie dans sa méchanceté."
+    },
+    {
+      "id": "ecc.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ne sois pas juste à l’excès,\net ne te montre pas sage outre mesure :\npourquoi voudrais-tu te détruire ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Pourquoi voudrais-tu te détruire ?</em> D’autres : Pourquoi te rendrais tu stupide ?"
+        }
+      ]
+    },
+    {
+      "id": "ecc.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ne sois pas méchant à l’excès,\net ne sois pas insensé :\npourquoi voudrais-tu mourir avant ton temps ?"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. vii, 19-22 : Sentences concernant la modération et la clémence."
+    },
+    {
+      "id": "ecc.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Il est bon que tu retiennes ceci,\net que tu ne relâches pas ta main de cela,\ncar celui qui craint Dieu évite tous ces excès.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Car celui qui craint Dieu évite tous ces excès.</em> D’autres : car celui qui craint Dieu accomplira l’un et l’autre."
+        }
+      ]
+    },
+    {
+      "id": "ecc.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "La sagesse donne au sage plus de force\nque n’en possèdent dix chefs qui sont dans la ville."
+    },
+    {
+      "id": "ecc.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Car il n’y a pas sur terre d’homme juste\nqui fasse le bien sans jamais pécher.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Tout homme, même le sage, tombe parfois dans le péché ; mais la sagesse le relève."
+        }
+      ]
+    },
+    {
+      "id": "ecc.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Ne fais pas non plus attention\nà toutes les paroles qui se disent,\nde peur que tu n’entendes ton serviteur te maudire ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>De peur que tu n’entendes ton serviteur le maudire.</em> D’autres : de peur que tu n’apprennes que ton serviteur te maudit."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. vii, 23-28 : La sagesse est inaccessible à l’homme, mais la méchanceté et l’immoralité sont une folie."
+    },
+    {
+      "id": "ecc.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "car ton cœur sait que bien des fois aussi\ntu as maudit les autres."
+    },
+    {
+      "id": "ecc.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "J’ai reconnu vrai[fn:1] tout cela par la sagesse ;\nj’ai dit : je veux être sage !\nmais la sagesse est restée loin de moi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>J’ai reconnu vrai</em> ; litt., j’ai éprouvé, j’ai étudié."
+        }
+      ]
+    },
+    {
+      "id": "ecc.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Ce qui arrive est lointain,\nprofond, profond : qui peut l’atteindre ?"
+    },
+    {
+      "id": "ecc.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Je me suis appliqué et mon cœur a cherché\nà connaître, à sonder et à poursuivre\nla sagesse et la raison des choses,\net j’ai reconnu[fn:1] que la méchanceté est une démence,\net qu’une conduite folle est un délire.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. <em>J’ai reconnu</em> ; m. à m., et à reconnaître."
+        }
+      ]
+    },
+    {
+      "id": "ecc.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Et j’ai trouvé plus amère que la mort\nla femme dont le cœur est un piège et un filet,\net dont les mains sont des liens ;\ncelui qui est agréable à Dieu lui échappe,\nmais le pécheur sera enlacé par elle."
+    },
+    {
+      "id": "ecc.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Vois, j’ai trouvé ceci, dit l’Ecclésiaste,\nen considérant les choses une à une pour en découvrir la raison,"
+    },
+    {
+      "id": "ecc.7.28",
+      "type": "verse",
+      "num": 28,
+      "text": "que mon âme a constamment cherchée,\nsans que je l’aie trouvée :\nJ’ai trouvé un homme entre mille,\nmais je n’ai pas trouvé une femme dans le même nombre."
+    },
+    {
+      "id": "ecc.7.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Seulement, vois, j’ai trouvé ceci :\nC’est que Dieu a fait l’homme droit,\nmais eux cherchent beaucoup de subtilités."
+    },
+    {
+      "id": "ecc.8",
+      "type": "chapter",
+      "label": "8",
+      "text": "Chapitre 8"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. viii, 1-8 : Sentences diverses. — Le sage (viii, 1, 2) ; soumission au roi (viii, 3, 4) ; à propos de la rétribution (viii, 5-8)."
+    },
+    {
+      "id": "ecc.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Qui est comme le sage,\net qui connaît comme lui l’explication des choses ?\nLa sagesse d’un homme fait briller son visage,\net la rudesse de sa face est transfigurée.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VIII, 1. <em>L’explication des choses,</em> ou la solution d’une affaire."
+        }
+      ]
+    },
+    {
+      "id": "ecc.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Je te dis : Observe les ordres du roi,\net cela à cause du serment fait à Dieu ;"
+    },
+    {
+      "id": "ecc.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "ne te hâte pas de t’éloigner de lui.\nNe persiste pas dans une chose mauvaise[fn:1] ;\ncar tout ce qu’il veut, il peut le faire ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Une chose mauvaise,</em> un mauvais cas."
+        }
+      ]
+    },
+    {
+      "id": "ecc.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "la parole du roi, en effet, est souveraine,\net qui lui dira : « Que fais-tu ? »"
+    },
+    {
+      "id": "ecc.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Celui qui observe le précepte n’éprouve rien de mal,\net le cœur du sage connaîtra le temps et le jugement."
+    },
+    {
+      "id": "ecc.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il y a en effet, pour toute chose, un temps et un jugement,\ncar il est grand[fn:1] le mal qui tombera sur l’homme.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Car il est grand</em> etc., m. à m., car le mai de l’homme est grand sur lui."
+        }
+      ]
+    },
+    {
+      "id": "ecc.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Il ne sait pas ce qui arrivera,\net qui lui dira comment cela arrivera ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Comment cela arrivera</em> ; ou quand cela arrivera."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. viii, 9-15 : La sanction. — Méchants heureux et justes malheureux (viii, 9, 10). Le vrai bonheur pour ceux qui craignent Dieu (viii, 11-13). Conclusion (viii, 14, 15)."
+    },
+    {
+      "id": "ecc.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "L’homme n’est pas maître de son souffle,\npour pouvoir retenir son souffle,\net il n’a aucune puissance sur le jour de sa mort ;\nil n’y a pas de dispense dans ce combat,\net le crime ne saurait sauver son homme."
+    },
+    {
+      "id": "ecc.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "J’ai vu toutes ces choses,\nen appliquant mon cœur à toute l’œuvre\nqui se fait sous le soleil,\nen un temps où un homme domine sur un homme\npour le malheur de celui-ci."
+    },
+    {
+      "id": "ecc.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et alors j’ai vu des méchants recevoir la sépulture\net entrer dans leur repos,\ntandis que s’en vont loin du lieu saint\net sont oubliés dans la ville\ndes hommes qui ont agi avec droiture ;\ncela encore est une vanité.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. LXX et Vulg. paraissent avoir lu autrement : <em>J’ai vu des impies ensevelis, qui, lors même qu’ils vivaient, étaient dans le lieu saint et étaient loués dans la cité, comme si leurs œuvres eussent été justes,</em> etc."
+        }
+      ]
+    },
+    {
+      "id": "ecc.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Parce que la sentence portée contre les mauvaises actions\nne s’exécute pas en toute hâte,\nà cause de cela le cœur des enfants des hommes\ns’enhardit[fn:1] en eux à faire le mal ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>S’enhardit</em> ; litt., se remplit du désir de faire le mal."
+        }
+      ]
+    },
+    {
+      "id": "ecc.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "mais, quoique le pécheur fasse cent fois le mal,\net prolonge ses jours,\nje sais, moi, que le bonheur\nest pour ceux qui craignent Dieu,\nqui sont dans la crainte en sa présence.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12, 13. D’autres (reliant à ce qui précède) : <em>parce que le pécheur fait le mal cent</em>foiset prolonge ses jours, bien que je sache que le bonheur sera pour ceux qui craignent Dieu parce qu’ils le craignent, et que le bonheur ne sera pas pour le méchant, etc."
+        }
+      ]
+    },
+    {
+      "id": "ecc.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mais le bonheur n’est pas pour le méchant ;\net pareil à l’ombre, il ne prolongera pas ses jours,\nparce qu’il ne craint pas Dieu."
+    },
+    {
+      "id": "ecc.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Il est une autre vanité qui se produit sur la terre :\nC’est qu’il y a des justes auxquels il arrive des choses\nqui conviennent aux œuvres des méchants ;\net il y a des méchants auxquels il arrive des choses\nqui conviennent aux œuvres des justes.\nJe dis que cela encore est une vanité."
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap. viii, 16 — ix, 10 : Les efforts de l’homme devant Dieu. — La raison de l’action divine nous échappe (viii, 16, 17). Tout arrive à tous ici-bas, inconvénients (ix, 1-6). Conclusion : profiter des bonnes joies de la vie (ix, 7-10)."
+    },
+    {
+      "id": "ecc.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Aussi j’ai loué la joie,\nparce qu’il n’y a de bonheur pour l’homme sous le soleil\nqu’à manger et à boire et à se réjouir ;\net c’est là ce qui doit l’accompagner\ndans son travail, pendant les jours de vie\nque Dieu lui donne sous le soleil."
+    },
+    {
+      "id": "ecc.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Lorsque j’ai appliqué mon cœur à connaître la sagesse\net à considérer la tâche\nqui s’accomplit sur la terre, —\ncar ni le jour ni la nuit\nl’homme ne voit de ses yeux le sommeil, —"
+    },
+    {
+      "id": "ecc.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "j’ai vu toute l’œuvre de Dieu ;\nj’ai vu que l’homme ne saurait trouver\nl’œuvre qui se fait sous le soleil ;\nl’homme se fatigue à chercher, et ne trouve pas ;\nmême si le sage veut connaître,\nil ne peut trouver."
+    },
+    {
+      "id": "ecc.9",
+      "type": "chapter",
+      "label": "9",
+      "text": "Chapitre 9"
+    },
+    {
+      "type": "heading",
+      "text": "VI. — EFFORT ET SUCCÈS. [IX, 11 — XI, 6.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. ix, 11-16 : Effort et talent ne garantissent pas le succès. — Thèse prouvée par des considérations générales (ix, 11, 12), par un exemple (ix, 13-16)."
+    },
+    {
+      "id": "ecc.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "En effet, j’ai pris tout ceci à cœur,\net j’ai observé tout ceci :\nQue les justes et les sages\net leurs œuvres sont dans la main de Dieu ;\nl’homme ne connaît ni l’amour, ni la haine :\ntout est devant eux.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IX, 1. <em>Ne connaît ni l’amour…</em> c. à-d. ne sait si ce sera l’amour ou si ce sera la haine qui prévaudra. Vulg. : Nul ne sait s’il est digne d’amour et de haine, mais toutes choses sont réservées pour l’avenir, étant incertaines. — <em>Tout est devant eux</em> ; (vers. 2) tout arrive également à tous, même sort etc. ; LXX permet de traduire : tout devant eux est vanité : un même sort est pour tous."
+        }
+      ]
+    },
+    {
+      "id": "ecc.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tout arrive également à tous :\nmême sort pour le juste et pour le méchant,\npour celui qui est bon et pur, et pour celui qui est impur,\npour celui qui sacrifie et pour celui qui ne sacrifie pas.\nComme il arrive à l’homme bon, il arrive au pécheur ;\nil en est de celui qui jure comme de celui qui craint de jurer."
+    },
+    {
+      "id": "ecc.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "C’est un mal, parmi tout ce qui se fait sous le soleil,\nqu’il y ait pour tous un même sort ;\nc’est pourquoi le cœur des fils de l’homme est plein de malice,\net la folie est dans leur cœur pendant leur vie ;\naprès quoi ils vont chez les morts."
+    },
+    {
+      "id": "ecc.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car pour l’homme[fn:1] qui est parmi les vivants, il y a de l’espérance ;\nmieux vaut un chien vivant qu’un lion mort.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Car pour l’homme</em> etc. M. à m. car celui qui est associé (d’après le qerey ; kethib, est choisi) à tous les vivants, il y a de l’espérance. Le texte est assez irrégulier."
+        }
+      ]
+    },
+    {
+      "id": "ecc.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Les vivants, en effet, savent qu’ils mourront,\nmais les morts ne savent rien,\net il n’y a plus pour eux de salaire ;\ncar leur mémoire est oubliée."
+    },
+    {
+      "id": "ecc.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Déjà leur amour, leur haine,\nleur envie ont péri,\net ils n’auront plus jamais aucune part\nà ce qui se fait sous le soleil."
+    },
+    {
+      "id": "ecc.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Va, mange avec joie ton pain\net bois ton vin d’un cœur content,\npuisque déjà Dieu se montre favorable à tes œuvres."
+    },
+    {
+      "id": "ecc.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Qu’en tout temps tes vêtements soient blancs,\net que l’huile parfumée ne manque pas sur ta tête."
+    },
+    {
+      "id": "ecc.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Jouis de la vie avec une femme que tu aimes,\npendant tous les jours de ta vie de vanité\nque Dieu t’a donnée sous le soleil,\npendant tous les jours de ta vanité ;\ncar c’est ta part dans la vie\net dans le travail que tu fais sous le soleil."
+    },
+    {
+      "id": "ecc.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tout ce que ta main peut faire,\nfais-le avec ta force ;\ncar il n’y a plus ni œuvre, ni intelligence, ni science,\nni sagesse, dans le schéol où tu vas."
+    },
+    {
+      "id": "ecc.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Je me suis tourné et j’ai vu sous le soleil\nque la course n’est pas aux agiles,\nni la guerre aux vaillants,\nni le pain aux sages,\nni la richesse aux intelligents,\nni la faveur aux savants ;\ncar le temps et les accidents les atteignent tous."
+    },
+    {
+      "id": "ecc.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Car l’homme ne connaît même pas son heure,\npareil aux poissons qui sont pris au filet fatal,\npareil aux oiseaux qui sont pris au piège ;\ncomme eux les enfants des hommes\nsont enlacés au temps du malheur,\nquand il fond sur eux tout à coup."
+    },
+    {
+      "id": "ecc.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "J’ai encore vu sous le soleil ce trait de sagesse,\net celle-ci m’a paru grande."
+    },
+    {
+      "id": "ecc.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Il y avait une petite ville, avec peu d’hommes dans ses murs ;\nun roi puissant vint contre elle, l’investit,\net bâtit contre elle de hautes tours.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>De hautes tours</em> ; ou, de puissants retranchements."
+        }
+      ]
+    },
+    {
+      "id": "ecc.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et il s’y trouva un homme pauvre et sage,\nqui sauva la ville par sa sagesse.\nEt personne ne s’est souvenu de cet homme pauvre."
+    },
+    {
+      "id": "ecc.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et j’ai dit : « La sagesse vaut mieux que la force ;\nmais la sagesse du pauvre est méprisée,\net ses paroles ne sont pas écoutées. »"
+    },
+    {
+      "id": "ecc.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Les paroles des sages, prononcées avec calme, sont écoutées,\nmieux que les cris d’un chef au milieu des insensés."
+    },
+    {
+      "id": "ecc.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "La sagesse vaut mieux que des instruments de guerre ;\nmais un seul pécheur peut détruire beaucoup de bien."
+    },
+    {
+      "id": "ecc.10",
+      "type": "chapter",
+      "label": "10",
+      "text": "Chapitre 10"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. x, 1-4 : Sentences concernant la sagesse et la folie."
+    },
+    {
+      "id": "ecc.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Des mouches mortes infectent et corrompent l’huile du parfumeur ;\nde même un peu de folie l’emporte sur la sagesse et la gloire.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "X, 1. <em>Infectent et corrompent l’huile du parfumeur.</em> LXX : infectent la préparation de l’huile du parfumeur. La seconde partie du vers, présente des variantes quand on compare l’hébreu aux versions. L’hébreu voudrait dire (l’emporte sur, litt. pèse plus) qu’un peu de folie détruit les bons effets de la sagesse et de la considération."
+        }
+      ]
+    },
+    {
+      "id": "ecc.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Le cœur[fn:1] du sage est à sa droite,\net le cœur de l’insensé, à sa gauche.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Le cœur</em>, qui, dans la psychologie des Hébreux, est l’organe de l’intelligence et de la volonté, est à la droite du sage, c.‑à-d. se porte du bon côté, du côté du bien, du devoir ; la gauche désigne naturellement tout l’opposé."
+        }
+      ]
+    },
+    {
+      "id": "ecc.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et aussi, quand l’insensé va dans le chemin,\nle sens lui manque,\net il montre à tous qu’il est fou.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Et il montre à tous qu’il est fou.</em> M. à m., et il dit à tous. Vulg. et il estime que tous sont fous (il dit de tous : C’est un fou)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. x, 5-7 : L’effort et le talent ne garantissent pas le succès ; nouvel exemple."
+    },
+    {
+      "id": "ecc.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Si l’esprit du prince s’élève contre toi,\nne quitte point ta place ;\ncar le calme prévient de grandes fautes."
+    },
+    {
+      "id": "ecc.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Il est un mal que j’ai vu sous le soleil,\ncomme une erreur qui provient du souverain :"
+    },
+    {
+      "id": "ecc.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "la folie occupe les postes élevés,\net des riches sont assis dans de basses conditions."
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. x, 8 — xi, 6 : Sentences diverses."
+    },
+    {
+      "type": "heading",
+      "text": "Accidents et sagesse (x, 8-1)"
+    },
+    {
+      "id": "ecc.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "J’ai vu des esclaves portés sur des chevaux,\net des princes aller à pied[fn:1] comme des esclaves.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Aller à pied</em> ; m. à m., aller à terre."
+        }
+      ]
+    },
+    {
+      "id": "ecc.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Celui qui creuse une fosse peut y tomber,\net celui qui renverse une muraille peut être mordu par un serpent."
+    },
+    {
+      "id": "ecc.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Celui qui détache des pierres peut être blessé,\net celui qui fend du bois peut se faire mal."
+    },
+    {
+      "id": "ecc.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Si le fer est émoussé\net si l’on n’a pas aiguisé le tranchant,\non devra redoubler de force ;\nmais la sagesse est préférable pour le succès."
+    },
+    {
+      "type": "heading",
+      "text": "Sage et insensé (x, 12-15)."
+    },
+    {
+      "id": "ecc.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Si le serpent mord faute d’enchantement,\nil n’y a pas d’avantage pour l’enchanteur."
+    },
+    {
+      "id": "ecc.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Les paroles de la bouche du sage sont pleines de grâce ;\nmais les lèvres de l’insensé le dévorent."
+    },
+    {
+      "id": "ecc.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Le commencement des paroles de sa bouche est sottise,\net la fin de son discours est démence furieuse."
+    },
+    {
+      "id": "ecc.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et l’insensé multiplie les paroles !…\nL’homme ne sait pas ce qui arrivera,\net qui lui dira ce qui sera après lui ?"
+    },
+    {
+      "type": "heading",
+      "text": "Rois et princes (x, 16, 17)."
+    },
+    {
+      "id": "ecc.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Le travail de l’insensé le fatigue,\nlui qui ne sait pas même aller à la ville."
+    },
+    {
+      "id": "ecc.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Malheur à toi, pays dont le roi est un enfant,\net dont les princes mangent dès le matin !"
+    },
+    {
+      "type": "heading",
+      "text": "Paresse et intempérance (x, 18, 19)."
+    },
+    {
+      "id": "ecc.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Heureux es-tu, pays dont le roi est fils de nobles,\net dont les princes mangent au temps convenable,\npour soutenir leurs forces, et non pour se livrer à la boisson."
+    },
+    {
+      "id": "ecc.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Quand les mains sont paresseuses, la charpente s’affaisse,\net quand les mains sont lâches, la maison ruisselle.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. Quand les toits plats des maisons palestiniennes n’étaient pas entretenus, les poutres pourrissaient rapidement et fléchissaient, et l’eau tombait sur le sol."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Réserve au sujet des grands (x, 20)."
+    },
+    {
+      "id": "ecc.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "On fait des repas pour goûter le plaisir ;\nle vin rend la vie joyeuse,\net l’argent répond à tout."
+    },
+    {
+      "id": "ecc.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Même dans ta pensée ne maudis pas le roi,\nmême dans ta chambre à coucher ne maudis pas le puissant ;\ncar l’oiseau du ciel emporterait ta voix,\net l’animal ailé publierait tes paroles."
+    },
+    {
+      "id": "ecc.11",
+      "type": "chapter",
+      "label": "11",
+      "text": "Chapitre 11"
+    },
+    {
+      "type": "heading",
+      "text": "Activité prudente (xi, 1-6)."
+    },
+    {
+      "id": "ecc.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Jette ton pain sur la face des eaux,\ncar après beaucoup de jours tu le retrouveras ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XI, 1-2. Presque tous les anciens interprètes ont entendu ces versets de l’aumône."
+        }
+      ]
+    },
+    {
+      "id": "ecc.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "donnes-en une part à sept, et même à huit :\ncar tu ne sais pas quel malheur peut arriver sur la terre."
+    },
+    {
+      "id": "ecc.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quand les nuées sont remplies de pluie,\nelles se vident sur la terre ;[fn:1]\net si un arbre tombe au midi ou au nord,\nil reste à la place où il est tombé.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. L’homme ne peut rien contre certaines fatalités de la nature."
+        }
+      ]
+    },
+    {
+      "id": "ecc.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Celui qui observe le vent ne sèmera point,\net celui qui interroge les nuages ne moissonnera point.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. L’homme qui voudrait n’agir qu’à coup sûr, après avoir tout prévu, n’oserait jamais rien entreprendre, car l’avenir est connu de Dieu seul ; chacun doit remplir sa tâche en s’abandonnant à la Providence."
+        }
+      ]
+    },
+    {
+      "id": "ecc.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Comme tu ne sais pas quel est le chemin du vent[fn:1]\net comment se forment les os dans le sein de la mère,\nainsi tu ne connais pas l’œuvre de Dieu,\nqui fait toutes choses.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Du vent</em> ou, mieux peut-être, du souffle de vie."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "CONCLUSION. [XI, 7 — XII, 8.]"
+    },
+    {
+      "type": "heading",
+      "text": "Que l’homme profite des joies de la vie, permises et données par Dieu. Il y a de la joie ici-bas, qu’on s’empresse d’y participer avant la mort (xi, 7, 8). Qu’en jouissant, le jeune homme se souvienne de Dieu (xi, 9, 10) ! Qu’on s’en souvienne (xii, 1), avant la décrépitude (xii, 2-5) et la mort (xii, 6, 7) !"
+    },
+    {
+      "id": "ecc.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dès le matin sème ta semence,\net le soir ne laisse pas reposer ta main,\ncar tu ne sais pas ce qui réussira, ceci ou cela,\nou si l’un et l’autre ne sont pas également bons."
+    },
+    {
+      "id": "ecc.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "La lumière est douce,\net c’est un plaisir pour l’œil de voir le soleil."
+    },
+    {
+      "id": "ecc.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Même si l’homme vit de nombreuses années,\nqu’il se réjouisse pendant toutes ces années,\net qu’il pense aux jours de ténèbres,\ncar ils seront nombreux :\ntout ce qui arrive est vanité."
+    },
+    {
+      "id": "ecc.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Jeune homme, réjouis-toi dans ta jeunesse ;\nque ton cœur te donne de la joie dans les jours de ta jeunesse !\nMarche dans les voies de ton cœur,\net selon les regards de tes yeux ;\nmais sache que pour tout cela\nDieu te fera venir en jugement."
+    },
+    {
+      "id": "ecc.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Bannis de ton cœur le chagrin,\net éloigne le mal de ta chair ;\nla jeunesse et l’adolescence sont vanité."
+    },
+    {
+      "id": "ecc.12",
+      "type": "chapter",
+      "label": "12",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "ecc.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et souviens-toi de ton Créateur\naux jours de ta jeunesse,\navant que viennent les jours mauvais\net qu’approchent les années dont tu diras :\n« Je n’y ai point de plaisir » ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XII, 2. Paraît être une évocation de l’hiver, image de la décrépitude."
+        }
+      ]
+    },
+    {
+      "id": "ecc.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "avant que s’obscurcissent le soleil\net la lumière, et la lune et les étoiles,\net que les nuages reviennent après la pluie ;"
+    },
+    {
+      "id": "ecc.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "au jour où tremblent les gardiens de la maison,\noù se courbent les hommes forts,\noù celles qui moulent s’arrêtent parce que leur nombre est diminué,\noù s’obscurcissent celles qui regardent par les fenêtres,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3, 4. La maison dont la vie s’éteint peu à peu, nouvelle image de la décrépitude."
+        }
+      ]
+    },
+    {
+      "id": "ecc.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "où les deux battants de la porte se ferment sur la rue,\ntandis que s’affaiblit le bruit de la meule ;\noù l’on se lève au chant de l’oiseau,\noù disparaissent toutes les filles du chant ;"
+    },
+    {
+      "id": "ecc.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "où l’on redoute les lieux élevés,\noù l’on a des terreurs dans le chemin,\noù l’amandier fleurit,\noù la sauterelle devient pesante,\net où la câpre n’a plus d’effet,\ncar l’homme s’en va vers sa maison d’éternité,\net les pleureurs parcourent les rues ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Images se rapportant au même sujet, comme le marque la fin du verset, mais d’une interprétation difficile."
+        }
+      ]
+    },
+    {
+      "id": "ecc.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "avant que se rompe le cordon d’argent,\nque se brise l’ampoule d’or,\nque la cruche se casse à la fontaine,\nque la poulie se brise et roule dans la citerne ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Images diverses de la mort ; cf. vers. 7."
+        }
+      ]
+    },
+    {
+      "id": "ecc.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et que la poussière retourne à la terre, selon ce qu’elle était ;\net que l’esprit retourne à Dieu qui l’a donné."
+    },
+    {
+      "type": "heading",
+      "text": "ÉPILOGUE. [XII, 9-14.]"
+    },
+    {
+      "id": "ecc.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Vanité des vanités, dit l’Ecclésiaste, tout est vanité."
+    },
+    {
+      "id": "ecc.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Outre que l’Ecclésiaste fut un sage,\nil a encore enseigné la science au peuple ;\nil a pesé et sondé, et il a disposé un grand nombre de sentences."
+    },
+    {
+      "id": "ecc.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "L’Ecclésiaste s’est étudié à trouver un langage agréable,\net à écrire avec exactitude des paroles de vérité."
+    },
+    {
+      "id": "ecc.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Les paroles des sages sont comme des aiguillons,\net leurs recueils comme des clous plantés ;\nelles sont données par un seul Pasteur."
+    },
+    {
+      "id": "ecc.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et quand à plus de paroles que celles-ci, mon fils, sois averti.\nMultiplier les livres n’aurait pas de fin,\net beaucoup d’étude est une fatigue pour la chair."
+    },
+    {
+      "id": "ecc.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Fin du discours, le tout entendu :\nCrains Dieu et observe ses commandements,\ncar c’est là le tout de l’homme."
+    },
+    {
+      "id": "ecc.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car Dieu citera en un jugement portant sur tout ce qui est caché,\ntoute œuvre, soit bonne, soit mauvaise."
+    }
+  ]
+}

@@ -1,0 +1,460 @@
+{
+  "docId": "jon",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "jon.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 1-16 : Jonas à la mer. — Jonas est envoyé prêcher à Ninive (i, 1, 2). Sa désobéissance, il s’embarque pour Tharsis (i, 3). La tempête ; le sort désigne Jonas comme la cause du danger (i, 4-7). Ses explications (i, 8-12). Il est jeté à la mer (i, 13-16)."
+    },
+    {
+      "id": "jon.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "La parole de Yahweh fut adressée à Jonas, fils d’Amathi, en ces termes :"
+    },
+    {
+      "id": "jon.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "« Lève-toi, va à Ninive[fn:1], la grande ville, et prêche contre elle ; car leur méchanceté est montée jusqu’à moi. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 2. <em>Ninive</em>, capitale de l’Assyrie, située sur la rive gauche du Tigre, vis-à-vis de la ville actuelle de Mossoul."
+        }
+      ]
+    },
+    {
+      "id": "jon.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et Jonas se leva pour s’enfuir à Tharsis, loin de la face de Yahweh. Il descendit à Joppé[fn:1], et trouva un vaisseau qui allait à Tharsis et, ayant payé son passage, il y descendit pour aller avec eux à Tharsis, loin de la face de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Loin de la face de Yahweh</em>, dans un pays où Yahweh n’est pas honoré et, dans la pensée du prophète, où il n’habite pas, au moins n’a pas une demeure officielle, un sanctuaire. — <em>Joppé</em>, aujourd’hui Jaffa."
+        }
+      ]
+    },
+    {
+      "id": "jon.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mais Yahweh fit souffler un grand vent sur la mer, et il y eut sur la mer une grande tempête ; le vaisseau menaçait de se briser[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Le vaisseau menaçait de se briser</em> ; m. à m., pensa se briser."
+        }
+      ]
+    },
+    {
+      "id": "jon.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Les mariniers eurent peur ; ils crièrent chacun à leur dieu, et jetèrent à la mer les objets qui étaient sur le vaisseau, pour s’alléger. Et Jonas était descendu au fond du navire ; il s’était couché et dormait profondément."
+    },
+    {
+      "id": "jon.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Alors le chef de l’équipage s’approcha de lui et lui dit : « Qu’as-tu à dormir ? Lève-toi, invoque ton Dieu[fn:1] ; peut-être Dieu pensera-t-il à nous, et nous ne périrons point ! »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Invoque ton Dieu</em> : chaque peuple avait ses dieux particuliers ; mais, en général, on croyait à la puissance de tous les autres."
+        }
+      ]
+    },
+    {
+      "id": "jon.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et ils se dirent les uns aux autres : « Venez, jetons les sorts, afin que nous sachions de qui nous vient ce mal. » Ils jetèrent les sorts, et le sort tomba sur Jonas."
+    },
+    {
+      "id": "jon.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Alors ils lui dirent : « Dis-nous donc à cause de qui nous arrive ce mal ; quelle est ta profession, d’où viens-tu, quel est ton pays et de quel peuple es-tu ? »"
+    },
+    {
+      "id": "jon.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Il leur répondit : « Je suis un Hébreu et j’adore Yahweh, le Dieu du ciel, qui a fait la mer et la terre. »"
+    },
+    {
+      "id": "jon.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Les hommes furent saisis d’une grande crainte, et ils lui dirent : « Qu’as-tu fait ! » Car les hommes savaient qu’il s’enfuyait loin de la face de Yahweh, parce qu’il le leur avait déclaré."
+    },
+    {
+      "id": "jon.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ils lui dirent : « Que te ferons-nous, pour que la mer s’apaise pour nous ? » Car la mer continuait de se soulever de plus en plus."
+    },
+    {
+      "id": "jon.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Il leur répondit : « Prenez-moi et me jetez à la mer, et la mer s’apaisera pour vous ; car je sais que c’est à cause de moi que cette grande tempête est venue sur vous. »"
+    },
+    {
+      "id": "jon.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Les hommes ramaient pour ramener le vaisseau à la terre, mais ils ne le purent pas ; car la mer continuait de se soulever de plus en plus contre eux."
+    },
+    {
+      "id": "jon.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Alors ils crièrent à Yahweh et dirent : « Ah ! Yahweh, que nous ne périssions pas pour l’âme de cet homme, et ne nous chargez pas d’un sang innocent[fn:1] ; car c’est vous, Yahweh, qui avez fait comme il vous a plu. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Ne nous chargez pas d’un sang innocent</em> : m. à m., ne placez pas sur nous un sang innocent."
+        }
+      ]
+    },
+    {
+      "id": "jon.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et prenant Jonas, ils le jetèrent à la mer ; et la mer calma sa fureur."
+    },
+    {
+      "id": "jon.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et les hommes furent saisis d’une grande crainte pour Yahweh ; ils offrirent un sacrifice à Yahweh et firent des vœux."
+    },
+    {
+      "id": "jon.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, ii, 1-11 : Jonas dans le ventre du poisson. — Il y est englouti (ii, 1). Sa prière (ii, 2) : thème général (ii, 3) ; dans son extrémité (ii, 4-7a) il s’est souvenu de Yahweh, l’a prié et a été exaucé (ii, 7b, 8). Action de grâce (ii, 9, 10). Délivrance (ii, 11)."
+    },
+    {
+      "id": "jon.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et Yahweh fit venir un grand poisson pour engloutir Jonas ; et Jonas fut dans les entrailles du poisson trois jours et trois nuits."
+    },
+    {
+      "id": "jon.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et des entrailles du poisson Jonas pria Yahweh[fn:1], son Dieu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 2. <em>Pria Yahweh</em>. Ce cantique d’action de grâces est emprunté en partie à divers Psaumes. Plusieurs interprètes, tout en y voyant un écho des sentiments de Jonas, le regardent comme une composition faite après coup par le rédacteur du livre."
+        }
+      ]
+    },
+    {
+      "id": "jon.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Il dit : De la détresse où j’étais, j’ai invoqué Yahweh,\net il m’a répondu ;\ndu ventre du schéol, j’ai crié :\nvous avez entendu ma voix[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Comp. <a class=\"xr\" href=\"/bible/psa-17-5\">Ps. xviii, 5-7</a> ; <a class=\"xr\" href=\"/bible/psa-29-4\">xxx, 4</a> ; <a class=\"xr\" href=\"/bible/psa-119-1\">cxx, 1</a>."
+        }
+      ]
+    },
+    {
+      "id": "jon.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Vous m’aviez jeté dans l’abîme,\nau cœur des mers,\net l’onde m’environnait ;\ntous vos flots et toutes vos vagues\nont passé sur moi[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Comp. <a class=\"xr\" href=\"/bible/psa-23-2\">Ps. xxiv, 2</a> ; <a class=\"xr\" href=\"/bible/psa-41-2\">xlii, 2, 3, 8.</a>"
+        }
+      ]
+    },
+    {
+      "id": "jon.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et moi, je disais :\nje suis chassé de devant vos yeux ;\npourtant je contemplerai encore\nvotre saint temple[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Comp. <a class=\"xr\" href=\"/bible/psa-30-23\">Ps. xxxi, 23</a>."
+        }
+      ]
+    },
+    {
+      "id": "jon.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Les eaux m’avaient enserré jusqu’à l’âme,\nl’abîme m’environnait,\nl’algue encerclait ma tête."
+    },
+    {
+      "id": "jon.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "J’étais descendu jusqu’aux racines des montagnes ;\nles verrous de la terre[fn:1] étaient tirés sur moi pour toujours !\nEt vous avez fait remonter ma vie de la fosse,\nYahweh, mon Dieu !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Les verrous de la terre</em>, du monde souterrain, du scheol étaient tirés sur mot, pour toujours. LXX, la région dont les verrous sont des barres éternelles. — <em>Vous avez fait remonter</em> : comp. <a class=\"xr\" href=\"/bible/psa-29-4\">Ps. xxx, 4</a>."
+        }
+      ]
+    },
+    {
+      "id": "jon.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Quand mon âme défaillait en moi,\nje me suis souvenu de Yahweh ;\net ma prière est parvenue jusqu’à vous,\nà votre saint temple[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Comp. <a class=\"xr\" href=\"/bible/psa-41-4\">Ps. xlii, 4</a> ; <a class=\"xr\" href=\"/bible/psa-17-7\">xviii, 7</a>."
+        }
+      ]
+    },
+    {
+      "id": "jon.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ceux qui s’attachent à des vanités futiles\nabandonnent l’auteur de leur grâce[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>De leur grâce</em>, du secours compatissant qu’ils auraient trouvé auprès du vrai Dieu."
+        }
+      ]
+    },
+    {
+      "id": "jon.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mais moi, aux accents de louange,\nje vous offrirai un sacrifice ;\nle vœu que j’ai fait, je l’accomplirai.\nÀ Yahweh est le salut[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Comp. <a class=\"xr\" href=\"/bible/psa-1-14\">Ps. i, 14</a> ; <a class=\"xr\" href=\"/bible/psa-115-17\">cxvi, 17-19</a>."
+        }
+      ]
+    },
+    {
+      "id": "jon.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Yahweh parla au poisson, et le poisson vomit Jonas sur la terre."
+    },
+    {
+      "id": "jon.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iii, 1-10 : Conversion de Ninive. — Jonas à Ninive, sa prédication (iii, 1-4) ; pénitence des Ninivites (iii, 5-9). Pardon divin (iii, 10)."
+    },
+    {
+      "id": "jon.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "La parole de Yahweh fut adressée une seconde fois à Jonas, en ces termes :"
+    },
+    {
+      "id": "jon.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "« Lève-toi, va à Ninive, la grande ville, et prêche-lui la prédication que je te dirai. »"
+    },
+    {
+      "id": "jon.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et Jonas se leva et alla à Ninive, selon la parole de Yahweh. Or Ninive était une ville grande devant Dieu, de trois journées de marche."
+    },
+    {
+      "id": "jon.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Jonas commença à pénétrer dans la ville la marche d’une journée ; et il prêcha et dit : « Encore quarante jours et Ninive sera détruite !… »"
+    },
+    {
+      "id": "jon.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Les gens de Ninive crurent en Dieu ; ils publièrent un jeûne et se revêtirent de sacs, depuis le plus grand jusqu’au plus petit."
+    },
+    {
+      "id": "jon.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "La chose étant parvenue au roi de Ninive, il se leva de son trône, ôta son manteau, se couvrit d’un sac et s’assît sur la cendre."
+    },
+    {
+      "id": "jon.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et on cria dans Ninive et on dit, par décret du roi et de ses grands, ces paroles : « Que ni hommes ni bêtes, bœufs et brebis, ne goûtent rien, ne paissent point et ne boivent point d’eau ;"
+    },
+    {
+      "id": "jon.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "qu’ils se couvrent de sacs, hommes et bêtes, qu’ils crient à Dieu avec force, et qu’ils se détournent chacun de sa mauvaise voie et des actions de violence que commettent ses mains[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 8. <em>Que commettent ses mains</em> ; m. à m. qui sont dans leurs mains."
+        }
+      ]
+    },
+    {
+      "id": "jon.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui sait si Dieu ne viendra pas à se repentir, et s’il ne reviendra pas de l’ardeur de sa colère, en sorte que nous ne périssions point ? »"
+    },
+    {
+      "id": "jon.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dieu vit ce qu’ils faisaient, comment ils se détournaient de leur mauvaise voie ; et Dieu se repentit du mal qu’il avait annoncé qu’il leur ferait ; et il ne le fit pas[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Le but de tout le récit est de montrer que Yahweh est le Dieu non seulement d’Israël, mais de toutes les nations, et de mettre en relief l’appel de toutes les nations au salut. Pour sauver Ninive, Dieu n’a pas hésité à lui envoyer son prophète."
+        }
+      ]
+    },
+    {
+      "id": "jon.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. iv, 1-11 : Raison de la miséricorde divine. — Mécontentement de Jonas (iv, 1-4). Jonas sous le ricin ; celui-ci se dessèche, douleur du prophète (iv, 5-9). Il y a bien plus de raisons de s’attendrir sur le sort de la grande ville (iv, 10, 11)."
+    },
+    {
+      "id": "jon.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Jonas en éprouva un vif chagrin, et il fut irrité."
+    },
+    {
+      "id": "jon.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Il fit une prière à Yahweh et dit : « Ah ! Yahweh, n’est-ce pas là ce que je disais lorsque j’étais encore dans mon pays ? C’est pourquoi je me suis d’abord enfui à Tharsis ; car je savais que vous êtes un Dieu miséricordieux et clément, lent à la colère, riche en grâce et vous repentant du mal."
+    },
+    {
+      "id": "jon.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Maintenant, Yahweh, retirez donc de moi mon âme, car la mort vaut mieux pour moi que la vie. »"
+    },
+    {
+      "id": "jon.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et Yahweh répondit : « Fais-tu bien de t’irriter ? »"
+    },
+    {
+      "id": "jon.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et Jonas sortit de la ville et s’assit à l’orient de la ville ; là il se fit une hutte et s’assit dessous à l’ombre, jusqu’à ce qu’il vît ce qui arriverait dans la ville."
+    },
+    {
+      "id": "jon.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et Yahweh-Dieu fit pousser un ricin qui s’éleva au-dessus de Jonas pour qu’il y eût de l’ombre sur sa tête, afin de le délivrer de son mal ; et Jonas éprouva une grande joie à cause du ricin."
+    },
+    {
+      "id": "jon.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mais Yahweh fit venir, au lever de l’aurore, le lendemain, un ver qui piqua le ricin ; et il sécha."
+    },
+    {
+      "id": "jon.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et quand le soleil se leva, Yahweh fit venir un vent brûlant d’orient ; et le soleil donna sur la tête de Jonas, au point qu’il défaillit. Il demanda de mourir[fn:1] et dit : « La mort vaut mieux pour moi que la vie. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 8. <em>Il demanda de mourir</em> ; m. à m., il demanda (ou il voua) son âme à mourir."
+        }
+      ]
+    },
+    {
+      "id": "jon.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Alors Dieu dit à Jonas : « Fais-tu bien de t’irriter à cause du ricin ? » Il répondit : « Je fais bien de m’irriter jusqu’à la mort. »"
+    },
+    {
+      "id": "jon.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et Yahweh dit : « Tu t’affliges au sujet du ricin pour lequel tu n’as pas travaillé et que tu n’as pas fait croître, qui est venu en une nuit et qui a péri en une nuit[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Qui est venu en une nuit et qui a péri en une nuit</em> ; m. à m., qui a été fils d’une nuit et a péri fils d’une nuit."
+        }
+      ]
+    },
+    {
+      "id": "jon.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et moi, je ne m’affligerais pas au sujet de Ninive, la grande ville, dans laquelle il y a plus de cent vingt mille hommes qui ne distinguent pas leur droite de leur gauche, et des animaux en grand nombre ! »"
+    }
+  ]
+}

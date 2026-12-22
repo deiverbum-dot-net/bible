@@ -1,0 +1,542 @@
+{
+  "docId": "rut",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "rut.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "rut.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "In diebus unius judicis, quando judices praeerant, facta est fames in terra. Abiitque homo de Bethlehem Juda, ut peregrinaretur in regione Moabitide cum uxore sua ac duobus liberis."
+    },
+    {
+      "id": "rut.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ipse vocabatur Elimelech, et uxor ejus Noëmi: et duo filii, alter Mahalon, et alter Chelion, Ephrathaei de Bethlehem Juda. Ingressique regionem Moabitidem, morabantur ibi."
+    },
+    {
+      "id": "rut.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et mortuus est Elimelech maritus Noëmi: remansitque ipsa cum filiis."
+    },
+    {
+      "id": "rut.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Qui acceperunt uxores Moabitidas, quarum una vocabatur Orpha, altera vero Ruth. Manseruntque ibi decem annis,"
+    },
+    {
+      "id": "rut.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et ambo mortui sunt, Mahalon videlicet et Chelion: remansitque mulier orbata duobus liberis ac marito."
+    },
+    {
+      "id": "rut.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et surrexit ut in patriam pergeret cum utraque nuru sua de regione Moabitide: audierat enim quod respexisset Dominus populum suum, et dedisset eis escas."
+    },
+    {
+      "id": "rut.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Egressa est itaque de loco peregrinationis suae, cum utraque nuru: et jam in via revertendi posita in terram Juda,"
+    },
+    {
+      "id": "rut.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "dixit ad eas: Ite in domum matris vestrae: faciat vobiscum Dominus misericordiam, sicut fecistis cum mortuis, et mecum."
+    },
+    {
+      "id": "rut.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Det vobis invenire requiem in domibus virorum quos sortiturae estis. Et osculata est eas. Quae elevata voce flere coeperunt,"
+    },
+    {
+      "id": "rut.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et dicere: Tecum pergemus ad populum tuum."
+    },
+    {
+      "id": "rut.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Quibus illa respondit: Revertimini, filiae meae, cur venitis mecum? num ultra habeo filios in utero meo, ut viros ex me sperare possitis?"
+    },
+    {
+      "id": "rut.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Revertimini, filiae meae, et abite: jam enim senectute confecta sum, nec apta vinculo conjugali: etiamsi possem hac nocte concipere, et parere filios,"
+    },
+    {
+      "id": "rut.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "si eos expectare velitis donec crescant, et annos pubertatis impleant, ante eritis vetulae quam nubatis. Nolite, quaeso, filiae meae: quia vestra angustia magis me premit, et egressa est manus Domini contra me."
+    },
+    {
+      "id": "rut.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Elevata igitur voce, rursum flere coeperunt: Orpha osculata est socrum, ac reversa est; Ruth adhaesit socrui suae:"
+    },
+    {
+      "id": "rut.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "cui dixit Noëmi: En reversa est cognata tua ad populum suum, et ad deos suos, vade cum ea."
+    },
+    {
+      "id": "rut.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Quae respondit: Ne adverseris mihi ut relinquam te et abeam: quocumque enim perrexeris, pergam, et ubi morata fueris, et ego pariter morabor. Populus tuus populus meus, et Deus tuus Deus meus."
+    },
+    {
+      "id": "rut.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Quae te terra morientem susceperit, in ea moriar: ibique locum accipiam sepulturae. Haec mihi faciat Dominus, et haec addat, si non sola mors me et te separaverit."
+    },
+    {
+      "id": "rut.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Videns ergo Noëmi quod obstinato animo Ruth decrevisset secum pergere, adversari noluit, nec ad suos ultra reditum persuadere:"
+    },
+    {
+      "id": "rut.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "profectaeque sunt simul, et venerunt in Bethlehem. Quibus urbem ingressis, velox apud cunctos fama percrebruit: dicebantque mulieres: Haec est illa Noëmi."
+    },
+    {
+      "id": "rut.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Quibus ait: Ne vocetis me Noëmi (id est, pulchram), sed vocate me Mara (id est, amaram), quia amaritudine valde replevit me Omnipotens."
+    },
+    {
+      "id": "rut.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Egressa sum plena, et vacuam reduxit me Dominus. Cur ergo vocatis me Noëmi, quam Dominus humiliavit, et afflixit Omnipotens?"
+    },
+    {
+      "id": "rut.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Venit ergo Noëmi cum Ruth Moabitide nuru sua, de terra peregrinationis suae: ac reversa est in Bethlehem, quando primum hordea metebantur."
+    },
+    {
+      "id": "rut.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "rut.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Erat autem viro Elimelech consanguineus, homo potens, et magnarum opum, nomine Booz."
+    },
+    {
+      "id": "rut.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Dixitque Ruth Moabitis ad socrum suam: Si jubes, vadam in agrum, et colligam spicas quae fugerint manus metentium, ubicumque clementis in me patrisfamilias reperero gratiam. Cui illa respondit: Vade, filia mea."
+    },
+    {
+      "id": "rut.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Abiit itaque et colligebat spicas post terga metentium. Accidit autem ut ager ille haberet dominum nomine Booz, qui erat de cognatione Elimelech."
+    },
+    {
+      "id": "rut.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et ecce, ipse veniebat de Bethlehem, dixitque messoribus: Dominus vobiscum. Qui responderunt ei: Benedicat tibi Dominus."
+    },
+    {
+      "id": "rut.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Dixitque Booz juveni, qui messoribus praeerat: Cujus est haec puella?"
+    },
+    {
+      "id": "rut.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Cui respondit: Haec est Moabitis, quae venit cum Noëmi, de regione Moabitide,"
+    },
+    {
+      "id": "rut.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et rogavit ut spicas colligeret remanentes, sequens messorum vestigia: et de mane usque nunc stat in agro, et ne ad momentum quidem domum reversa est."
+    },
+    {
+      "id": "rut.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et ait Booz ad Ruth: Audi, filia, ne vadas in alterum agrum ad colligendum, nec recedas ab hoc loco: sed jungere puellis meis,"
+    },
+    {
+      "id": "rut.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et ubi messuerint, sequere. Mandavi enim pueris meis, ut nemo molestus sit tibi: sed etiam si sitieris, vade ad sarcinulas, et bibe aquas, de quibus et pueri bibunt."
+    },
+    {
+      "id": "rut.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quae cadens in faciem suam et adorans super terram, dixit ad eum: Unde mihi hoc, ut invenirem gratiam ante oculos tuos, et nosse me dignareris peregrinam mulierem?"
+    },
+    {
+      "id": "rut.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Cui ille respondit: Nuntiata sunt mihi omnia quae feceris socrui tuae post mortem viri tui: et quod reliqueris parentes tuos, et terram in qua nata es, et veneris ad populum, quem antea nesciebas."
+    },
+    {
+      "id": "rut.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Reddat tibi Dominus pro opere tuo, et plenam mercedem recipias a Domino Deo Israël, ad quem venisti, et sub cujus confugisti alas."
+    },
+    {
+      "id": "rut.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quae ait: Inveni gratiam apud oculos tuos, domine mi, qui consolatus es me, et locutus es ad cor ancillae tuae, quae non sum similis unius puellarum tuarum."
+    },
+    {
+      "id": "rut.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Dixitque ad eam Booz: Quando hora vescendi fuerit, veni huc, et comede panem, et intinge buccellam tuam in aceto. Sedit itaque ad messorum latus, et congessit polentam sibi, comeditque et saturata est, et tulit reliquias."
+    },
+    {
+      "id": "rut.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Atque inde surrexit, ut spicas ex more colligeret. Praecepit autem Booz pueris suis, dicens: Etiamsi vobiscum metere voluerit, ne prohibeatis eam:"
+    },
+    {
+      "id": "rut.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et de vestris quoque manipulis projicite de industria, et remanere permittite, ut absque rubore colligat, et colligentem nemo corripiat."
+    },
+    {
+      "id": "rut.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Collegit ergo in agro usque ad vesperam: et quae collegerat virga caedens et excutiens, invenit hordei quasi ephi mensuram, id est, tres modios."
+    },
+    {
+      "id": "rut.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Quos portans reversa est in civitatem, et ostendit socrui suae: insuper protulit, et dedit ei de reliquiis cibi sui, quo saturata fuerat."
+    },
+    {
+      "id": "rut.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Dixitque ei socrus sua: Ubi hodie collegisti, et ubi fecisti opus? sit benedictus qui misertus est tui. Indicavitque ei apud quem fuisset operata: et nomen dixit viri, quod Booz vocaretur."
+    },
+    {
+      "id": "rut.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Cui respondit Noëmi: Benedictus sit a Domino: quoniam eamdem gratiam, quam praebuerat vivis, servavit et mortuis. Rursumque ait: Propinquus noster est homo."
+    },
+    {
+      "id": "rut.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et ait Ruth: Hoc quoque, inquit, praecepit mihi, ut tamdiu messoribus ejus jungerer, donec omnes segetes meterentur."
+    },
+    {
+      "id": "rut.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Cui dixit socrus: Melius est, filia mea, ut cum puellis ejus exeas ad metendum, ne in alieno agro quispiam resistat tibi."
+    },
+    {
+      "id": "rut.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Juncta est itaque puellis Booz: et tamdiu cum eis messuit, donec hordea et triticum in horreis conderentur."
+    },
+    {
+      "id": "rut.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "rut.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Postquam autem reversa est ad socrum suam, audivit ab ea: Filia mea, quaeram tibi requiem, et providebo ut bene sit tibi."
+    },
+    {
+      "id": "rut.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Booz iste, cujus puellis in agro juncta es, propinquus noster est, et hac nocte aream hordei ventilat."
+    },
+    {
+      "id": "rut.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Lavare igitur, et ungere, et induere cultioribus vestimentis, et descende in aream: non te videat homo, donec esum potumque finierit."
+    },
+    {
+      "id": "rut.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quando autem ierit ad dormiendum, nota locum in quo dormiat: veniesque et discooperies pallium, quo operitur a parte pedum, et projicies te, et ibi jacebis: ipse autem dicet quid agere debeas."
+    },
+    {
+      "id": "rut.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quae respondit: Quidquid praeceperis, faciam."
+    },
+    {
+      "id": "rut.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Descenditque in aream, et fecit omnia quae sibi imperaverat socrus."
+    },
+    {
+      "id": "rut.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Cumque comedisset Booz, et bibisset, et factus esset hilarior, issetque ad dormiendum juxta acervum manipulorum, venit abscondite, et discooperto pallio, a pedibus ejus se projecit."
+    },
+    {
+      "id": "rut.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et ecce, nocte jam media expavit homo, et conturbatus est: viditque mulierem jacentem ad pedes suos,"
+    },
+    {
+      "id": "rut.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et ait illi: Quae es? Illaque respondit: Ego sum Ruth ancilla tua: expande pallium tuum super famulam tuam, quia propinquus es."
+    },
+    {
+      "id": "rut.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et ille: Benedicta, inquit, es a Domino, filia, et priorem misericordiam posteriore superasti: quia non est secuta juvenes, pauperes sive divites."
+    },
+    {
+      "id": "rut.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Noli ergo metuere, sed quidquid dixeris mihi, faciam tibi. Scit enim omnis populus, qui habitat intra portas urbis meae, mulierem te esse virtutis."
+    },
+    {
+      "id": "rut.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Nec abnuo me propinquum, sed est alius me propinquior."
+    },
+    {
+      "id": "rut.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quiesce hac nocte: et facto mane, si te voluerit propinquitatis jure retinere, bene res acta est: sin autem ille noluerit, ego te absque ulla dubitatione suscipiam, vivit Dominus. Dormi usque mane."
+    },
+    {
+      "id": "rut.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Dormivit itaque ad pedes ejus, usque ad noctis abscessum. Surrexit itaque antequam homines se cognoscerent mutuo, et dixit Booz: Cave ne quis noverit quod huc veneris."
+    },
+    {
+      "id": "rut.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et rursum: Expande, inquit, pallium tuum, quo operiris, et tene utraque manu. Qua extendente, et tenente, mensus est sex modios hordei, et posuit super eam. Quae portans ingressa est civitatem,"
+    },
+    {
+      "id": "rut.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et venit ad socrum suam. Quae dixit ei: Quid egisti, filia? Narravitque ei omnia, quae sibi fecisset homo."
+    },
+    {
+      "id": "rut.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et ait: Ecce sex modios hordei dedit mihi, et ait: Nolo vacuam te reverti ad socrum tuam."
+    },
+    {
+      "id": "rut.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Dixitque Noëmi: Expecta, filia, donec videamus quem res exitum habeat: neque enim cessabit homo, nisi compleverit quod locutus est."
+    },
+    {
+      "id": "rut.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "rut.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ascendit ergo Booz ad portam, et sedit ibi. Cumque vidisset propinquum praeterire, de quo prius sermo habitus est, dixit ad eum: Declina paulisper, et sede hic: vocans eum nomine suo. Qui divertit, et sedit."
+    },
+    {
+      "id": "rut.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tollens autem Booz decem viros de senioribus civitatis, dixit ad eos: Sedete hic."
+    },
+    {
+      "id": "rut.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quibus sedentibus, locutus est ad propinquum: Partem agri fratris nostri Elimelech vendet Noëmi, quae reversa est de regione Moabitide:"
+    },
+    {
+      "id": "rut.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "quod audire te volui, et tibi dicere coram cunctis sedentibus, et majoribus natu de populo meo. Si vis possidere jure propinquitatis, eme, et posside: sin autem displicet tibi, hoc ipsum indica mihi, ut sciam quid facere debeam: nullus enim est propinquus, excepto te, qui prior es, et me, qui secundus sum. At ille respondit: Ego agrum emam."
+    },
+    {
+      "id": "rut.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cui dixit Booz: Quando emeris agrum de manu mulieris, Ruth quoque Moabitidem, quae uxor defuncti fuit, debes accipere: ut suscites nomen propinqui tui in haereditate sua."
+    },
+    {
+      "id": "rut.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Qui respondit: Cedo juri propinquitatis: neque enim posteritatem familiae meae delere debeo: tu meo utere privilegio, quo me libenter carere profiteor."
+    },
+    {
+      "id": "rut.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Hic autem erat mos antiquitus in Israël inter propinquos, ut siquando alter alteri suo juri cedebat, ut esset firma concessio, solvebat homo calceamentum suum, et dabat proximo suo: hoc erat testimonium cessionis in Israël."
+    },
+    {
+      "id": "rut.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Dixit ergo propinquo suo Booz: Tolle calceamentum tuum. Quod statim solvit de pede suo."
+    },
+    {
+      "id": "rut.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "At ille majoribus natu, et universo populo: Testes vos, inquit, estis hodie, quod possederim omnis quae fuerunt Elimelech, et Chelion, et Mahalon, tradente Noëmi;"
+    },
+    {
+      "id": "rut.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et Ruth Moabitidem, uxorem Mahalon, in conjugium sumpserim, ut suscitem nomen defuncti in haereditate sua, ne vocabulum ejus de familia sua ac fratribus et populo deleatur. Vos, inquam, hujus rei testes estis."
+    },
+    {
+      "id": "rut.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Respondit omnis populus, qui erat in porta, et majores natu: Nos testes sumus: faciat Dominus hanc mulierem, quae ingreditur domum tuam, sicut Rachel et Liam, quae aedificaverunt domum Israël: ut sit exemplum virtutis in Ephratha, et habeat celebre nomen in Bethlehem:"
+    },
+    {
+      "id": "rut.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "fiatque domus tua sicut domus Phares, quem Thamar peperit Judae, de semine quod tibi dederit Dominus ex hac puella."
+    },
+    {
+      "id": "rut.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tulit itaque Booz Ruth, et accepit uxorem: ingressusque est ad eam, et dedit illi Dominus ut conciperet, et pareret filium."
+    },
+    {
+      "id": "rut.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Dixeruntque mulieres ad Noëmi: Benedictus Dominus, qui non est passus ut deficeret successor familiae tuae, et vocaretur nomen ejus in Israël:"
+    },
+    {
+      "id": "rut.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et habeas qui consoletur animam tuam, et enutriat senectutem: de nuru enim tua natus est, quae te diligit, et multo tibi melior est, quam si septem haberes filios."
+    },
+    {
+      "id": "rut.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Susceptumque Noëmi puerum posuit in sinu suo, et nutricis ac gerulae fungebatur officio."
+    },
+    {
+      "id": "rut.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Vicinae autem mulieris congratulantes ei, et dicentes: Natus est filius Noëmi: vocaverunt nomen ejus Obed: hic est pater Isai, patris David."
+    },
+    {
+      "id": "rut.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Hae sunt generationes Phares: Phares genuit Esron,"
+    },
+    {
+      "id": "rut.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Esron genuit Aram, Aram genuit Aminadab,"
+    },
+    {
+      "id": "rut.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Aminadab genuit Nahasson, Nahasson genuit Salmon,"
+    },
+    {
+      "id": "rut.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Salmon genuit Booz, Booz genuit Obed,"
+    },
+    {
+      "id": "rut.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Obed genuit Isai, Isai genuit David."
+    }
+  ]
+}

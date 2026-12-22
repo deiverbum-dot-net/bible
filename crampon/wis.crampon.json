@@ -1,0 +1,4024 @@
+{
+  "docId": "wis",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "wis.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. LA SAGESSE, SOURCE DE BONHEUR, POUR LE TEMPS ET L’ÉTERNITÉ. [I, i — V, 23.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 1-15 : Qui veut acquérir la sagesse doit éviter le péché. — Exhortation générale (i, 1-5). Le pécheur ne peut échapper au châtiment (1, 6-11). Dieu veut la vie, et non la mort de l’homme (1, 12-15)."
+    },
+    {
+      "id": "wis.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Aimez la justice, vous qui êtes les juges de la terre ;\nque vos pensées sur le Seigneur soient selon la droiture[fn:1],\net cherchez-le d’un cœur sincère ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 1. <em>Que vos pensées sur le Seigneur soient selon la droiture</em>. M. à m., Pensez au sujet du Seigneur dans la droiture."
+        }
+      ]
+    },
+    {
+      "id": "wis.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "car il se laisse trouver par ceux qui ne le tentent point,\net il se manifeste à ceux qui se confient à lui."
+    },
+    {
+      "id": "wis.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "En effet, les pensées perverses séparent de Dieu,\net sa puissance, quand on la met à l’épreuve, accuse les insensés."
+    },
+    {
+      "id": "wis.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "La sagesse n’entre pas dans une âme qui médite le mal,\net n’habite pas dans un corps esclave du péché."
+    },
+    {
+      "id": "wis.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "L’Esprit-Saint, éducateur des hommes,\nfuit l’astuce ; il s’éloigne des pensées dépourvues d’intelligence,\net se retire quand approche l’iniquité."
+    },
+    {
+      "id": "wis.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "En effet, la Sagesse est un esprit[fn:1] qui aime les hommes,\net il ne laisse pas impuni le blasphémateur pour ses discours,\ncar Dieu est le témoin de ses reins,\nle véritable scrutateur de son cœur,\net il entend ses paroles.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>La sagesse est un esprit</em>. D’autres manuscrits portent : L’esprit de sagesse aime les hommes. — <em>Pour ses discours</em>, litt. pour ses lèvres."
+        }
+      ]
+    },
+    {
+      "id": "wis.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car l’Esprit du Seigneur remplit l’univers[fn:1],\net lui qui contient tout, sait tout ce qui se dit.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>L’Esprit du Seigneur remplit l’univers</em> : la même chose est dite aussi de la Sagesse vii, 24 ; viii, 1. Dans tout ce passage, les deux noms semblent mis l’un pour l’autre et expriment la même idée. — Qui contient tout, qui fait que tous les éléments du cosmos se tiennent et ne retournent pas à la confusion du chaos primitif. Le traducteur latin a conservé le neutre du grec (πνεῦμα), <em>hoc quod cominet</em> ; il aurait fallu hic (spiritus) qui continet."
+        }
+      ]
+    },
+    {
+      "id": "wis.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Aussi celui qui tient des discours impies ne saurait rester caché,\net la justice vengeresse ne l’oublie pas."
+    },
+    {
+      "id": "wis.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Car il y aura une enquête sur les desseins de l’impie\nla rumeur de ses paroles arrivera jusqu’au Seigneur,\npour le châtiment de ses iniquités."
+    },
+    {
+      "id": "wis.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Une oreille jalouse entend tout,\net le bruit des murmures ne lui échappe pas."
+    },
+    {
+      "id": "wis.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Gardez-vous donc des murmures inutiles,\net préservez votre langue du blasphème[fn:1] ; car la parole la plus secrète ne sort pas impunie,\net la bouche qui ment donne la mort à l’âme.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Du blasphème (καταλαλιᾶς). D’autres, la médisance."
+        }
+      ]
+    },
+    {
+      "id": "wis.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ne courez pas après la mort par les égarements de votre vie ;\net n’attirez pas sur vous la perdition par les œuvres de vos mains."
+    },
+    {
+      "id": "wis.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car Dieu n’a pas fait la mort[fn:1],\net il n’éprouve pas de joie de la perte des vivants.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. La mort n’entrait pas dans le plan primitif du Créateur (ii, 23.)"
+        }
+      ]
+    },
+    {
+      "id": "wis.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Il a créé toutes choses pour la vie ;\nles créatures du monde sont salutaires ;\nil n’y a en elles aucun principe de destruction\n, et la mort[fn:1] n’a pas d’empire sur la terre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>La mort</em>, litt., l’Hadès ; en hébr. on dirait le schéol."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, i, 16 — ii, 25 : Les méchants méritent la mort. — Les impies appellent la mort (i, 16). Ce qu’ils pensent de la vie (ii, 1-5) ; course après le plaisir (ii, 6-9) ; haine des justes (ii, 10-20). Leur ignorance ; la mort est l’œuvre, non de Dieu mais du diable (ii, 21-25)."
+    },
+    {
+      "id": "wis.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car la justice est immortelle[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>La justice est immortelle</em>. La Vulgate ajoute, perpétuelle. Quelques manuscrits latins ajoutent encore : mais l’injustice s’acquiert la mort."
+        }
+      ]
+    },
+    {
+      "id": "wis.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mais les impies appellent la mort du geste et de la voix ;\nla regardant comme une amie, ils se passionnent pour elle,\nils font alliance avec elle, et ils sont dignes, en effet, de lui appartenir.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. Ironie : comp. vers. 12. À considérer les actions et les paroles criminelles des impies, on dirait qu’ils désirent leur perte éternelle."
+        }
+      ]
+    },
+    {
+      "id": "wis.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "wis.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ils se sont dit, raisonnant de travers :\n« Il est court et triste le temps de notre vie,\net, quand vient la fin d’un homme[fn:1], il n’y a point de remède ;\non ne connaît personne qui délivre du séjour des morts.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>Et, quand vient</em> etc. D’autres, plus simplement : Il n’y a aucun remède à la mort de l’homme."
+        }
+      ]
+    },
+    {
+      "id": "wis.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Le hasard nous a amenés à l’existence,\net, après cette vie, nous serons comme si nous n’avions jamais été ;\nle souffle, dans nos narines, est une fumée,\net la pensée, une étincelle qui jaillit au battement de notre cœur."
+    },
+    {
+      "id": "wis.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Qu’elle s’éteigne, notre corps tombera en cendres,\net l’esprit se dissipera comme l’air léger."
+    },
+    {
+      "id": "wis.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Notre nom tombera dans l’oubli avec le temps,\net personne ne se souviendra de nos œuvres.\nNotre vie passera comme une trace de nuée ;\nelle se dissipera comme un brouillard,\nque chassent les rayons du soleil,\net que la chaleur condense en pluie."
+    },
+    {
+      "id": "wis.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Notre vie est le passage d’une ombre ;\nsa fin est sans retour\n, le sceau est apposé[fn:1] et nul ne revient.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Le sceau est apposé</em> ; litt. le retour est scellé, c.-à-d. fermé, impossible ; les anciens scellaient ce que nous fermons ; comp. <a class=\"xr\" href=\"/bible/job-14-17\">Job, xiv, 17</a> ; <a class=\"xr\" href=\"/bible/dan-6-17\">Dan. vi, 17</a> ; <a class=\"xr\" href=\"/bible/rev-20-20\">Apoc. xx, 3</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "« Venez donc, jouissons des biens présents ;\nusons des créatures avec l’ardeur de la jeunesse,"
+    },
+    {
+      "id": "wis.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "enivrons-nous de vin précieux et de parfums,\net ne laissons point passer la fleur du printemps[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>La fleur du printemps</em>, litt. la fleur de l’air."
+        }
+      ]
+    },
+    {
+      "id": "wis.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Couronnons-nous de boutons de roses avant qu’ils se flétrissent[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Avant qu’ils se flétrissent</em>. La Vulg. ajoute : qu’il n’y ait pas de prairie qui ne soit le théâtre de nos plaisirs."
+        }
+      ]
+    },
+    {
+      "id": "wis.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qu’aucun de nous ne manque à nos orgies, laissons partout des traces de nos réjouissances ;\ncar c’est là notre part, c’est là notre destinée."
+    },
+    {
+      "id": "wis.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "« Opprimons le juste qui est pauvre ;\nn’épargnons pas la veuve,\net n’ayons nul égard pour les cheveux blancs du vieillard chargé d’années."
+    },
+    {
+      "id": "wis.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Que notre force soit la loi de la justice ;\nce qui est faible est jugé bon à rien."
+    },
+    {
+      "id": "wis.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Traquons donc le juste, puisqu’il nous incommode,\nqu’il est contraire à notre manière d’agir,\nqu’il nous reproche de violer la loi, et nous accuse de démentir notre éducation.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Traquons donc le juste puisqu’il nous est inutile</em>. Ce 1er membre est emprunté à Isaïe (<a class=\"xr\" href=\"/bible/isa-3-10\">iii, 10</a>), selon le grec des Septante.Un grand nombre de Pères ont vu dans ce verset et ceux qui suivent une véritable prophétie de la Passion de Notre-Seigneur. Il y a surtout une coïncidence frappante de pensées et d’expressions avec les récits évangéliques : comp. notamment <a class=\"xr\" href=\"/bible/mat-27-43\">Matth. xxvii, 43</a> ; <a class=\"xr\" href=\"/bible/joh-19-7\">Jean, xix, 7</a>. Mais l’auteur parle de l’impie et du juste en général."
+        }
+      ]
+    },
+    {
+      "id": "wis.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Il prétend posséder la connaissance de Dieu,\net se nomme fils du Seigneur."
+    },
+    {
+      "id": "wis.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Il est pour nous la condamnation de nos pensées,\nsa vue seule nous est insupportable ;"
+    },
+    {
+      "id": "wis.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "car sa vie ne ressemble pas à celle des autres,\net ses voies sont étranges."
+    },
+    {
+      "id": "wis.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Dans sa pensée, nous sommes d’impures scories,\nil évite notre manière de vivre comme une souillure ;\nil proclame heureux le sort final des justes,\net se vante d’avoir Dieu pour père."
+    },
+    {
+      "id": "wis.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Voyons donc si ce qu’il dit est vrai, et examinons ce qui lui arrivera au sortir de cette vie[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Cette vie</em>. Vulg. ajoute, et nous saurons quelle sera sa fin."
+        }
+      ]
+    },
+    {
+      "id": "wis.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car si le juste est fils de Dieu, Dieu prendra sa défense,\net le délivrera de la main de ses adversaires."
+    },
+    {
+      "id": "wis.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Soumettons-le aux outrages et aux tourments,\nafin de connaître sa résignation,\net de juger sa patience."
+    },
+    {
+      "id": "wis.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Condamnons-le à une mort honteuse,\ncar, selon qu’il le dit, Dieu aura souci de lui. »"
+    },
+    {
+      "id": "wis.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Telles sont leurs pensées, mais ils se trompent ;\nleur malice les a aveuglés."
+    },
+    {
+      "id": "wis.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Ignorant les desseins secrets de Dieu,\nils n’espèrent pas de rémunération pour la sainteté,\net ils ne croient pas à la récompense des âmes pures."
+    },
+    {
+      "id": "wis.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Car Dieu a créé l’homme pour l’immortalité,\net il l’a fait à l’image de sa propre nature."
+    },
+    {
+      "id": "wis.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "C’est par l’envie du diable que la mort est venue dans le monde ;"
+    },
+    {
+      "id": "wis.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "ils en feront l’expérience, ceux qui lui appartiennent."
+    },
+    {
+      "id": "wis.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iii, 1-12 : Espérances des justes et confusion des méchants. — La paix des justes (iii, 1-3). Après les épreuves d’ici-bas (iii, 4-5), ils auront une glorieuse récompense (iii, 7-9). Châtiment des impies, surtout dans la vie présente (iii, 10-12)."
+    },
+    {
+      "id": "wis.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Les âmes des justes sont dans la main de Dieu,\net le tourment[fn:1] ne les atteindra pas.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 1. <em>Le tourment</em>. Vulg. ajoute : de la mort."
+        }
+      ]
+    },
+    {
+      "id": "wis.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Aux yeux des insensés, ils paraissent être morts,\net leur sortie de ce monde semble un malheur,"
+    },
+    {
+      "id": "wis.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et leur départ du milieu de nous un anéantissement ;\nmais ils sont dans la paix."
+    },
+    {
+      "id": "wis.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Alors même que, devant les hommes, ils ont subi des châtiments,\nleur espérance est pleine d’immortalité."
+    },
+    {
+      "id": "wis.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Après une légère peine, ils recevront une grande récompense ;\ncar Dieu les a éprouvés,\net les a trouvés dignes de lui."
+    },
+    {
+      "id": "wis.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il les a essayés comme l’or dans la fournaise,\net les a agréés comme un parfait holocauste[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Un parfait holocauste</em> ; m. à m., Un holocauste de sacrifice. Vulg. une victime d’holocauste."
+        }
+      ]
+    },
+    {
+      "id": "wis.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Au temps de leur récompense[fn:1], ils brilleront ;\ncomme des étincelles, ils courront à travers le chaume.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. Vulg. rattache <em>Au temps de leur récompense</em> au vers. précédent et traduit Et au temps voulu sera leur récompense."
+        }
+      ]
+    },
+    {
+      "id": "wis.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ils jugeront les nations et domineront sur les peuples,\net le Seigneur régnera sur eux à jamais."
+    },
+    {
+      "id": "wis.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Eux qui ont mis en lui leur confiance, ils comprendront la vérité ;\nses fidèles habiteront avec lui dans l’amour ;\ncar la grâce et la miséricorde[fn:1] sont pour ses élus.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. La fin du verset prend cette forme dans le Sinaiticus et l’Alexandrinus : <em>Car la grâce et la miséricorde sont pour ses saints, et il prend soin de ses élus</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mais les impies auront le châtiment\nmérité par[fn:1] leurs pensées perverses,\neux qui ont méprisé le juste,\net se sont éloignés du Seigneur.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Mérité par</em>, m. à m. selon."
+        }
+      ]
+    },
+    {
+      "id": "wis.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car qui rejette la sagesse et la correction est voué au malheur ;\nleur espérance est vaine, leurs efforts sont infructueux,\net leurs œuvres sans profit."
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap, iii, 13 — iv, 6 : Mieux vaut n’avoir pas d’enfants que d’en avoir d’impies. — Compensation assurée dans l’autre vie à la stérilité vertueuse (iii, 13-15). Maux réservés aux enfants de l’adultère (iii, 16-19). Honneurs rendus à la stérilité vertueuse (iv, 1, 2). Instabilité de la postérité des impies (iv, 3-6)."
+    },
+    {
+      "id": "wis.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Leurs femmes sont insensées,\nleurs enfants pleins de malice,\net leur postérité est maudite."
+    },
+    {
+      "id": "wis.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "C’est pourquoi heureuse la femme stérile et sans tache,\ndont la couche ne connaît pas la souillure !\nElle aura son fruit à la visite des âmes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>À la visite des âmes</em>, c’est-à dire le jour où le Seigneur visitera les âmes. La Vulg. ajoute le mot saintes. La loi mosaïque avait promis que Dieu récompenserait les justes par de nombreux rejetons, et que les impies n’auraient pas de postérité (<a class=\"xr\" href=\"/bible/exo-23-26\">Exod. xxiii, 26</a> ; <a class=\"xr\" href=\"/bible/lev-20-20\">Lév. xx, 20 sv</a> ; <a class=\"xr\" href=\"/bible/deu-7-14\">Deut. vii, 14</a> ; <a class=\"xr\" href=\"/bible/psa-76-3\">Ps. lxxvii, 3 sv.</a> ; <a class=\"xr\" href=\"/bible/hos-9-14\">Osée, ix, 14</a>). La stérilité était donc, dans la pensée des Hébreux, un malheur et un opprobre (comp. <a class=\"xr\" href=\"/bible/gen-30-23\">Gen. xxx, 23</a> ; <a class=\"xr\" href=\"/bible/isa-4-1\">Is. iv, 1</a> ; <a class=\"xr\" href=\"/bible/luk-1-25\">Luc, i, 25</a>). Toutefois l’auteur déclare que la piété et la vertu avec la privation d’enfants valent mieux que le vice et l’impiété avec une postérité nombreuse."
+        }
+      ]
+    },
+    {
+      "id": "wis.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Heureux encore l’eunuque qui de sa main n’a pas fait l’iniquité\net qui n’a pas conçu de pensées criminelles contre le Seigneur[fn:1] !\nIl recevra une récompense de choix pour sa fidélité,\net il aura dans le temple du Seigneur le sort le plus désirable.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Les eunuques proprement dits n’étaient pas réputés faire partie de la communauté d’Israël (<a class=\"xr\" href=\"/bible/deu-23-1\">Deut. xxiii, 1</a>) ; ils étaient écartés du service du temple (<a class=\"xr\" href=\"/bible/lev-21-20\">Lév. xxi, 20</a>) Or, si leur vie est sainte, ils auront une place glorieuse dans le temple de Dieu. Comp <a class=\"xr\" href=\"/bible/isa-56-3\">Is. lvi, 3-5</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car du travail des bonnes œuvres le fruit est glorieux,\net la racine de la prudence ne périt pas."
+    },
+    {
+      "id": "wis.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mais les enfants des adultères n’atteindront pas leur fin,\net la race sortie d’une couche criminelle disparaîtra."
+    },
+    {
+      "id": "wis.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Si leur vie est longue, ils seront comptés pour rien,\net leur vieillesse à la fin sera sans honneur."
+    },
+    {
+      "id": "wis.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "S’ils meurent promptement, ils n’auront pas d’espérance,\nni de consolation au jour du jugement."
+    },
+    {
+      "id": "wis.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Car la race injuste a toujours une fin funeste."
+    },
+    {
+      "id": "wis.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "wis.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Mieux vaut la stérilité avec la vertu[fn:1] ;\nsa mémoire est immortelle, car elle est connue de Dieu et des hommes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 1 <em>Mieux vaut la stérilité avec la vertu</em>. Vulg. : Qu’elle est belle avec éclat la race chaste !"
+        }
+      ]
+    },
+    {
+      "id": "wis.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Quand on l’a sous les yeux, on l’imite ;\nquand elle n’est plus là, on la regrette ;\ncouronnée dans l’éternité, elle triomphe,\nayant remporté la victoire dans des combats sans souillure."
+    },
+    {
+      "id": "wis.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Mais la nombreuse postérité des impies est sans utilité ;\nissue de rejetons bâtards, elle ne jettera pas de racines profondes,\net ne s’établira pas sur un fondement assuré."
+    },
+    {
+      "id": "wis.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Alors même qu’ils se couvriraient pour un temps de verts rameaux,\nfixés au sol sans solidité, ils seront ébranlés par le vent,\net déracinés par la violence de l’ouragan."
+    },
+    {
+      "id": "wis.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Leurs rameaux seront brisés encore tendres,\nleurs fruits sont inutiles, trop verts, pour être mangés,\net impropres à tout usage."
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap, iv, 7-19 : La mort prématurée du juste et la longue vie de l’impie. — Ce n’est pas l’âge, mais la vertu qui fait la vieillesse (iv, 7-9). Le juste soustrait tout jeune aux dangers du monde (iv, 10-14). Les impies n’y comprennent rien (iv, 15-18) ; leur fin horrible (iv, 19)."
+    },
+    {
+      "id": "wis.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car les enfants nés de sommeils impurs\nsont témoins du crime contre leurs parents quand on les interroge."
+    },
+    {
+      "id": "wis.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mais le juste, lors même qu’il meurt avant l’âge,\ntrouve le repos."
+    },
+    {
+      "id": "wis.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Une vieillesse honorable n’est pas celle que donne une longue vie ;\nni celle qui se mesure au nombre des années."
+    },
+    {
+      "id": "wis.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Mais la prudence tient lieu pour l’homme de cheveux blancs ;\net l’âge de la vieillesse, c’est une vie sans tache."
+    },
+    {
+      "id": "wis.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Étant agréable à Dieu, il était aimé de lui,\net, comme il vivait parmi les pécheurs, il a été transféré[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Le portrait de ce juste est influencé par <a class=\"xr\" href=\"/bible/gen-5-24\">Gen. v, 24</a> : « Hénoch plut à Dieu, et on ne le trouva plus, parce que Dieu l’avait transféré » : comp. <a class=\"xr\" href=\"/bible/sir-44-16\">Eccli. xliv, 16</a> ; <a class=\"xr\" href=\"/bible/heb-11-5\">Hébr. xi, 5</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Il a été enlevé de peur que la malice n’altérât son intelligence,\nou que la ruse ne pervertît son âme."
+    },
+    {
+      "id": "wis.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Car l’enchantement du vice obscurcit le bien,\net le vertige de la passion pervertit un esprit sans malice."
+    },
+    {
+      "id": "wis.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Arrivé en peu de temps à la perfection,\nil a fourni une longue carrière."
+    },
+    {
+      "id": "wis.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car son âme était agréable au Seigneur ;\nc’est pourquoi le Seigneur s’est hâté de le retirer du milieu de l’iniquité."
+    },
+    {
+      "id": "wis.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Les peuples le voient sans y rien comprendre,\nne se mettant pas ceci dans l’esprit\nque la grâce de Dieu et sa miséricorde sont avec ses élus,\net qu’il a souci de ses saints."
+    },
+    {
+      "id": "wis.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mais le juste qui meurt condamne\nles impies qui survivent,\net la jeunesse arrivée si vite à la perfection condamne\nla longue vieillesse de l’homme injuste."
+    },
+    {
+      "id": "wis.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ils verront la fin du sage,\nmais sans comprendre les desseins de Dieu sur lui,\nni pourquoi le Seigneur l’a mis en sûreté."
+    },
+    {
+      "id": "wis.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ils verront et se moqueront,\nmais le Seigneur se rira d’eux ;"
+    },
+    {
+      "id": "wis.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et après cela ils seront un cadavre sans honneur,\nils seront parmi les morts dans l’opprobre pour toujours.\nLe Seigneur les brisera, et, réduits au silence, les précipitera ;\nil les ébranlera de leurs fondements,\net ils seront détruits jusqu’au dernier ;\nils seront dans la douleur,\net leur mémoire périra."
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap, iv, 20 — v, 23 : Le jugement final. — Terreur des impies et confiance des justes (iv, 20 ; v, 1). Les aveux des méchants : ils se sont trompés sur le sort des justes (v, 2-5), sur leur propre conduite (v, 6-8), sur l’instabilité de la vie (v, 9-14). Récompense des justes (v, 15, 16) et châtiment des impies (v, 17-23)."
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap, iv, 20 — v, 23 : Le jugement final. — Terreur des impies et confiance des justes (iv, 20 ; v, 1). Les aveux des méchants : ils se sont trompés sur le sort des justes (v, 2-5), sur leur propre conduite (v, 6-8), sur l’instabilité de la vie (v, 9-14). Récompense des justes (v, 15, 16) et châtiment des impies (v, 17-23)."
+    },
+    {
+      "id": "wis.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ils viendront pleins d’effroi à la pensée de leurs péchés,\net leurs crimes, se dressant devant eux, les accuseront.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Ce verset appartient au chapitre suivant."
+        }
+      ]
+    },
+    {
+      "id": "wis.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "wis.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Alors le juste sera debout en grande assurance,\nen face de ceux qui l’ont persécuté,\net qui méprisaient ses labeurs[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 1. <em>Et qui méprisaient ses labeurs</em>. Vulg. et qui ont enlevé le fruit de ses labeurs."
+        }
+      ]
+    },
+    {
+      "id": "wis.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "À cette vue, ils seront agités d’une horrible épouvante,\nils seront dans la stupeur devant la révélation du salut[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Devant la révélation du salut</em>, litt., sur le paradoxe du salut, sur l’étrange changement de destinée qui va s’opérer : les méchants se regardaient comme les seuls heureux, et ils vont être livrés aux tourments ; le juste leur semblait malheureux et digne de mépris, et il va entrer dans l’éternelle félicité."
+        }
+      ]
+    },
+    {
+      "id": "wis.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ils se diront, pleins de regret,\net gémissant dans le serrement de leur cœur :\n« Voilà donc celui qui était autrefois l’objet de nos moqueries,\net le but de nos outrages !"
+    },
+    {
+      "id": "wis.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Insensés, nous regardions sa vie comme une folie,\net sa fin comme un opprobre."
+    },
+    {
+      "id": "wis.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Comment est-il compté parmi les enfants de Dieu,\net sa part est-elle parmi les saints ?"
+    },
+    {
+      "id": "wis.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Nous avons donc erré, loin du chemin de la vérité ;\nla lumière de la justice n’a pas brillé sur nous,\net sur nous ne s’est pas levé le soleil."
+    },
+    {
+      "id": "wis.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Nous nous sommes rassasiés dans la voie de l’iniquité et de la perdition,\nnous avons marché dans des déserts sans chemin,\net nous n’avons pas connu la voie du Seigneur."
+    },
+    {
+      "id": "wis.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "À quoi nous a servi l’orgueil,\net que nous a rapporté la richesse avec la jactance ?"
+    },
+    {
+      "id": "wis.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Toutes ces choses ont passé comme l’ombre,\ncomme une rumeur qui s’enfuit ;"
+    },
+    {
+      "id": "wis.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "comme le navire qui fend l’onde agitée,\nsans qu’on puisse découvrir la trace de son passage,\nni la marque de sa quille au milieu des flots ;"
+    },
+    {
+      "id": "wis.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "ou comme l’oiseau traversant les airs,\nsans qu’on relève aucun vestige de sa route ;\nmais il bat[fn:1] à coups de plumes l’air léger,\nd’un puissant élan il le déchire,\ns’y fait un chemin en agitant ses ailes ;\npuis, on n’y voit pas aucun indice de son passage ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Mais il bat</em> etc. Vulg. relie ce stique au précédent : sans qu’on relève aucun vestige de sa route, mais seulement le bruit de ses ailes frappant l’air léger."
+        }
+      ]
+    },
+    {
+      "id": "wis.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "ou comme, lorsque la flèche a été lancée vers son but,\nl’air qu’elle a fendu revient aussitôt sur lui-même,\net l’on ne sait plus par où elle a passé :"
+    },
+    {
+      "id": "wis.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ainsi nous-mêmes, nous sommes nés et nous avons cessé d’être,\net nous n’avons à montrer aucune trace de vertu ;\net dans notre iniquité, nous avons été retranchés. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. À ce verset la Vulg. ajoute : <em>Ainsi parlent les pécheurs dans le séjour des morts</em>. Ces paroles forment un verset 14, et, jusqu’à la fin du chap., la Vulg. est en avant d’un vers, sur le grec."
+        }
+      ]
+    },
+    {
+      "id": "wis.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "En effet, l’espoir de l’impie est comme le duvet que le vent emporte,\ncomme le givre léger que disperse l’ouragan,\ncomme la fumée qu’un souffle dissipe,\ncomme le souvenir de l’hôte d’un jour qui s’évanouit."
+    },
+    {
+      "id": "wis.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mais les justes vivent éternellement ;\nleur récompense est auprès du Seigneur,\net le Tout-Puissant a souci d’eux."
+    },
+    {
+      "id": "wis.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "C’est pourquoi ils recevront de la main du Seigneur\nle magnifique royaume et le splendide diadème ;\ncar il les protégera de sa droite, de son bras,\nil les couvrira comme d’un bouclier."
+    },
+    {
+      "id": "wis.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Il saisira[fn:1] son zèle comme armure,\net il armera la création pour se venger de ses ennemis.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Il saisira</em> etc. Vulg. Son zèle saisira une armure."
+        }
+      ]
+    },
+    {
+      "id": "wis.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Il revêtira comme cuirasse la justice,\net prendra pour casque un jugement sincère."
+    },
+    {
+      "id": "wis.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Il prendra la sainteté comme un bouclier inexpugnable."
+    },
+    {
+      "id": "wis.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "De son inexorable colère il fera un glaive aigu,\net l’univers combattra avec lui contre les insensés."
+    },
+    {
+      "id": "wis.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Les traits de la foudre bien dirigés partiront,\net, du sein des nuages, comme d’un arc bien tendu,\nvoleront au but marqué."
+    },
+    {
+      "id": "wis.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Sa colère, comme une baliste[fn:1], lancera une masse de grêle ;\nl’eau de la mer se soulèvera contre eux,\net les fleuves se précipiteront avec furie.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>Sa colère comme une baliste</em>. Vulg. une colère dure comme la pierre."
+        }
+      ]
+    },
+    {
+      "id": "wis.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Le souffle de la puissance divine s’élèvera contre eux,\net les dispersera comme un tourbillon :\net ainsi l’iniquité fera de toute la terre un désert,\net la malice renversera les trônes des puissants."
+    },
+    {
+      "id": "wis.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE. [VI, i — IX, 18.] ORIGINE, ESSENCE ET ACTIVITÉ DE LA SAGESSE. MOYENS DE L’ACQUÉRIR."
+    },
+    {
+      "type": "heading",
+      "text": "Chap, vi, 1-11 : Que les rois s’attachent à la sagesse. — C’est Dieu qui leur a donné la puissance, et il leur en demandera compte (vi, 1-3). Leur jugement sera terrible (vi, 4-8). Qu’ils soient dociles aux discours de la sagesse (vi, 9-11) !"
+    },
+    {
+      "id": "wis.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Écoutez donc, ô rois, et comprenez ;\nécoutez l’instruction, vous qui jugez les extrémités de la terre[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VI, 1. Ce chap, débute ainsi dans la Vulg. : <em>La sagesse vaut mieux que la force, et l’homme prudent que l’homme robuste</em>. Ces paroles constituent un premier vers., et la Vulg. jusqu’au vers. 21 de ce chap., se trouve en avant d’un verset sur le grec."
+        }
+      ]
+    },
+    {
+      "id": "wis.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Prêtez l’oreille, vous qui dominez sur la multitude,\nqui êtes fiers de commander à des foules de peuples."
+    },
+    {
+      "id": "wis.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sachez que la force vous a été donnée par le Seigneur,\net la puissance par le Très-Haut,\nqui examinera vos œuvres et sondera vos pensées."
+    },
+    {
+      "id": "wis.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Parce que, étant les ministres de sa royauté,\nvous n’avez pas jugé avec droiture,\nni observé la loi[fn:1], ni marché selon la volonté de Dieu ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Ni observé la loi</em>. La Vulg ajoute : de la justice."
+        }
+      ]
+    },
+    {
+      "id": "wis.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "terrible et soudain, il fondra sur vous,\ncar un jugement sévère s’exerce sur ceux qui commandent."
+    },
+    {
+      "id": "wis.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Aux petits, on pardonne par pitié[fn:1] ;\nmais les puissants sont puissamment châtiés.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Aux petits on pardonne par pitié</em>. M à m., le petit est susceptible du pardon de ta miséricorde."
+        }
+      ]
+    },
+    {
+      "id": "wis.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Le souverain de tous ne reculera devant personne,\nil ne s’arrêtera par respect devant aucune grandeur ;\ncar il a fait les grands et les petits,\net il prend soin des uns comme des autres."
+    },
+    {
+      "id": "wis.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais les puissants seront soumis à une épreuve plus rigoureuse."
+    },
+    {
+      "id": "wis.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "C’est donc à vous, ô rois, que s’adressent mes discours,\nafin que vous appreniez la sagesse et que vous ne tombiez point."
+    },
+    {
+      "id": "wis.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ceux qui observent saintement les saintes lois[fn:1] seront sanctifiés,\net ceux qui les auront apprises auront de quoi répondre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Les saintes lois</em>, litt., les saintes choses."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, vi, 12-21 : La sagesse est facile à trouver et assure l’empire aux rois."
+    },
+    {
+      "id": "wis.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mettez donc vos complaisances dans mes paroles,\ndésirez-les, et vous aurez l’instruction."
+    },
+    {
+      "id": "wis.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "La sagesse est brillante, et son éclat ne se ternit pas ;\nfacilement on l’aperçoit quand on l’aime,\nfacilement on la trouve quand on la cherche."
+    },
+    {
+      "id": "wis.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Elle prévient ceux qui la cherchent,\net se montre à eux la première."
+    },
+    {
+      "id": "wis.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Celui qui se lève le matin pour la chercher n’a pas de peine :\nil la trouve assise à sa porte."
+    },
+    {
+      "id": "wis.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car penser à elle, c’est la perfection de la prudence,\net celui qui veille à cause d’elle sera bientôt libre de soucis ;"
+    },
+    {
+      "id": "wis.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "elle-même va de tous côtés chercher ceux qui sont dignes d’elle,\nelle se montre amicalement à eux dans leurs voies,\net les assiste dans tous leurs desseins."
+    },
+    {
+      "id": "wis.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "En effet, son commencement le plus assuré est le désir de l’instruction."
+    },
+    {
+      "id": "wis.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Or le soin de l’instruction conduit à l’amour,\nl’amour fait qu’on obéit à ses lois,\nl’obéissance à ses lois assure l’immortalité,"
+    },
+    {
+      "id": "wis.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "et l’immortalité donne une place près de Dieu."
+    },
+    {
+      "id": "wis.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ainsi le désir de la sagesse conduit à la royauté."
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. vi, 22-25. — Salomon va se faire le docteur de la sagesse."
+    },
+    {
+      "id": "wis.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Si donc, ô rois des peuples,\nvous mettez votre plaisir dans les trônes et le sceptre,\nhonorez la sagesse, afin de régner éternellement[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. La Vulg. ajoute : <em>Aimez la lumière de la sagesse, vous tous qui commandez aux peuples</em>. C’est un nouveau verset, si bien que, jusqu’à la fin du chap, elle est en avant de deux versets sur le grec."
+        }
+      ]
+    },
+    {
+      "id": "wis.6.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Mais ce qu’est la sagesse et son origine, je vais l’exposer,\nsans vous cacher les mystères de Dieu.\nJe remonterai jusqu’au début de la création,\nje mettrai au grand jour ce qui la concerne,\net je ne m’écarterai pas de la vérité."
+    },
+    {
+      "id": "wis.6.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Loin de moi de faire route avec l’envie dévorante !\nElle n’a rien de commun avec la sagesse."
+    },
+    {
+      "id": "wis.6.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Le grand nombre des sages fait le salut de la terre,\net un roi sage la prospérité de son peuple."
+    },
+    {
+      "id": "wis.6.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Recevez donc l’instruction par mes paroles,\net vous vous en trouverez bien."
+    },
+    {
+      "id": "wis.7",
+      "type": "chapter",
+      "label": "7",
+      "text": "Chapitre 7"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. vii, 1-14 : Comment Salomon a acquis la sagesse. — Salomon a eu la même origine et la même entrée dans le monde que le reste des hommes (vii, 1-6). Il a prié et a préféré la sagesse à tout (vii, 7-10). Biens qu’il en a reçus (vii, 11, 12). Désir qu’il a de la communiquer (vii, 13, 14)."
+    },
+    {
+      "id": "wis.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je suis moi-même un mortel, semblable à tous\net descendant du premier qui fut formé de terre."
+    },
+    {
+      "id": "wis.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "J’ai été formé quant à la chair dans le sein de ma mère,\npendant dix mois[fn:1] prenant consistance dans le sang, par la semence de l’homme, durant le repos du sommeil.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VII, 2. <em>Pendant dix mois lunaires</em>, de vingt-neuf et trente jours alternativement."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Moi aussi, à ma naissance, j’ai respiré l’air commun à tous,\nje suis tombé sur la même terre,\net, comme celui de tous, mon premier cri fut un gémissement."
+    },
+    {
+      "id": "wis.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "J’ai été élevé dans des langes et avec des soins infinis."
+    },
+    {
+      "id": "wis.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Aucun roi n’a eu un autre commencement d’existence."
+    },
+    {
+      "id": "wis.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il n’y a pour tous qu’une seule manière\nd’entrer dans la vie et d’en sortir."
+    },
+    {
+      "id": "wis.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "C’est pourquoi j’ai prié, et la prudence m’a été donnée ;\nj’ai invoqué, et l’esprit de sagesse est venu en moi."
+    },
+    {
+      "id": "wis.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je l’ai préférée aux sceptres et aux couronnes,\net j’ai estimé de nul prix les richesses auprès d’elle."
+    },
+    {
+      "id": "wis.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Je ne lui ai pas égalé les pierres les plus précieuses,\ncar tout l’or du monde n’est auprès d’elle qu’un peu de sable,\net l’argent, à côté d’elle, doit être estimé comme de la boue."
+    },
+    {
+      "id": "wis.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Je l’ai aimée plus que la santé et la beauté ;\nj’ai préféré la posséder plutôt que la lumière[fn:1],\ncar son flambeau ne s’éteint jamais.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>J’ai préféré la posséder plutôt que la lumière</em>. Vulg. Je me suis proposé de l’avoir pour lumière. — <em>Ne s’éteint jamais</em>. litt. est sans sommeil."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Avec elle me sont venus tous les biens,\net des richesses innombrables sont dans ses mains."
+    },
+    {
+      "id": "wis.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et je me suis réjoui de tous ces biens,\ncar la sagesse les amène avec elle[fn:1] ;\nj’ignorais pourtant qu’elle en était la mère.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Car la sagesse les amène avec elle</em>. Vulg. Car cette sagesse me précédait."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Je l’ai apprise sans arrière-pensée,\nje la communique sans envie, et je ne cache point ses trésors."
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. vii, 15 — viii, 1 : La sagesse divine, mère de la sagesse humaine. — Salomon demande à Dieu de lui accorder de bien parler de la sagesse (vii, 15, 16), qui l’a instruit lui-même de toutes sciences (vii, 17-22a). La sagesse divine, ses attributs (vii, 22b-24), ce qu’elle est par rapport à Dieu (vii, 25, 26), son activité (vii, 27, 28), son éclat (vii, 29 — viii, 1)."
+    },
+    {
+      "id": "wis.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car elle est pour les hommes un trésor inépuisable ;\nceux qui en usent ont part à l’amitié de Dieu,\nà qui les recommandent les dons acquis par l’instruction."
+    },
+    {
+      "id": "wis.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Que Dieu me donne[fn:1] d’en parler comme je le voudrais,\net de concevoir des pensées dignes des dons que j’ai reçus !\nCar c’est lui qui conduit la sagesse,\net qui dirige les sages.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Que Dieu me donne</em>. Vulg., Dieu m’a donné."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Nous sommes dans sa main, nous et nos discours,\net toute la prudence et le savoir-faire."
+    },
+    {
+      "id": "wis.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "C’est lui qui m’a donné la véritable science des êtres,\npour me faire connaître la structure de l’univers\net les propriétés des éléments[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17-21. L’auteur attribue à Salomon des connaissances plus ou moins étendues en cosmologie, en astronomie, en logique et psychologie, en zoologie, en botanique, en pharmacie. Comp. <a class=\"xr\" href=\"/bible/1ki-4-33\">I Rois, iv, 33</a>. Dans la Vulg. le premier membre du vers. 22 est rattaché au vers. 21."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "le commencement, la fin et le milieu des temps,\nles retours périodiques du soleil, les vicissitudes des temps,"
+    },
+    {
+      "id": "wis.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "les cycles des années et la position des étoiles,"
+    },
+    {
+      "id": "wis.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "la nature des animaux et les instincts des bêtes,\nla puissance des esprits et les raisonnements des hommes,\nles différentes espèces des plantes et la vertu des racines."
+    },
+    {
+      "id": "wis.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Tout ce qui est caché et à découvert[fn:1], je l’ai appris ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>À découvert</em>. Vulg. inconnu."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "car la sagesse[fn:1], ouvrière de toutes choses, me l’a enseigné.\nEn elle, en effet, il y a un esprit intelligent, saint,\nunique, multiple, immatériel,\nactif, pénétrant, sans souillure,\ninfaillible, impassible, aimant le bien, sagace,\nne connaissant pas d’obstacle, bienfaisant,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>En elle il y a un esprit</em> : le manuscrit d’Alexandrie litt. : elle est un esprit, ce qui identifierait la sagesse et l’Esprit : comp. <a class=\"xr\" href=\"/bible/wis-1-6\">i, 6</a> ; <a class=\"xr\" href=\"/bible/wis-11-17\">ix, 17</a>. — <em>Unique, seul de son espèce</em> : comp. <a class=\"xr\" href=\"/bible/joh-1-14\">Jean, i, 14, 18</a>, où cette épithète est appliquée au Fils de Dieu. — <em>Multiple dans ses attributs et ses opérations</em> : comp. <a class=\"xr\" href=\"/bible/1co-12-11\">I Cor. xii, 11</a>. — <em>Impassible, étendant son influence et son action sur toutes choses, sans subir lui-même l’influence d’aucune</em>. La Vulg. ajoute suavis."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "bon pour les hommes, immuable, assuré, tranquille,\ntout-puissant, surveillant tout,\npénétrant tous les esprits,\nles intelligents, les purs et les plus subtils[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>Pénétrant les esprits, les intelligents, les purs et les plus subtils</em>. La Vulg. attribue à tort ces trois dernières qualifications à l’Esprit lui-même."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car la sagesse est plus agile que tout mouvement ;\nelle pénètre et s’introduit partout, à cause de sa pureté."
+    },
+    {
+      "id": "wis.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Elle est le souffle de la puissance de Dieu,\nune pure émanation de la gloire du Tout-puissant ;\naussi rien de souillé ne peut tomber sur elle.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25, 26. La personnalité de la Sagesse est enseignée dans ces deux versets avec une force et une clarté que n’atteint peut-être aucun passage des Proverbes ou de l’Ecclésiastique."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Elle est le resplendissement de la lumière éternelle,\nle miroir sans tache de l’activité de Dieu,\net l’image de sa bonté[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "26. L’auteur de l’Épître aux <a class=\"xr\" href=\"/bible/heb-1-3\">Hébreux (i, 3)</a> applique ce passage au Fils de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Étant unique, elle peut tout ;\nrestant la même, elle renouvelle tout ;\nse répandant, à travers les âges, dans les âmes saintes,\nelle en fait des amis de Dieu et des prophètes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "27. <em>Elle peut tout, elle peut produire au dehors cette infinie variété d’effets que nous avons sous les yeux.</em> — <em>Elle renouvelle tout</em>, elle est l’auteur de tous les changements et renouvellements, aussi bien dans l’ordre moral que dans l’ordre physique."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Dieu, en effet, n’aime que celui qui habite avec la sagesse[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "28. <em>Habiter avec la sagesse</em>, c’est être en relation habituelle et intime avec elle."
+        }
+      ]
+    },
+    {
+      "id": "wis.7.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Car elle est plus belle que le soleil,\net que l’arrangement harmonieux des étoiles.\nComparée à la lumière, elle l’emporte sur elle ;"
+    },
+    {
+      "id": "wis.7.30",
+      "type": "verse",
+      "num": 30,
+      "text": "car la lumière fait place à la nuit,\nmais le mal ne prévaut pas contre la sagesse."
+    },
+    {
+      "id": "wis.8",
+      "type": "chapter",
+      "label": "8",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "wis.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "La sagesse atteint avec force d’un bout du monde à l’autre,\net dispose tout avec douceur[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "viii, 1. <em>Dispose toutes choses avec douceur</em> (Vulg.). litt. bien, utilement, en grec χρηστῶς."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap, viii, 2-18 : Raisons pour lesquelles Salomon s’est efforcé d’acquérir la sagesse. — Séduction exercée par la beauté de la sagesse (viii, 2, 3) ; ses fruits (vi 11, 4 —8). Salomon résout de la prendre pour conseillère de sa vie ce qu’il en attend (viii, 9-16) ; efforts en vue de l’acquérir (viii, 17, 18)."
+    },
+    {
+      "id": "wis.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Je l’aimai et la recherchai dès ma jeunesse ;\nje cherchai à l’avoir pour épouse,\net j’étais épris de sa beauté."
+    },
+    {
+      "id": "wis.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Elle fait voir la gloire de son origine\nen ce qu’elle habite avec Dieu,\net le maître de toutes choses l’aime."
+    },
+    {
+      "id": "wis.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car c’est elle qui initie[fn:1] à la science de Dieu,\net qui choisit parmi ses œuvres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Qui initie</em>. D’autres : qui est initiée. La sagesse participe à la science de Dieu ; elle participe aussi à sa volonté et choisit les œuvres qu’il doit réaliser."
+        }
+      ]
+    },
+    {
+      "id": "wis.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Si la richesse est un bien désirable en cette vie,\nquoi de plus riche que la sagesse, qui opère toutes choses ?"
+    },
+    {
+      "id": "wis.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Si la prudence préside au travail,\nqui mieux que la sagesse est l’ouvrière de tout ce qui existe ?"
+    },
+    {
+      "id": "wis.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Aime-t-on la justice ?\nLes labeurs de la sagesse produisent les vertus ;\nelle enseigne la tempérance et la prudence,\nla justice et la force,\nce qu’il y a de plus utile aux hommes pendant la vie."
+    },
+    {
+      "id": "wis.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Désire-t-on une science étendue ?\nElle connaît le passé et conjecture l’avenir ;\nelle pénètre les discours subtils et résout les énigmes ;\nelle connaît à l’avance les signes et les prodiges ;\nelle sait les événements[fn:1] des temps et des époques.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Les événements</em>, litt. les issues."
+        }
+      ]
+    },
+    {
+      "id": "wis.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Aussi ai-je résolu de la prendre pour compagne de ma vie,\nsachant qu’elle serait pour moi une conseillère de tout bien,\net une consolation dans mes soucis et mes peines."
+    },
+    {
+      "id": "wis.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Par elle, me disais-je, j’aurai de la gloire dans les assemblées,\net, jeune encore, de l’honneur auprès des vieillards."
+    },
+    {
+      "id": "wis.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "On reconnaîtra ma pénétration dans les jugements,\net devant moi les grands seront dans l’admiration[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. La Vulg. ajoute : <em>et le visage des princes sera dans l’étonnement</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Si je me tais, ils attendront que je prenne la parole ;\nsi je parle, ils tiendront les yeux fixés sur moi,\net si je prolonge mon discours, ils mettront la main sur leur bouche."
+    },
+    {
+      "id": "wis.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Par elle, j’obtiendrai l’immortalité,\net je laisserai à la postérité un souvenir éternel."
+    },
+    {
+      "id": "wis.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je gouvernerai des peuples,\net les nations étrangères me seront soumises."
+    },
+    {
+      "id": "wis.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "En entendant parler de moi, des rois redoutables me craindront ;\nje me montrerai bon au milieu du peuple, et vaillant à la guerre."
+    },
+    {
+      "id": "wis.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "À mon retour dans ma maison, je me reposerai auprès d’elle ;\ncar sa société ne cause aucune amertume,\nni son commerce aucun ennui,\nmais le contentement et la joie."
+    },
+    {
+      "id": "wis.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Méditant ces pensées en moi-même,\net réfléchissant en mon cœur\nque l’immortalité est le fruit de l’union avec la sagesse,"
+    },
+    {
+      "type": "heading",
+      "text": "7. Chap, viii, 19 — ix, 18 : Prière de Salomon. — Motifs qui Vont amené à la faire (viii, 19-21). Au Dieu de qui tout dépend ici-bas, il s’adresse (ix, 1-4) dans la conviction de son inaptitude à la mission qui lui est échue (ix, 5-8) ; il demande une communication de la sagesse divine afin qu’elle le dirige en ses œuvres (ix, 9-12). Impuissance de l’esprit appesanti par le corps, en dehors de la sagesse (ix, 13-18)."
+    },
+    {
+      "id": "wis.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "qu’il y a dans son amitié une noble jouissance,\net dans les œuvres de ses mains des richesses inépuisables,\nqu’on acquiert la prudence dans un commerce assidu avec elle,\net la gloire à prendre part à sa conversation :\nj’allai de tous côtés, cherchant le moyen de l’avoir avec moi."
+    },
+    {
+      "id": "wis.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "J’étais un enfant d’un bon naturel,\net j’avais reçu en partage une bonne âme ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19, 20. L’auteur veut exprimer cette pensée, qu’il a reçu de Dieu une bonne âme, c.-à-d. douée d’heureuses dispositions naturelles, et un corps pur, c.-à-d. sans défaut ni vice héréditaire."
+        }
+      ]
+    },
+    {
+      "id": "wis.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "ou plutôt, étant bon, je vins à un corps sans souillure."
+    },
+    {
+      "id": "wis.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mais, sachant que je ne pourrais obtenir la sagesse[fn:1] si Dieu ne me la donnait,\n— et c’était déjà de la prudence que de savoir de qui vient ce don, —\nje m’adressai au Seigneur, et je l’invoquai,\net je lui dis du fond de mon cœur :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Obtenir la sagesse</em>. C’est le sens naturel du grec et même de la Vulgate (continens, scil. sapientiœ), et c’est le sens qui s’impose dans le prologue d’une prière en vue de demander la sagesse. Néanmoins la plupart traduisent le latin et quelques-uns le grec : sachant que je ne pouvais être continent, chaste."
+        }
+      ]
+    },
+    {
+      "id": "wis.9",
+      "type": "chapter",
+      "label": "9",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "wis.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "« Dieu des pères, Seigneur de miséricorde,\nqui avez fait l’univers par votre parole,"
+    },
+    {
+      "id": "wis.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et qui, par votre sagesse, avez établi l’homme\npour dominer sur toutes les créatures que vous avez faites,"
+    },
+    {
+      "id": "wis.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "pour régir le monde dans la sainteté et la justice,\net exercer l’empire dans la droiture du cœur,"
+    },
+    {
+      "id": "wis.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "donnez-moi la Sagesse qui est assise près de votre trône,\net ne me rejetez pas du nombre de vos enfants."
+    },
+    {
+      "id": "wis.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Car je suis votre serviteur et le fils de votre servante,\nun homme faible, à la vie courte,\net peu capable de comprendre le jugement et les lois."
+    },
+    {
+      "id": "wis.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quelqu’un serait-il parfait parmi les enfants des hommes,\ns’il manque de la sagesse qui vient de vous, il sera compté pour rien."
+    },
+    {
+      "id": "wis.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vous m’avez choisi pour régner sur votre peuple,\net juger vos fils et vos filles."
+    },
+    {
+      "id": "wis.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et vous m’avez dit de bâtir un temple sur votre montagne sainte[fn:1],\net un autel dans la cité où vous demeurez,\nsur le modèle du saint tabernacle que vous avez préparé dès l’origine.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IX, 8. Le saint tabernacle préparé dès le commencement : allusion au sanctuaire céleste montré à Moïse sur la montagne (<a class=\"xr\" href=\"/bible/exo-25-9\">Exod. xxv, 9</a> ; <a class=\"xr\" href=\"/bible/exo-26-30\">xxvi, 30</a>. Comp. <a class=\"xr\" href=\"/bible/heb-8-2\">Hébr. viii, 2</a> ; <a class=\"xr\" href=\"/bible/heb-9-11\">ix, 11</a> ; <a class=\"xr\" href=\"/bible/rev-13-6\">Apoc. xiii, 6</a> ; <a class=\"xr\" href=\"/bible/rev-15-5\">xv, 5</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Avec vous est la Sagesse qui connaît vos œuvres,\nqui était là quand vous faisiez l’univers,\net qui sait ce qui est agréable à vos yeux,\net ce qui est juste selon vos commandements."
+    },
+    {
+      "id": "wis.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Envoyez-la de vos cieux très saints, envoyez-la du trône de votre gloire,\nafin qu’elle m’assiste dans mes labeurs,\net que je connaisse ce qui vous est agréable."
+    },
+    {
+      "id": "wis.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car elle connaît et comprend toutes choses,\net elle me conduira avec prudence dans mes œuvres,\net me gardera par sa gloire."
+    },
+    {
+      "id": "wis.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et ainsi mes œuvres vous seront agréables,\nje gouvernerai votre peuple avec justice,\net je serai digne du trône de mon père."
+    },
+    {
+      "id": "wis.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quel homme, en effet, peut connaître le conseil de Dieu,\nou bien qui peut pénétrer ce que veut le Seigneur ?"
+    },
+    {
+      "id": "wis.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Les pensées des hommes sont incertaines,\net nos opinions sont hasardées."
+    },
+    {
+      "id": "wis.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car le corps, sujet à la corruption, appesantit l’âme[fn:1],\net sa demeure terrestre accable l’esprit aux pensées multiples.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Appesantit l’âme</em>, ou pèse sur l’âme. — <em>Sa demeure</em>, litt. sa tente."
+        }
+      ]
+    },
+    {
+      "id": "wis.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Nous avons peine à deviner ce qui est sur la terre,\net nous trouvons avec difficulté ce qui est sous notre main :\nqui donc a pénétré ce qui est dans le ciel ?"
+    },
+    {
+      "id": "wis.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Qui a connu votre volonté, si vous ne lui avez pas donné la Sagesse,\net si vous n’avez pas envoyé d’en haut votre Esprit saint ?"
+    },
+    {
+      "id": "wis.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ainsi ont été rendues droites les voies de ceux qui sont sur la terre,\net les hommes ont appris ce qui vous est agréable,\net ils ont été sauvés par la Sagesse[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. La Vulg. ajoute : <em>tous ceux, ô Seigneur, qui vous ont plu dès le commencement</em>. Ce mots, avec la dernière ligne du vers. 18, forment un vers. 19."
+        }
+      ]
+    },
+    {
+      "id": "wis.10",
+      "type": "chapter",
+      "label": "10",
+      "text": "Chapitre 10"
+    },
+    {
+      "type": "heading",
+      "text": "TROISIÈME PARTIE. [X, 1 — XIX, 22.] LE RÔLE DE LA SAGESSE DANS L’HISTOIRE."
+    },
+    {
+      "type": "heading",
+      "text": "I. — LA SAGESSE SAUVE LES BONS ET CHÂTIE LES MÉCHANTS[58]. [X, 1 — XII, 27.]"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, x, 1-14 : À l’origine et au temps des patriarches. — Adam (x, 1, 2). Caïn (x, 3). Noé (x, 4). Abraham (x, 5). Lot (x, 6-9). Jacob (x, 10-12). Joseph (x, 13, 14)."
+    },
+    {
+      "id": "wis.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "C’est la sagesse qui garda le premier homme formé par Dieu,\npour être le père du genre humain, le seul créé ;"
+    },
+    {
+      "id": "wis.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "elle le tira de son péché,\net lui donna le pouvoir de gouverner toutes les créatures.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. Voy. <a class=\"xr\" href=\"/bible/gen-1-26\">Gen. i, 26, 28</a> ; <a class=\"xr\" href=\"/bible/gen-2-20\">ii, 20</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "S’étant éloigné d’elle dans sa colère,\nl’injuste périt avec sa fureur fratricide[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Voy. <a class=\"xr\" href=\"/bible/gen-4-1\">Gen. iv</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quand, à cause de lui, la terre fut submergée, la sagesse la sauva,\ndirigeant le juste sur un bois sans valeur[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Voy. <a class=\"xr\" href=\"/bible/gen-6-1\">Gen. vi-viii</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Lorsque les nations étaient confondues dans leur commune iniquité,\nla sagesse connut le juste et le conserva sans reproche devant Dieu,\net le garda invincible contre sa tendresse pour son fils[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Voy. <a class=\"xr\" href=\"/bible/gen-12-1\">Gen. xii ; xxii</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ce fut elle qui, au milieu de la ruine des méchants, sauva le juste,\nqui s’enfuit loin du feu descendu sur les cinq villes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Voy. <a class=\"xr\" href=\"/bible/gen-19-1\">Gen. xix</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "En témoignage de leur perversité,\ncette terre désolée continue de fumer,\nles arbres portent leurs fruits hors de saison ;\nmonument d’une âme incrédule, une colonne de sel reste là debout."
+    },
+    {
+      "id": "wis.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ayant négligé la sagesse,\nnon seulement ils ont été privés de la connaissance du bien,\nmais ils ont laissé aux vivants un monument de leur folie,\nafin que leurs crimes ne puissent tomber dans l’oubli."
+    },
+    {
+      "id": "wis.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Mais la sagesse a délivré du malheur ses fidèles."
+    },
+    {
+      "id": "wis.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "C’est elle qui conduisit par des voies droites\nle juste fuyant la colère de son frère[fn:1],\nqui lui montra le royaume de Dieu,\net lui donna la science des choses saintes ;\nelle l’enrichit dans ses pénibles labeurs,\net fit fructifier ses travaux.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Le juste fuyant</em> etc., Jacob. Voy. [[Bible_Crampon_1923/Genèse#27-42|Gen. xxvii, 42 sv].] Comp. <a class=\"xr\" href=\"/bible/gen-28-5\">xxviii, 5, 10</a>. — <em>Qui lui montra le royaume de Dieu</em>, allusion au songe de l’échelle mystérieuse (<a class=\"xr\" href=\"/bible/gen-28-12\">Gen. xxviii, 12 sv</a>.). — <em>Elle l’enrichit</em>. Voy. <a class=\"xr\" href=\"/bible/gen-30-31\">Gen. xxx, 31-43</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Elle l’assista contre d’avares oppresseurs,\net lui fit acquérir des richesses."
+    },
+    {
+      "id": "wis.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Elle le garda contre ses ennemis,\net le protégea contre ceux qui lui dressaient des embûches ;\nelle lui donna la victoire dans un rude combat[fn:1],\npour lui apprendre que la piété est plus puissante que tout.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Dans un rude combat</em>. Voy. <a class=\"xr\" href=\"/bible/gen-32-24\">Gen. xxxii, 24-32</a> ; <a class=\"xr\" href=\"/bible/hos-12-4\">Osée, xii, 4</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Elle n’abandonna pas le juste vendu,\nmais le préserva du péché[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. Voy. <a class=\"xr\" href=\"/bible/gen-39-1\">Gen. xxxix</a>. — Du péché. Vulg. des pécheurs."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, x, 15-xi, 4 : Lors de l’entrée dans la Terre Promise. — Délivrance (x, 15-17) ; mer Rouge (x, 18-21) ; désert (xi, 1-4)."
+    },
+    {
+      "id": "wis.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "elle descendit avec lui dans la fosse,\net ne le quitta pas dans les chaînes,\njusqu’à ce qu’elle lui eut procuré le sceptre royal[fn:1],\net la puissance sur ses oppresseurs ;\nelle convainquit de mensonge ceux qui l’avaient accusé,\net lui donna une gloire éternelle.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Le sceptre du royaume</em> : expression figurée de l’autorité quasi-souveraine dont fut investi Joseph en Égypte. Voy. <a class=\"xr\" href=\"/bible/gen-39-1\">Gen. xxxix-xli</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Elle délivra des nations qui l’opprimaient\nle peuple saint et la race sans reproche[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. Elle délivra de la servitude d’Égypte."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Elle entra dans l’âme du serviteur de Dieu[fn:1],\net, par des signes et des prodiges,\nelle tint tête à des rois redoutables.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Du serviteur de Dieu</em>, Moïse (<a class=\"xr\" href=\"/bible/exo-4-12\">Exod. iv, 12</a> ; <a class=\"xr\" href=\"/bible/exo-14-31\">xiv, 31</a> ; <a class=\"xr\" href=\"/bible/num-12-7\">Nombr. xii, 7</a>. Comp. <a class=\"xr\" href=\"/bible/heb-3-5\">Hébr. iii, 5</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Elle rendit aux saints le salaire de leurs travaux,\nelle les conduisit par une route semée de merveilles,\net fut pour eux un ombrage[fn:1] pendant le jour,\net comme la lumière des étoiles pendant la nuit.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Un ombrage</em> etc. : allusion à la colonne de nuée, obscure pendant le jour et brillante pendant la nuit (<a class=\"xr\" href=\"/bible/exo-13-21\">Exod. xiii, 21 sv.</a>, <a class=\"xr\" href=\"/bible/deu-8-21\">Deut. viii, 2</a>.)"
+        }
+      ]
+    },
+    {
+      "id": "wis.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Elle leur fit traverser la mer Rouge,\net les conduisit à travers les grandes eaux."
+    },
+    {
+      "id": "wis.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Elle submergea leurs ennemis,\npuis des profondeurs de l’abîme elle les rejeta."
+    },
+    {
+      "id": "wis.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "C’est pourquoi les justes enlevèrent les dépouilles des impies,\net chantèrent votre saint nom, Seigneur,\net louèrent de concert votre main qui combattait pour eux."
+    },
+    {
+      "id": "wis.10.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Car la sagesse ouvrit la bouche des muets\net rendit éloquente la langue des enfants."
+    },
+    {
+      "id": "wis.11",
+      "type": "chapter",
+      "label": "11",
+      "text": "Chapitre 11"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap, xi, 5 — xii, 2 : Châtiment juste, mais mitigé, des Égyptiens. — Les Égyptiens doublement punis de la mort des enfants israélites par le contraste entre la manière dont Dieu avait provoqué leur soif et la façon dont il avait calmé celle de ses serviteurs (xi, 5-14). Châtiment approprié de l’idolâtrie par l’invasion des animaux qu’ils adoraient (xi, 15-203). La souveraine puissance tempérée, dans le châtiment, par la miséricorde (xi, 20b-xii, 2)."
+    },
+    {
+      "id": "wis.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Elle fit réussir leurs œuvres par la main d’un saint prophète."
+    },
+    {
+      "id": "wis.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ils firent route à travers un désert inhabité,\net dressèrent leurs tentes dans des régions sans chemin."
+    },
+    {
+      "id": "wis.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ils résistèrent à leurs ennemis,\net tirèrent vengeance de leurs adversaires[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XI, 3. Allusion aux différents combats des Hébreux contre les Amalécites (<a class=\"xr\" href=\"/bible/exo-17-8\">Exod. xvii, 8</a>), contre les Chananéens et leur roi Arad (<a class=\"xr\" href=\"/bible/num-21-1\">Nombr. xxi, 1</a>), contre les Amorrhéens (<a class=\"xr\" href=\"/bible/num-21-21\">Nombr. xxi, 21</a>), etc."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ils éprouvèrent la soif et vous invoquèrent,\net l’eau leur fut donnée d’un rocher escarpé,\net d’une pierre, l’apaisement de leur soif[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Voy. <a class=\"xr\" href=\"/bible/exo-17-4\">Exod. xvii, 4-6</a> ; <a class=\"xr\" href=\"/bible/num-20-8\">Nombr. xx, 8-11</a>. Les versets suiv. établissent un parallèle entre le miracle qui fit jaillir l’eau du rocher en faveur des Israélites, et celui qui avait changé en sang les eaux du Nil pour punir les Égyptiens : le premier fut un bienfait pour les Hébreux, le second un châtiment pour les Égyptiens."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ce qui avait fait le châtiment de leurs ennemis\ndevint pour eux une bénédiction dans leur détresse[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Vulg. <em>Ce qui avait fait le châtiment de leurs ennemis — le défaut de boisson — cela même fut cause de joie pour les fils d’Israël, lorsqu’ils eurent de l’eau en abondance ; au sujet de la boisson, lorsqu’elle leur manquait, Dieu a agi pour eux avec bienveillance</em>. Ce dernier membre de phrase devient le vers. 6 de la Vulg., qui, jusqu’à la fin du chapitre. se trouve en avant d’un vers, sur le grec."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "En effet, tandis que les eaux d’un fleuve intarissable\nétaient troublées par un sang impur,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. 7. Vulg. (7, 8). <em>Car, à la place de l’onde du fleuve intarissable, vous avez donné aux impies du sang humain ; et, pendant qu’ils étaient décimés en punition du meurtre des enfants vous donniez à vos fidèles etc</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "en punition du décret qui frappait de mort les enfants,\nvous donniez à vos fidèles, contre tout espoir, une eau abondante,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. D’un décret qui ordonnait de noyer dans le fleuve les enfants mâles des Hébreux (<a class=\"xr\" href=\"/bible/exo-1-15\">Exod. i, 15-18, 22</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "leur montrant ainsi, par la soif qu’ils ressentirent alors,\nde quel châtiment vous frappiez vos adversaires[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Avant de quel châtiment</em>, etc., la Vulg. insère ce membre de phrase : comment vous saviez glorifier vos fidèles et…"
+        }
+      ]
+    },
+    {
+      "id": "wis.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Après cette épreuve, quoique punis avec miséricorde,\nils surent comment étaient tourmentés les impies jugés dans la colère."
+    },
+    {
+      "id": "wis.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Vous avez éprouvé les uns comme un père qui avertit,\net vous avez châtié les autres comme un roi sévère qui condamne."
+    },
+    {
+      "id": "wis.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Absents ou présents[fn:1], ils furent également tourmentés.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Absents ou présents</em>. Ces mots paraissent se rapporter aux Égyptiens considérés par rapport aux Israélites : absents du milieu des Israélites, alors que ceux-ci avaient passé la mer Rouge, mais auparavant présents au milieu de ces mêmes Israélites. Termes obscurs, susceptibles de plusieurs interprétations."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Un double chagrin les saisit, et ils gémissaient au souvenir de ce qui était arrivé."
+    },
+    {
+      "id": "wis.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car en apprenant que leurs propres tourments\ntournaient à l’avantage des fugitifs, ils reconnurent la main du Seigneur[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. La Vulg. ajoute : <em>Et ils admirèrent l’issue des événements</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Celui qu’ils avaient autrefois exposé et rejeté avec mépris,\nils l’admirèrent à la fin des événements,\nlorsqu’ils eurent souffert une soif bien différente de celle des justes."
+    },
+    {
+      "id": "wis.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "En punition des pensées extravagantes de leur perversité,\nqui les égaraient et leur faisaient adorer\ndes reptiles sans raison et de vils animaux,\nvous leur envoyâtes en châtiment une multitude de bêtes stupides :"
+    },
+    {
+      "id": "wis.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "pour leur apprendre que l’on est puni par où l’on a péché."
+    },
+    {
+      "id": "wis.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Il n’était pas difficile à votre main toute-puissante,\nqui a fait le monde d’une matière informe[fn:1],\nd’envoyer contre eux une multitude d’ours ou de lions féroces,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Matière informe</em> : la Genèse nous montre au commencement les éléments à l’état de tohu vâbôhu, c.-à-d. de confusion, en attendant que la main de Dieu y mette de l’ordre et en façonne le monde actuel et tous les êtres qui l’habitent."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "ou des bêtes nouvellement créées, pleines de fureur et inconnues,\nrespirant une vapeur enflammée, exhalant une fumée infecte,\nou lançant par les yeux de terribles éclairs,"
+    },
+    {
+      "id": "wis.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "capables, non seulement de donner la mort par une blessure,\nmais de foudroyer de peur par leur seul aspect."
+    },
+    {
+      "id": "wis.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et, sans cela même, ils pouvaient périr par un simple souffle,\npoursuivis par la justice[fn:1],\net dispersés par le souffle de votre puissance.\nMais vous avez tout réglé avec mesure,\navec nombre et avec poids.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Poursuivis par la justice</em> Vulg. : par leurs propres actes."
+        }
+      ]
+    },
+    {
+      "id": "wis.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Car la souveraine puissance est toujours à vos ordres,\net qui donc résisterait à la force de votre bras ?"
+    },
+    {
+      "id": "wis.11.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Le monde entier est devant vous comme l’atome qui fait pencher la balance,\ncomme la goutte de rosée matinale qui tombe sur la terre."
+    },
+    {
+      "id": "wis.11.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Mais, parce que vous pouvez tout, vous avez pitié de tous,\net vous fermez les yeux sur les péchés des hommes pour qu’ils se repentent."
+    },
+    {
+      "id": "wis.11.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car vous aimez toutes les créatures,\net vous ne haïssez rien de ce que vous avez fait ;\nsi vous aviez haï une chose, vous ne l’auriez pas faite."
+    },
+    {
+      "id": "wis.11.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Et comment un être subsisterait-il, si vous ne le vouliez,\nse conserverait-il, si vous ne l’aviez appelé à l’existence ?"
+    },
+    {
+      "id": "wis.11.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Mais vous pardonnez à tous, parce que tout est à vous,\nSeigneur, qui aimez les âmes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "26. <em>Qui aimez les âmes</em>, litt. ami de la vie."
+        }
+      ]
+    },
+    {
+      "id": "wis.12",
+      "type": "chapter",
+      "label": "12",
+      "text": "Chapitre 12"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap, xii, 3-27 : Les Chananéens, comme les Égyptiens, sont châtiés avec indulgence. — Bien qu’il voulût les exterminer à cause de leurs crimes, Dieu fournit aux Chananéens occasion de se repentir (xii, 3-8) ; car ce n’est ni par impuissance (xii, 9-11), ni par crainte qu’il les épargna (xii, 12-15). La raison de son indulgence est sa puissance même (xii, 16-18), et le désir de donner aux siens de salutaires leçons (xii, 19-22). Retour sur le châtiment des Égyptiens (xii, 23-27)."
+    },
+    {
+      "id": "wis.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Car votre esprit incorruptible est dans tous les êtres[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XII, 1. Vulg. <em>Qu’il est bon et suave, Seigneur, votre esprit qui est dans tous les êtres</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "C’est pourquoi vous châtiez avec modération ceux qui tombent,\net, quand ils pèchent, vous les avertissez et vous les reprenez,\nafin que, renonçant à leur malice, ils croient en vous, Seigneur."
+    },
+    {
+      "id": "wis.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Vous aviez en haine les anciens habitants de votre terre sainte,"
+    },
+    {
+      "id": "wis.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "parce qu’ils se livraient à des œuvres détestables de magie,\nà des cérémonies impies,"
+    },
+    {
+      "id": "wis.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et à des meurtres cruels d’enfants,\ndévorant[fn:1] des chairs humaines et s’abreuvant de sang.\nCes initiés à d’abominables mystères,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Dévorant</em> etc. Texte très obscur. — Ces initiés à d’abominables mystères. D’autres (reliant à ce qui précède) : <em>dans un cercle d’initiés</em>. — Vulg. <em>Et s’abreuvant de sang au mépris de vos lois essentielles</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "ces parents meurtriers d’êtres sans défense,\nvous vouliez les détruire par la main de nos pères,"
+    },
+    {
+      "id": "wis.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "afin que cette terre que vous honorez entre toutes\nreçût une digne colonie d’enfants de Dieu."
+    },
+    {
+      "id": "wis.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cependant, comme ils étaient hommes, vous avez usé de clémence,\net vous avez envoyé, comme avant-coureurs de votre armée,\ndes frelons pour les faire périr peu à peu."
+    },
+    {
+      "id": "wis.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Non qu’il vous fût impossible de faire tomber ces impies,\ndans une bataille rangée, sous la main des justes,\nou de les exterminer d’un seul coup par des bêtes féroces,\nou par un ordre rigoureux ;"
+    },
+    {
+      "id": "wis.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "mais, en exerçant vos jugements par degré,\nvous leur donniez lieu de faire pénitence,\nquoique vous sussiez bien qu’ils étaient une race perverse,\nque leur malice était innée, et que leurs pensées ne changeraient jamais ;"
+    },
+    {
+      "id": "wis.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "car c’était une race maudite dès l’origine.\nCe n’est pas non plus par crainte de personne\nque vous vous êtes montré indulgent pour leurs péchés."
+    },
+    {
+      "id": "wis.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Qui en effet pourrait vous dire : « Qu’avez-vous fait ? »\nQui pourrait s’opposer à votre jugement ?\nQui vous accuserait de faire périr les nations que vous avez faites ?\nQui viendrait plaider contre vous la cause d’hommes impies ?"
+    },
+    {
+      "id": "wis.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car il n’y a pas d’autre Dieu que vous,\nqui prenez soin de toutes choses,\nafin de montrer que vous ne jugez pas injustement."
+    },
+    {
+      "id": "wis.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Il n’y a ni roi ni tyran qui puisse se lever contre vous,\npour la défense de ceux que vous avez châtiés."
+    },
+    {
+      "id": "wis.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mais, comme vous êtes juste, vous réglez tout avec justice,\net vous regardez comme une chose contraire à votre puissance\nde condamner aussi celui qui ne mérite pas de châtiment."
+    },
+    {
+      "id": "wis.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car votre puissance est le fondement de la justice,\net c’est parce que vous êtes le Seigneur[fn:1] de tous\nque vous usez d’indulgence envers tous.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Et parce que vous êtes le Seigneur</em> etc. M. à m., Et être le Seigneur de tous vous les fait ménager tous."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "C’est à ceux qui ne croient pas à votre toute-puissance\nque vous montrez votre force[fn:1],\net vous confondez l’audace de ceux qui la connaissent.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. Verset difficile, sens incertain. Vulg. <em>Tu montres la puissance, alors qu’on ne te croit pas tout-puissant, et tu réprimes l’audace de ceux qui t’ignorent</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Maître de votre force, vous jugez avec douceur,\net vous nous gouvernez avec une grande indulgence,\ncar la puissance est avec vous quand vous le voulez."
+    },
+    {
+      "id": "wis.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "En agissant ainsi, vous avez appris à votre peuple\nque le juste doit être humain,\net vous avez inspiré à vos enfants la joyeuse espérance\nque, s’ils pèchent, vous leur accordez le temps du repentir."
+    },
+    {
+      "id": "wis.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Si, en effet, vous avez puni, avec tant de ménagement et d’indulgence,\nles ennemis de vos serviteurs, bien qu’ils fussent dignes de mort,\nleur donnant le temps et l’occasion de se convertir de leur malice,"
+    },
+    {
+      "id": "wis.12.21",
+      "type": "verse",
+      "num": 21,
+      "text": "avec quelle circonspection jugez-vous vos enfants,\ndont les pères ont reçu de vous des serments et des alliances,\njointes à de magnifiques promesses !"
+    },
+    {
+      "id": "wis.12.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Quand vous nous corrigez, vous flagellez nos ennemis mille fois[fn:1] plus fort,\npour nous apprendre, quand nous jugeons, à songer à votre bonté,\net, quand nous sommes jugés, à espérer en votre miséricorde.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>Mille fois plus</em>. Vulg. bien des fois."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Voilà pourquoi vous avez tourmenté par leurs propres abominations[fn:1],\nles injustes qui passaient leur vie dans la folie.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>Par leurs propres abominations</em>, faisant servir à leur tourment les créatures qu’ils adoraient : les animaux, le Nil, honoré comme un dieu, etc. Allusion aux plaies d’Égypte."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car ils s’étaient enfoncés si loin dans les voies de l’erreur,\nqu’ils regardaient comme des dieux les plus vils des animaux[fn:1],\ns’étant laissé tromper comme des enfants sans raison.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "24. <em>Les plus vils des animaux</em> (Vulg.) ; m. à m. du grec : ceux d’entre les animaux qui sont vils aux yeux des ennemis."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Aussi comme à des enfants sans raison,\nleur avez-vous envoyé d’abord un châtiment dérisoire."
+    },
+    {
+      "id": "wis.12.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Mais ceux qu’une correction dérisoire n’a pas amendés, subiront un châtiment[fn:1] digne de Dieu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "26. <em>Subiront plus tard</em>, dans le sens de ont subi (Vulg.) : l’auteur donne à sa pensée une forme générale, mais il a en vue la mort des premiers-nés des Égyptiens et le passage de la mer Rouge."
+        }
+      ]
+    },
+    {
+      "id": "wis.12.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Châtiés par ceux qu’ils prenaient pour des dieux,\nils furent exaspérés de leurs souffrances,\net, voyant Celui qu’ils avaient autrefois refusé de connaître,\nils le reconnurent[fn:1] pour le Dieu véritable ; c’est pourquoi la suprême condamnation tomba sur eux.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "27. <em>Ils le reconnurent pour le Dieu véritable</em> (comp. <a class=\"xr\" href=\"/bible/exo-8-4\">Exod. viii, 4, 24</a> ; <a class=\"xr\" href=\"/bible/exo-9-27\">ix, 27</a> ; <a class=\"xr\" href=\"/bible/exo-10-7\">x, 7, 16 sv.</a> ; <a class=\"xr\" href=\"/bible/exo-12-31\">xii, 31</a>), mais sans vouloir pour cela lui obéir."
+        }
+      ]
+    },
+    {
+      "id": "wis.13",
+      "type": "chapter",
+      "label": "13",
+      "text": "Chapitre 13"
+    },
+    {
+      "type": "heading",
+      "text": "II. — LA SAGESSE CONTRE L’IDOLÂTRIE [XIII, 1 — XIX, 22.] FORMES DIVERSES DE L’IDOLÂTRIE."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. xiii, 1-9 : Le culte des éléments. — Erreur initiale (xiii, 1, 2) ; des créatures on peut s’élever au Créateur (xiii, 3-5). Gravité atténuée de cette forme d’idolâtrie (xiii, 6-9)."
+    },
+    {
+      "id": "wis.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Insensés par nature tous les hommes qui ont ignoré Dieu,\net qui n’ont pas su, par les biens visibles, voir Celui qui est,\nni, par la considération de ses œuvres, reconnaître l’Ouvrier."
+    },
+    {
+      "id": "wis.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Mais ils ont regardé le feu, le vent, l’air mobile,\nle cercle des étoiles, l’eau impétueuse, les flambeaux du ciel[fn:1],\ncomme des dieux gouvernant l’univers.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIII, 2. <em>Les flambeaux du ciel</em>. Vulg. le soleil et la lune."
+        }
+      ]
+    },
+    {
+      "id": "wis.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si, charmés de leur beauté, ils ont pris ces créatures pour des dieux,\nqu’ils sachent combien le Maître l’emporte sur elles ;\ncar c’est l’Auteur même de la beauté qui les a faites."
+    },
+    {
+      "id": "wis.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et s’ils en admiraient la puissance et les effets,\nqu’ils en concluent combien est plus puissant celui qui les a faites."
+    },
+    {
+      "id": "wis.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Car la grandeur et la beauté des créatures\nfont connaître par analogie[fn:1] Celui qui en est le Créateur.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Par analogie</em>. (Comp. <a class=\"xr\" href=\"/bible/rom-1-20\">Rom. i, 20</a> ; <a class=\"xr\" href=\"/bible/act-14-14\">Act. xiv, 14</a>.)"
+        }
+      ]
+    },
+    {
+      "id": "wis.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ceux-ci pourtant encourent un moindre reproche[fn:1] ;\ncar ils s’égarent peut-être\nen cherchant Dieu et en voulant le trouver.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Un moindre reproche</em>, si on les compare aux adorateurs d’idoles dont il va être parlé (vers. 10 sv.)."
+        }
+      ]
+    },
+    {
+      "id": "wis.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Occupés de ses œuvres, ils en font l’objet de leurs recherches,\net s’en rapportent à l’apparence, tant ce qu’ils voient est beau !"
+    },
+    {
+      "id": "wis.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "D’autre part, ils ne sont pas non plus excusables ;"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, xiii, 10 — xiv, 11 : Folie et impiété du culte des statues. — Thèse (xiii, 10). Description ironique de la fabrication de l’idole (xiii, 11-16). Sottise du culte qui lui est rendu (xiii, 17-19) ; en particulier, folie de celui qui l’implore pour un voyage en mer (xiv, 1-7). Châtiment des idoles et de leurs adorateurs (xiv, 8-11)."
+    },
+    {
+      "id": "wis.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "car, s’ils ont acquis assez de science\npour arriver à connaître le monde,\ncomment n’en ont-ils pas connu plus facilement le Maître ?"
+    },
+    {
+      "id": "wis.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mais ils sont bien malheureux,\net ils mettent leur espérance en des objets sans vie,\nceux qui ont appelé Dieu des ouvrages de la main des hommes,\nde l’or et de l’argent travaillés avec art,\ndes figures d’animaux ou une pierre inutile,\nouvrage d’une main antique."
+    },
+    {
+      "id": "wis.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Voici qu’un artisan a coupé un arbre facile à travailler[fn:1] ;\nil en ôte adroitement toute l’écorce,\net, le façonnant avec habileté,\nil en fabrique un meuble utile pour l’usage de la vie.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Facile à travailler</em>. Vulg. droit."
+        }
+      ]
+    },
+    {
+      "id": "wis.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Son travail achevé, il emploie ce qui reste\nà faire cuire ses aliments, et satisfait sa faim."
+    },
+    {
+      "id": "wis.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quant aux derniers débris, qui ne sont plus d’aucun usage,\nau bois tordu et plein de nœuds,\nil le prend, le taille pour occuper ses loisirs,\net, par un travail habile, lui donne une figure :\nil le fait ressembler à un homme."
+    },
+    {
+      "id": "wis.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ou bien il en fait l’image de quelque vil animal,\nle peint de vermillon, en recouvre la surface d’une couleur rouge,\net fait disparaître sous un enduit toutes les taches."
+    },
+    {
+      "id": "wis.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Puis, lui ayant disposé une habitation convenable,\nil le place contre la muraille et le fixe avec du fer."
+    },
+    {
+      "id": "wis.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Il prend bien garde qu’il ne tombe,\nsachant que le dieu ne peut s’aider lui-même,\ncar ce n’est qu’une statue qui a besoin d’appui."
+    },
+    {
+      "id": "wis.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Cependant il le prie au sujet de ses biens,\nde ses mariages et de ses enfants,\net il ne rougit pas de parler à ce qui n’a point d’âme.\nIl demande la santé à ce qui est sans force,"
+    },
+    {
+      "id": "wis.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "la vie à ce qui est mort,\nle secours à ce qui ne peut rendre aucun service,\nun heureux voyage à ce qui ne peut se servir de ses pieds."
+    },
+    {
+      "id": "wis.13.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Pour assurer ses profits, ses entreprises, le succès de son travail,\nil demande l’énergie à ce qui a les mains les plus débiles."
+    },
+    {
+      "id": "wis.14",
+      "type": "chapter",
+      "label": "14",
+      "text": "Chapitre 14"
+    },
+    {
+      "id": "wis.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "En voici un autre qui pense à prendre la mer,\net se dispose à voyager sur les flots en fureur :\nil invoque un bois[fn:1] plus fragile encore que le vaisseau qui le porte ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIV, 1. <em>Un bois</em>, des dieux de bois : les divinités tutélaires des navigateurs, dont les images étaient peintes ou sculptées à l’avant du vaisseau."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "car, ce vaisseau, c’est la passion du lucre qui l’a inventé,\net c’est l’habileté de l’ouvrier qui l’a construit."
+    },
+    {
+      "id": "wis.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Mais, ô Père, c’est votre providence qui le gouverne,\nvous qui avez même ouvert un chemin dans la mer,\net une route sûre au milieu des flots,"
+    },
+    {
+      "id": "wis.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "montrant par là que vous pouvez délivrer de tout péril,\nafin que, même sans la science de la navigation, on puisse se mettre en mer.\nVous ne voulez pas que les œuvres de votre sagesse restent inutiles ;\nc’est pourquoi les hommes, confiant leur vie à un bois fragile,"
+    },
+    {
+      "id": "wis.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "traversent les vagues sur un radeau, et échappent à la mort[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Les centres de votre sagesse</em>, les articles du commerce. — <em>Un bois fragile</em>, litt. le plus petit morceau de bois."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et jadis, alors que les géants orgueilleux périssaient,\nl’espérance de l’univers[fn:1] échappa sur une barque,\net, gouvernée par votre main, laissa au monde la semence d’une postérité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>L’espérance de l’univers</em>, Noé et sa famille."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car béni est le bois qui sert à un juste usage[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Qui sert à un usage</em> juste et légitime, tel que la construction d’un vaisseau, par opposition au bois dont on fait des idoles."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais l’idole, œuvre de la main des hommes[fn:1],\nest maudite, elle et son auteur :\ncelui-ci parce qu’il l’a faite,\ncelle-là parce qu’étant périssable, elle est appelée dieu ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>L’idole, œuvre de la main des hommes</em>, litt. ce qui est fait par la main."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "car Dieu hait également l’impie et son impiété,"
+    },
+    {
+      "id": "wis.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et l’œuvre et l’ouvrier seront pareillement châtiés."
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap, xiv, 12-20 : Origines du culte des statues. — Elles ont été introduites par les hommes (xiv, 12-14), par le deuil de ceux qui, pleurant un fils, voulaient se le représenter (xiv, 15, 16), par la volonté d’un prince (xiv, 17-20)."
+    },
+    {
+      "id": "wis.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "C’est pourquoi les idoles des nations seront visitées[fn:1],\nparce que, créatures de Dieu, elles sont devenues une abomination,\nun scandale pour les âmes des hommes,\nun piège pour les pieds des insensés.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>C’est pourquoi les idoles des nations seront visitées</em>, m. à m., il y aura visite pour les idoles des nations. Vulg. Il n’y a pas d’égard pour les idoles des nations."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "L’idée de faire des idoles fut le principe de la fornication[fn:1],\net leur invention a amené la perte de la vie.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. La fornication dont il s’agit ici est la prévarication religieuse."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Il n’y en avait pas à l’origine et il n’y en aura pas toujours."
+    },
+    {
+      "id": "wis.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "C’est la vanité des hommes qui les a introduites dans le monde ;\naussi leur fin prochaine est-elle arrêtée dans la pensée divine."
+    },
+    {
+      "id": "wis.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Un père accablé par une douleur prématurée\na façonné l’image d’un fils qui lui a été trop tôt enlevé ;\net cet enfant qui était mort, il s’est mis à l’honorer comme un dieu,\net il a institué parmi les gens de sa maison\ndes rites pieux et des cérémonies."
+    },
+    {
+      "id": "wis.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Puis, cette coutume impie, s’affermissant avec le temps,\nfut observée comme une loi,\net, sur l’ordre des princes, on adora les statues."
+    },
+    {
+      "id": "wis.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Quand on ne pouvait les honorer en face,\nparce qu’ils habitaient trop loin,\non se représentait leur lointaine figure[fn:1],\net l’on façonnait une image visible du roi vénéré,\nafin de rendre à l’absent des hommages\naussi empressés que s’il eût été présent.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>On se représentait leur lointaine figure</em> vulg. leur image était apportée de loin."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et, pour le succès de la superstition, ceux qui ne le connaissaient pas\ny furent amenés par l’ambition de l’artiste."
+    },
+    {
+      "id": "wis.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Celui-ci, en effet, désireux de plaire au maître puissant,\népuisa tout son art à embellir le portrait."
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap, xiv, 21-31 : Conséquences morales et châtiment de l’idolâtrie. — Immoralités du culte (xiv, 21-23) et de la vie ordinaire (xiv, 24-29). Le juste châtiment (xiv, 30, 31)."
+    },
+    {
+      "id": "wis.14.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et la foule des hommes, séduite par l’élégance de l’œuvre,\nregarda comme un dieu celui qui naguère était honoré comme un homme."
+    },
+    {
+      "id": "wis.14.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Ce fut un piège pour les vivants que les hommes,\nsous l’influence de l’infortune ou de la tyrannie,\neussent donné à la pierre ou au bois le nom incommunicable."
+    },
+    {
+      "id": "wis.14.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Bientôt ce ne fut pas assez pour eux d’errer dans la notion de Dieu ;\nvivant dans un état de lutte violente, par suite de leur ignorance,\nils appelaient du nom de paix de tels maux[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22-33. Conséquences morales de l’idolâtrie. Comp. <a class=\"xr\" href=\"/bible/rom-1-24\">Rom. i, 24 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "wis.14.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Célébrant des cérémonies homicides[fn:1] de leurs enfants\nou des mystères clandestins,\net se livrant aux débauches effrénées de rites étranges,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>Cérémonies homicides</em> : allusion aux sacrifices offerts à Moloch : voy. xii, 5. — <em>Des mystères clandestins</em>, qui s’accomplissent dans les ténèbres de la nuit : initiation aux mystères de Cybèle, de Priape, etc. — <em>Aux débauches effrénées</em>, banquets en l’honneur de Bacchus, à la suite desquels on se livrait à toutes sortes d’impudicités. La Vulg. traduit le dernier membre : Remplissant les nuits de folie."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.24",
+      "type": "verse",
+      "num": 24,
+      "text": "ils n’ont plus gardé de pudeur ni dans leur vie, ni dans leurs mariages.\nL’un tue l’autre par la trahison, ou l’outrage par l’adultère."
+    },
+    {
+      "id": "wis.14.25",
+      "type": "verse",
+      "num": 25,
+      "text": "C’est partout un mélange de sang et de meurtre, de vol et de tromperie[fn:1],\nde corruption et d’infidélité, de révolte et de parjure,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. Sur ce verset et le suivant comp. <a class=\"xr\" href=\"/bible/rom-1-29\">Rom, i, 29 sv.</a> ; <a class=\"xr\" href=\"/bible/gal-5-19\">Gal. v, 19-21</a> ; <a class=\"xr\" href=\"/bible/2co-12-20\">II Cor. xii, 20</a> ; <a class=\"xr\" href=\"/bible/1ti-1-9\">I Tim. i, 9 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "wis.14.26",
+      "type": "verse",
+      "num": 26,
+      "text": "de persécution des gens de bien, d’oubli des bienfaits[fn:1],\nde souillure des âmes, de crimes contre nature,\nd’instabilité dans les unions, d’adultère et d’impudicité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "26. <em>Oubli des bienfaits</em>. Vulg. oubli de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Car le culte des idoles sans nom\nest le principe, la cause et la fin de tout mal."
+    },
+    {
+      "id": "wis.14.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Leurs divertissements sont de folles joies,\net leurs oracles, des mensonges ;\nils vivent dans l’injustice et se parjurent sans scrupule."
+    },
+    {
+      "id": "wis.14.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Comme ils mettent leur confiance en des idoles sans vie, ils n’attendent aucun préjudice de leurs parjures."
+    },
+    {
+      "id": "wis.14.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Mais un juste châtiment les frappera pour ce double crime :\nparce que, s’attachant aux idoles,\nils ont eu sur Dieu des pensées perverses,\net parce qu’ils ont fait par fourberie des serments contre la justice,\nau mépris[fn:1] des plus saintes lois.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "30. <em>Au mépris des plus saintes lois</em>, litt. de la sainteté."
+        }
+      ]
+    },
+    {
+      "id": "wis.14.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Ce n’est pas la puissance des idoles par lesquelles ils ont juré,\nc’est le châtiment dû aux pécheurs\nqui atteint toujours la prévarication des impies."
+    },
+    {
+      "id": "wis.15",
+      "type": "chapter",
+      "label": "15",
+      "text": "Chapitre 15"
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap, xv, 1-6 : Israël a eu le bonheur de ne pas subir la séduction des idoles."
+    },
+    {
+      "id": "wis.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Mais vous, ô notre Dieu, vous êtes bon, fidèle et patient,\net vous gouvernez tout avec miséricorde."
+    },
+    {
+      "id": "wis.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Lors même que nous péchons, nous sommes à vous,\nconnaissant votre puissance ;\nmais nous ne voulons pas pécher,\ncar nous savons que nous sommes comptés parmi les vôtres."
+    },
+    {
+      "id": "wis.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Vous connaître est la justice parfaite,\net connaître votre puissance[fn:1] est la racine de l’immortalité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XV, 3. <em>Votre puissance</em>. Vulg la justice et votre puissance."
+        }
+      ]
+    },
+    {
+      "id": "wis.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nous n’avons pas été égarés par l’invention d’un art funeste,\nni par une figure barbouillée de diverses couleurs,\nvain travail d’un peintre :"
+    },
+    {
+      "id": "wis.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "objets dont l’aspect excite la passion[fn:1] de l’insensé,\nqui s’éprend pour la figure inanimée d’une image sans vie.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>La passion</em>, le désir, en lisant ὄρεξιν (Cod. Alex.) de préférence à la leçon ὄνειδος ; : dont l’aspect tourne à la honte pour l’insensé."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap, xv, 7-13 : Culpabilité de celui qui se livre à la fabrication et au commerce des statues."
+    },
+    {
+      "id": "wis.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Affectionnant le mal, ils sont dignes de telles espérances,\naussi bien ceux qui les font que ceux qui les aiment ou les adorent."
+    },
+    {
+      "id": "wis.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "En effet, voici un potier qui pétrit laborieusement la terre molle ;\nil façonne chaque vase pour notre usage,\net de la même argile il fait\ndes vases qui sont destinés à de nobles emplois,\net d’autres à des emplois tout contraires,\nsans distinguer[fn:1] nullement à quel usage chacun d’eux devra servir :\nc’est le potier qui en est juge.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Sans distinguer</em> etc. Vulg. C’est le potier qui est juge de l’usage qui sera attribué à ces vases."
+        }
+      ]
+    },
+    {
+      "id": "wis.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ensuite, par un travail impie, de la même argile,\nil façonne une vaine divinité,\nlui qui, naguère fait de terre,\nretournera bientôt au lieu d’où il a été tiré,\nquand on lui redemandera son âme[fn:1] qui lui avait été prêtée.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Quand on lui redemandera</em> etc. M à m., quand il sera requis quant au prêt de son âme."
+        }
+      ]
+    },
+    {
+      "id": "wis.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Pourtant il ne s’inquiète pas de ce que ses forces s’épuisent,\nni de ce que sa vie est courte ;\nmais il rivalise avec ceux qui travaillent l’or et l’argent,\nil imite ceux qui travaillent l’airain,\net met sa gloire à exécuter des figures trompeuses."
+    },
+    {
+      "id": "wis.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Son cœur est comme de la cendre,\nson espérance est plus vile que la terre[fn:1],\net sa vie est de moindre valeur que l’argile.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Son espérance est plus vile que la terre</em>. Vulg. Son espérance est une terre vile."
+        }
+      ]
+    },
+    {
+      "id": "wis.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car il méconnaît celui qui l’a fait,\nqui lui a inspiré une âme agissante,\net a mis en lui un souffle de vie."
+    },
+    {
+      "id": "wis.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Il regarde notre existence comme un amusement,\nla vie comme un marché où l’on se rassemble pour le gain[fn:1] ;\ncar, disent-ils, « il faut acquérir par tous les moyens, même par le crime. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>La vie comme un marché</em> où l’on se rassemble pour le gain. Vulg. et l’organisation de la vie dirigée vers le gain."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "7. Chap, xv, 14-19 : Folie des païens qui rendent un culte aux idoles des nations et aux animaux."
+    },
+    {
+      "id": "wis.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car celui-là sait bien qu’il est plus coupable que tous les autres,\nqui, de la même terre, façonne des vases fragiles et des idoles."
+    },
+    {
+      "id": "wis.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Mais ils sont tous très insensés,\net plus malheureux que l’âme d’un enfant,\nles ennemis de votre peuple qui le tiennent dans l’oppression ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Vulg. <em>Tous insensés et malheureux au delà de toute limite, orgueilleux d’esprit, sont les ennemis de ton peuple et ceux qui le dominent</em>."
+        }
+      ]
+    },
+    {
+      "id": "wis.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car ils ont regardé comme des dieux toutes les idoles des nations,\nqui ne peuvent user de leurs yeux pour voir,\nni de leurs narines pour respirer l’air,\nni de leurs oreilles pour entendre,\nni des doigts de leurs mains pour toucher,\net dont les pieds sont incapables de marcher."
+    },
+    {
+      "id": "wis.15.16",
+      "type": "verse",
+      "num": 16,
+      "text": "C’est un homme qui les a faites,\net c’est celui à qui on a prêté le souffle qui les a façonnées.\nIl n’est pas d’homme qui puisse faire un dieu semblable à lui,"
+    },
+    {
+      "id": "wis.15.17",
+      "type": "verse",
+      "num": 17,
+      "text": "car, étant mortel, il ne fait de ses mains impies qu’une œuvre morte ;\nil vaut mieux que les objets qu’il adore,\ncar au moins il a la vie, et eux ne l’ont jamais eue."
+    },
+    {
+      "id": "wis.15.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ils rendent un culte aux animaux les plus odieux[fn:1],\nlesquels, jugés d’après la stupidité, sont pires que les autres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Les plus odieux</em>, les plus nuisibles : serpents, crocodiles, certains oiseaux. — Lesquels etc. Vulg. Ces objets dépourvus de sens ( ?), comparés à ceux-ci (aux animaux ?), sont pires qu’eux. Les animaux auxquels on rend un culte sont plus stupides que nombre d’autres bêtes. Le vers. 19 favorise cette interprétation d’un texte qui prête à amphibologie."
+        }
+      ]
+    },
+    {
+      "id": "wis.15.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Il n’y a rien de bon[fn:1] en eux qui fasse naître l’affection,\ncomme à l’aspect d’autres animaux ;\nils échappent à la louange de Dieu et à sa bénédiction.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>Il n’y a rien de bon</em> etc. Vulg. Parmi ces animaux, nul n’en peut voir de bons, même pour l’aspect."
+        }
+      ]
+    },
+    {
+      "id": "wis.16",
+      "type": "chapter",
+      "label": "16",
+      "text": "Chapitre 16"
+    },
+    {
+      "type": "heading",
+      "text": "INTERVENTIONS DE LA SAGESSE EN FAVEUR DES ISRAÉLITES ET CONTRE LES ÉGYPTIENS IDOLÂTRES."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, xvi, 1-14 : Premier parallèle : les bêtes envoyées pour châtier les Egyptiens, et les bêtes envoyées pour soulager les Israélites. — Contraste entre la plaie des animaux et le bienfait des cailles (xvi, 1-3). Leçon pour les Israélites (xvi, 4-7). Leçon pour les Égyptiens (xvi, 8-14)."
+    },
+    {
+      "id": "wis.16.1",
+      "type": "verse",
+      "num": 1,
+      "text": "C’est pourquoi ils ont été justement châtiés par des créatures semblables\net tourmentés par une multitude de bêtes."
+    },
+    {
+      "id": "wis.16.2",
+      "type": "verse",
+      "num": 2,
+      "text": "À la place de ces fléaux, vous avez accordé des bienfaits à votre peuple,\net, pour satisfaire son ardent désir, vous lui avez préparé un aliment merveilleux,\ndes cailles[fn:1] en nourriture :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XVI, 2. <em>Des cailles</em> : voy. <a class=\"xr\" href=\"/bible/num-11-31\">Nombr. xi, 31 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "wis.16.3",
+      "type": "verse",
+      "num": 3,
+      "text": "de sorte que les uns, malgré leur désir de manger,\nà l’aspect répugnant des insectes envoyés contre eux,\nprirent en aversion même leur appétit naturel,\ntandis que les autres, après une légère privation,\ngoûtèrent une nourriture nouvelle."
+    },
+    {
+      "id": "wis.16.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car il fallait qu’une disette inévitable\naffligeât les premiers, les oppresseurs,\net qu’il fût seulement montré aux autres\ncomment leurs ennemis étaient tourmentés."
+    },
+    {
+      "id": "wis.16.5",
+      "type": "verse",
+      "num": 5,
+      "text": "En effet, lorsque ceux-ci souffraient de la fureur de bêtes cruelles,\net qu’ils périssaient sous la morsure de serpents tortueux[fn:1],\nvotre colère ne dura pas jusqu’à la fin ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Sur les serpents venimeux, voyez <a class=\"xr\" href=\"/bible/num-21-6\">Nombr. xxi, 6</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.6",
+      "type": "verse",
+      "num": 6,
+      "text": "ils furent troublés un moment, en vue de leur correction,\net ils eurent un signe[fn:1] de salut,\npour leur rappeler les préceptes de votre loi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Un signe</em>, le serpent d’airain."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car celui qui se tournait de son côté était guéri,\nnon par l’objet[fn:1] qu’il avait sous les yeux,\nmais par vous, qui êtes le sauveur de tous.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7.<em>Non par l’objet</em> etc. : l’auteur rejette ici l’idée d’un pouvoir magique qui paraît avoir été attribué par plusieurs au serpent d’airain, ce qui amena sa destruction par le roi Ézéchias (<a class=\"xr\" href=\"/bible/2ki-18-4\">II Rois, xviii, 4</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais par là, vous avez aussi appris à nos ennemis\nque c’est vous qui délivrez de tout mal."
+    },
+    {
+      "id": "wis.16.9",
+      "type": "verse",
+      "num": 9,
+      "text": "En effet, la morsure des sauterelles et des moucherons les fit périr,\net il ne se trouva aucun moyen de sauver leur vie,\nparce qu’ils méritaient d’être châtiés de la sorte."
+    },
+    {
+      "id": "wis.16.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Vos enfants ne furent pas vaincus par la dent des serpents venimeux,\ncar votre miséricorde vint à leur secours et les guérit."
+    },
+    {
+      "id": "wis.16.11",
+      "type": "verse",
+      "num": 11,
+      "text": "C’est pour que vos paroles leur revinssent en mémoire\nqu’ils étaient blessés, et promptement guéris,\nde peur que, venant à les oublier entièrement,\nils ne fussent exclus de vos bienfaits."
+    },
+    {
+      "id": "wis.16.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ce ne fut ni une herbe, ni un médicament qui les guérit,\nmais votre parole, Seigneur, qui guérit tout."
+    },
+    {
+      "id": "wis.16.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car vous avez puissance sur la vie et sur la mort ;\nvous menez aux portes du séjour des morts et vous en ramenez."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. xvi, 15-29 : Deuxième parallèle : plaie de la grêle et manne. — Fléau des Égyptiens, description et leçon (xvi, 15-19). La manne, sa description (xvi, 20, 21). Leçon touchant la toute puissance de Dieu et sa bonté pour son peuple (xvi, 22-29)."
+    },
+    {
+      "id": "wis.16.14",
+      "type": "verse",
+      "num": 14,
+      "text": "L’homme, dans sa méchanceté, peut bien donner la mort,\nmais non ramener l’esprit une fois sorti[fn:1],\nni délivrer l’âme que le schéol a reçue.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Mais non ramener l’esprit une fois sorti</em>, Vulg. quand l’esprit est sorti, il ne revient pas."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mais il est impossible d’échapper à votre main."
+    },
+    {
+      "id": "wis.16.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Les impies qui prétendaient ne pas vous connaître\nont été flagellés par la force de votre bras ;\ndes eaux extraordinaires, la grêle\net des pluies inexorables les ont tourmentés,\net le feu les a consumés[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. Ce verset se rapporte à la septième plaie (<a class=\"xr\" href=\"/bible/exo-9-22\">Exod. ix, 22 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ce qui était le plus étrange c’est que, dans l’eau qui éteint tout,\nle feu n’était que plus ardent,\ncar l’univers combat pour les justes."
+    },
+    {
+      "id": "wis.16.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Tantôt la flamme s’adoucissait,\nafin que les animaux envoyés contre les impies ne fussent pas consumés,\net que ceux-ci, à cette vue, reconnussent\nqu’un jugement de Dieu les poursuivait."
+    },
+    {
+      "id": "wis.16.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Tantôt elle brûlait au sein même de l’eau,\navec plus de force que n’en comporte la nature du feu,\nafin de détruire tous les produits d’une nation impie."
+    },
+    {
+      "id": "wis.16.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Au lieu de cela, vous avez rassasié votre peuple de la nourriture des anges[fn:1],\net vous leur avez donné du ciel, sans travail, un pain tout préparé,\nprocurant toute jouissance et approprié à tous les goûts.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Nourriture des anges</em>, la manne (<a class=\"xr\" href=\"/bible/exo-16-1\">Exod. xvi</a> ; <a class=\"xr\" href=\"/bible/num-11-8\">Nombr. xi</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Cette substance, envoyée par vous, montrait la douceur\nque vous avez envers vos enfants,\net ce pain, s’accommodant au désir de celui qui le mangeait,\nse changeait en ce qu’il voulait."
+    },
+    {
+      "id": "wis.16.22",
+      "type": "verse",
+      "num": 22,
+      "text": "La neige[fn:1] et la glace soutenaient la violence du feu sans se fondre,\nafin qu’ils sussent que le feu, qui brûlait dans la grêle\net étincelait dans la pluie,\ndétruisait les récoltes de leurs ennemis,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>La neige</em>, etc. la manne, qui offrait cet aspect. — <em>Du feu du foyer</em>, non du soleil (<a class=\"xr\" href=\"/bible/exo-16-21\">Exod. xvi, 21</a>) : on pouvait la cuire et en faire des gâteaux (<a class=\"xr\" href=\"/bible/exo-16-23\">Exod. xvi, 23</a> ; <a class=\"xr\" href=\"/bible/num-11-8\">Nombr. xi, 8</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.23",
+      "type": "verse",
+      "num": 23,
+      "text": "et qu’il oubliait ensuite sa vertu propre,\npour l’entretien des justes."
+    },
+    {
+      "id": "wis.16.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car la créature, soumis à vous, son Créateur,\ndéploie son énergie pour tourmenter les méchants,\net se relâche pour procurer le bien de ceux qui se confient en vous."
+    },
+    {
+      "id": "wis.16.25",
+      "type": "verse",
+      "num": 25,
+      "text": "C’est pourquoi, se pliant alors à tous ces changements,\nelle était aux ordres de votre grâce, qui nourrit tout,\nselon la volonté de ceux qui étaient dans le besoin[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. <em>Qui étaient dans le besoin</em>. Vulg., qui vous priaient."
+        }
+      ]
+    },
+    {
+      "id": "wis.16.26",
+      "type": "verse",
+      "num": 26,
+      "text": "afin que vos enfants que vous aimez, Seigneur, apprissent\nque ce ne sont pas les différentes espèces de fruits qui nourrissent les hommes,\nmais que c’est votre parole qui conserve ceux qui croient en vous."
+    },
+    {
+      "id": "wis.16.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Car ce qui résistait à l’action destructive du feu\nse fondait aisément, échauffé par le moindre rayon de soleil :"
+    },
+    {
+      "id": "wis.16.28",
+      "type": "verse",
+      "num": 28,
+      "text": "afin d’apprendre à tous qu’il faut devancer le soleil pour vous rendre grâces,\net vous adorer dès le lever du jour."
+    },
+    {
+      "id": "wis.16.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Quant à l’ingrat, son espérance fondra comme la glace d’hiver,\net s’écoulera comme une eau inutile."
+    },
+    {
+      "id": "wis.17",
+      "type": "chapter",
+      "label": "17",
+      "text": "Chapitre 17"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap, xvii, 1 — xviii, 4 : Troisième parallèle : plaie des ténèbres et colonne de feu. — Description de la plaie des ténèbres (xvii, 1-9, 13-18) ; réflexions sur la crainte (xvii, 10-12) ; les Égyptiens seuls privés de lumière au milieu du monde (xvii, 19, 20). La colonne de nuée (xvii, 1-4)."
+    },
+    {
+      "id": "wis.17.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Car vos jugements sont grands et difficiles à expliquer[fn:1] ;\naussi les âmes sans instruction se sont-elles égarées.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XVII, 1. <em>Et difficiles à expliquer</em>. Vulg. et vos paroles son difficiles à expliquer."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Alors que les méchants s’étaient persuadés\nqu’ils pouvaient opprimer la nation sainte,\nenchaînés par les ténèbres[fn:1] et prisonniers d’une longue nuit,\nenfermés sous leur toit, ils gisaient là,\nfuyant eux-mêmes votre incessante providence.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Les ténèbres</em>, la plaie de ce nom (<a class=\"xr\" href=\"/bible/exo-10-21\">Exod. x, 21-23</a>), qui dura trois jours."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Alors qu’ils imaginaient rester cachés avec leurs péchés secrets,\nsous le voile épais de l’oubli,\nils furent dispersés, saisis d’une horrible épouvante,\net effrayés par des fantômes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Ayant cherché les ténèbres pour pécher, ils furent punis par la plaie des ténèbres</em> : allusion probable aux mystères que les païens célébraient pendant la nuit. — <em>Ils furent dispersés</em>. Alexandrinus : ils furent plongés dans les ténèbres. — <em>Et effrayés par des fantômes</em>. Vulg. troublés par un extrême étonnement."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Les réduits où ils se renfermaient ne les préservaient pas de la crainte :\ndes bruits effrayants retentissaient autour d’eux,\net des spectres leur apparaissaient avec des visages lugubres.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Ici et plus loin, l’auteur ajoute diverses circonstances au récit biblique."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Il n’y avait pas de feu capable de donner de la lumière[fn:1],\net les flammes brillantes des astres\nne pouvaient éclairer cette horrible nuit.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Il n’y avait pas</em> etc. M. à m., Et aucune force de feu n’était assez Puissante pour les éclairer."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Parfois seulement, leur apparaissait\nune masse de feu, allumée d’elle-même, effrayante,\net, épouvantés de cette vision dont ils n’apercevaient pas la cause[fn:1],\nils jugeaient ces apparitions plus terribles encore.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Dont ils n’apercevaient pas la cause</em>. D’autres, plus simplement : qu’ils n’avaient jamais vue. D’autres : qu’ils ne voyaient plus, qui avait disparu."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.7",
+      "type": "verse",
+      "num": 7,
+      "text": "L’art dérisoire des magiciens était à bout,\net leur prétention à la sagesse honteusement convaincue de fausseté."
+    },
+    {
+      "id": "wis.17.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Eux qui se faisaient forts de chasser\ndes âmes malades la terreur et le trouble,\nils étaient malades eux-mêmes d’une peur ridicule."
+    },
+    {
+      "id": "wis.17.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Car, quoiqu’il n’y eût rien de terrible pour les effrayer,\nle passage des animaux[fn:1] et le sifflement des serpents les terrifiaient ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Le passage des animaux</em> qui s’enfuyaient effrayés."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et ils mouraient de frayeur,\nse refusant à voir cet air auquel nul ne peut échapper.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Ce verset constitue la fin du vers. 9 de la Vulg. qui, jusqu’à la fin du chap., se trouve en retard d’un vers. sur le grec."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.11",
+      "type": "verse",
+      "num": 11,
+      "text": "— Car la perversité est craintive,\ncondamnée qu’elle est par son propre témoignage ;\npressée par sa conscience,\nelle s’exagère toujours le mal.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11-13. Réflexion de l’auteur sur le remords et la crainte."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.12",
+      "type": "verse",
+      "num": 12,
+      "text": "La crainte, en effet, n’est pas autre chose\nque l’abandon des secours qu’apporterait la réflexion."
+    },
+    {
+      "id": "wis.17.13",
+      "type": "verse",
+      "num": 13,
+      "text": "L’espérance étant moindre au fond du cœur,\non s’effraie[fn:1] d’autant plus d’ignorer la cause de ses tourments. —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>On s’effraie</em> etc. M. à m. on estime l’ignorance plus grande que la cause produisant le tourment."
+        }
+      ]
+    },
+    {
+      "id": "wis.17.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Eux, pendant cette nuit d’impuissance,\nsortie des profondeurs du schéol impuissant,\nendormis du même sommeil,"
+    },
+    {
+      "id": "wis.17.15",
+      "type": "verse",
+      "num": 15,
+      "text": "étaient tantôt agités par des spectres terrifiants,\ntantôt abattus par la défaillance de leur âme ;\ncar une épouvante subite et inattendue s’était répandue sur eux."
+    },
+    {
+      "id": "wis.17.16",
+      "type": "verse",
+      "num": 16,
+      "text": "De même tous les autres, quels qu’ils fussent, tombant là sans force,\nétaient retenus comme enfermés dans une prison sans verrous."
+    },
+    {
+      "id": "wis.17.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Le laboureur, le berger,\nl’ouvrier occupé aux rudes travaux de la campagne,\nsurpris par le fléau, étaient soumis à l’inévitable nécessité ;"
+    },
+    {
+      "id": "wis.17.18",
+      "type": "verse",
+      "num": 18,
+      "text": "car tous étaient liés par la même chaîne de ténèbres.\nLe vent qui sifflait,\nle chant mélodieux des oiseaux dans les rameaux épais, le bruit des eaux précipitant leur cours,"
+    },
+    {
+      "id": "wis.17.19",
+      "type": "verse",
+      "num": 19,
+      "text": "le fracas des pierres qui roulaient,\nla course invisible des animaux bondissants,\nles hurlements des bêtes féroces,\nl’écho se répercutant dans les cavités des montagnes,\ntout les faisait pâmer d’effroi."
+    },
+    {
+      "id": "wis.17.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Car tandis que tout l’univers était éclairé d’une lumière brillante,\net se livrait sans obstacle à ses travaux,"
+    },
+    {
+      "id": "wis.17.21",
+      "type": "verse",
+      "num": 21,
+      "text": "sur eux seuls s’étendait une nuit pesante,\nimage des ténèbres[fn:1] qui devaient les recevoir ;\nmais ils étaient encore plus à charge à eux-mêmes que les ténèbres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Des ténèbres</em> du schéol, où les victime des plaies d’Égypte allaient être précipitées."
+        }
+      ]
+    },
+    {
+      "id": "wis.18",
+      "type": "chapter",
+      "label": "18",
+      "text": "Chapitre 18"
+    },
+    {
+      "id": "wis.18.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Cependant une grande lumière brillait pour vos saints ;\nles Égyptiens entendaient leur voix sans voir leur visage,\net, malgré leurs souffrances[fn:1] passées, les proclamaient heureux.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XVIII, i. <em>Et, malgré leurs souffrances</em> (des Hébreux) etc. Vulg. Et, parce qu’ils (les Hébreux) n’étaient plus persécutés, ils vous glorifiaient."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et parce que, après avoir été maltraités,\nils ne se vengeaient pas, ils leur rendaient grâces,\net leur demandaient pardon de les avoir traités en ennemis.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. Vulg. : <em>Et eux</em> (les Hébreux), qui avaient été autrefois tourmentés, n’étant plus maltraités, vous rendaient grâces, et vous demandaient que leur sort soit toujours différent de celui des Égyptiens."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.3",
+      "type": "verse",
+      "num": 3,
+      "text": "À la place de ces ténèbres, vous avez donné à vos saints\nune colonne de feu, guide dans une route inconnue,\nsoleil inoffensif[fn:1] pour leur glorieux pèlerinage.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Soleil inoffensif</em>. Au lieu de mettre ces mots en apposition à la colonne de feu, d’aucuns les en séparent par la conjonction ; ils voient dans ce membre de phrase une allusion à un adoucissement de l’ardeur du soleil."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap, xviii, 5-25 : Quatrième parallèle : à propos de la mort des premiers-nés. — Les Égyptiens punis pour l’extermination des premiers-nés d’Israël (xviii, 5). Les Israélites, avertis, se préparent à éviter les coups de l’Exterminateur (xviii, 6-9) ; douleur des Égyptiens (xviii, 10-13) ; l’œuvre de l’Exterminateur (xviii, 14-19). Miséricorde divine dans le châtiment mortel de la révolte de Coré, Dathan, et Abiron (xviii, 20-25)."
+    },
+    {
+      "id": "wis.18.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ils méritaient bien d’être privés de lumière,\net d’être emprisonnés dans les ténèbres,\nceux qui tenaient enfermés vos enfants,\npar qui la lumière incorruptible de votre loi\ndevait être donnée au monde[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Au monde</em> : les révélations faites au peuple hébreu n’étaient pas seulement pour lui, mais pour le monde entier. Cette vérité, proclamée par les prophètes (<a class=\"xr\" href=\"/bible/psa-21-28\">Ps. xxii, 28</a> ; <a class=\"xr\" href=\"/bible/isa-2-2\">Is. ii, 2 sv.</a> <a class=\"xr\" href=\"/bible/mic-4-1\">Mich, iv, 1 sv.</a>), est exprimée plus clairement encore dans les livres postérieurs (<a class=\"xr\" href=\"/bible/tob-13-13\">Tob. xiii, 13 sv.</a> ; <a class=\"xr\" href=\"/bible/tob-14-8\">xiv, 8 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ils avaient résolu de faire périr les enfants des saints,\net, l’un de ces derniers[fn:1] ayant été exposé et délivré,\nvous leur avez, pour leur châtiment, enlevé la multitude de leurs fils,\net vous les avez engloutis tous ensemble dans les flots impétueux.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>L’un de ces derniers</em>, Moïse, exposé sur le Nil."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Cette nuit avait été connue d’avance par nos pères,\nafin que, sachant bien à quelles promesses ils avaient cru,\nils eussent meilleur courage."
+    },
+    {
+      "id": "wis.18.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et ainsi votre peuple attendit\nla délivrance des justes et l’extermination de ses ennemis."
+    },
+    {
+      "id": "wis.18.8",
+      "type": "verse",
+      "num": 8,
+      "text": "De même que vous avez châtié nos adversaires,\ndu même coup vous nous avez glorifiés en nous appelant à vous.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. La mort des premiers-nés des Égyptiens, étroitement liée à l’institution de la Pâque, fut le moyen dont Dieu se servit pour délivrer les Israélites et se les attacher comme son peuple particulier."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.9",
+      "type": "verse",
+      "num": 9,
+      "text": "En effet, les pieux enfants des saints[fn:1] offraient leur sacrifice en secret,\net faisaient d’un commun accord ce pacte divin ;\nque les saints participeraient\naux mêmes biens et aux mêmes dangers ; —\nchantant déjà d’avance les hymnes de leurs pères.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Les pieux enfants des saints</em>, c’est-à-dire des patriarches, héritiers des bénédictions et des promesses que ceux-ci avaient reçues."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Pour leur faire écho, retentissaient les cris discordants des ennemis,\net l’on entendait des lamentations sur les enfants qu’on pleurait."
+    },
+    {
+      "id": "wis.18.11",
+      "type": "verse",
+      "num": 11,
+      "text": "L’esclave et le maître étaient punis de la même peine,\net l’homme du peuple souffrait la même chose que le roi."
+    },
+    {
+      "id": "wis.18.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ils avaient tous pareillement, dans un seul genre de mort,\ndes morts sans nombre,\net les vivants ne suffisaient pas aux funérailles[fn:1], car leurs plus nobles rejetons avaient été exterminés en un instant.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Ne suffisaient pas…</em> : comp. <a class=\"xr\" href=\"/bible/num-33-4\">Nombr. xxxiii, 4</a>. L’embaumement des morts chez les Égyptiens demandait plusieurs semaines, et les cérémonies funèbres étaient fort longues."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ils avaient refusé de croire[fn:1] à cause de leurs sortilèges ;\nquand arriva l’extermination des premiers-nés,\nils reconnurent que ce peuple était fils de Dieu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>De croire</em> aux avertissements et aux menaces que Dieu leur adressait par la bouche de Moïse et d’Aaron. — <em>Fils de Dieu</em> : Israël est ainsi appelé par le Seigneur lui-même. <a class=\"xr\" href=\"/bible/exo-4-22\">Exod. iv, 22 sv.</a> Comp. <a class=\"xr\" href=\"/bible/jer-31-9\">Jér. xxxi, 9, 20</a> ; <a class=\"xr\" href=\"/bible/hos-11-1\">Osée, xi, 1</a> ; <a class=\"xr\" href=\"/bible/mat-2-15\">Matth. ii, 15</a>."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Pendant qu’un profond silence enveloppait tout le pays\n, et que la nuit était arrivée au milieu de sa course rapide,"
+    },
+    {
+      "id": "wis.18.15",
+      "type": "verse",
+      "num": 15,
+      "text": "votre Parole[fn:1] toute-puissante s’élança du haut du ciel,\nde son trône royal, comme un guerrier impitoyable,\nau milieu d’une terre vouée à l’extermination,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Votre parole</em>, expression de la puissance divine personnifiée : comp. <a class=\"xr\" href=\"/bible/hos-6-5\">Osée, vi, 5</a> et surtout <a class=\"xr\" href=\"/bible/psa-147-15\">Ps. cxlvii, 15</a>. L’auteur avait sans doute en vue <a class=\"xr\" href=\"/bible/1ch-21-16\">I Par. xxi, 16</a>, sur l’ange exterminateur."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.16",
+      "type": "verse",
+      "num": 16,
+      "text": "portant comme un glaive aigu[fn:1] votre irrévocable décret ;\nelle était là, remplissant tout de mort ;\nelle touchait au ciel et se tenait sur la terre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Portant comme un glaive aigu</em>. Dans la Vulg. glaive aigu est en apposition à la parole."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Aussitôt des visions de songes effrayants les troublèrent,\net des terreurs inattendues tombèrent sur eux."
+    },
+    {
+      "id": "wis.18.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Jetés par terre çà et là à demi-morts,\nils révélaient la cause pour laquelle ils mouraient."
+    },
+    {
+      "id": "wis.18.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Car les songes qui les troublaient la leur avaient révélée,\nafin qu’ils ne mourussent pas sans savoir\npourquoi ils étaient si rudement frappés."
+    },
+    {
+      "id": "wis.18.20",
+      "type": "verse",
+      "num": 20,
+      "text": "L’épreuve de la mort atteignit aussi les justes,\net il y eut dans le désert une destruction de la multitude ;\nmais votre colère ne dura pas longtemps."
+    },
+    {
+      "id": "wis.18.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Car un homme sans reproche[fn:1] se hâta de combattre pour les coupables ;\nprenant les armes de son ministère,\nla prière et l’encens expiatoire,\nil résista à la colère divine et mit un terme au fléau,\nmontrant qu’il était votre serviteur.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Un homme sans reproches</em>, le grand prêtre Aaron."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Il vint à bout de cette sédition, non par la force corporelle,\nni par la puissance des armes ;\nmais il dompta par la parole celui qui les châtiait,\nen rappelant les serments faits aux pères et les alliances."
+    },
+    {
+      "id": "wis.18.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Lorsque déjà les morts étaient tombés en tas les uns sur les autres,\ns’interposant, il arrêta la colère,\net ferma à l’Exterminateur le chemin des survivants."
+    },
+    {
+      "id": "wis.18.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car sur la robe qui tombait jusqu’à terre était tout l’univers ;\nles noms glorieux des pères étaient gravés sur les quatre rangées de pierres précieuses,\net votre majesté sur le diadème de sa tête[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "24. <em>La robe du grand prêtre</em> : voy. <a class=\"xr\" href=\"/bible/exo-28-4\">Exod. xxviii, 4, 31</a> ; comp. <a class=\"xr\" href=\"/bible/rev-1-13\">Apoc. i, 13</a>. — Tout l’univers était figuré par cette robe, ce que Philon explique ainsi : Par sa couleur bleue, qui est celle de l’air, elle figure le ciel ; les fleurs qui sont au bas sont le symbole de la terre, les grenades celui de l’eau, et les sonnettes représentent l’harmonie et la symphonie de toutes ces choses. — <em>Sur les pierres précieuses</em> du rational ou pectoral du grand prêtre voy. <a class=\"xr\" href=\"/bible/exo-28-17\">Exod. xxviii, 17-21</a>. — Sur le diadème de sa tête. Sur la lame d’or servant de diadème au grand prêtre étaient gravés ces mots : Saint du Seigneur (<a class=\"xr\" href=\"/bible/exo-28-36\">Exod. xxviii, 36</a> ; <a class=\"xr\" href=\"/bible/exo-39-30\">xxxix, 30</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.18.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Devant ces symboles, l’Exterminateur se retira, il en fut effrayé ;\ncar la seule expérience de votre colère était suffisante."
+    },
+    {
+      "id": "wis.19",
+      "type": "chapter",
+      "label": "19",
+      "text": "Chapitre 19"
+    },
+    {
+      "type": "heading",
+      "text": "5. Chap. xix, 1-17 : Cinquième parallèle : à propos du passage de la mer Rouge. — En vue de les châtier, Dieu permet que les Égyptiens se mettent à la poursuite des Hébreux (xix, 1-5). Merveilles opérées dans la mer Rouge en faveur des Hébreux (ix, 6-10) ; digression à propos des cailles (xix, 11, 12). Raisons du châtiment des Égyptiens (xix, 13-17)."
+    },
+    {
+      "id": "wis.19.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Mais une colère sans miséricorde\npoursuit les impies jusqu’à la fin.\nCar Dieu savait d’avance quelle serait leur conduite :"
+    },
+    {
+      "id": "wis.19.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Qu’après avoir permis aux justes de s’en aller,\net pressé leur départ avec grande instance,\nils en auraient du regret et se mettraient à leur poursuite."
+    },
+    {
+      "id": "wis.19.3",
+      "type": "verse",
+      "num": 3,
+      "text": "En effet, ils n’avaient pas encore achevé leurs deuils[fn:1],\net ils se lamentaient encore aux tombeaux de leurs morts,\nqu’ils s’engagèrent dans un autre dessein de folie,\net poursuivirent comme des fugitifs\nceux qu’ils avaient conjurés de s’éloigner.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIX, 3. <em>Achevé leurs deuils</em> : litt., ils avaient encore les deuils dans leurs mains."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Une juste nécessité les entraînait à cette fin,\net leur faisait oublier ce qui venait de leur arriver,\nafin qu’ils subissent dans la pleine mesure le châtiment\nqui manquait encore à leurs précédents supplices,"
+    },
+    {
+      "id": "wis.19.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et que, tandis que votre peuple bénéficiait d’un glorieux passage,\nils trouvassent une mort étrange."
+    },
+    {
+      "id": "wis.19.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car la création tout entière fut transformée dans sa nature,\nobéissant aux commandements particuliers qui lui étaient donnés,\nafin que vos enfants fussent conservés à l’abri de tout mal."
+    },
+    {
+      "id": "wis.19.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ainsi on vit une nuée couvrir le camp de son ombre ;\nlà où il y avait auparavant de l’eau, apparut la terre ferme ;\nla mer Rouge ouvrit un libre passage,\net les flots impétueux se changèrent en un champ de verdure[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Le camp des Hébreux</em> : voy. <a class=\"xr\" href=\"/bible/exo-13-21\">Exod. xiii, 21 sv.</a> ; <a class=\"xr\" href=\"/bible/exo-14-19\">xiv, 19 sv</a>. — <em>Un champ de verdure</em> : amplification poétique."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ils y passèrent, — toute une nation, — protégés par ta main,\nayant sous les yeux de merveilleux prodiges."
+    },
+    {
+      "id": "wis.19.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Comme des chevaux en pâturage,\ncomme des agneaux bondissants,\nils vous glorifiaient, Seigneur, vous, leur libérateur[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. M. à m., <em>ils paissaient comme des chevaux, bondissaient comme des agneaux, tous glorifiant</em> etc."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car ils se rappelaient encore ce qui s’était passé\nen leur séjour au pays étranger :\ncomment, à la place des autres animaux,\nla terre avait produit des moustiques,\net le fleuve, au lieu de poissons, une multitude de grenouilles."
+    },
+    {
+      "id": "wis.19.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Plus tard, ils virent encore une étrange production d’oiseaux,\nlorsque, poussés par la convoitise,\nils demandèrent une nourriture délicate :[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Voy. <a class=\"xr\" href=\"/bible/exo-14-13\">Exod. xvi, 13</a> ; <a class=\"xr\" href=\"/bible/num-11-13\">Nombr. xi, 13</a>. Comp. <a class=\"xr\" href=\"/bible/psa-77-26\">Ps. lxxviii, 26 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "wis.19.12",
+      "type": "verse",
+      "num": 12,
+      "text": "pour les satisfaire, des cailles[fn:1] montèrent du côté de la mer.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Des cailles</em>, apportées par le vent qui soufflait du côté de la mer (<a class=\"xr\" href=\"/bible/num-11-31\">Nombr. xi, 31</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mais le châtiment tomba sur les pécheurs,\nnon sans être signalé d’avance par de violents éclairs[fn:1].\nIl souffrirent justement pour leurs crimes,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>De violents éclairs</em> : Josèphe (Antiq. II, xvi, 3) rapporte que le jugement sur les Égyptiens fut précédé d’une tempête violente accompagnée de pluies, de grêles et de tonnerre. Le Psalmiste y fait allusion <a class=\"xr\" href=\"/bible/psa-77-13\">Ps. lxxviii, 13, 14</a>. Comp. <a class=\"xr\" href=\"/bible/exo-14-24\">Exod. xiv, 24 sv.</a> — Dans la Vulg., le vers. 13 est rattaché au vers. 12, en sorte que, jusqu’au vers. 21, la Vulg. est en retard d’un vers, sur le grec."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.14",
+      "type": "verse",
+      "num": 14,
+      "text": "car ils avaient montré pour l’étranger la haine la plus odieuse.\nD’autres n’avaient pas voulu recevoir des gens\nqui ne les connaissaient pas ;\nceux-là avaient réduit en esclavage des étrangers qui leur avaient fait du bien.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. sv. Dans ce passage l’auteur pallie la conduite infâme des habitants de Sodome à l’égard des deux anges qui vinrent visiter Lot (Gen. xix). — D’autres, <em>les habitants de Sodome</em>. — <em>Qui ne les connaissaient pas</em>, avec qui ils n’avaient jamais eu de rapport et envers qui ils n’étaient obligés en rien. — <em>Des étrangers</em> etc., les Hébreux qui avaient sauvé l’Égypte au temps de Joseph. Comp. <a class=\"xr\" href=\"/bible/exo-1-7\">Exod. i, 7</a>. La conduite des Égyptiens est donc, sous ce rapport, plus coupable que celle des Sodomites."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Il y a plus, — car voici une autre considération en faveur des premiers :\nC’est en ennemis qu’ils recevaient ces étrangers ;"
+    },
+    {
+      "id": "wis.19.16",
+      "type": "verse",
+      "num": 16,
+      "text": "ceux-là[fn:1], au contraire, accueillirent votre peuple avec des fêtes ;\net, après l’avoir admis à la jouissance de leurs droits,\nl’accablèrent de cruelles souffrances.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Ceux-là</em>, les Égyptiens : Comp. <a class=\"xr\" href=\"/bible/exo-1-10\">Exod. i, 10-14</a>."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "6. Chap, xix, 18-22 : Conclusion : Pour glorifier son peuple, Dieu n’a pas hésité à changer l’ordre des éléments."
+    },
+    {
+      "id": "wis.19.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Aussi furent-ils frappés d’aveuglement,\ncomme ceux qui assiégeaient la porte du juste,\nlorsque, enveloppés de ténèbres profondes[fn:1],\nils cherchaient chacun l’entrée de la porte.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Frappés d’aveuglement</em>, dans la plaie des ténèbres. — <em>Comme ceux</em> etc. ; les Sodomites, furent frappés de cécité par les anges (<a class=\"xr\" href=\"/bible/gen-19-11\">Gen. xix, 11</a>) lorsqu’ils assiégeaient la porte du juste, Lot. — <em>Ténèbres profondes</em>, Vulg. subites."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car les éléments échangeaient leurs propriétés,\ncomme dans le psaltérion les sons changent de rythme,\ntout en conservant le même ton[fn:1].\nC’est ce qu’on peut voir clairement\npar les faits qui se sont passés.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. Dans le miracle, les éléments restent les mêmes quant à leur nature, quoique les opérations soient changées."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Les animaux terrestres devenaient aquatiques[fn:1] ;\net ceux qui nagent passaient sur la terre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>Devenaient aquatiques</em> : allusion au passage des Hébreux avec leurs troupeaux à travers la mer Rouge. — <em>Ceux qui nagent</em>, les grenouilles, dans la plaie de ce nom, passaient sur la terre et remplissaient les maisons (<a class=\"xr\" href=\"/bible/exo-8-2\">Exod. viii, 2</a> ; <a class=\"xr\" href=\"/bible/psa-104-30\">Ps. cv, 30</a>)."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Le feu dépassait dans l’eau sa vertu naturelle,\net l’eau oubliait sa propriété d’éteindre.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Voir xvi, 17-25."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.21",
+      "type": "verse",
+      "num": 21,
+      "text": "D’autre part, la flamme n’atteignait pas la chair\ndes frêles animaux[fn:1] répandus tout autour,\net ne fondait pas cet aliment céleste,\nsemblable au givre et fusible comme lui.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Frêles animaux</em>, tels que les sauterelles envoyées pour châtier les égyptiens."
+        }
+      ]
+    },
+    {
+      "id": "wis.19.22",
+      "type": "verse",
+      "num": 22,
+      "text": "En toutes choses, Seigneur, vous avez glorifié votre peuple,\nvous l’avez honoré et vous ne l’avez pas méprisé ;\nen tout temps et en tout lieu vous l’avez assisté.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. est uni dans la Vulg. au vers, précédent (20)."
+        }
+      ]
+    }
+  ]
+}

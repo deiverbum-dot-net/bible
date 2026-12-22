@@ -1,0 +1,1076 @@
+{
+  "docId": "mic",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "mic.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "Chap. I, i : Titre."
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. [I, 2 — III, 12.] JUGEMENTS CONTRE ISRAËL ET JUDA ; LEURS CAUSES."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 2-16 : Jugement contre Samarie et Juda. — Yahweh sort de son sanctuaire pour venger les crimes de Samarie et de Juda (i, 2-5). Châtiment de Samarie (i, 6, 7). Deuil du prophète qui voit le châtiment s’étendre à Jérusalem (i, 8, 9) et partout le pays (i, 10-16)."
+    },
+    {
+      "id": "mic.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Parole de Yahweh qui fut adressée à Michée de Moréseth, dans les jours de Joathan, d’Achaz et d’Ézéchias, rois de Juda, dont il eut la vision touchant Samarie et Jérusalem."
+    },
+    {
+      "id": "mic.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Écoutez, vous tous, peuples !\nSois attentive, terre, avec ce qui te remplit !\nLe Seigneur Yahweh va témoigner contre vous,\nle Seigneur, du palais de sa sainteté !"
+    },
+    {
+      "id": "mic.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car voici que Yahweh va sortir de sa demeure ;\nil descendra, il marchera sur les hauteurs de la terre.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 3 sv. Images empruntées à une tempête accompagnant un tremblement de terre. Comp. les <a class=\"xr\" href=\"/bible/psa-17-8\">Ps. xviii, 8-16</a> ; <a class=\"xr\" href=\"/bible/psa-67-9\">lxviii, 9</a> ; <a class=\"xr\" href=\"/bible/psa-96-2\">xcvii, 2 sv</a>."
+        }
+      ]
+    },
+    {
+      "id": "mic.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Les montagnes se fondront sous ses pas,\nles vallées se fendront,\ncomme la cire devant le feu,\ncomme l’eau versée sur une pente."
+    },
+    {
+      "id": "mic.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Tout cela, à cause du crime de Jacob,\net à cause des péchés de la maison d’Israël[fn:1].\nQuel est le crime de Jacob ?\nn’est-ce pas Samarie ?\nEt quels sont les hauts lieux de Juda ?\nn’est-ce pas Jérusalem ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Dans le premier membre, Jacob et Israël sont synonymes et désignent le peuple tout entier ; dans le deuxième Jacob, opposé à Juda, est le royaume des dix tribus."
+        }
+      ]
+    },
+    {
+      "id": "mic.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Je ferai de Samarie un tas de pierres dans un champ,\nun lieu à planter la vigne ;\nje ferai rouler ses pierres dans la vallée,\net je mettrai à nu ses fondements."
+    },
+    {
+      "id": "mic.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Toutes ses statues seront brisées ;\net tous ses salaires[fn:1] consumés par le feu ;\nde toutes ses idoles je ferai une ruine,\ncar elle les a amassées avec le salaire de la prostitution,\net elles redeviendront un salaire de prostitution.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Tous ses salaires</em>. Le mot hébreu signifie un salaire de prostituée ; il désigne les dons déposés par les adorateurs dans les sanctuaires des veaux d’or et de Baal. — Elles redeviendront etc. : pillées par les païens qui les placeront dans leurs temples, elles serviront de nouveau à un culte idolâtre."
+        }
+      ]
+    },
+    {
+      "id": "mic.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "À cause de cela, je me lamenterai et je hurlerai,\nje marcherai dépouillé et nu ;\nje répandrai une lamentation comme le chacal,\net une plainte comme l’autruche."
+    },
+    {
+      "id": "mic.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Car sa plaie est mortelle ;\ncar elle vient jusqu’à Juda,\nelle arrive jusqu’à la porte de mon peuple[fn:1],\njusqu’à Jérusalem.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>La porte de mon peuple</em>. Jérusalem, ainsi appelée parce qu’elle est la capitale de Juda, le lieu le plus fréquenté, où le peuple tient ses assemblées (<a class=\"xr\" href=\"/bible/amo-5-10\">Amos, v, 10</a>. Comp. <a class=\"xr\" href=\"/bible/isa-33-20\">Is. xxxiii, 20</a>)."
+        }
+      ]
+    },
+    {
+      "id": "mic.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "[fn:1]Ne l’annoncez pas dans Geth ;\nne pleurez pas dans Acco !\nÀ Beth-Aphra je me roule dans la poussière.[fn:2]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10-15. Le prophète nomme une série de villes qui seront frappées par l’ennemi et qui appartiennent pour la plupart à la plaine de Juda, où était située Moréseth. Chacune d’elles est l’occasion d’un de ces jeux de mots auxquels se complaisent les Orientaux. — <em>Geth</em>, hébr. Gath, présente une ressemblance phonétique avec taggidou, annoncez — De même <em>Bâkô</em> (contracté de bé’akko), dans Akko (la Ptolémaïs des Grecs avec baki, pleurer. — <em>Beth-Aphra</em>, veut dire maison de poussière. — <em>Saphir</em> signifie beauté. — <em>Tsoanan</em> signifie sortie. — <em>Beth Ha’etsel</em> signifie maison d’à côté. — <em>Maroth</em> veut dire amertumes. — Le nom de <em>Lachis</em> offre à peu près la même assonance que rékésch cheval. — <em>Moréscheth</em> signifie héritage, propriété. — <em>Aczib</em> veut dire mensonge, déception. — <em>Maresa</em> signifie de nouveau possession."
+        },
+        {
+          "n": 2,
+          "label": "2",
+          "text": "10. <em>Je me roule dans la poussière</em> ; qeréy, roule-toi dans la poussière."
+        }
+      ]
+    },
+    {
+      "id": "mic.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Passe, habitante de Saphir, dans une honteuse nudité !\nL’habitante de Tsoanan n’est point sortie ;\nle deuil de Beth-Haetsel vous prive de son abri."
+    },
+    {
+      "id": "mic.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "L’habitante de Maroth est en détresse à cause de ses biens ;\ncar le malheur est descendu d’auprès de Yahweh,\nsur la porte de Jérusalem."
+    },
+    {
+      "id": "mic.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Attelle le char au coursier, habitante de Lachis ;\nce fut le commencement du péché pour la fille de Sion,\nqu’on ait trouvé chez toi les crimes d’Israël[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Ce fut le commencement…</em> D’autres : le principe de ton péché, ô fille de Sion, c’est qu’on a trouvé chez toi les crimes d’Israël. Van Hoonacker : Ceci est le commencement de l’expiation, car en toi se sont retrouvées les prévarications d’Israël."
+        }
+      ]
+    },
+    {
+      "id": "mic.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "C’est pourquoi tu renonceras à posséder Moréseth de Geth ;\nles maisons d’Aczib seront une déception pour les rois d’Israël."
+    },
+    {
+      "id": "mic.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Je t’amènerai un conquérant,\nhabitante de Marésa ;\nla noblesse d’Israël s’en ira jusqu’à Odollam."
+    },
+    {
+      "id": "mic.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Arrache tes cheveux, rase-les,\nà cause de tes enfants bien-aimés ;\nfais-toi chauve comme le vautour,\ncar ils s’en vont en captivité loin de toi !"
+    },
+    {
+      "id": "mic.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, ii, 1-13 : Péchés des grands. — Exactions des riches, leur châtiment (ii, 1-5). Altercation avec les faux prophètes ; de nouveau les fautes des riches (ii, 6-11). Promesses de restauration (ii, 12, 13)."
+    },
+    {
+      "id": "mic.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Malheur à ceux qui méditent l’iniquité\net qui préparent le mal sur leurs couches !\nau point du jour ils l’exécutent,\nquand c’est au pouvoir de leurs mains.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1 sv. Ce chap, appartient visiblement à une période de paix et de sécurité, peut-être au règne de Joatham (comp. <a class=\"xr\" href=\"/bible/isa-2-1\">Is. ii-iv</a> ; <a class=\"xr\" href=\"/bible/isa-5-1\">v</a> ; <a class=\"xr\" href=\"/bible/isa-9-7\">ix, 7-x, 4</a>). — <em>Quand c’est au pouvoir de leurs mains</em>. D’autres : leur bras est leur dieu, ils ne connaissent pas de puissance supérieure à leur propre force."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ils convoitent les champs et les ravissent,\nles maisons, et ils s’en emparent ;\nils font violence à l’homme et à sa maison,\nau maître et à son héritage."
+    },
+    {
+      "id": "mic.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "C’est pourquoi ainsi parle Yahweh :\nVoici que je médite contre cette race un mal,\ndont vous ne pourrez dégager votre cou[fn:1] ;\net vous ne marcherez plus la tête haute,\ncar ce sera un temps mauvais.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Dégager votre cou</em> : image empruntée au joug mis sur la tête des bœufs."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "En ce jour-là on prononcera sur vous un proverbe,\net on chantera une complainte :\n« C’en est fait, dira-t-on,\nnous sommes entièrement dévastés :\nil aliène la part de mon peuple !\nComment me l’enlève-t-il ?\nIl distribue nos champs aux infidèles ? »"
+    },
+    {
+      "id": "mic.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "C’est pourquoi tu n’auras personne\nqui étende chez toi le cordeau[fn:1], pour une part d’héritage,\ndans l’assemblée de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Qui étende le cordeau</em> : allusion au mode de partage de la Terre Sainte entre les tribus, les familles et les chefs de maison (<a class=\"xr\" href=\"/bible/jos-14-1\">Jos. xiv, 1 sv</a>). Tous ces grands seront exclus de la communauté d’Israël, du nouveau peuple de Dieu qui se reconstituera après le châtiment."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "– Ne prophétisez plus, prophétisent-ils[fn:1].\nSi on ne prophétise pas à ceux-ci,\nl’opprobre ne s’éloignera pas.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Prophétisent-ils</em> : il s’agit des faux prophètes qui veulent imposer silence aux véritables, en disant que Dieu ne peut traiter la maison de Jacob aussi sévèrement que le disent Michée et ceux qui parlent avec lui. D’autres : Ne prophétisez pas ; qu’on prophétise ou qu’on ne prophétise pas à ce sujet, cela n’éloignera pas l’opprobre."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Toi qu’on nomme maison de Jacob,\nest-ce que Yahweh est dépourvu de patience ?\nSont-ce là ses œuvres ?\n– Mes paroles[fn:1] ne sont-elles pas bienveillantes\npour celui qui marche avec droiture ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Mes paroles</em> etc. Réponse du prophète. Il est d’ailleurs assez difficile, dans les vers. 6, 7a, de faire la part des paroles mises au compte de Michée, et de celles mises au compte de ses adversaires."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Hier mon peuple s’est levé en adversaire ;\nde dessus la robe vous arrachez le manteau ;\nceux qui passent sans défiance, vous les traitez en ennemis.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Le prophète adresse maintenant directement sa réponse aux riches qui provoquent Yahweh en dépouillant injustement les faibles. Ce vers et d’ailleurs difficile, et les traductions varient."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Vous chassez les femmes de mon peuple,\nde leurs maisons chéries ;\nà leurs petits enfants\nvous ôtez pour jamais ma gloire[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Ma gloire</em>, l’honneur d’être le peuple de Dieu, dont Israël sera privé par suite des crimes des chefs infidèles."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Levez-vous[fn:1] ! Partez…,\ncar ce pays n’est pas un lieu de repos,\nà cause de la souillure qui vous tourmentera,\net d’un cruel tourment.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Levez vous</em>, partez pour l’exil. — La fin du verset est obscure, et les traductions présentent des divergences."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "S’il y avait un homme courant après le vent\net débitant des mensonges, en disant :\n« Je vais te prophétiser vin et cervoise ! »\nce serait le prophète de ce peuple.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Des prophéties comme celles de Michée déplaisent à Israël ; le peuple ne veut entendre que ce qui le flatte. — Même remarque à propos de ce verset qu’à propos de la fin du vers précédent."
+        }
+      ]
+    },
+    {
+      "id": "mic.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Je te rassemblerai tout entier, ô Jacob,\nje recueillerai les restes d’Israël ;\nje les grouperai ensemble comme des brebis dans un bercail ;\ncomme un troupeau au milieu de son enclos,\nainsi bruira la multitude des hommes."
+    },
+    {
+      "id": "mic.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Celui qui fait la brèche[fn:1] monte devant eux ;\nils font la brèche, ils franchissent la porte,\net par elle ils sortent ;\nleur roi passe devant eux,\net Yahweh est à leur tête.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Celui qui fait la brèche</em>, qui ouvre le passage ; l’exil est présenté sous l’image d’une prison."
+        }
+      ]
+    },
+    {
+      "id": "mic.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iii, 1-12 : De nouveau contre les grands. — Leurs injustices et leurs exactions, punies selon l’équité (iii, 1-4). Les faux prophètes (iii, 5-7). Courage de Michée (iii, 8). Les crimes des grands châtiés par la ruine de Jérusalem (iii, 9-12)."
+    },
+    {
+      "id": "mic.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "J’ai dit : Écoutez donc, chefs de Jacob,\net magistrats de la maison d’Israël !\nN’est-ce pas à vous de connaître le droit,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 1 sv. Les oracles de ce chapitre forment un tout et doivent être attribués au temps d’Ézéchias, date à laquelle les contemporains de Jérémie rapportaient <a class=\"xr\" href=\"/bible/mic-3-12\">Mich. iii, 12</a> (<a class=\"xr\" href=\"/bible/jer-26-17\">Jér. xxvi, 17 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "mic.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "vous qui haïssez le bien et aimez le mal,\nqui leur arrachez la peau de dessus le corps,\net la chair de dessus les os ?"
+    },
+    {
+      "id": "mic.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ils dévorent la chair de mon peuple :\nils lui arrachent la peau de dessus le corps,\nils brisent ses os,\nils les mettent en pièces comme ce qui est dans la marmite ;\net comme de la viande dans une chaudière.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Comme ce qui est dans la marmite</em> ; LXX, comme la chair dans la marmite."
+        }
+      ]
+    },
+    {
+      "id": "mic.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Alors ils crieront à Yahweh,\net il ne les exaucera point ;\nil leur cachera sa face en ce temps-là,\nselon la malice qu’ils ont mise en leurs actions."
+    },
+    {
+      "id": "mic.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ainsi parle Yahweh sur les prophètes\nqui égarent mon peuple,\nqui, tant que leurs dents ont de quoi mordre,\nproclament la paix[fn:1],\net à quiconque ne leur met rien dans la bouche,\ndéclarent la guerre :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Qui proclament la paix</em> etc., qui, au lieu de dénoncer les crimes des grands et du peuple, leur promettent un avenir prospère, pourvu qu’on les entretienne grassement, et qui menacent de la vengeance divine les gens trop pauvres ou trop intègres pour leur donner de l’argent."
+        }
+      ]
+    },
+    {
+      "id": "mic.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "« C’est pourquoi vous aurez la nuit au lieu de visions ;\net vous aurez les ténèbres au lieu de divination ;\nle soleil se couchera pour les prophètes,\net le jour s’obscurcira pour eux."
+    },
+    {
+      "id": "mic.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Les voyants seront confus,\net les devins rougiront de honte ;\ntous, ils se couvriront la barbe,\ncar il n’y aura plus de réponse de Dieu. »"
+    },
+    {
+      "id": "mic.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais moi, je suis rempli de force,\navec l’esprit de Yahweh,\net de jugement et de courage,\npour dénoncer à Jacob son crime,\net à Israël son péché."
+    },
+    {
+      "id": "mic.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Écoutez donc ceci, chefs de la maison de Jacob,\net magistrats de la maison d’Israël,\nqui avez en horreur la justice,\net qui pervertissez ce qui est droit,"
+    },
+    {
+      "id": "mic.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "bâtissant Sion avec le sang,\net Jérusalem avec l’iniquité ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Bâtissant</em> dans Jérusalem de splendides palais, avec le fruit de vos meurtres et de vos rapines."
+        }
+      ]
+    },
+    {
+      "id": "mic.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ses chefs jugent pour des présents,\nses prêtres enseignent pour un salaire ;\net ses prophètes exercent la divination pour de l’argent,\net ils s’appuient sur Yahweh, en disant :\n« Yahweh n’est-il pas au milieu de nous ?\nLe malheur ne saurait venir sur nous ! »"
+    },
+    {
+      "id": "mic.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "C’est pourquoi, à cause de vous,\nSion deviendra un champ qu’on laboure,\nJérusalem sera un monceau de pierres,\net la montagne du temple un haut lieu boisé !"
+    },
+    {
+      "id": "mic.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, iv, 1-13 : Contraste entre l’humiliation présente et la grandeur future de Jérusalem. — Jérusalem centre futur des nations : leur conversion (iv, 1, 2a) ; Dieu législateur et roi (iv, 2b, 3a) ; paix (iv, 3b-5). Retour des exilés ; gloire nouvelle de Jérusalem (iv, 6-8). Siège de Jérusalem, captivité (iv, 9-11), triomphe et revanche (iv, 12, 13)."
+    },
+    {
+      "id": "mic.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Il arrivera à la fin des jours,\nque la Montagne de la maison de Yahweh\nsera établie au sommet des montagnes,\net élevée au-dessus des collines.[fn:1]\nEt sur elle les nations afflueront.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, I 3. Voy. <a class=\"xr\" href=\"/bible/isa-2-2\">Is. ii, 2-4</a>."
+        }
+      ]
+    },
+    {
+      "id": "mic.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et des peuples nombreux viendront et diront :\n« Venez, montons à la montagne de Yahweh,\net à la maison du Dieu de Jacob ;\nil nous instruira de ses voies,\net nous marcherons dans ses sentiers. »\nCar de Sion sortira la loi,\net de Jérusalem la parole de Yahweh."
+    },
+    {
+      "id": "mic.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Il sera l’arbitre de nations nombreuses,\net le juge de peuples puissants, jusqu’au loin.\nIls forgeront leurs épées en socs de charrue,\net leurs lances en faucilles ;\nune nation ne lèvera plus l’épée contre l’autre,\net l’on n’apprendra plus la guerre."
+    },
+    {
+      "id": "mic.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ils resteront assis chacun sous sa vigne,\net sous son figuier,\nsans qu’il y ait personne pour les troubler ;\ncar la bouche de Yahweh des armées a parlé."
+    },
+    {
+      "id": "mic.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Car tous les peuples marchent\nchacun au nom de son dieu ;\net nous, nous marchons\nau nom de Yahweh notre Dieu,\ntoujours et à jamais."
+    },
+    {
+      "id": "mic.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "En ce jour-là, — oracle de Yahweh,\nje recueillerai celles qui boitent,\nje rassemblerai celles qui étaient dispersées,\net auxquelles j’avais fait du mal."
+    },
+    {
+      "id": "mic.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et je ferai de celles qui boitent un reste,\net de celles qui sont éloignées une nation puissante.\nEt Yahweh régnera sur eux,\nsur la montagne de Sion, dès lors et à jamais."
+    },
+    {
+      "id": "mic.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et toi, tour du troupeau,\ncolline de la fille de Sion,\nelle viendra jusqu’à toi, elle te reviendra,\nl’ancienne domination,\nla royauté qui appartient à la fille de Jérusalem.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Annonce du rétablissement de la royauté davidique, après qu’elle aura été anéantie par la destruction de Jérusalem (<a class=\"xr\" href=\"/bible/mic-3-12\">iii, 12</a>). — <em>Tour du troupeau</em>, c.-à-d. une de ces tours où, en Orient, se tient le berger pour surveiller ses brebis. Cette image, appliquée à l’une des tours de Sion a sans doute quelque rapport avec <a class=\"xr\" href=\"/bible/mic-33-14\">vii, 14</a>, où Israël est représenté comme le troupeau de l’héritage de Yahweh. — Colline de la fille de Sion : c’est la montagne, l’acropole, de Sion (vers. 7)."
+        }
+      ]
+    },
+    {
+      "id": "mic.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Pourquoi maintenant pousses-tu des cris ?\nN’y a-t-il plus, de roi en toi,\net ton conseiller a-t-il péri,\npour que la douleur t’ait saisie\ncomme une femme qui enfante ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9 sv. Ces versets paraissent se rapporter à l’invasion de Sennachérib."
+        }
+      ]
+    },
+    {
+      "id": "mic.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Sois dans les douleurs et les efforts,\nfille de Sion, comme celle qui enfante !\nCar maintenant tu vas sortir de la ville,\net demeurer dans les champs,\net tu iras jusqu’à Babylone ;\nlà tu seras délivrée ;\nlà Yahweh te rachètera,\nde la main de tes ennemis."
+    },
+    {
+      "id": "mic.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et maintenant, contre toi se sont rassemblées\ndes nations nombreuses ;\nelles disent : « Qu’elle soit profanée,\net que nos yeux contemplent Sion ! »"
+    },
+    {
+      "id": "mic.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Mais elles ne connaissent pas les pensées de Yahweh,\net elles ne comprennent pas ses desseins :\nsavoir qu’il les a rassemblées comme des gerbes sur l’aire."
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. iv, 14 — v, 14 : Après le triomphe. — Le roi davidique (iv, 14-v, 3). Délivrance des ennemis (v, 4, 5). Suprématie au milieu des peuples (v, 6-8). Destruction des moyens humains de défense et des idoles (v, 9-14)."
+    },
+    {
+      "id": "mic.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Lève-toi et foule, fille de Sion !\nCar je ferai que ta corne soit de fer,\net je ferai que tes sabots soient d’airain ;\net tu broieras des peuples nombreux ;\net je consacrerai[fn:1] leurs gains à Yahweh,\net leurs richesses au Seigneur de toute la terre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Et je consacrerai</em> ou bien, en faisant appel à une ancienne orthographe, tu consacreras."
+        }
+      ]
+    },
+    {
+      "id": "mic.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Maintenant, fille de troupes,\nrassemble tes troupes !\nOn a mis le siège contre nous,\non frappe de la verge sur la joue\nle juge d’Israël.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Dans la Vulg., ce verset commence le chapitre suivant, en sorte que, dans tout le chap. v, la Vulg. est en avant d’un vers, sur l’hébreu. — <em>Maintenant, fille de troupes, rassemble tes troupes</em> ; LXX, maintenant, fille de clôture, entoure-toi d’une clôture, ou, tu seras entourée d’une clôture. La confusion est due à l’échange des racines gâdad et gâdar (à moins que ce ne soit un nom propre, Bath-Gader ou Beith-Gader)."
+        }
+      ]
+    },
+    {
+      "id": "mic.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "mic.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et toi, Bethléem Ephrata[fn:1],\npetite pour être entre les milliers de Juda,\nde toi sortira pour moi celui qui doit être dominateur en Israël,\net ses origines dateront des temps anciens,\ndes jours de l’éternité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 1. <em>Ephrata</em>, c.-à-d. la fertile, ancien nom de Bethléem (<a class=\"xr\" href=\"/bible/gen-35-16\">Gen. xxxv, 16</a> ; <a class=\"xr\" href=\"/bible/gen-48-7\">xlviii, 7</a> ; <a class=\"xr\" href=\"/bible/rut-1-2\">Ruth, i, 2</a>) ; comme le premier (qui veut dire maison de pain), il fait allusion à la grande fertilité de la campagne environnante. — <em>Petite… milliers</em> ; on appelait chiliades ou milliers les grandes divisions de chaque tribu, des groupes comptant chacun au moins mille familles (Comp. <a class=\"xr\" href=\"/bible/exo-18-21\">Exod. xviii, 21 sv.</a> ; <a class=\"xr\" href=\"/bible/num-1-16\">Nombr. i, 16</a> ; <a class=\"xr\" href=\"/bible/num-10-4\">x, 4</a>). Bethléem était trop petite pour former un de ces groupes. — <em>De toi sortira</em> le Messie de race davidique. — <em>Et ses origines…</em> Préexistence du Messie en Dieu ; selon d’autres, antiquité de la race du Messie."
+        }
+      ]
+    },
+    {
+      "id": "mic.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "C’est pourquoi il les livrera,\njusqu’au temps où celle qui doit enfanter aura enfanté[fn:1] ;\net le reste de ses frères reviendra\naux enfants d’Israël.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. Jusqu’au jour où se réalisera ce dessein, <em>Dieu livrera</em> Israël aux mains de ses ennemis. — Celle qui doit enfanter (Comp. <a class=\"xr\" href=\"/bible/isa-7-14\">Is. vii, 14</a>)."
+        }
+      ]
+    },
+    {
+      "id": "mic.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Il se tiendra ferme, et il paîtra ses brebis,\ndans la force de Yahweh,\ndans la majesté du nom de Yahweh, son Dieu ;\net on demeurera en sécurité, car maintenant il sera grand,\njusqu’aux extrémités de la terre."
+    },
+    {
+      "id": "mic.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "C’est lui qui sera la paix.\nQuand l’Assyrien viendra dans notre pays,\net que son pied foulera nos palais,\nnous ferons lever contre lui sept pasteurs,\net huit princes du peuple.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>C’est lui qui sera la paix</em>. D’autres : Telle sera la paix. — L’Assyrien figure ici comme type des ennemis des derniers temps. — <em>Sept pasteurs, sept princes de la famille royale</em>, et huit princes ou chefs choisis parmi le peuple. Ces chiffres sont symboliques : le premier, sept, est le nombre de la perfection ; le second, huit, qui va au delà, indique la surabondance."
+        }
+      ]
+    },
+    {
+      "id": "mic.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ils paîtront le pays d’Assur avec l’épée,\net le pays de Nemrod dans ses portes ;\nIl nous délivrera de l’Assyrien,\nlorsqu’il viendra dans notre pays,\net que son pied foulera notre territoire."
+    },
+    {
+      "id": "mic.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et le reste[fn:1] de Jacob sera, au milieu de peuples nombreux,\ncomme une rosée venant de Yahweh,\ncomme des gouttes de pluie sur le gazon,\nlequel n’attend personne,\net n’espère pas dans les enfants des hommes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Le reste de Jacob sera</em> une source de bénédictions pour tous les peuples."
+        }
+      ]
+    },
+    {
+      "id": "mic.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et le reste de Jacob sera aussi parmi les nations,\nau milieu de peuples nombreux,\ncomme un lion parmi les bêtes de la forêt,\ncomme un jeune lion parmi les troupeaux de brebis ;\nlorsqu’il passe, foule et déchire,\npersonne ne délivre."
+    },
+    {
+      "id": "mic.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Que votre main se lève contre vos adversaires,\net que vos ennemis soient exterminés !"
+    },
+    {
+      "id": "mic.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "En ce jour-là, – oracle de Yahweh,\nj’exterminerai tes chevaux du milieu de toi,\net je détruirai tes chars.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9, 10. Quand les nations auront été réduites à l’impuissance, Israël n’aura plus besoin de moyens de guerre."
+        }
+      ]
+    },
+    {
+      "id": "mic.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Je ruinerai les villes de ton pays,\net je démolirai toutes tes forteresses."
+    },
+    {
+      "id": "mic.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Je retrancherai de ta main les sortilèges,\net il n’y aura plus chez toi de devins.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11-13. Purification religieuse du pays."
+        }
+      ]
+    },
+    {
+      "id": "mic.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "J’exterminerai du milieu de toi tes idoles et tes stèles,\net tu n’adoreras plus l’ouvrage de tes mains."
+    },
+    {
+      "id": "mic.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "J’arracherai du milieu de toi tes aschéras,\net je détruirai tes villes."
+    },
+    {
+      "id": "mic.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et dans ma colère et dans ma fureur,\nje tirerai vengeance des peuples\nqui n’auront pas écouté.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Et</em>, alors, Israël étant devenu un peuple saint, Yahweh pourra exercer son jugement contre les nations encore rebelles."
+        }
+      ]
+    },
+    {
+      "id": "mic.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. vi, 1-16 : Litige de Yahweh avec Israël. — D’abord avec le peuple en général (vi, 1-5), dont les fautes ne peuvent être expiées que par la justice, la miséricorde et la fidélité (vi, 6-8), mais plus spécialement avec la capitale, dont les crimes (vi, 9-12) méritent les plus grands châtiments (vi, 13-16)."
+    },
+    {
+      "id": "mic.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Écoutez donc ce que dit Yahweh :[fn:1]\n– Lève-toi et vide ta querelle devant les montagnes,\net que les collines entendent ta voix !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VI, 1. La première partie du vers. 1, annonce le discours que Yahweh va adresser au peuple dans les vers. 3 et sv. La fin du vers. 1 et le vers. 2 constituent une sorte de parenthèse."
+        }
+      ]
+    },
+    {
+      "id": "mic.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Écoutez, montagnes, la querelle de Yahweh,\net vous, immuables fondements de la terre !\nCar Yahweh a une querelle avec son peuple ;\net il va plaider contre Israël. –"
+    },
+    {
+      "id": "mic.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Mon peuple, que t’ai-je fait,\nen quoi t’ai-je causé de la peine ? Réponds-moi."
+    },
+    {
+      "id": "mic.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car je t’ai fait monter du pays d’Égypte,\nje t’ai racheté de la maison de servitude,\net j’ai envoyé devant toi Moïse,\nAaron et Marie."
+    },
+    {
+      "id": "mic.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Mon peuple, souviens-toi donc\ndu conseil qu’avait donné Balac, roi de Moab,\net de ce que lui répondit Balaam, fils de Beor ;\nsouviens-toi de Sétim jusqu’à Galgala[fn:1],\nafin que tu connaisses les justices de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>De Sétim</em> (ce mot est en dépendance de souviens-toi), à l’est du Jourdain, dans le pays de Moab, dernier terme de la pérégrination des Israélites à travers le désert. — <em>Galgala</em>, près de Jéricho, le premier campement au delà du Jourdain (<a class=\"xr\" href=\"/bible/jos-4-19\">Jos. iv, 19</a>). Entre ces deux stations se placent de nombreux bienfaits de Yahweh qu’Israël ne doit pas oublier. — <em>Les justices</em>, œuvres qui prouvent sa fidélité à ses promesses."
+        }
+      ]
+    },
+    {
+      "id": "mic.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Avec quoi me présenterai-je devant Yahweh,\nme prosternerai-je devant le Dieu de là-haut ?\nMe présenterai-je devant lui avec des holocaustes,\navec des veaux d’un an ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6-7. Réponse du peuple : il s’avoue coupable, et demande au prophète par quel moyen il pourra apaiser la colère divine."
+        }
+      ]
+    },
+    {
+      "id": "mic.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Yahweh agréera-t-il des milliers de béliers,\ndes myriades de torrents d’huile ?\nDonnerai-je mon premier-né pour ma faute,\nle fruit de mes entrailles pour le péché de mon âme ? –"
+    },
+    {
+      "id": "mic.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "On t’a fait connaître, ô homme, ce qui est bon,\net ce que Yahweh demande de toi :\nc’est de pratiquer la justice,\nd’aimer la miséricorde,\net de marcher humblement avec ton Dieu.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Réponse du prophète."
+        }
+      ]
+    },
+    {
+      "id": "mic.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "La voix de Yahweh crie à la ville,\n– et c’est sagesse de prendre garde à votre nom : –\nÉcoutez la verge[fn:1],\net celui qui l’a ordonnée !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>La ville de Jérusalem</em>. — <em>Prendre garde à</em>, LXX, craindre. — <em>Écoutez l’annonce de la verge</em>, du peuple étranger, l’Assyrien, qui doit châtier Israël. Comp. <a class=\"xr\" href=\"/bible/isa-10-5\">Is. x, 5, 24</a>. — Membre de phrase obscur. LXX, <em>écoute, tribu et qui ornera la ville</em>. Comme la racine orner (’âdâh) ressemble à la racine assembler (yâ’ad), Van Hoonacker traduit : Écoutez, tribu et assemblée de la ville (le mot ville ’îr, est lu par le grec au lieu du mot ’ôd, encore, au début du vers. 10)."
+        }
+      ]
+    },
+    {
+      "id": "mic.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Y a-t-il encore dans la maison du méchant\ndes trésors iniques,\net un épha amoindri, abominable ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10-12. Combien Dieu est juste dans les châtiments qu’il prépare."
+        }
+      ]
+    },
+    {
+      "id": "mic.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Serais-je pur[fn:1] avec des balances injustes,\net de faux poids dans le sac ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Serais-je pur</em> ; anciennes versions, serait-il (serait-on) pur."
+        }
+      ]
+    },
+    {
+      "id": "mic.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Les riches de cette ville sont pleins de violence,\nses habitants profèrent le mensonge,\net leur langue n’est que tromperie dans leur bouche."
+    },
+    {
+      "id": "mic.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Moi, à mon tour, je te frapperai de coups mortels,\nje te dévasterai à cause de tes péchés."
+    },
+    {
+      "id": "mic.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Tu mangeras, mais sans te rassasier,\net ta faim sera au-dedans de toi ;\ntu éloigneras, mais sans rien sauver,\net ce que tu sauveras, je le livrerai à l’épée."
+    },
+    {
+      "id": "mic.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Tu sèmeras, mais tu ne moissonneras pas ;\ntu presseras l’olive, mais tu ne t’oindras pas d’huile ;\nle moût, mais tu ne boiras pas de vin."
+    },
+    {
+      "id": "mic.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "On observe les ordonnances d’Amri[fn:1],\net toutes les pratiques de la maison d’Achab,\net vous marchez d’après leurs conseils,\nafin que je vous livre à la destruction,\net les habitants du pays aux sifflets,\net que vous portiez l’opprobre de mon peuple.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Amri</em> (hébr. ’Omri), père d’Achab."
+        }
+      ]
+    },
+    {
+      "id": "mic.7",
+      "type": "chapter",
+      "label": "7",
+      "text": "Chapitre 7"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. vii, 1-20 : Repentir et salut. — Excès du mal (vii, 1-6). Espérances des justes, avec retour sur le châtiment (vii, 7-13). Promesses divines (vii, 14-17). Hymne à la bonté divine (vii, 18-20)."
+    },
+    {
+      "id": "mic.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Hélas ! je suis[fn:1] comme après la récolte des fruits d’été,\ncomme après le grappillage de la vendange :\npas une grappe a manger !\npas une des premières figues que mon âme désire !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VII, 1. <em>Je suis</em> : le prophète parle au nom du peuple ; pareil à celui qui chercherait encore des fruits après que la récolte a été faite, il chercherait en vain des justes en Israël. — <em>Comme après la récolte</em> ; m. à m., comme ceux qui font la cueillette (ou même, comme les cueillettes) des fruits d’été, comme les grappillons de la vendange (laissés par la vendange). — <em>Pas une des premières figues que mon âme désire</em>. D’autres : mon âme désire les premières figues de la récolte prochaine."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "L’homme pieux a disparu de la terre,\net il n’y a plus un juste parmi les hommes.\nTous ils se mettent en embuscade pour répandre le sang ;\nchacun fait la chasse à son frère et lui tend le filet."
+    },
+    {
+      "id": "mic.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Le mal, il y a des mains pour le bien faire ;\nle prince exige, le juge fait son prix,\net le grand manifeste son avidité ;\nc’est ainsi qu’ils ourdissent ensemble leur trame.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>C’est ainsi qu’ils ourdissent ensemble la trame</em> ; litt., et ils l’entortillent, ils l’ourdissent."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Le meilleur d’entre eux est pareil à l’épine ;\nle plus droit, pire qu’une haie de ronces.\n– Le jour annoncé par tes sentinelles[fn:1],\nle jour de ton châtiment est venu ;\nmaintenant ils vont être dans la confusion ! –",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Tes sentinelles</em>, les prophètes : le prophète interrompt sa description pour annoncer le châtiment."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ne croyez pas à un ami,\nne vous fiez pas à un intime ;\ndevant celle qui repose sur ton sein,\ngarde les paroles de ta bouche ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5, 6. Suite du tableau de la corruption morale : les liens sacrés de l’amitié et de la famille n’existent plus."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car le fils traite son père de fou ;\nla fille s’insurge contre sa mère,\nla belle-fille contre sa belle-mère ;\nchacun a pour ennemis les gens de sa maison."
+    },
+    {
+      "id": "mic.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et moi je regarderai vers Yahweh,\nj’espérerai dans le Dieu de mon salut ;\nmon Dieu m’écoutera.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7-13. Israël nous est ici représenté au milieu même du châtiment et prenant confiance dans le salut divin."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ne te réjouis pas à mon sujet, ô mon ennemie ;\ncar, si je suis tombée, je me relèverai ;\nsi je suis assise dans les ténèbres,\nYahweh est ma lumière."
+    },
+    {
+      "id": "mic.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Je porterai la colère de Yahweh,\npuisque j’ai péché contre lui,\njusqu’à ce qu’il prenne en main ma cause,\net qu’il établisse mon droit ;\nil me fera sortir à la lumière,\nje contemplerai sa justice."
+    },
+    {
+      "id": "mic.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Que mon ennemie le voie,\net que la honte la recouvre,\nelle qui me disait : « Où est Yahweh, ton Dieu ? »\nMes yeux la contempleront ;\nmaintenant elle sera foulée aux pieds,\ncomme la boue des rues."
+    },
+    {
+      "id": "mic.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Le jour vient où tes murs seront rebâtis ;\nce jour-là le décret sera retiré[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Le décret</em> qui a condamné Israël à l’exil sera retiré, propr. éloigné."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ce jour-là, on viendra jusqu’à toi,\nde l’Assyrie et des villes d’Égypte,\nde l’Égypte jusqu’au fleuve,\nd’une mer à l’autre et d’une montagne à l’autre."
+    },
+    {
+      "id": "mic.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Le pays deviendra un désert,\nà cause de ses habitants :\nc’est là le fruit de leurs actions.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. Retour en arrière ou le châtiment."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Pais ton peuple[fn:1] avec ta houlette,\nle troupeau de ton héritage,\nqui habite solitaire dans la forêt,\nau milieu du Carmel ;\nqu’elles paissent en Basan et en Galaad,\ncomme aux jours anciens !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Pais</em>, ô Yahweh, berger d’Israël (<a class=\"xr\" href=\"/bible/psa-22-1\">Ps. xxiii, 1-4</a>)."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Comme au jour où tu sortis du pays d’Égypte,\nje lui ferai voir[fn:1] des prodiges.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Je lui ferai voir, parole de Yahweh</em>. Peut-être le contexte, surtout la fin du vers. 17, favoriserait-il la leçon déprécative : fais-nous voir."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Les nations le verront,\net seront confuses de toute leur puissance ;\nelles mettront la main sur la bouche ;\nleurs oreilles seront assourdies."
+    },
+    {
+      "id": "mic.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Elles lécheront la poussière comme le serpent ;\ncomme les reptiles de la terre,\nelles sortiront avec effroi de leurs retraites ;\nelles viendront en tremblant vers Yahweh, notre Dieu,\net elles vous craindront."
+    },
+    {
+      "id": "mic.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Quel Dieu est semblable à vous, qui ôtez l’iniquité,\net qui pardonnez la transgression\nau reste de votre héritage ?\nIl ne fait pas à toujours prévaloir sa colère,\ncar il prend plaisir, lui, à faire grâce."
+    },
+    {
+      "id": "mic.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Il aura encore pitié de nous,\nil foulera encore aux pieds nos iniquités !\nVous jetterez au fond de la mer tous leurs péchés[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>Tous leurs péchés</em>. LXX, Tous nos péchés."
+        }
+      ]
+    },
+    {
+      "id": "mic.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "vous ferez voir à Jacob votre fidélité,\nà Abraham la miséricorde,\nque vous avez jurée à nos pères,\ndès les jours anciens."
+    }
+  ]
+}

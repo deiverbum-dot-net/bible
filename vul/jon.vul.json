@@ -1,0 +1,320 @@
+{
+  "docId": "jon",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "jon.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "jon.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et factum est verbum Domini ad Jonam, filium Amathi, dicens:"
+    },
+    {
+      "id": "jon.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Surge, et vade in Niniven, civitatem grandem, et praedica in ea, quia ascendit malitia ejus coram me."
+    },
+    {
+      "id": "jon.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et surrexit Jonas, ut fugeret in Tharsis a facie Domini, et descendit in Joppen: et invenit navem euntem in Tharsis, et dedit naulum ejus, et descendit in eam ut iret cum eis in Tharsis a facie Domini."
+    },
+    {
+      "id": "jon.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Dominus autem misit ventum magnum in mare: et facta est tempestas magna in mari, et navis periclitabatur conteri."
+    },
+    {
+      "id": "jon.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et timuerunt nautae, et clamaverunt viri ad deum suum, et miserunt vasa quae erant in navi, in mare, ut alleviaretur ab eis; et Jonas descendit ad interiora navis, et dormiebat sopore gravi."
+    },
+    {
+      "id": "jon.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et accessit ad eum gubernator, et dixit ei: Quid tu sopore deprimeris? surge, invoca Deum tuum, si forte recogitet Deus de nobis, et non pereamus."
+    },
+    {
+      "id": "jon.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et dixit vir ad collegam suum: Venite et mittamus sortes, et sciamus quare hoc malum sit nobis. Et miserunt sortes, et cecidit sors super Jonam."
+    },
+    {
+      "id": "jon.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et dixerunt ad eum: Indica nobis cujus causa malum istud sit nobis: quod est opus tuum? quae terra tua, et quo vadis? vel ex quo populo es tu?"
+    },
+    {
+      "id": "jon.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et dixit ad eos: Hebraeus ego sum, et Dominum Deum caeli ego timeo, qui fecit mare et aridam."
+    },
+    {
+      "id": "jon.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et timuerunt viri timore magno, et dixerunt ad eum: Quid hoc fecisti? cognoverunt enim viri quod a facie Domini fugeret, quia indicaverat eis."
+    },
+    {
+      "id": "jon.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et dixerunt ad eum: Quid faciemus tibi, et cessabit mare a nobis? quia mare ibat, et intumescebat."
+    },
+    {
+      "id": "jon.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et dixit ad eos: Tollite me, et mittite in mare, et cessabit mare a vobis: scio enim ego quoniam propter me tempestas haec grandis venit super vos."
+    },
+    {
+      "id": "jon.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et remigabant viri ut reverterentur ad aridam, et non valebant, quia mare ibat, et intumescebat super eos."
+    },
+    {
+      "id": "jon.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et clamaverunt ad Dominum, et dixerunt: Quaesumus, Domine, ne pereamus in anima viri istius, et ne des super nos sanguinem innocentem: quia tu, Domine, sicut voluisti, fecisti."
+    },
+    {
+      "id": "jon.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et tulerunt Jonam, et miserunt in mare: et stetit mare a fervore suo."
+    },
+    {
+      "id": "jon.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et timuerunt viri timore magno Dominum: et immolaverunt hostias Domino, et voverunt vota."
+    },
+    {
+      "id": "jon.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "jon.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et praeparavit Dominus piscem grandem ut deglutiret Jonam: et erat Jonas in ventre piscis tribus diebus et tribus noctibus."
+    },
+    {
+      "id": "jon.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et oravit Jonas ad Dominum Deum suum de ventre piscis,"
+    },
+    {
+      "id": "jon.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et dixit: Clamavi de tribulatione mea ad Dominum, et exaudivit me; de ventre inferi clamavi, et exaudisti vocem meam."
+    },
+    {
+      "id": "jon.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et projecisti me in profundum in corde maris, et flumen circumdedit me: omnes gurgites tui, et fluctus tui super me transierunt."
+    },
+    {
+      "id": "jon.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et ego dixi: Abjectus sum a conspectu oculorum tuorum; verumtamen rursus videbo templum sanctum tuum."
+    },
+    {
+      "id": "jon.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Circumdederunt me aquae usque ad animam: abyssus vallavit me, pelagus operuit caput meum."
+    },
+    {
+      "id": "jon.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ad extrema montium descendi; terrae vectes concluserunt me in aeternum: et sublevabis de corruptione vitam meam, Domine Deus meus."
+    },
+    {
+      "id": "jon.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cum angustiaretur in me anima mea, Domini recordatus sum: ut veniat ad te oratio mea, ad templum sanctum tuum."
+    },
+    {
+      "id": "jon.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui custodiunt vanitates frustra, misericordiam suam derelinquunt."
+    },
+    {
+      "id": "jon.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ego autem in voce laudis immolabo tibi: quaecumque vovi, reddam pro salute Domino."
+    },
+    {
+      "id": "jon.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et dixit Dominus pisci, et evomuit Jonam in aridam."
+    },
+    {
+      "id": "jon.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "jon.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et factum est verbum Domini ad Jonam secundo, dicens:"
+    },
+    {
+      "id": "jon.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Surge, et vade in Niniven, civitatem magnam, et praedica in ea praedicationem quam ego loquor ad te."
+    },
+    {
+      "id": "jon.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et surrexit Jonas, et abiit in Niniven juxta verbum Domini: et Ninive erat civitas magna, itinere trium dierum."
+    },
+    {
+      "id": "jon.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et coepit Jonas introire in civitatem itinere diei unius: et clamavit, et dixit: Adhuc quadraginta dies, et Ninive subvertetur."
+    },
+    {
+      "id": "jon.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et crediderunt viri Ninivitae in Deum, et praedicaverunt jejunium, et vestiti sunt saccis, a majore usque ad minorem."
+    },
+    {
+      "id": "jon.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et pervenit verbum ad regem Ninive: et surrexit de solio suo, et abjecit vestimentum suum a se, et indutus est sacco, et sedit in cinere."
+    },
+    {
+      "id": "jon.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et clamavit, et dixit in Ninive ex ore regis et principum ejus, dicens: Homines, et jumenta, et boves, et pecora non gustent quidquam: nec pascantur, et aquam non bibant."
+    },
+    {
+      "id": "jon.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et operiantur saccis homines et jumenta, et clament ad Dominum in fortitudine: et convertatur vir a via sua mala, et ab iniquitate quae est in manibus eorum."
+    },
+    {
+      "id": "jon.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quis scit si convertatur et ignoscat Deus, et revertatur a furore irae suae, et non peribimus?"
+    },
+    {
+      "id": "jon.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et vidit Deus opera eorum, quia conversi sunt de via sua mala: et misertus est Deus super malitiam quam locutus fuerat ut faceret eis, et non fecit."
+    },
+    {
+      "id": "jon.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "jon.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et afflictus est Jonas afflictione magna, et iratus est:"
+    },
+    {
+      "id": "jon.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et oravit ad Dominum, et dixit: Obsecro, Domine, numquid non hoc est verbum meum cum adhuc essem in terra mea? propter hoc praeoccupavi ut fugerem in Tharsis: scio enim quia tu Deus clemens et misericors es, patiens et multae miserationis, et ignoscens super malitia."
+    },
+    {
+      "id": "jon.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et nunc, Domine, tolle, quaeso, animam meam a me, quia melior est mihi mors quam vita."
+    },
+    {
+      "id": "jon.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et dixit Dominus: Putasne bene irasceris tu?"
+    },
+    {
+      "id": "jon.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et egressus est Jonas de civitate, et sedit contra orientem civitatis: et fecit sibimet umbraculum ibi, et sedebat subter illud in umbra, donec videret quid accideret civitati."
+    },
+    {
+      "id": "jon.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et praeparavit Dominus Deus hederam, et ascendit super caput Jonae, ut esset umbra super caput ejus, et protegeret eum (laboraverat enim): et laetatus est Jonas super hedera laetitia magna."
+    },
+    {
+      "id": "jon.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et paravit Deus vermen ascensu diluculi in crastinum: et percussit hederam, et exaruit."
+    },
+    {
+      "id": "jon.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et cum ortus fuisset sol, praecepit Dominus vento calido et urenti: et percussit sol super caput Jonae, et aestuabat: et petivit animae suae ut moreretur, et dixit: Melius est mihi mori quam vivere."
+    },
+    {
+      "id": "jon.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et dixit Dominus ad Jonam: Putasne bene irasceris tu super hedera? Et dixit: Bene irascor ego usque ad mortem."
+    },
+    {
+      "id": "jon.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et dixit Dominus: Tu doles super hederam in qua non laborasti, neque fecisti ut cresceret; quae sub una nocte nata est, et sub una nocte periit:"
+    },
+    {
+      "id": "jon.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et ego non parcam Ninive, civitati magnae, in qua sunt plus quam centum viginti millia hominum qui nesciunt quid sit inter dexteram et sinistram suam, et jumenta multa?"
+    }
+  ]
+}

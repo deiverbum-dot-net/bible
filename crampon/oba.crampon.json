@@ -1,0 +1,247 @@
+{
+  "docId": "oba",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "oba.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "Contre Édom. — Introduction (1). Ruine complète d’Édom (2-9). À cause de son hostilité pour Israël, son frère (10-16). Victoire finale de Juda, son ennemi (17-21)."
+    },
+    {
+      "id": "oba.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Vision d’Abdias. Ainsi a dit[fn:1] le Seigneur Yahweh à Édom :\n— Nous avons reçu de Yahweh un message,\net un héraut a été envoyé parmi les nations :\n« Debout ! Levons-nous contre lui pour combattre ! » —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. <em>Ainsi a dit…</em>, titre général de la prophétie. — Voir <a class=\"xr\" href=\"/bible/jer-49-14\">Jér. xlix, 14</a>."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Voici que je t’ai rendu petit parmi les nations,\ntu es l’objet du plus grand mépris.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. 3. Voir <a class=\"xr\" href=\"/bible/jer-49-15\">Jér. xlix, 15, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "La fierté de ton cœur t’a égaré !\nLui qui habite dans des creux de rochers,[fn:1]\ndont les hauteurs sont la demeure,\nil dit dans son cœur :\n« Qui me fera descendre à terre ? »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Des creux de rochers</em> ; ou bien, des forteresses de rochers. La capitale des Édomites, Pétra, en hébr. Séla, c.-à-d. rocher, resserrée entre deux hautes parois de grès, était d’un accès très difficile."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quand tu t’élèverais aussi haut que l’aigle,\nque tu placerais ton aire parmi les étoiles,\nje t’en ferais descendre, — oracle de Yahweh.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Voir <a class=\"xr\" href=\"/bible/jer-49-16\">Jér. xlix, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Si des voleurs étaient entrés chez toi,\ndes pillards de nuit,\n— comme te voilà dévasté ! —\nn’auraient-ils pas emporté que ce qui leur suffisait ?\nSi des vendangeurs étaient entrés chez toi,\nn’auraient-ils rien laissé à grappiller ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Voir <a class=\"xr\" href=\"/bible/jer-49-9\">Jér. xlix, 9</a>."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Comme Esaü a été fouillé,\ncomme on a cherché ses trésors cachés ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Voir <a class=\"xr\" href=\"/bible/jer-49-10\">Jér. xlix, 10</a>."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ils t’ont chassé jusqu’à la frontière,\ntous tes alliés ;\nils t’ont joué, ils ont prévalu sur toi,\nceux qui jouissaient de ton amitié ;\nceux qui mangeaient ton pain\nont mis un piège sous tes pas.\nIl n’y a point en lui d’intelligence ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>T’ont chassé</em>, y ont fait honteusement reconduire à la frontière, soit les ambassadeurs envoyés pour implorer du secours, soit les fugitifs cherchant un asile chez leurs alliés."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Est-ce qu’en ce jour-là, — oracle de Yahweh,\nje n’ôterai pas d’Édom les sages,\net de la montagne d’Ésaü l’intelligence ?"
+    },
+    {
+      "id": "oba.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Tes guerriers, ô Théman, seront dans l’épouvante,\nafin que tout homme soit retranché de la montagne d’Ésaü."
+    },
+    {
+      "id": "oba.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "À cause du massacre, à cause de la violence contre ton frère Jacob,\nla honte te couvrira,\net tu seras retranché à jamais.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10-17. La cause de la ruine d’Édom, c’est sa constante hostilité à l’égard de son frère Jacob."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Au jour où tu te tenais en face de lui,\nau jour où des ennemis emmenaient son armée,\net où des étrangers pénétraient dans ses portes,\net jetaient le sort sur Jérusalem, toi aussi,\ntu étais comme l’un d’eux !"
+    },
+    {
+      "id": "oba.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ne repais pas ta vue du jour de ton frère,\nau jour de son infortune ;\nne te réjouis pas au sujet des enfants de Juda,\nau jour de leur ruine ;\net ne profère pas d’insolentes paroles,\nau jour de la détresse."
+    },
+    {
+      "id": "oba.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "N’entre pas dans la porte de mon peuple,\nau jour de leur calamité ;\nne repais pas ta vue, toi aussi, de son malheur,\nau jour de sa calamité ;\net n’étends pas ta main[fn:1] sur ses richesses, au jour de sa calamité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>N’étends pas ta main</em>. Correction nécessaire. Hébr. n’envoyez pas ou n’étendez pas, au féminin ( !)."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ne te tiens pas au carrefour des chemins,\npour massacrer ses fuyards ;\nne livre pas ses réchappés,\nau jour de la détresse."
+    },
+    {
+      "id": "oba.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car il est proche le jour de Yahweh,\npour toutes les nations ;\ncomme tu as fait, il te sera fait ;\nton œuvre retombera sur ta tête."
+    },
+    {
+      "id": "oba.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car, de même que vous avez bu sur ma sainte montagne,\ntoutes les nations boiront continuellement ;\nelles boiront, elles avaleront,\net elles seront comme n’ayant pas été.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Vous avez bu</em> et festoyé autour du temple le jour de la prise de Jérusalem. — <em>Toutes les nations</em>, après avoir bu la coupe d’une débauche impie, boiront la coupe de la colère de Dieu, du châtiment."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Mais sur la montagne de Sion il y aura des réchappés ;\nelle sera un lieu saint,[fn:1]\net la maison de Jacob rentrera dans ses possessions.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Un lieu saint</em>, un sanctuaire, dont les habitants seront saints, et d’où les païens et les impies seront à jamais écartés."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "La maison de Jacob[fn:1] sera un feu,\nla maison de Joseph une flamme,\net la maison d’Esaü sera réduite à être du chaume.\nCelles-là l’allumeront et le dévoreront,\net il n’y aura pas de survivant pour la maison d’Ésaü ;\ncar Yahweh a parlé.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>La maison de Jacob</em>, Juda, par opposition à Joseph (Israël). Le royaume d’Israël est associé à celui de Juda, pour le salut final."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ceux du négéb posséderont la montagne d’Ésaü,\net ceux de la sephélah le pays des Philistins ;\nils posséderont le territoire d’Éphraïm,\net le territoire de Samarie ;\net ceux de Benjamin posséderont Galaad.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>Les districts de Juda</em> : le Négeb ou midi, la Sephéla ou plaine, et la Montagne recouvreront les territoires auxquels ils confinent."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Les captifs de cette armée des enfants d’Israël[fn:1]\nposséderont le pays des Chananéens jusqu’à Sarepta.\nEt les captifs de Jérusalem qui sont à Sépharad\nposséderont les villes du négéb.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Les captifs de Jérusalem</em>, qui se trouvaient à Sépharad, soit la ville de Sardes, dans l’Asie Mineure, soit celle de Sparte dans le Péloponèse."
+        }
+      ]
+    },
+    {
+      "id": "oba.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et des libérateurs monteront à la montagne de Sion,\npour juger la montagne d’Ésaü ;\net à Yahweh sera l’empire."
+    }
+  ]
+}

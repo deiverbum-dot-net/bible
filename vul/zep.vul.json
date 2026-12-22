@@ -1,0 +1,345 @@
+{
+  "docId": "zep",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "zep.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "zep.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Verbum Domini quod factum est ad Sophoniam, filium Chusi, filii Godoliae, filii Amariae, filii Ezeciae, in diebus Josiae, filii Amon, regis Judae."
+    },
+    {
+      "id": "zep.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Congregans congregabo omnia a facie terrae, dicit Dominus:"
+    },
+    {
+      "id": "zep.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "congregans hominem et pecus, congregans volatilia caeli et pisces maris: et ruinae impiorum erunt, et disperdam homines a facie terrae, dicit Dominus."
+    },
+    {
+      "id": "zep.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et extendam manum meam super Judam et super omnes habitantes Jerusalem: et disperdam de loco hoc reliquias Baal, et nomina aedituorum cum sacerdotibus;"
+    },
+    {
+      "id": "zep.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et eos qui adorant super tecta militiam caeli, et adorant et jurant in Domino, et jurant in Melchom;"
+    },
+    {
+      "id": "zep.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et qui avertuntur de post tergum Domini, et qui non quaesierunt Dominum, nec investigaverunt eum."
+    },
+    {
+      "id": "zep.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Silete a facie Domini Dei, quia juxta est dies Domini: quia praeparavit Dominus hostiam; sanctificavit vocatos suos."
+    },
+    {
+      "id": "zep.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et erit: in die hostiae Domini, visitabo super principes, et super filios regis, et super omnes qui induti sunt veste peregrina;"
+    },
+    {
+      "id": "zep.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et visitabo super omnem qui arroganter ingreditur super limen in die illa, qui complent domum Domini Dei sui iniquitate et dolo."
+    },
+    {
+      "id": "zep.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et erit in die illa, dicit Dominus, vox clamoris a porta piscium, et ululatus a Secunda, et contritio magna a collibus."
+    },
+    {
+      "id": "zep.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ululate, habitatores Pilae: conticuit omnis populus Chanaan, disperierunt omnes involuti argento."
+    },
+    {
+      "id": "zep.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et erit in tempore illo: scrutabor Jerusalem in lucernis, et visitabo super viros defixos in faecibus suis, qui dicunt in cordibus suis: Non faciet bene Dominus, et non faciet male."
+    },
+    {
+      "id": "zep.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et erit fortitudo eorum in direptionem, et domus eorum in desertum: et aedificabunt domos, et non habitabunt; et plantabunt vineas, et non bibent vinum earum."
+    },
+    {
+      "id": "zep.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Juxta est dies Domini magnus: juxta est, et velox nimis. Vox diei Domini amara: tribulabitur ibi fortis."
+    },
+    {
+      "id": "zep.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Dies irae dies illa, dies tribulationis et angustiae, dies calamitatis et miseriae, dies tenebrarum et caliginis, dies nebulae et turbinis,"
+    },
+    {
+      "id": "zep.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "dies tubae et clangoris super civitates munitas, et super angulos excelsos."
+    },
+    {
+      "id": "zep.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et tribulabo homines, et ambulabunt ut caeci, quia Domino peccaverunt; et effundetur sanguis eorum sicut humus, et corpora eorum sicut stercora."
+    },
+    {
+      "id": "zep.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sed et argentum eorum et aurum eorum non poterit liberare eos in die irae Domini: in igne zeli ejus devorabitur omnis terra, quia consummationem cum festinatione faciet cunctis habitantibus terram."
+    },
+    {
+      "id": "zep.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "zep.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Convenite, congregamini, gens non amabilis,"
+    },
+    {
+      "id": "zep.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "priusquam pariat jussio quasi pulverem transeuntem diem, antequam veniat super vos ira furoris Domini, antequam veniat super vos dies indignationis Domini."
+    },
+    {
+      "id": "zep.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quaerite Dominum, omnes mansueti terrae, qui judicium ejus estis operati; quaerite justum, quaerite mansuetum, si quomodo abscondamini in die furoris Domini."
+    },
+    {
+      "id": "zep.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quia Gaza destructa erit, et Ascalon in desertum: Azotum in meridie ejicient, et Accaron eradicabitur."
+    },
+    {
+      "id": "zep.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Vae qui habitatis funiculum maris, gens perditorum! verbum Domini super vos, Chanaan, terra Philisthinorum; et disperdam te, ita ut non sit inhabitator."
+    },
+    {
+      "id": "zep.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et erit funiculus maris requies pastorum, et caulae pecorum;"
+    },
+    {
+      "id": "zep.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et erit funiculus ejus qui remanserit de domo Juda: ibi pascentur, in domibus Ascalonis ad vesperam requiescent, quia visitabit eos Dominus Deus eorum, et avertet captivitatem eorum."
+    },
+    {
+      "id": "zep.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Audivi opprobrium Moab, et blasphemias filiorum Ammon, quae exprobraverunt populo meo, et magnificati sunt super terminos eorum."
+    },
+    {
+      "id": "zep.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Propterea vivo ego, dicit Dominus exercituum, Deus Israël, quia Moab ut Sodoma erit, et filii Ammon quasi Gomorrha: siccitas spinarum, et acervi salis, et desertum usque in aeternum: reliquiae populi mei diripient eos, et residui gentis meae possidebunt illos."
+    },
+    {
+      "id": "zep.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Hoc eis eveniet pro superbia sua, quia blasphemaverunt et magnificati sunt super populum Domini exercituum."
+    },
+    {
+      "id": "zep.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Horribilis Dominus super eos, et attenuabit omnes deos terrae: et adorabunt eum viri de loco suo, omnes insulae gentium."
+    },
+    {
+      "id": "zep.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Sed et vos, Aethiopes, interfecti gladio meo eritis."
+    },
+    {
+      "id": "zep.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et extendet manum suam super aquilonem, et perdet Assur, et ponet speciosam in solitudinem, et in invium, et quasi desertum."
+    },
+    {
+      "id": "zep.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et accubabunt in medio ejus greges, omnes bestiae gentium; et onocrotalus et ericius in liminibus ejus morabuntur: vox cantantis in fenestra, corvus in superliminari, quoniam attenuabo robur ejus."
+    },
+    {
+      "id": "zep.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Haec est civitas gloriosa habitans in confidentia, quae dicebat in corde suo: Ego sum, et extra me non est alia amplius: quomodo facta est in desertum cubile bestiae? omnis qui transit per eam sibilabit, et movebit manum suam."
+    },
+    {
+      "id": "zep.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "zep.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Vae provocatrix, et redempta civitas, columba!"
+    },
+    {
+      "id": "zep.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "non audivit vocem, et non suscepit disciplinam; in Domino non est confisa, ad Deum suum non appropinquavit."
+    },
+    {
+      "id": "zep.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Principes ejus in medio ejus quasi leones rugientes; judices ejus lupi vespere, non relinquebant in mane."
+    },
+    {
+      "id": "zep.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Prophetae ejus vesani, viri infideles; sacerdotes ejus polluerunt sanctum, injuste egerunt contra legem."
+    },
+    {
+      "id": "zep.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Dominus justus in medio ejus non faciet iniquitatem; mane, mane judicium suum dabit in lucem, et non abscondetur; nescivit autem iniquus confusionem."
+    },
+    {
+      "id": "zep.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Disperdidi gentes, et dissipati sunt anguli earum; desertas feci vias eorum, dum non est qui transeat; desolatae sunt civitates eorum, non remanente viro, neque ullo habitatore."
+    },
+    {
+      "id": "zep.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dixi: Attamen timebis me, suscipies disciplinam; et non peribit habitaculum ejus, propter omnia in quibus visitavi eam: verumtamen diluculo surgentes corruperunt omnes cogitationes suas."
+    },
+    {
+      "id": "zep.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Quapropter exspecta me, dicit Dominus, in die resurrectionis meae in futurum: quia judicium meum ut congregem gentes, et colligam regna, et effundam super eos indignationem meam, omnem iram furoris mei: in igne enim zeli mei devorabitur omnis terra."
+    },
+    {
+      "id": "zep.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quia tunc reddam populis labium electum, ut invocent omnes in nomine Domini, et serviant ei humero uno."
+    },
+    {
+      "id": "zep.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ultra flumina Aethiopiae, inde supplices mei; filii dispersorum meorum deferent munus mihi."
+    },
+    {
+      "id": "zep.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "In die illa non confunderis super cunctis adinventionibus tuis, quibus praevaricata es in me, quia tunc auferam de medio tui magniloquos superbiae tuae, et non adjicies exaltari amplius in monte sancto meo."
+    },
+    {
+      "id": "zep.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et derelinquam in medio tui populum pauperem et egenum: et sperabunt in nomine Domini."
+    },
+    {
+      "id": "zep.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Reliquiae Israël non facient iniquitatem, nec loquentur mendacium, et non invenietur in ore eorum lingua dolosa, quoniam ipsi pascentur, et accubabunt, et non erit qui exterreat."
+    },
+    {
+      "id": "zep.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Lauda, filia Sion; jubila, Israël: laetare, et exsulta in omni corde, filia Jerusalem."
+    },
+    {
+      "id": "zep.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Abstulit Dominus judicium tuum; avertit inimicos tuos. Rex Israël Dominus in medio tui: non timebis malum ultra."
+    },
+    {
+      "id": "zep.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "In die illa dicetur Jerusalem: Noli timere; Sion: Non dissolvantur manus tuae."
+    },
+    {
+      "id": "zep.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dominus Deus tuus in medio tui fortis, ipse salvabit: gaudebit super te in laetitia, silebit in dilectione sua, exsultabit super te in laude."
+    },
+    {
+      "id": "zep.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Nugas, qui a lege recesserant, congregabo, quia ex te erant: ut non ultra habeas super eis opprobrium."
+    },
+    {
+      "id": "zep.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ecce ego interficiam omnes qui afflixerunt te in tempore illo: et salvabo claudicantem, et eam quae ejecta fuerat congregabo: et ponam eos in laudem, et in nomen, in omni terra confusionis eorum,"
+    },
+    {
+      "id": "zep.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "in tempore illo quo adducam vos, et in tempore quo congregabo vos. Dabo enim vos in nomen, et in laudem omnibus populis terrae, cum convertero captivitatem vestram coram oculis vestris, dicit Dominus."
+    }
+  ]
+}

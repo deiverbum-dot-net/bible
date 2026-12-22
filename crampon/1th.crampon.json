@@ -1,0 +1,787 @@
+{
+  "docId": "1th",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "1th.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PRÉAMBULE. [I, X — 10.]."
+    },
+    {
+      "type": "heading",
+      "text": "Adresse et salutation (1-2). — Action de grâces pour la conversion et la persévérance des Thessaloniciens (2-10)."
+    },
+    {
+      "id": "1th.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paul, Sylvain et Timothée à l’Église des Thessaloniciens, réunie en Dieu le Père et en Jésus-Christ le Seigneur :"
+    },
+    {
+      "id": "1th.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "à vous, grâce et paix.Nous rendons à Dieu pour vous tous de continuelles actions de grâces, en faisant mémoire de vous dans nos prières,"
+    },
+    {
+      "id": "1th.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "en rappelant sans cesse devant notre Dieu et Père, les œuvres de votre foi, les sacrifices de votre charité[fn:1] et la constance de votre espérance en Jésus-Christ,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 3. <em>Sans cesse</em> : ces mots, rattachés dans la Vulg., au vers. 2, appartiennent au vers. 3. — La Vulg., <em>vos épreuves et votre charité</em>, au lieu de les épreuves de votre charité."
+        }
+      ]
+    },
+    {
+      "id": "1th.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "sachant, frères bien-aimés de Dieu, comment vous avez été élus ;"
+    },
+    {
+      "id": "1th.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "car notre prédication de l’Évangile ne vous a pas été faite en parole seulement, mais elle a été accompagnée de miracles[fn:1], de l’effusion de l’Esprit-Saint et d’une pleine persuasion ; vous savez aussi quels nous avons été parmi vous pour votre salut.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Avec puissance</em>, la puissance des miracles pour accréditer sa prédication (<a class=\"xr\" href=\"/bible/act-19-11\">Act. xix, 11</a> ; <a class=\"xr\" href=\"/bible/rom-15-19\">Rom. xv, 19</a> ; <a class=\"xr\" href=\"/bible/gal-3-5\">Gal. iii, 5</a>) ; avec l’Esprit-Saint, communiqué avec ses dons (comp. <a class=\"xr\" href=\"/bible/rom-5-19\">v, 19 sv</a>. ; <a class=\"xr\" href=\"/bible/1co-4-7\">I Cor. xii, 7 sv</a>.) par l’intermédiaire de S. Paul ; avec une pleine persuasion, à laquelle rien ne manquait pour produire en vous une conviction pleine et entière."
+        }
+      ]
+    },
+    {
+      "id": "1th.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et vous êtes devenus nos imitateurs[fn:1] et ceux du Seigneur, en recevant la parole au milieu de beaucoup de tribulations avec la joie de l’Esprit-Saint,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Nos imitateurs</em> : comp. <a class=\"xr\" href=\"/bible/1co-4-16\">I Cor. iv, 16</a> ; <a class=\"xr\" href=\"/bible/phi-3-17\">Phil. iii, 17</a> ; <a class=\"xr\" href=\"/bible/2th-2-14\">II Thess. ii, 14</a>."
+        }
+      ]
+    },
+    {
+      "id": "1th.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "au point de devenir un modèle pour tous ceux qui croient dans la Macédoine et dans l’Achaïe[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. Les Romains avaient partagé la Grèce en deux provinces : La Macédoine au nord, l’Achaïe au sud."
+        }
+      ]
+    },
+    {
+      "id": "1th.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "En effet, de chez vous, la parole du Seigneur a retenti non seulement dans la Macédoine et dans l’Achaïe, mais partout votre foi en Dieu s’est fait si bien connaître que nous n’avons pas besoin d’en rien dire."
+    },
+    {
+      "id": "1th.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Car tous en parlant de nous racontent quel accès nous avons eu auprès de vous, et comment vous vous êtes convertis des idoles au Dieu vivant et vrai, pour le servir,"
+    },
+    {
+      "id": "1th.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et pour attendre des cieux son Fils, qu’il a ressuscité des morts, Jésus, qui nous sauve de la colère à venir[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. De la colère à venir : Comp. <a class=\"xr\" href=\"/bible/rom-2-8\">Rom. ii, 8</a> ; <a class=\"xr\" href=\"/bible/rom-5-9\">v, 9</a>."
+        }
+      ]
+    },
+    {
+      "id": "1th.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. [I — III.] LES RAPPORTS PERSONNELS DE L’AUTEUR AVEC LA COMMUNAUTÉ."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. ii, 1-16 : Ce qu’a été sa conduite pendant son séjour parmi eux. — La pureté de ses intentions, son désintéressement (1-10) et son dévouement (11-12). Avec quel zèle les Thessaloniciens ont reçu l’Évangile ; leur ferveur au milieu des persécutions (13-16)."
+    },
+    {
+      "id": "1th.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Vous savez vous-mêmes, frères, que notre venue parmi vous n’a pas été sans fruits[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>Sans fruits</em> : c’est la signification naturelle du grec κενὸς ; et qu’il a partout ailleurs : comp. <a class=\"xr\" href=\"/bible/1co-15-14\">I Cor. xv, 14, 58</a> ; <a class=\"xr\" href=\"/bible/1th-3-5\">I Thess. iii, 5</a>. — D’autres, <em>n’a pas été exempte de difficultés</em>."
+        }
+      ]
+    },
+    {
+      "id": "1th.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Mais après avoir souffert et subi des outrages à Philippes[fn:1], comme vous le savez, nous vînmes pleins de confiance en notre Dieu, vous prêcher hardiment son Évangile, au milieu de bien des luttes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>À Philippes</em>, <a class=\"xr\" href=\"/bible/act-16-19\">Act. xvi, 19 sv.</a> — <em>Luttes</em>, Vulg. dans une grande anxiété, ἀγὠν étant pris dans le sens de ἀγωνἰα, comme dans <a class=\"xr\" href=\"/bible/col-2-1\">Col. ii, 1.</a>"
+        }
+      ]
+    },
+    {
+      "id": "1th.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car notre prédication n’a pas procédé de l’erreur, ni d’une intention vicieuse, ni de fraude aucune ;"
+    },
+    {
+      "id": "1th.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "mais, selon que Dieu nous a jugés dignes de nous confier l’Évangile, ainsi enseignons-nous, non comme pour plaire à des hommes, mais à Dieu, qui sonde nos cœurs."
+    },
+    {
+      "id": "1th.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Jamais, en effet, nos discours n’ont été inspirés par la flatterie, comme vous le savez, ni par un motif de cupidité, Dieu en est témoin."
+    },
+    {
+      "id": "1th.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "La gloire humaine, nous ne l’avons recherchée ni de vous ni de personne ;"
+    },
+    {
+      "id": "1th.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "alors que nous aurions pu, comme apôtres du Christ, prétendre à quelque autorité[fn:1], nous avons été au contraire plein de condescendance[fn:2] au milieu de vous. Comme une nourrice entoure de tendres soins ses enfants,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Prétendre à quelque autorité</em> ; Vulgate, être à votre charge : comp. vers. 9. <a class=\"xr\" href=\"/bible/1co-9-14\">I Cor. ix, 14</a>."
+        },
+        {
+          "n": 2,
+          "label": "2",
+          "text": "7. <em>Plein de condescendance</em>. En lisant, d’après une autre leçon, νἤπιοι, au lieu de ἤπιοι, la Vulg., et plusieurs Pères ou commentateurs : Nous avons été petits enfants, etc."
+        }
+      ]
+    },
+    {
+      "id": "1th.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "ainsi, dans notre affection pour vous, nous aurions voulu vous donner, non seulement l’Évangile de Dieu, mais notre vie même, tant vous nous étiez devenus chers[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Vulg. <em>desiderantes</em>. Elle a lu ἰμειρόμενοι au lieu de ὁμειρόμενοι (être intimement unis), qui ne se rencontre pas ailleurs, mais parait être la véritable leçon."
+        }
+      ]
+    },
+    {
+      "id": "1th.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Vous vous rappelez, frères, notre labeur et nos fatigues : c’est en travaillant nuit et jour, pour n’être à charge à personne d’entre vous, que nous vous avons prêché l’Évangile de Dieu."
+    },
+    {
+      "id": "1th.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Vous êtes témoins, et Dieu aussi, combien sainte, juste et irrépréhensible a été notre conduite envers vous qui croyez ;"
+    },
+    {
+      "id": "1th.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "comment, ainsi que vous le savez, nous avons été pour chacun de vous ce qu’un père est pour ses enfants,"
+    },
+    {
+      "id": "1th.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "vous priant, vous exhortant, vous conjurant de marcher d’une manière digne de Dieu, qui vous appelle à son royaume et à sa gloire."
+    },
+    {
+      "id": "1th.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "C’est pourquoi nous aussi, nous ne cessons de rendre grâces à Dieu, de ce qu’ayant reçu la divine parole que nous avons fait entendre, vous l’avez reçue, non comme parole des hommes, mais, ainsi qu’elle l’est véritablement, comme une parole de Dieu. C’est elle qui déploie sa puissance en vous qui croyez[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Qui croyez</em>, Vulgate, qui avez cru."
+        }
+      ]
+    },
+    {
+      "id": "1th.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car vous, frères, vous êtes devenus les imitateurs des Églises de Dieu qui se réunissent en Jésus-Christ dans la Judée, puisque vous avez souffert vous aussi de la part de vos compatriotes, ce qu’elles ont eu à souffrir de la part des Juifs, —"
+    },
+    {
+      "id": "1th.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "de ces Juifs qui ont mis à mort le Seigneur Jésus et les prophètes, nous ont persécutés, ne plaisent point à Dieu et sont ennemis du genre humain,"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii, 17 — iii, 13 : Ce qu’il est pour eux depuis son départ. — Obstacles mis à son retour parmi eux (17-20). Pour les fortifier dans les tribulations il leur a envoyé Timothée (iii, 1-5) dont le rapport l’a consolé (6-10). Il prie Dieu de les faire croître de plus en plus dans le bien (11-13)."
+    },
+    {
+      "id": "1th.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "nous empêchant de prêcher aux nations pour leur salut : de sorte qu’ils comblent sans cesse la mesure de leurs péchés. Mais la colère de Dieu est tombée sur eux pour y demeurer jusqu’à la fin[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. S. Paul voit dans un avenir prochain la ruine de Jérusalem et de la nation juive. Comp. <a class=\"xr\" href=\"/bible/mat-23-37\">Matth. xxiii, 37-39</a> ; <a class=\"xr\" href=\"/bible/mat-24-6\">xxiv, 6, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "1th.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Pour nous, frères, un instant tristement séparés de vous, de corps, non de cœur, nous avions grande hâte et un vif désir de vous revoir."
+    },
+    {
+      "id": "1th.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Aussi voulions-nous vous aller trouver, en particulier, moi, Paul, une première et une seconde fois ; mais Satan nous en a empêchés."
+    },
+    {
+      "id": "1th.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Quelle est, en effet, notre espérance, notre joie, notre couronne de gloire ? N’est-ce pas vous qui l’êtes, devant notre Seigneur Jésus, pour le jour de son avènement ?"
+    },
+    {
+      "id": "1th.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Oui, c’est vous qui êtes notre gloire et notre joie."
+    },
+    {
+      "id": "1th.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "1th.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Aussi, n’y tenant plus, nous avons préféré rester seul à Athènes,"
+    },
+    {
+      "id": "1th.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et nous vous avons envoyé Timothée, notre frère et ministre de Dieu dans la prédication de l’Évangile du Christ[fn:1], pour vous affermir et vous encourager dans votre foi,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 2. Après le départ de Paul pour Athènes, Silas et Timothée étaient restés à Bérée (<a class=\"xr\" href=\"/bible/act-17-14\">Act. xvii, 14 sv.</a>). De là Paul envoya ce dernier à Thessalonique. — <em>Ministre</em>, ou d’après une autre leçon, collaborateur de Dieu (Comp. <a class=\"xr\" href=\"/bible/1co-3-9\">I Cor. iii, 9</a>). Quelques manuscrits joignent les deux titres : ministre de Dieu et mon collaborateur."
+        }
+      ]
+    },
+    {
+      "id": "1th.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "afin que personne ne fût ébranlé au milieu de ces tribulations qui, vous le savez vous-mêmes, sont notre partage."
+    },
+    {
+      "id": "1th.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Déjà, lorsque nous étions auprès de vous, nous vous prédisions que nous serions en butte aux tribulations, ce qui est arrivé comme vous le savez."
+    },
+    {
+      "id": "1th.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "C’est pour cela que, moi aussi, n’y tenant plus, j’envoyai m’informer de votre foi, dans la crainte que le tentateur vous eût tentés et que notre travail ne devînt inutile."
+    },
+    {
+      "id": "1th.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mais maintenant que Timothée, venant d’arriver ici de chez vous, nous a dit votre foi et votre charité, et le bon souvenir que vous gardez toujours de nous et qui vous porte à désirer nous revoir, (comme nous aussi nous le désirons à votre égard),"
+    },
+    {
+      "id": "1th.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "alors, frères, au milieu de toutes nos angoisses et de nos tribulations, nous avons été consolés en vous, à cause de votre foi."
+    },
+    {
+      "id": "1th.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Car maintenant nous vivons, puisque vous demeurez fermes dans le Seigneur."
+    },
+    {
+      "id": "1th.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Aussi, quelles actions de grâces pouvons-nous rendre à Dieu pour vous, dans la joie parfaite que nous éprouvons à cause de vous devant notre Dieu !"
+    },
+    {
+      "id": "1th.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Nuit et jour nous le prions avec une ardeur extrême de nous donner de vous voir, et de compléter ce qui manque encore à votre foi."
+    },
+    {
+      "id": "1th.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Puisse Dieu lui-même, notre Père, et notre Seigneur Jésus-(Christ) aplanir notre route vers vous !"
+    },
+    {
+      "id": "1th.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et vous, puisse le Seigneur faire croître et abonder votre charité[fn:1] les uns envers les autres et envers tous les hommes, telle qu’est la nôtre envers vous.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Croître et abonder votre charité</em>. Ou bien, avec la Vulgate, vous fasse croître en nombre, et abonder, etc."
+        }
+      ]
+    },
+    {
+      "id": "1th.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Qu’il affermisse vos cœurs, qu’il les rende irréprochables en sainteté devant notre Dieu et Père, au jour où notre Seigneur Jésus viendra avec tous ses saints ! Amen."
+    },
+    {
+      "id": "1th.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE [MORALE]."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. iv, 1-12. Exhortation à la sainteté, à la charité, au travail."
+    },
+    {
+      "id": "1th.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Au reste, frères, nous vous en prions et supplions par le Seigneur Jésus ; vous avez appris de nous comment il faut se conduire pour plaire à Dieu, (et ainsi vous le faites) ; marchez donc de progrès en progrès."
+    },
+    {
+      "id": "1th.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Vous connaissez en effet les préceptes que nous vous avons donnés de la part du Seigneur Jésus."
+    },
+    {
+      "id": "1th.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car ce que Dieu veut, c’est votre sanctification[fn:1] : c’est que vous évitiez l’impudicité,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 3. <em>Sanctification</em> paraît avoir ici le sens restreint de pureté, chasteté. Comp. <a class=\"xr\" href=\"/bible/2co-6-6\">II Cor. vi, 6</a> ; <a class=\"xr\" href=\"/bible/heb-12-14\">Hébr. xii, 14</a>."
+        }
+      ]
+    },
+    {
+      "id": "1th.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "et que chacun de vous sache garder son corps dans la sainteté et l’honnêteté,"
+    },
+    {
+      "id": "1th.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "sans l’abandonner aux emportements de la passion, comme font les païens qui ne connaissent pas Dieu ;"
+    },
+    {
+      "id": "1th.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "c’est que personne en cette matière n’use de violence ou de fraude à l’égard de son frère, parce que le Seigneur fait justice de tous ces désordres, comme nous vous l’avons déjà dit et attesté."
+    },
+    {
+      "id": "1th.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car Dieu ne nous a pas appelés à l’impureté, mais à la sainteté."
+    },
+    {
+      "id": "1th.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Celui donc qui méprise ces préceptes, ce n’est pas un homme qu’il méprise, mais Dieu, qui a aussi donné son Esprit-Saint pour habiter en vous[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Vulgate, <em>qui nous a</em>, qui m’a aussi donné son Saint-Esprit."
+        }
+      ]
+    },
+    {
+      "id": "1th.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Pour ce qui est de la charité fraternelle, il n’est pas besoin de vous en écrire ; car vous-mêmes avez appris de Dieu à vous aimer les uns les autres ;"
+    },
+    {
+      "id": "1th.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "aussi bien le pratiquez-vous envers tous les frères par toute la Macédoine. Mais nous vous exhortons, frères, à le pratiquer toujours mieux."
+    },
+    {
+      "id": "1th.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Appliquez-vous à vivre en repos, à vous occuper de vos propres affaires et à travailler de vos mains, comme nous vous l’avons recommandé,"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. iv, 13 — v, 11. — L’avènement du Seigneur ; sort de ceux qui seront morts à ce moment (13-18). Incertitude de l’heure (v, 1-3). Toujours veiller (4-11)."
+    },
+    {
+      "id": "1th.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "de telle sorte que vous teniez une conduite honnête aux yeux de ceux du dehors, sans avoir besoin de personne."
+    },
+    {
+      "id": "1th.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mais nous ne voulons pas, frères, que vous soyez dans l’ignorance au sujet de ceux qui se sont endormis, afin que vous ne vous affligiez pas, comme les autres hommes qui n’ont pas d’espérance."
+    },
+    {
+      "id": "1th.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car si nous croyons que Jésus est mort et qu’il est ressuscité, croyons aussi que Dieu amènera avec Jésus ceux qui se sont endormis en lui."
+    },
+    {
+      "id": "1th.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Voici, en effet, ce que nous vous déclarons d’après la parole du Seigneur[fn:1] : Nous, les vivants, laissés pour l’avènement du Seigneur, nous ne devancerons pas ceux qui se sont endormis.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>D’après la parole du Seigneur</em>, d’après une révélation immédiate de Jésus à l’Apôtre (comp. <a class=\"xr\" href=\"/bible/1co-6-51\">I Cor. xv, 51</a> ; <a class=\"xr\" href=\"/bible/2co-12-1\">II Cor. xii, 1</a> ; <a class=\"xr\" href=\"/bible/gal-1-12\">Gal. i, 12</a>). — <em>Nous ne devancerons pas</em>, etc., en entrant avant eux et sans eux dans le royaume glorieux de J.-C."
+        }
+      ]
+    },
+    {
+      "id": "1th.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car, au signal donné, à la voix de l’archange, au son de la trompette divine, le Seigneur lui-même descendra du ciel, et ceux qui sont morts dans le Christ ressusciteront d’abord.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16-17. <em>Au son de la trompette</em>. Allusion aux réunions du peuple de Dieu convoqué au temple au son de la trompette : ici le sens est : à un signal éclatant. — D’abord : ce sera le premier acte du grand drame : le second est décrit au vers. 17 ; <em>Ensuite</em>, etc."
+        }
+      ]
+    },
+    {
+      "id": "1th.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Puis nous, qui vivons, qui sommes restés, nous serons emportés avec eux sur les nuées à la rencontre du Seigneur dans les airs, et ainsi nous serons pour toujours avec le Seigneur."
+    },
+    {
+      "id": "1th.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Consolez-vous donc les uns les autres par ces paroles."
+    },
+    {
+      "id": "1th.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "1th.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quant aux temps et aux moments il n’est pas besoin, frères, de vous en écrire."
+    },
+    {
+      "id": "1th.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Car vous savez très bien vous-mêmes que le jour du Seigneur vient ainsi qu’un voleur pendant la nuit."
+    },
+    {
+      "id": "1th.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quand les hommes diront : « Paix et sûreté ! » c’est alors qu’une ruine soudaine fondra sur eux comme la douleur sur la femme qui doit enfanter, et ils n’y échapperont point."
+    },
+    {
+      "id": "1th.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mais vous, frères, vous n’êtes pas dans les ténèbres, pour que ce jour vous surprenne comme un voleur."
+    },
+    {
+      "id": "1th.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Oui, vous êtes tous enfants de lumière et enfants du jour ; nous[fn:1] ne sommes pas de la nuit, ni des ténèbres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 5. <em>Nous</em>, chrétiens, nous n’appartenons pas à la nuit, etc. Comp. <a class=\"xr\" href=\"/bible/mat-25-1\">Matth. xxv, 1 sv</a>."
+        }
+      ]
+    },
+    {
+      "id": "1th.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ne dormons donc point comme le reste des hommes ; mais veillons et soyons sobres."
+    },
+    {
+      "id": "1th.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car ceux qui dorment, dorment la nuit, et ceux qui s’enivrent, s’enivrent la nuit."
+    },
+    {
+      "id": "1th.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Pour nous qui sommes du jour, soyons sobres, prenant pour cuirasse la foi et la charité, et pour casque l’espérance du salut."
+    },
+    {
+      "id": "1th.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dieu en effet ne nous a pas destinés à la colère, mais à l’acquisition du salut par notre Seigneur Jésus-Christ,"
+    },
+    {
+      "id": "1th.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "qui est mort pour nous, afin que, soit que nous veillions[fn:1], soit que nous dormions, nous vivions avec lui.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Veillions… dormions</em> (non plus dans le sens moral, comme vers. 6) : images de la vie et de la mort. Sens : soit que nous soyons encore en vie, soit que la mort nous ait déjà frappés, le jour où Jésus reviendra."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. v, 12-22. Diverses recommandations : Devoirs envers ceux qui dirigent leur Église (12-13), devoirs envers leurs frères et envers Dieu (14-22)."
+    },
+    {
+      "id": "1th.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "C’est pourquoi consolez-vous mutuellement et édifiez-vous les uns les autres, comme déjà vous le faites."
+    },
+    {
+      "id": "1th.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Nous vous prions aussi, frères, d’avoir de la considération pour ceux qui travaillent parmi vous, qui vous gouvernent dans le Seigneur et qui vous donnent des avis."
+    },
+    {
+      "id": "1th.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ayez pour eux une charité plus abondante, à cause de leur œuvre. Vivez en paix entre vous[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Entre vous</em>. Vulg., avec eux."
+        }
+      ]
+    },
+    {
+      "id": "1th.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Nous vous en prions, frères, reprenez ceux qui troublent l’ordre, consolez les pusillanimes, soutenez les faibles, usez de patience envers tous."
+    },
+    {
+      "id": "1th.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Prenez garde à ce que nul ne rende à un autre le mal pour le mal ; mais toujours cherchez ce qui est bien, les uns pour les autres et pour tous."
+    },
+    {
+      "id": "1th.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Soyez toujours joyeux."
+    },
+    {
+      "id": "1th.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Priez sans cesse."
+    },
+    {
+      "id": "1th.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "En toutes choses rendez grâces : car c’est la volonté de Dieu dans le Christ Jésus à l’égard de vous tous."
+    },
+    {
+      "id": "1th.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "N’éteignez pas l’Esprit[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>N’éteignez pas l’Esprit-Saint</em>, n’empêchez pas ses manifestations extérieures (dons de langue, de prophétie, etc.)."
+        }
+      ]
+    },
+    {
+      "id": "1th.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ne méprisez pas les prophéties ;"
+    },
+    {
+      "id": "1th.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "mais éprouvez tout, et retenez ce qui est bon ;"
+    },
+    {
+      "type": "heading",
+      "text": "ÉPILOGUE."
+    },
+    {
+      "type": "heading",
+      "text": "Chap. v, 23-28. — Vœux et salutations."
+    },
+    {
+      "id": "1th.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "abstenez-vous de toute apparence de mal."
+    },
+    {
+      "id": "1th.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Que le Dieu de paix lui-même vous sanctifie tout entiers, et que tout ce qui est en vous, l’esprit[fn:1], l’âme et le corps, se conserve sans reproche jusqu’au jour de l’avènement de notre Seigneur Jésus-Christ !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>Tout entiers</em>, Vulg., en tout. L’esprit (le πνεῦμα), c’est la partie supérieure de l’âme, siège de la raison et de la liberté, et aussi de la vie divine et de la grâce ; l’âme (la ψυχὴ, c’est la partie inférieure, principe de la vie physique, siège des phénomènes sensibles."
+        }
+      ]
+    },
+    {
+      "id": "1th.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Celui qui vous appelle est fidèle, et c’est lui qui fera encore cela."
+    },
+    {
+      "id": "1th.5.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Frères, priez pour nous."
+    },
+    {
+      "id": "1th.5.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Saluez tous les frères par un saint baiser."
+    },
+    {
+      "id": "1th.5.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Je vous en conjure par le Seigneur, que cette lettre soit lue à tous les [saints] frères."
+    },
+    {
+      "id": "1th.5.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Que la grâce de notre Seigneur Jésus-Christ soit avec vous ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "28. Quelques manuscrits et la Vulg. ajoutent, <em>amen</em>."
+        }
+      ]
+    }
+  ]
+}

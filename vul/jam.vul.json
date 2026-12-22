@@ -1,0 +1,685 @@
+{
+  "docId": "jam",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "jam.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "jam.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Jacobus, Dei et Domini nostri Jesu Christi servus, duodecim tribubus, quae sunt in dispersione, salutem."
+    },
+    {
+      "id": "jam.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Omne gaudium existimate fratres mei, cum in tentationes varias incideritis:"
+    },
+    {
+      "id": "jam.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "scientes quod probatio fidei vestrae patientiam operatur."
+    },
+    {
+      "id": "jam.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Patientia autem opus perfectum habet: ut sitis perfecti et integri in nullo deficientes."
+    },
+    {
+      "id": "jam.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Si quis autem vestrum indiget sapientia, postulet a Deo, qui dat omnibus affluenter, et non improperat: et dabitur ei."
+    },
+    {
+      "id": "jam.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Postulet autem in fide nihil haesitans: qui enim haesitat, similis est fluctui maris, qui a vento movetur et circumfertur:"
+    },
+    {
+      "id": "jam.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "non ergo aestimet homo ille quod accipiat aliquid a Domino."
+    },
+    {
+      "id": "jam.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Vir duplex animo inconstans est in omnibus viis suis."
+    },
+    {
+      "id": "jam.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Glorietur autem frater humilis in exaltatione sua:"
+    },
+    {
+      "id": "jam.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "dives autem in humilitate sua, quoniam sicut flos foeni transibit;"
+    },
+    {
+      "id": "jam.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "exortus est enim sol cum ardore, et arefecit foenum, et flos ejus decidit, et decor vultus ejus deperiit: ita et dives in itineribus suis marcescet."
+    },
+    {
+      "id": "jam.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Beatus vir qui suffert tentationem: quoniam cum probatus fuerit, accipiet coronam vitae, quam repromisit Deus diligentibus se."
+    },
+    {
+      "id": "jam.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Nemo cum tentatur, dicat quoniam a Deo tentatur: Deus enim intentator malorum est: ipse autem neminem tentat."
+    },
+    {
+      "id": "jam.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Unusquisque vero tentatur a concupiscentia sua abstractus, et illectus."
+    },
+    {
+      "id": "jam.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Deinde concupiscentia cum conceperit, parit peccatum: peccatum vero cum consummatum fuerit, generat mortem."
+    },
+    {
+      "id": "jam.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Nolite itaque errare, fratres mei dilectissimi."
+    },
+    {
+      "id": "jam.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Omne datum optimum, et omne donum perfectum desursum est, descendens a Patre luminum, apud quem non est transmutatio, nec vicissitudinis obumbratio."
+    },
+    {
+      "id": "jam.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Voluntarie enim genuit nos verbo veritatis, ut simus initium aliquod creaturae ejus."
+    },
+    {
+      "id": "jam.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Scitis, fratres mei dilectissimi. Sit autem omnis homo velox ad audiendum: tardus autem ad loquendum, et tardus ad iram."
+    },
+    {
+      "id": "jam.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ira enim viri justitiam Dei non operatur."
+    },
+    {
+      "id": "jam.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Propter quod abjicientes omnem immunditiam, et abundantiam malitiae, in mansuetudine suscipite insitum verbum, quod potest salvare animas vestras."
+    },
+    {
+      "id": "jam.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Estote autem factores verbi, et non auditores tantum: fallentes vosmetipsos."
+    },
+    {
+      "id": "jam.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quia si quis auditor est verbi, et non factor, hic comparabitur viro consideranti vultum nativitatis suae in speculo:"
+    },
+    {
+      "id": "jam.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "consideravit enim se, et abiit, et statim oblitus est qualis fuerit."
+    },
+    {
+      "id": "jam.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Qui autem perspexerit in legem perfectam libertatis, et permanserit in ea, non auditor obliviosus factus, sed factor operis: hic beatus in facto suo erit."
+    },
+    {
+      "id": "jam.1.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Si quis autem putat se religiosum esse, non refrenans linguam suam, sed seducens cor suum, hujus vana est religio."
+    },
+    {
+      "id": "jam.1.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Religio munda et immaculata apud Deum et Patrem, haec est: visitare pupillos et viduas in tribulatione eorum, et immaculatum se custodire ab hoc saeculo."
+    },
+    {
+      "id": "jam.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "jam.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Fratres mei, nolite in personarum acceptione habere fidem Domini nostri Jesu Christi gloriae."
+    },
+    {
+      "id": "jam.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Etenim si introierit in conventum vestrum vir aureum annulum habens in veste candida, introierit autem et pauper in sordido habitu,"
+    },
+    {
+      "id": "jam.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et intendatis in eum qui indutus est veste praeclara, et dixeritis ei: Tu sede hic bene: pauperi autem dicatis: Tu sta illic; aut sede sub scabello pedum meorum:"
+    },
+    {
+      "id": "jam.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "nonne judicatis apud vosmetipsos, et facti estis judices cogitationum iniquarum?"
+    },
+    {
+      "id": "jam.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Audite, fratres mei dilectissimi: nonne Deus elegit pauperes in hoc mundo, divites in fide, et haeredes regni, quod repromisit Deus diligentibus se?"
+    },
+    {
+      "id": "jam.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "vos autem exhonorastis pauperem. Nonne divites per potentiam opprimunt vos, et ipsi trahunt vos ad judicia?"
+    },
+    {
+      "id": "jam.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "nonne ipsi blasphemant bonum nomen, quod invocatum est super vos?"
+    },
+    {
+      "id": "jam.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Si tamen legem perficitis regalem secundum Scripturas: Diliges proximum tuum sicut teipsum: bene facitis:"
+    },
+    {
+      "id": "jam.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "si autem personas accipitis, peccatum operamini, redarguti a lege quasi transgressores."
+    },
+    {
+      "id": "jam.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quicumque autem totam legem servaverit, offendat autem in uno, factus est omnium reus."
+    },
+    {
+      "id": "jam.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Qui enim dixit: Non moechaberis, dixit et: Non occides. Quod si non moechaberis, occides autem, factus es transgressor legis."
+    },
+    {
+      "id": "jam.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Sic loquimini, et sic facite sicut per legem libertatis incipientes judicari."
+    },
+    {
+      "id": "jam.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Judicium enim sine misericordia illi qui non fecit misericordiam: superexaltat autem misericordia judicium."
+    },
+    {
+      "id": "jam.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Quid proderit, fratres mei, si fidem quis dicat se habere, opera autem non habeat? numquid poterit fides salvare eum?"
+    },
+    {
+      "id": "jam.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Si autem frater et soror nudi sint, et indigeant victu quotidiano,"
+    },
+    {
+      "id": "jam.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "dicat autem aliquis ex vobis illis: Ite in pace, calefacimini et saturamini: non dederitis autem eis quae necessaria sunt corpori, quid proderit?"
+    },
+    {
+      "id": "jam.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Sic et fides, si non habeat opera, mortua est in semetipsa."
+    },
+    {
+      "id": "jam.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sed dicet quis: Tu fidem habes, et ego opera habeo: ostende mihi fidem tuam sine operibus: et ego ostendam tibi ex operibus fidem meam."
+    },
+    {
+      "id": "jam.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Tu credis quoniam unus est Deus: bene facis: et daemones credunt, et contremiscunt."
+    },
+    {
+      "id": "jam.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Vis autem scire, o homo inanis, quoniam fides sine operibus mortua est?"
+    },
+    {
+      "id": "jam.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Abraham pater noster nonne ex operibus justificatus est, offerens Isaac filium suum super altare?"
+    },
+    {
+      "id": "jam.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Vides quoniam fides cooperabatur operibus illius: et ex operibus fides consummata est?"
+    },
+    {
+      "id": "jam.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et suppleta est Scriptura, dicens: Credidit Abraham Deo, et reputatum est illi ad justitiam, et amicus Dei appellatus est."
+    },
+    {
+      "id": "jam.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Videtis quoniam ex operibus justificatur homo, et non ex fide tantum?"
+    },
+    {
+      "id": "jam.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Similiter et Rahab meretrix, nonne ex operibus justificata est, suscipiens nuntios, et alia via ejiciens?"
+    },
+    {
+      "id": "jam.2.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Sicut enim corpus sine spiritu mortuum est, ita et fides sine operibus mortua est."
+    },
+    {
+      "id": "jam.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "jam.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Nolite plures magistri fieri fratres mei, scientes quoniam majus judicium sumitis."
+    },
+    {
+      "id": "jam.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "In multis enim offendimus omnes. Si quis in verbo non offendit, hic perfectus est vir: potest etiam freno circumducere totum corpus."
+    },
+    {
+      "id": "jam.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si autem equis frena in ora mittimus ad consentiendum nobis, et omne corpus illorum circumferimus."
+    },
+    {
+      "id": "jam.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ecce et naves, cum magnae sint, et a ventis validis minentur, circumferuntur a modico gubernaculo ubi impetus dirigentis voluerit."
+    },
+    {
+      "id": "jam.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ita et lingua modicum quidem membrum est, et magna exaltat. Ecce quantus ignis quam magnam silvam incendit!"
+    },
+    {
+      "id": "jam.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et lingua ignis est, universitas iniquitatis. Lingua constituitur in membris nostris, quae maculat totum corpus, et inflammat rotam nativitatis nostrae inflammata a gehenna."
+    },
+    {
+      "id": "jam.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Omnis enim natura bestiarum, et volucrum, et serpentium, et ceterorum domantur, et domita sunt a natura humana:"
+    },
+    {
+      "id": "jam.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "linguam autem nullus hominum domare potest: inquietum malum, plena veneno mortifero."
+    },
+    {
+      "id": "jam.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "In ipsa benedicimus Deum et Patrem: et in ipsa maledicimus homines, qui ad similitudinem Dei facti sunt."
+    },
+    {
+      "id": "jam.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ex ipso ore procedit benedictio et maledictio. Non oportet, fratres mei, haec ita fieri."
+    },
+    {
+      "id": "jam.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Numquid fons de eodem foramine emanat dulcem et amaram aquam?"
+    },
+    {
+      "id": "jam.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Numquid potest, fratres mei, ficus uvas facere, aut vitis ficus? Sic neque salsa dulcem potest facere aquam."
+    },
+    {
+      "id": "jam.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quis sapiens et disciplinatus inter vos? Ostendat ex bona conversatione operationem suam in mansuetudine sapientiae."
+    },
+    {
+      "id": "jam.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Quod si zelum amarum habetis, et contentiones sint in cordibus vestris: nolite gloriari, et mendaces esse adversus veritatem:"
+    },
+    {
+      "id": "jam.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "non est enim ista sapientia desursum descendens: sed terrena, animalis, diabolica."
+    },
+    {
+      "id": "jam.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ubi enim zelus et contentio, ibi inconstantia et omne opus pravum."
+    },
+    {
+      "id": "jam.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Quae autem desursum est sapientia, primum quidem pudica est, deinde pacifica, modesta, suadibilis, bonis consentiens, plena misericordia et fructibus bonis, non judicans, sine simulatione."
+    },
+    {
+      "id": "jam.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Fructus autem justitiae, in pace seminatur, facientibus pacem."
+    },
+    {
+      "id": "jam.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "jam.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Unde bella et lites in vobis? nonne hinc: ex concupiscentiis vestris, quae militant in membris vestris?"
+    },
+    {
+      "id": "jam.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "concupiscitis, et non habetis: occiditis, et zelatis: et non potestis adipisci: litigatis, et belligeratis, et non habetis, propter quod non postulatis."
+    },
+    {
+      "id": "jam.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Petitis, et non accipitis: eo quod male petatis: ut in concupiscentiis vestris insumatis."
+    },
+    {
+      "id": "jam.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Adulteri, nescitis quia amicitia hujus mundi inimica est Dei? quicumque ergo voluerit amicus esse saeculi hujus, inimicus Dei constituitur."
+    },
+    {
+      "id": "jam.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "An putatis quia inaniter Scriptura dicat: Ad invidiam concupiscit spiritus qui habitat in vobis?"
+    },
+    {
+      "id": "jam.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "majorem autem dat gratiam. Propter quod dicit: Deus superbis resistit, humilibus autem dat gratiam."
+    },
+    {
+      "id": "jam.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Subditi ergo estote Deo, resistite autem diabolo, et fugiet a vobis."
+    },
+    {
+      "id": "jam.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Appropinquate Deo, et appropinquabit vobis. Emundate manus, peccatores: et purificate corda, duplices animo."
+    },
+    {
+      "id": "jam.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Miseri estote, et lugete, et plorate: risus vester in luctum convertatur, et gaudium in moerorem."
+    },
+    {
+      "id": "jam.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Humiliamini in conspectu Domini, et exaltabit vos."
+    },
+    {
+      "id": "jam.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Nolite detrahere alterutrum fratres. Qui detrahit fratri, aut qui judicat fratrem suum, detrahit legi, et judicat legem. Si autem judicas legem, non es factor legis, sed judex."
+    },
+    {
+      "id": "jam.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Unus est legislator et judex, qui potest perdere et liberare."
+    },
+    {
+      "id": "jam.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tu autem quis es, qui judicas proximum? Ecce nunc qui dicitis: Hodie, aut crastino ibimus in illam civitatem, et faciemus ibi quidem annum, et mercabimur, et lucrum faciemus:"
+    },
+    {
+      "id": "jam.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "qui ignoratis quid erit in crastino."
+    },
+    {
+      "id": "jam.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Quae est enim vita vestra? vapor est ad modicum parens, et deinceps exterminabitur; pro eo ut dicatis: Si Dominus voluerit. Et: Si vixerimus, faciemus hoc, aut illud."
+    },
+    {
+      "id": "jam.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Nunc autem exsultatis in superbiis vestris. Omnis exsultatio talis, maligna est."
+    },
+    {
+      "id": "jam.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Scienti igitur bonum facere, et non facienti, peccatum est illi."
+    },
+    {
+      "id": "jam.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "jam.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Agite nunc divites, plorate ululantes in miseriis vestris, quae advenient vobis."
+    },
+    {
+      "id": "jam.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Divitiae vestrae putrefactae sunt, et vestimenta vestra a tineis comesta sunt."
+    },
+    {
+      "id": "jam.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Aurum et argentum vestrum aeruginavit: et aerugo eorum in testimonium vobis erit, et manducabit carnes vestras sicut ignis. Thesaurizastis vobis iram in novissimis diebus."
+    },
+    {
+      "id": "jam.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ecce merces operariorum, qui messuerunt regiones vestras, quae fraudata est a vobis, clamat: et clamor eorum in aures Domini sabbaoth introivit."
+    },
+    {
+      "id": "jam.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Epulati estis super terram, et in luxuriis enutristis corda vestra in die occisionis."
+    },
+    {
+      "id": "jam.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Addixistis, et occidistis justum, et non restitit vobis."
+    },
+    {
+      "id": "jam.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Patientes igitur estote, fratres, usque ad adventum Domini. Ecce agricola exspectat pretiosum fructum terrae, patienter ferens donec accipiat temporaneum et serotinum."
+    },
+    {
+      "id": "jam.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Patientes igitur estote et vos, et confirmate corda vestra: quoniam adventus Domini appropinquavit."
+    },
+    {
+      "id": "jam.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Nolite ingemiscere, fratres, in alterutrum, ut non judicemini. Ecce judex ante januam assistit."
+    },
+    {
+      "id": "jam.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Exemplum accipite, fratres, exitus mali, laboris, et patientiae, prophetas qui locuti sunt in nomine Domini."
+    },
+    {
+      "id": "jam.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ecce beatificamus eos qui sustinuerunt. Sufferentiam Job audistis, et finem Domini vidistis, quoniam misericors Dominus est, et miserator."
+    },
+    {
+      "id": "jam.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ante omnia autem, fratres mei, nolite jurare, neque per caelum, neque per terram, neque aliud quodcumque juramentum. Sit autem sermo vester: Est, est: Non, non: ut non sub judicio decidatis."
+    },
+    {
+      "id": "jam.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tristatur aliquis vestrum? oret. Aequo animo est? psallat."
+    },
+    {
+      "id": "jam.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Infirmatur quis in vobis? inducat presbyteros ecclesiae, et orent super eum, ungentes eum oleo in nomine Domini:"
+    },
+    {
+      "id": "jam.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et oratio fidei salvabit infirmum, et alleviabit eum Dominus: et si in peccatis sit, remittentur ei."
+    },
+    {
+      "id": "jam.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Confitemini ergo alterutrum peccata vestra, et orate pro invicem ut salvemini: multum enim valet deprecatio justi assidua."
+    },
+    {
+      "id": "jam.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Elias homo erat similis nobis passibilis: et oratione oravit ut non plueret super terram, et non pluit annos tres, et menses sex."
+    },
+    {
+      "id": "jam.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et rursum oravit: et caelum dedit pluviam, et terra dedit fructum suum."
+    },
+    {
+      "id": "jam.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Fratres mei, si quis ex vobis erraverit a veritate, et converterit quis eum:"
+    },
+    {
+      "id": "jam.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "scire debet quoniam qui converti fecerit peccatorem ab errore viae suae, salvabit animam ejus a morte, et operiet multitudinem peccatorum."
+    }
+  ]
+}

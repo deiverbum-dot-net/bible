@@ -1,0 +1,409 @@
+{
+  "docId": "hag",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "hag.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "I. 1. Chap, i, 1-15 : Premier discours : exhortation a reprendre les travaux du temple. — Date et occasion du discours (i, 1-3). Le discours : les délais dans la construction du Temple expliquent les maux qui ont atteint le peuple (i, 4-11). Résultats obtenus : reprise des travaux (i, 12-15)."
+    },
+    {
+      "id": "hag.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "La deuxième année du roi Darius, au sixième mois, le premier jour du mois, la parole de Yahweh fut adressée, par l’intermédiaire d’Aggée, le prophète, à Zorobabel, fils de Salathiel, gouverneur de Juda, et à Jésus, fils de Josédec, le grand prêtre[fn:1], en ces termes :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 1. <em>Darius</em>, 521 à 486 av. J.-C. — <em>Au sixième mois</em> de l’année juive, nommé ’élul (août-sept.). — <em>Zorobabel</em>, de la race royale de David, nommé pachah, c.-à-d. préfet ou gouverneur de Juda par le roi de Babylone. — <em>Jésus</em>, en hébr. Jehoschua, fils de Josédec, était le chef religieux de la petite colonie juive, comme Zorobabel en était le chef politique."
+        }
+      ]
+    },
+    {
+      "id": "hag.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ainsi parle Yahweh des armées : Ce peuple dit : « Le temps n’est pas venu[fn:1], le temps pour la maison de Yahweh d’être rebâtie. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. Le temps n’est pas venu, trop d’obstacles s’y opposent."
+        }
+      ]
+    },
+    {
+      "id": "hag.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et la parole de Yahweh se fit entendre par l’intermédiaire d’Aggée, le prophète, en ces termes :"
+    },
+    {
+      "id": "hag.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Est-il temps pour vous autres\nd’habiter vos maisons lambrissées,\nquand cette maison-là est en ruines ?"
+    },
+    {
+      "id": "hag.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et maintenant ainsi parle Yahweh des armées :\nConsidérez attentivement[fn:1] vos voies.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Considérez attentivement</em> ; m. à m., appliquez votre cœur."
+        }
+      ]
+    },
+    {
+      "id": "hag.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Vous avez semé beaucoup et recueilli peu[fn:1] ;\nvous mangez, mais non jusqu’à être rassasiés ;\nvous buvez, mais non jusqu’à votre soûl ;\nvous êtes vêtus, mais non jusqu’à être réchauffés ;\net le salarié gagne son salaire pour une bourse trouée.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Recueilli peu</em>. Au sixième mois, la récolte était faite, et l’on avait pu constater son insuffisance. — <em>Le salarié</em>… Locution proverbiale signifiant : Vous avez travaillé en vain, vous avez perdu votre peine."
+        }
+      ]
+    },
+    {
+      "id": "hag.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ainsi parle Yahweh des armées :\nConsidérez attentivement vos voies."
+    },
+    {
+      "id": "hag.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Allez à la montagne, apportez du bois,\net bâtissez la maison ;\nj’en aurai plaisir et gloire, dit Yahweh."
+    },
+    {
+      "id": "hag.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Vous comptiez sur beaucoup, et voici que cela se réduit à peu ;\nvous aviez rentré vos récoltes, et j’ai soufflé dessus.\nÀ cause de quoi – oracle de Yahweh des armées ?\nÀ cause de ma maison qui est en ruines,\ntandis que vous vous empressez chacun pour votre maison."
+    },
+    {
+      "id": "hag.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "C’est pourquoi les cieux vous ont retenu la rosée[fn:1],\net la terre a retenu ses fruits.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>C’est pourquoi les cieux vous ont retenu la rosée</em> ; m. à m., c’est pourquoi sur vous les cieux se sont contenus sans rosée."
+        }
+      ]
+    },
+    {
+      "id": "hag.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "J’ai appelé la sécheresse sur la terre et sur les montagnes,\nsur le blé, sur le vin nouveau, sur l’huile,\net sur ce que peut produire le sol,\net sur l’homme et sur les bêtes, et sur tout le travail des mains."
+    },
+    {
+      "id": "hag.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Alors Zorobabel, fils de Salathiel, et Jésus, fils de Josédec, le grand prêtre, et tout le reste du peuple, écoutèrent la voix de Yahweh, leur Dieu, et les paroles d’Aggée, le prophète, selon la mission qu’il avait reçue de Yahweh, leur Dieu ; et le peuple craignit devant Yahweh."
+    },
+    {
+      "id": "hag.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et Aggée, envoyé de Yahweh, sur l’ordre de Yahweh, parla au peuple en ces termes : « Je suis avec vous, — oracle de Yahweh. »"
+    },
+    {
+      "id": "hag.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et Yahweh réveilla l’esprit de Zorobabel, fils de Salathiel, gouverneur de Juda, l’esprit de Jésus, fils de Josédec, le grand prêtre, et l’esprit de tout le reste du peuple ; et ils vinrent et travaillèrent à la maison de Yahweh des armées, leur Dieu,"
+    },
+    {
+      "id": "hag.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "le vingt-quatrième jour du sixième mois, la deuxième année du roi Darius.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. constitue dans la Vulg. le vers. 1 du chap. ii. De la sorte la Vulg. est, dans tout le chap. ii, en avant d’un vers, sur l’hébreu."
+        }
+      ]
+    },
+    {
+      "id": "hag.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii, 1-9 : Deuxième discours : la gloire du nouveau temple. Date — (ii, 1). Humbles apparences (ii, 2, 3). Courage à tous (ii, 4, 5) ! La gloire du nouveau temple sera plus grande que celle de l'ancien (ii, 6-9)."
+    },
+    {
+      "id": "hag.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Au septième mois le vingt et un du mois[fn:1], la parole de Yahweh se fit entendre par l’intermédiaire d’Aggée, le prophète, en ces termes :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. Le 21 du septième mois (<em>tischri</em> ; avant l’exil, ’étanîm) était le septième et dernier jour de la fête des Tabernacles (<a class=\"xr\" href=\"/bible/lev-23-34\">Lév. xxiii, 34 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Parle donc à Zorobabel, fils de Salathiel, gouverneur de Juda, à Jésus, fils de Josédec, le grand prêtre, et au reste du peuple, en ces termes :"
+    },
+    {
+      "id": "hag.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quel est parmi vous le survivant\nqui a vu cette maison dans sa gloire première,\net en quel état la voyez-vous maintenant ?\nNe paraît-elle pas à vos yeux comme rien ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Dans l’état actuel des choses, il était impossible de donner au nouveau temple la magnificence du premier. De là sans doute le sentiment de tristesse et de découragement qui s’était répandu dans une grande partie de la communauté : comp. <a class=\"xr\" href=\"/bible/ezr-3-10\">I Esdr. iii, 10 sv.</a> Pour le dissiper, Dieu donne au peuple l’assurance que lui-même saura revêtir le nouveau sanctuaire d’une splendeur supérieure à celle de l’ancien. — <em>Le survivant</em> etc. ; il pouvait encore en rester, mais en fort petit nombre, le premier temple ayant été détruit l’an 588, plus de soixante-sept ans auparavant."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et maintenant, courage Zorobabel ! — oracle de Yahweh.\nCourage, Jésus fils de Josédec, grand prêtre !\nCourage, tout le peuple du pays, — oracle de Yahweh, — et agissez !\nCar je suis avec vous, — oracle de Yahweh des armées."
+    },
+    {
+      "id": "hag.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Il y a l’engagement[fn:1] que j’ai pris avec vous,\nquand vous êtes sortis d’Égypte ;\net mon Esprit demeure au milieu de vous : ne craignez rien !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>L’engagement</em> de faire de vous mon peuple : particulier (<a class=\"xr\" href=\"/bible/exo-19-5\">Exod. xix, 5 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car ainsi parle Yahweh des armées :\nUne fois encore[fn:1], et ce sera dans peu,\nj’ébranlerai les cieux et la terre,\nla mer et le continent.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Une fois encore j’ébranlerai</em> : allusion à l’ébranlement qui eut lieu sur le Sinaï."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "J’ébranlerai toutes les nations,\net les trésors[fn:1] de toutes les nations viendront ;\net je remplirai de gloire cette maison,\ndit Yahweh des armées.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Les trésors</em> (hébr. chémdàh), etc. ; les Gentils, à mesure qu’ils se convertiront, consacreront leurs richesses au vrai Dieu. Les LXX : τὰ ἐκλεκτὰ τῶν ἐθνῶν, ce que les Pères grecs entendent des païens dont les meilleurs viendront, se convertiront à Yahweh (S. Cyr. d’Alex.). Vulg. : le Désiré des nations, le Messie, viendra, entrera dans ce temple."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "À moi l’argent, à moi l’or,\n— oracle de Yahweh des armées."
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. ii, 10-19. Troisième discours : causes des calamités récentes, promesse de bénédiction. — Le peuple impur (ii, 10-14) ; rien ne lui réussit (ii, 15-17). Les travaux du temple amèneront un changement (ii, 18, 19)."
+    },
+    {
+      "id": "hag.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Grande sera la gloire de cette maison,\nla dernière[fn:1] plus que la première ;\net en ce lieu je mettrai la paix,\n— oracle de Yahweh des armées.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. La <em>dernière</em> gloire sera plus grande que la première : c’est ainsi que traduisent les LXX."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Le vingt-quatrième jour du neuvième mois[fn:1], la deuxième année de Darius, la parole de Yahweh se fit entendre par l’intermédiaire d’Aggée, le prophète, en ces termes :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Du neuvième mois</em>, nommé Casleu (novembre-décembre)."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ainsi parle Yahweh des armées : Demande aux prêtres une décision en ces termes :"
+    },
+    {
+      "id": "hag.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Voici qu’un homme porte dans le pan de son vêtement de la viande consacrée ; il touche de ce pan du pain, un mets bouilli, du vin, de l’huile, ou tout autre aliment : sera-ce consacré ? Les prêtres répondirent et dirent : Non[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Non</em> : comp. <a class=\"xr\" href=\"/bible/lev-6-20\">Lév. vi, 20 sv.</a> Un fruit sain ne peut assainir les fruits gâtés qui l’entourent."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "– Et Aggée dit : si un homme souillé par le contact d’un mort[fn:1] touche à toutes ces choses, seront-elles souillées ? Les prêtres répondirent et dirent : elles seront souillées.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Le contact d’un mort</em> entraînait une souillure légale des plus graves (<a class=\"xr\" href=\"/bible/lev-22-4\">Lév. xxii, 4</a> ; <a class=\"xr\" href=\"/bible/num-19-22\">Nombr. xix, 22 sv.</a>). — <em>Elles seront souillées</em> : un fruit gâté corrompt tous ceux qui sont en contact avec lui."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "– Alors Aggée, reprenant la parole, dit : Tel est ce peuple,\ntelle est cette nation devant moi[fn:1], – oracle de Yahweh ;\ntelles sont toutes les œuvres de leurs mains :\nce qu’ils offrent là est souillé.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. Application. Le peuple est semblable à l’homme devenu impur par l’attouchement d’un cadavre ; tout ce qu’il fait est souillé."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et maintenant, portez votre attention de ce jour-ci en arrière,\navant qu’on n’eut encore mis pierre sur pierre,\nau temple de Yahweh.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. Ce vers. nous reporte avant le premier discours d’Aggée. — <em>En arrière</em> ; litt., et plus haut."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Alors[fn:1], quand on venait à un tas de vingt mesures,\nil n’y en avait que dix ;\nquand on venait au pressoir pour y puiser cinquante mesures,\nil n’y en avait que vingt.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Alors</em> etc. ; m. à m., depuis qu’il leur arrive que, venant etc."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Je vous ai frappés par la rouille, la nielle et la grêle,\nj’ai frappé tout le travail de vos mains ;\net vous n’êtes pas revenus à moi, – oracle de Yahweh."
+    },
+    {
+      "id": "hag.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Portez donc votre attention de ce jour-ci en arrière ;\ndepuis le vingt-quatrième jour du neuvième mois\njusqu’à partir du jour où a été fondé le temple de Yahweh,\nportez votre attention !"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. ii, 20-23 : Quatrième discours : Protection divine assurée a Zorobabel."
+    },
+    {
+      "id": "hag.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "La semence était-elle encore dans le grenier ?\nMême la vigne, le figuier,\nle grenadier et l’olivier n’ont rien produit :\nmais à partir de ce jour, je bénirai."
+    },
+    {
+      "id": "hag.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "La parole de Yahweh fut adressée une seconde fois à Aggée le vingt-quatrième jour du mois en ces termes :"
+    },
+    {
+      "id": "hag.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Parle ainsi à Zorobabel, gouverneur de Juda : J’ébranlerai les cieux et la terre ;"
+    },
+    {
+      "id": "hag.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "je renverserai le trône[fn:1] des royaumes,\nje détruirai la puissance des royaumes des nations ;\nje renverserai les chars et ceux qui les montent ;\nles chevaux avec leurs cavaliers tomberont,\npar l’épée les uns des autres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "22. <em>Le trône</em>, au singulier ; tous les royaumes de la terre sont conçus comme une seule et unique puissance, hostile au règne de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "hag.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "En ce jour-là, – oracle de Yahweh des armées,\nje te prendrai, Zorobabel, fils de Salathiel,\nmon serviteur, – oracle de Yahweh,\net je ferai de toi comme un cachet[fn:1] ;\ncar je t’ai élu, – oracle de Yahweh des armées.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>Comme un cachet</em> : le cachet ou sceau a une grande importance chez les Orientaux : il atteste le droit du possesseur et certifie ses volontés. Dieu aura soin de Zorobabel comme d’une chose de grand prix ; il en fera l’instrument de ses volontés, l’agent fidèle de ses décrets envers son peuple et envers le monde entier, il s’appropriera comme son œuvre privilégiée l’œuvre de son serviteur."
+        }
+      ]
+    }
+  ]
+}

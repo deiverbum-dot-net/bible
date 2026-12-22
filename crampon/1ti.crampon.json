@@ -1,0 +1,959 @@
+{
+  "docId": "1ti",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "1ti.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "ADRESSE ET SALUTATION. [I, 1 — 2.]"
+    },
+    {
+      "id": "1ti.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paul, apôtre de Jésus-Christ, selon l’ordre de Dieu notre Sauveur et du Christ Jésus notre espérance,"
+    },
+    {
+      "type": "heading",
+      "text": "I. — OBLIGATIONS QUI SE RAPPORTENT À L’ÉGLISE EN GÉNÉRAL."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i. — Avis relatifs à la prédication de la vraie doctrine. Les fausses doctrines et l’Évangile de grâce (3-11). La grâce de l’Évangile rendue manifeste dans la conversion de l’Apôtre (12-17). Conserver intacte la vraie doctrine de la foi (18-30)."
+    },
+    {
+      "id": "1ti.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "à Timothée, mon véritable fils en la foi : grâce, miséricorde et paix de la part de Dieu le Père et du Christ Jésus notre Seigneur !"
+    },
+    {
+      "id": "1ti.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Je te rappelle l’exhortation que je te fis en partant pour la Macédoine, de rester à Éphèse, afin d’enjoindre à certaines gens de ne pas enseigner d’autres doctrines,"
+    },
+    {
+      "id": "1ti.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "et de ne pas s’attacher à des fables et à des généalogies sans fin, plus propres à exciter des disputes qu’à avancer l’œuvre de Dieu, qui repose sur la foi.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 4. <em>Fables</em>. consistant en des généalogies d’êtres intermédiaires imaginés entre Dieu et le monde, déjà connus de Philon sous le nom de puissances divines, et appelés Eons par les gnostiques du IIe siècle. Comp. <a class=\"xr\" href=\"/bible/1ti-4-7\">iv, 7</a> ; <a class=\"xr\" href=\"/bible/tit-1-14\">Tite i, 14</a>. — <em>L’œuvre de Dieu</em> pour le salut des hommes en J.-C. Vulgate (d’après une autre leçon). L’édifice de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "1ti.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Le but de cette recommandation, c’est une charité venant d’un cœur pur, d’une bonne conscience et d’une foi sincère."
+    },
+    {
+      "id": "1ti.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quelques-uns, ayant perdu de vue ces choses, se sont égarés dans un vain bavardage ;"
+    },
+    {
+      "id": "1ti.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "ils ont la prétention d’être des docteurs de la Loi ; et ils ne comprennent ni ce qu’ils disent, ni ce qu’ils affirment."
+    },
+    {
+      "id": "1ti.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Nous savons que la Loi est bonne, pourvu qu’on en fasse un usage légitime,"
+    },
+    {
+      "id": "1ti.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et qu’on retienne bien qu’elle n’est pas faite pour le juste, mais pour les méchants et les rebelles, pour les impies et les pécheurs, pour les irréligieux[fn:1] et les profanes, pour ceux qui maltraitent leur père et leur mère, pour les meurtriers,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Irréligieux</em> (Vulg. scélérats) et profanes, vivant en dehors de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "1ti.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "les impudiques, les infâmes, les voleurs d’hommes,[fn:1] les menteurs, les parjures, et pour quiconque commet tout autre crime contraire à la saine doctrine. —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Voleurs d’hommes</em>, ordinairement d’enfants, pour les vendre comme esclaves. Comp. <a class=\"xr\" href=\"/bible/exo-21-16\">Exod. xxi, 16</a> ; <a class=\"xr\" href=\"/bible/deu-24-7\">Deut. xxiv, 7</a>. La loi romaine (Flavia) condamnait ces criminels au supplice des verges : d’où leur nom latin plagiarii."
+        }
+      ]
+    },
+    {
+      "id": "1ti.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ainsi l’enseigne l’Évangile de la gloire du Dieu bienheureux, Évangile qui m’a été confié."
+    },
+    {
+      "id": "1ti.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Je rends grâces à celui qui m’a fortifié, au Christ Jésus notre Seigneur, de ce qu’il m’a jugé digne de sa confiance, en m’établissant dans le ministère,"
+    },
+    {
+      "id": "1ti.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "moi qui fus autrefois un blasphémateur, un persécuteur, un insulteur. Mais j’ai obtenu miséricorde, parce que j’agissais par ignorance, n’ayant pas encore la foi ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <a class=\"xr\" href=\"/bible/act-26-9\">Act. xxvi, 9</a> ; <a class=\"xr\" href=\"/bible/phi-3-6\">Phil. iii, 6</a>."
+        }
+      ]
+    },
+    {
+      "id": "1ti.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et la grâce de notre Seigneur a surabondé avec la foi et la charité qui est dans le Christ Jésus."
+    },
+    {
+      "id": "1ti.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "C’est une parole digne de foi et qui mérite toute créance, que le Christ Jésus est venu dans le monde pour sauver les pécheurs, dont je suis le premier."
+    },
+    {
+      "id": "1ti.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mais j’ai obtenu miséricorde, précisément afin que le Christ Jésus fît voir, en moi le premier, toute sa longanimité, pour que je servisse d’exemple à ceux qui, à l’avenir, croiront en lui pour la vie éternelle."
+    },
+    {
+      "id": "1ti.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Au Roi des siècles, immortel, invisible, seul Dieu, honneur et gloire dans les siècles des siècles ! Amen ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <a class=\"xr\" href=\"/bible/rom-11-33\">Rom. xi, 33</a> ; <a class=\"xr\" href=\"/bible/eph-3-20\">Eph. iii, 20 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "1ti.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Voilà la recommandation que je t’adresse, Timothée, mon enfant, suivant les prophéties faites précédemment à ton sujet, afin que d’après elles, tu combattes le bon combat,"
+    },
+    {
+      "id": "1ti.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "en gardant la foi et une bonne conscience. Quelques-uns pour y avoir renoncé, ont fait naufrage dans la foi."
+    },
+    {
+      "id": "1ti.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "De ce nombre sont Hyménée[fn:1] et Alexandre, que j’ai livrés à Satan, afin de leur apprendre à ne point blasphémer.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Hyménée</em>, nommé <a class=\"xr\" href=\"/bible/2ti-2-17\">II Tim. ii, 17</a>. Alexandre, probablement différent de celui de <a class=\"xr\" href=\"/bible/2ti-4-14\">II Tim. iv, 14</a> ; <a class=\"xr\" href=\"/bible/act-19-33\">Act. xix, 33</a>."
+        }
+      ]
+    },
+    {
+      "id": "1ti.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii : La prière publique et le bon ordre dans les assemblées. — Faire prier pour tous les hommes (1-7). Quelle tenue doivent observer dans les réunions les hommes (8) et les femmes (9-15)."
+    },
+    {
+      "id": "1ti.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Avant tout, j’exhorte donc à faire des prières, des supplications, des intercessions, des actions de grâces pour tous les hommes,"
+    },
+    {
+      "id": "1ti.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "pour les rois et pour ceux qui sont constitués en dignité, afin que nous passions une vie paisible et tranquille, en toute piété et honnêteté."
+    },
+    {
+      "id": "1ti.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Cela[fn:1] est bon et agréable aux yeux de Dieu notre Sauveur,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 3. <em>Cela</em>, prier pour tous les hommes."
+        }
+      ]
+    },
+    {
+      "id": "1ti.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "qui veut que tous les hommes soient sauvés et parviennent à la connaissance de la vérité."
+    },
+    {
+      "id": "1ti.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Car il y a un seul Dieu ; et aussi un seul médiateur entre Dieu et les hommes, le Christ Jésus fait homme,"
+    },
+    {
+      "id": "1ti.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "qui s’est donné lui-même en rançon pour tous : c’est là un fait[fn:1] attesté en son temps,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Un fait</em>, c’est-à-dire le mystère caché de toute éternité et attesté, révélé dans toute la plénitude des temps (comp. <a class=\"xr\" href=\"/bible/1co-2-7\">I Cor. ii, 7</a> ; <a class=\"xr\" href=\"/bible/eph-3-5\">Eph. iii, 5, 6, 9</a> ; <a class=\"xr\" href=\"/bible/col-1-26\">Col. i, 26</a>), savoir le dessein éternel de Dieu de sauver par J.-C. tous les hommes, juifs et païens."
+        }
+      ]
+    },
+    {
+      "id": "1ti.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et c’est pour en témoigner, que j’ai été établi prédicateur et apôtre, — je dis la vérité, je ne mens pas, — docteur des nations dans la foi et la vérité."
+    },
+    {
+      "id": "1ti.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je veux donc que les hommes prient en tout lieu, levant au ciel des mains pures, sans colère ni agitation de pensées ;"
+    },
+    {
+      "id": "1ti.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "de même que les femmes soient en vêtements décents, se parant avec pudeur et simplicité, sans tresses, or, perles où habits somptueux ;"
+    },
+    {
+      "id": "1ti.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "mais de bonnes œuvres, comme il convient à des femmes qui font profession de servir Dieu."
+    },
+    {
+      "id": "1ti.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Que la femme reçoive l’instruction en silence, avec une entière soumission."
+    },
+    {
+      "id": "1ti.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Je ne permets pas à la femme d’enseigner, ni de prendre autorité sur l’homme ; mais elle doit se tenir dans le silence.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11-12. À l’origine de l’Église, il était permis à chacun des fidèles, pendant un office religieux, s’il s’y sentait porté par une inspiration divine, d’adresser la parole à l’assemblée et de prier à haute voix (<a class=\"xr\" href=\"/bible/1co-14-26\">I Cor. xiv, 26 sv.</a>). Les femmes réclamaient aussi ce droit (<a class=\"xr\" href=\"/bible/1co-11-1\">I Cor. xi, 1 sv.</a>) ; S. Paul le leur refuse (<a class=\"xr\" href=\"/bible/1co-14-34\">I Cor. xiv, 34 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "1ti.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car Adam a été formé le premier, Ève ensuite ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. Voy. <a class=\"xr\" href=\"/bible/gen-2-22\">Gen. ii, 22</a>, 23. et comp. <a class=\"xr\" href=\"/bible/1co-11-8\">I Cor. xi, 8</a>."
+        }
+      ]
+    },
+    {
+      "id": "1ti.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et ce n’est pas Adam qui a été séduit : c’est la femme qui, séduite, est tombée dans la transgression."
+    },
+    {
+      "id": "1ti.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Néanmoins, elle sera sauvée en devenant mère, pourvu qu’elle persévère dans la foi, dans la charité et dans la sainteté, unies à la modestie."
+    },
+    {
+      "id": "1ti.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iii. : Le ministère ecclésiastique. — Avis relatifs aux vertus que Timothée doit exiger de ses coopérateurs : les évêques (1-7) ; les diacres et les diaconesses (8-13). La grandeur incomparable de l’Église (14-16)."
+    },
+    {
+      "id": "1ti.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Cette parole est certaine : si quelqu’un aspire à un épiscopat,[fn:1] il désire une fonction excellente.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 1. <em>Un épiscopat</em>, une charge d’évêque (litt. de surveillance)."
+        }
+      ]
+    },
+    {
+      "id": "1ti.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Il faut donc que l’évêque soit irréprochable, qu’il n’ait eu qu’une seule femme, qu’il soit de sens rassis, circonspect, bien réglé dans son extérieur, hospitalier, capable d’enseigner ;"
+    },
+    {
+      "id": "1ti.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "qu’il ne soit ni adonné au vin, ni violent, mais doux, pacifique, désintéressé ;"
+    },
+    {
+      "id": "1ti.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "qu’il gouverne bien sa propre maison, et qu’il maintienne ses enfants dans la soumission, avec une parfaite honnêteté."
+    },
+    {
+      "id": "1ti.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Car si quelqu’un ne sait pas gouverner sa propre maison, comment aurait-il soin de l’Église de Dieu ?"
+    },
+    {
+      "id": "1ti.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Que ce ne soit pas un nouveau converti, de peur que, venant à s’enfler d’orgueil, il ne tombe dans la même condamnation que le diable."
+    },
+    {
+      "id": "1ti.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Il faut encore qu’il jouisse de la considération de ceux du dehors, afin de ne pas tomber dans l’opprobre et dans les pièges du diable."
+    },
+    {
+      "id": "1ti.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Que les diacres pareillement soient des hommes graves, qu’ils ne soient pas doubles dans leurs paroles, ni adonnés au vin, ni avides d’un gain sordide,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8-9. <em>Des hommes graves</em>, d’une conduite honorable. Vulg. pudiques, ce qui restreint le sens."
+        }
+      ]
+    },
+    {
+      "id": "1ti.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "mais qu’ils conservent le mystère de la foi dans une conscience pure."
+    },
+    {
+      "id": "1ti.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Qu’ils soient éprouvés d’abord, et qu’ils exercent ensuite leur ministère, s’ils sont trouvés sans reproche."
+    },
+    {
+      "id": "1ti.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Les femmes, de même, doivent être honorables, non médisantes, sobres, fidèles en toutes choses.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Les diaconesses (<a class=\"xr\" href=\"/bible/rom-16-1\">Rom. xvi, 1</a>)."
+        }
+      ]
+    },
+    {
+      "id": "1ti.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Que les diacres soient maris d’une seule femme ; qu’ils gouvernent bien leurs enfants et leur propre maison."
+    },
+    {
+      "id": "1ti.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car ceux qui remplissent bien leur ministère s’acquièrent un rang honorable et une grande assurance dans la foi en Jésus-Christ."
+    },
+    {
+      "id": "1ti.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je t’écris ces choses, quoique j’espère aller bientôt vers toi,"
+    },
+    {
+      "id": "1ti.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "afin que, si je tarde, tu saches comment il faut te conduire dans la maison de Dieu,[fn:1] qui est l’Église du Dieu vivant, la colonne et la base de la vérité.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>La maison de Dieu</em> : image empruntée à l’A. T., dans lequel Israël est souvent désigné sous ce nom (<a class=\"xr\" href=\"/bible/hos-8-1\">Osée, viii, 1</a> ; <a class=\"xr\" href=\"/bible/hos-8-15\">ix, 8, 15</a>)."
+        }
+      ]
+    },
+    {
+      "id": "1ti.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et sans contredit, c’est un grand mystère de la piété, celui qui a été manifesté en chair, justifié en Esprit, contemplé par les anges, prêché parmi les nations, cru dans le monde, exalté dans la gloire.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Le mystère de la foi</em>, (vers. 9) que S. Paul appelle ici mystère de la piété, c’est l’Incarnation et la Rédemption. Ces six propositions réparties en trois groupes suivant les lois du parallélisme, paraissent empruntées à quelqu’une des hymnes alors en usage dans les réunions des fidèles (<a class=\"xr\" href=\"/bible/eph-5-19\">Eph. v, 19</a>).La vraie leçon du grec paraît être ὅς, se rapportant à Christus, dont l’idée est renfermée dans μυστήριον. La Vulg. a mis quod, scil. sacramentum, ce qui ne change pas le sens."
+        }
+      ]
+    },
+    {
+      "id": "1ti.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "II. — OBLIGATIONS PERSONNELLES DE TIMOTHÉE DANS L’EXERCICE DE SA CHARGE."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. iv : La lutte contre les fausses doctrines. — Le danger des faux docteurs annoncé par les prophètes (1-5). Double devoir : a) rappeler aux frères les vrais enseignements de la foi et savoir souffrir pour elle (6-11) ; b) donner à tous l’exemple, et vaquer avec assiduité aux fonctions de son ministère (12-16)."
+    },
+    {
+      "id": "1ti.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Mais l’Esprit dit clairement que dans les temps à venir, certains abandonneront la foi, pour s’attacher à des esprits séducteurs et à des doctrines diaboliques ;[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 1. La formule employée ici ἐν μυστήροις καιροῖς équivaut à la formule plus ordinaire : ἐν ἐσχάταις Comp. <a class=\"xr\" href=\"/bible/2ti-3-1\">II Tim. iii, 1 et</a> <a class=\"xr\" href=\"/bible/1co-10-11\">I Cor. x, 11</a>. — <em>Esprits</em>, faux docteurs. — Vulg. d’après une autre leçon : <em>à des esprits d’erreur</em>."
+        }
+      ]
+    },
+    {
+      "id": "1ti.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "enseignées par d’hypocrites imposteurs qui ont la marque de la flétrissure dans leur propre conscience ;"
+    },
+    {
+      "id": "1ti.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "qui proscrivent le mariage, et l’usage d’aliments que Dieu a créés afin que les fidèles et ceux qui ont connu la vérité en usent avec actions de grâces."
+    },
+    {
+      "id": "1ti.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car tout ce que Dieu a créé est bon, et l’on ne doit rien rejeter de ce qui se prend avec action de grâces,"
+    },
+    {
+      "id": "1ti.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "parce que tout est sanctifié par la parole de Dieu et par la prière."
+    },
+    {
+      "id": "1ti.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "En proposant aux frères ces enseignements, tu seras un bon ministre de Jésus-Christ, nourri des leçons de la foi et de la bonne doctrine que tu as fidèlement suivie."
+    },
+    {
+      "id": "1ti.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quant à ces fables profanes,[fn:1] ces contes de vieille femme, rejette-les, et exerce-toi à la piété.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Fables</em>, toutes les rêveries gnostiques au sujet des substances célestes."
+        }
+      ]
+    },
+    {
+      "id": "1ti.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Car l’exercice corporel est utile pour un peu ; mais la piété est utile à tout ; elle a des promesses pour la vie présente et pour la vie à venir."
+    },
+    {
+      "id": "1ti.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "C’est là une parole certaine et digne d’être reçue."
+    },
+    {
+      "id": "1ti.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car nous ne prenons tant de peine et nous n’endurons les outrages, que parce que nous avons mis notre espérance dans le Dieu vivant, qui est le Sauveur de tous les hommes, principalement des fidèles."
+    },
+    {
+      "id": "1ti.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Voilà ce que tu dois prescrire et enseigner."
+    },
+    {
+      "id": "1ti.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Que personne ne te méprise à cause de ta jeunesse ; mais sois l’exemple des fidèles, en parole, en conduite, en charité, en foi, en chasteté."
+    },
+    {
+      "id": "1ti.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "En attendant que je vienne, applique-toi à la lecture, à l’exhortation, à l’enseignement."
+    },
+    {
+      "id": "1ti.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ne néglige pas la grâce qui est en toi, et qui t’a été conférée par action prophétique, lorsque l’assemblée des anciens t’a imposé les mains."
+    },
+    {
+      "id": "1ti.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Médite ces choses et sois-y tout entier, afin que tes progrès soient évidents pour tous."
+    },
+    {
+      "id": "1ti.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Veille sur toi-même et sur ton enseignement ; mets-y une constante application ; car, en agissant ainsi, tu te sauveras toi-même, et tu sauveras ceux qui t’écoutent."
+    },
+    {
+      "id": "1ti.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, v, 1-vi, 2. : Conduite à tenir à l’égard des différentes classes de personnes dont se compose l’Église. — a) Les fidèles ordinaires (1-2). — b) Spécialement les veuves (3-16), les prêtres (17-23), les esclaves (vi, l-2a)."
+    },
+    {
+      "id": "1ti.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ne reprends pas avec rudesse un vieillard, mais avertis-le comme un père, les jeunes gens, comme des frères,[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 1. <em>Avertis-le</em>. Vulgate, prie-le ; elle rend mieux le même mot, vi, 2 et ailleurs."
+        }
+      ]
+    },
+    {
+      "id": "1ti.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "les femmes âgées comme des mères, celles qui sont jeunes comme des sœurs, avec entière pureté."
+    },
+    {
+      "id": "1ti.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Honore les veuves qui sont véritablement veuves."
+    },
+    {
+      "id": "1ti.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Si une veuve a des enfants ou des petits-enfants, qu’ils apprennent avant tout à exercer la piété envers leur propre famille,[fn:1] et à rendre à leurs parents ce qu’ils ont reçu d’eux.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Vulg., <em>qu’elle apprenne avant tout</em> (avant d’être admise au service spécial de l’Église, vers. 9) à bien gouverner sa famille (élever ses enfants), et à rendre à ses parents défunts, dans la personne de leurs enfants, etc. — Le texte reçu avec plusieurs manuscrits ajoute : <em>car cela est agréable devant Dieu</em>. C’est probablement un emprunt à II, 3."
+        }
+      ]
+    },
+    {
+      "id": "1ti.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quant à celle qui est véritablement veuve, qui est seule dans le monde, celle-là a mis son espérance en Dieu[fn:1], et elle persévère nuit et jour dans les supplications et les prières.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Vulgate : <em>Que celle… mette son espérance</em>, etc."
+        }
+      ]
+    },
+    {
+      "id": "1ti.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Pour celle qui vit dans les plaisirs, elle est morte, quoiqu’elle paraisse vivante."
+    },
+    {
+      "id": "1ti.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Fais-leur ces recommandations, afin qu’elles soient sans reproche."
+    },
+    {
+      "id": "1ti.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Or, si quelqu’un n’a pas soin des siens, surtout de ceux de sa famille, il a renié la foi, et il est pire qu’un infidèle."
+    },
+    {
+      "id": "1ti.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qu’une veuve, pour être inscrite sur le rôle, n’ait pas moins de soixante ans ; qu’elle ait été femme d’un seul mari ;"
+    },
+    {
+      "id": "1ti.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "qu’elle ait réputation pour ses bonnes œuvres : d’avoir élevé ses enfants, exercé l’hospitalité, lavé les pieds des saints, secouru les malheureux, entrepris toute sorte de bonnes œuvres."
+    },
+    {
+      "id": "1ti.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Quant aux jeunes veuves, écarte-les ; car, lorsque l’attrait des voluptés les a dégoûtées du Christ[fn:1], elles veulent se remarier,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Du Christ</em>, leur époux. Voy. S. Jér. ad Ageruch. ep. 123, n. 3. — Vulg. <em>Après avoir satisfait leur sensualité au service du Christ</em>."
+        }
+      ]
+    },
+    {
+      "id": "1ti.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "et se rendent coupables, en manquant à leur premier engagement."
+    },
+    {
+      "id": "1ti.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "De plus, dans l’oisiveté, elles s’accoutument à aller de maison en maison ; et non seulement elles sont oisives, mais encore jaseuses, intrigantes, parlant de choses qui ne conviennent point."
+    },
+    {
+      "id": "1ti.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je désire donc que les jeunes veuves se marient, qu’elles aient des enfants, qu’elles gouvernent leur maison, qu’elles ne donnent à l’adversaire aucune occasion de médire ;"
+    },
+    {
+      "id": "1ti.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "car il en est déjà qui se sont égarées pour suivre Satan."
+    },
+    {
+      "id": "1ti.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Si quelque fidèle, homme ou femme[fn:1], a des veuves dans sa famille, qu’il pourvoie à leurs besoins, et que l’Église n’en soit point surchargée, pour pouvoir assister celles qui sont véritablement veuves.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Ou femme</em> manque dans la Vulg. et dans plusieurs manuscrits."
+        }
+      ]
+    },
+    {
+      "id": "1ti.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Les anciens qui gouvernent bien sont dignes d’être doublement rémunérés, principalement ceux qui travaillent à la prédication et à l’enseignement."
+    },
+    {
+      "id": "1ti.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car l’Écriture dit : « Tu ne muselleras pas le bœuf qui foule le blé. » Et : « L’ouvrier mérite son salaire. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. L’Écriture, <a class=\"xr\" href=\"/bible/deu-25-4\">Deut. xxv, 4</a>. Voy. <a class=\"xr\" href=\"/bible/1co-9-9\">I Cor. ix, 9</a>. — <em>L’ouvrier</em>, etc. proverbe également cite, <a class=\"xr\" href=\"/bible/luk-10-7\">Luc, x, 7</a>."
+        }
+      ]
+    },
+    {
+      "id": "1ti.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "N’accueille point d’accusation contre un ancien, si ce n’est sur la déposition de deux ou trois témoins."
+    },
+    {
+      "id": "1ti.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ceux qui manquent à leurs devoirs, reprends-les devant tous, afin d’inspirer aux autres de la crainte."
+    },
+    {
+      "id": "1ti.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Je te conjure devant Dieu, devant le Christ Jésus, et devant les anges élus, d’observer ces choses sans prévention, et de ne rien faire par faveur."
+    },
+    {
+      "id": "1ti.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "N’impose trop vite les mains à personne, et n’aie pas de part aux péchés d’autrui ; toi-même garde-toi pur."
+    },
+    {
+      "id": "1ti.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Ne continue point à ne boire que de l’eau ; mais prends un peu de vin, à cause de ton estomac et de tes fréquentes indispositions."
+    },
+    {
+      "id": "1ti.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Il y a des personnes dont les péchés sont manifestes, même avant qu’on les juge ; mais d’autres ne se découvrent qu’après."
+    },
+    {
+      "id": "1ti.5.25",
+      "type": "verse",
+      "num": 25,
+      "text": "De même les bonnes œuvres sont manifestes, et celles qui ne le sont pas d’abord ne sauraient rester cachées."
+    },
+    {
+      "id": "1ti.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "1ti.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Que tous ceux qui sont sous le joug comme esclaves, estiment leurs maîtres dignes de tout honneur, afin que le nom de Dieu et sa doctrine ne soient pas blasphémés."
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. vi, 2b-20 : Derniers avertissements. — Se distinguer des faux docteurs par le désintéressement de sa piété (2-10). Le bon combat de la foi (11-16). Devoirs à inculquer aux riches (17-19). Résumé : garder le dépôt (20-21)."
+    },
+    {
+      "id": "1ti.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et que ceux qui ont pour maîtres des fidèles ne les méprisent pas, parce qu’ils sont leurs frères ; mais qu’ils les servent d’autant mieux, puisque ceux qui reçoivent leurs services sont des frères et des amis. C’est ce qu’il faut enseigner et recommander."
+    },
+    {
+      "id": "1ti.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si quelqu’un donne un autre enseignement et n’adhère pas aux salutaires paroles de notre Seigneur Jésus-Christ et à la doctrine qui est conforme à la piété,"
+    },
+    {
+      "id": "1ti.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "c’est un orgueilleux, un ignorant, un esprit malade qui s’occupe de questions et de disputes de mots, d’où naissent l’envie, les querelles, les propos injurieux, les mauvais soupçons,"
+    },
+    {
+      "id": "1ti.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "les discussion sans fin d’hommes qui ont l’esprit perverti, qui privés de la vérité, ne voient dans la piété qu’un moyen de lucre."
+    },
+    {
+      "id": "1ti.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "C’est, en effet, une grande richesse que la piété contente du nécessaire ;"
+    },
+    {
+      "id": "1ti.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "car nous n’avons rien apporté dans le monde, et sans aucun doute nous n’en pouvons rien emporter."
+    },
+    {
+      "id": "1ti.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Si donc nous avons de quoi nous nourrir et nous couvrir, nous serons satisfaits."
+    },
+    {
+      "id": "1ti.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ceux qui veulent être riches tombent dans la tentation[fn:1], dans le piège, et dans une foule de convoitises insensées et funestes, qui plongent les hommes dans la ruine et la perdition.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VI, 9. <em>Dans la tentation</em>, qui les enlace comme un filet. Vulg., dans le filet du démon : addition empruntée sans doute à iii, 7. — <em>Insensés</em>. La Vulg., d’après une autre leçon, inutiles."
+        }
+      ]
+    },
+    {
+      "id": "1ti.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car c’est la racine de tous les maux que l’amour de l’argent, et certains, pour s’y être livrés, se sont égarés loin de la foi, et se sont transpercés[fn:1] eux-mêmes de beaucoup de tourments.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Transpercés de</em>. gr. περιέπειραν. Vulg. engagés dans, comme s’il y avait en grec περιεσπείρησαν."
+        }
+      ]
+    },
+    {
+      "id": "1ti.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Pour toi, homme de Dieu, fuis ces désirs ; recherche au contraire la justice, la piété, la foi, la charité, la patience, la douceur."
+    },
+    {
+      "id": "1ti.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Combats le bon combat de la foi, conquiers la vie éternelle à laquelle tu as été appelé, et pour laquelle tu as fait cette belle confession de foi devant un grand nombre de témoins."
+    },
+    {
+      "id": "1ti.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Je te recommande, devant Dieu qui donne la vie à toutes choses, et devant le Christ Jésus qui a rendu un si beau témoignage sous Ponce-Pilate,"
+    },
+    {
+      "id": "1ti.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "de garder le commandement sans tache et sans reproche, jusqu’à la manifestation de notre Seigneur Jésus-Christ,"
+    },
+    {
+      "id": "1ti.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "que fera paraître en son temps le bienheureux et seul Souverain, le Roi des rois et le Seigneur des seigneurs,"
+    },
+    {
+      "id": "1ti.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "qui seul possède l’immortalité, qui habite une lumière inaccessible, que nul homme n’a vu ni ne peut voir, à qui appartiennent l’honneur et la puissance éternelle ! Amen ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15-16. La fin de ce verset et le vers. 16 paraissent empruntés à quelque hymne chantée dans les prières publiques des fidèles."
+        }
+      ]
+    },
+    {
+      "id": "1ti.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Recommande à ceux qui sont riches dans le siècle présent de n’être pas hautains, de ne pas mettre leur espérance dans des richesses incertaines, mais en Dieu,[fn:1] qui nous donne avec abondance tout ce qui est nécessaire à la vie,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>En Dieu</em> ; la Vulgate, d’après quelques manuscrits grecs, ajoute vivant ; Voyez <a class=\"xr\" href=\"/bible/1ti-4-10\">iv, 10</a>."
+        }
+      ]
+    },
+    {
+      "id": "1ti.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "de faire du bien, de devenir riches en bonnes œuvres, d’être prompts à donner de ce qu’ils ont, généreusement,"
+    },
+    {
+      "id": "1ti.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "s’amassant ainsi pour l’avenir un solide trésor qui leur permette d’acquérir la vie véritable."
+    },
+    {
+      "id": "1ti.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Ô Timothée, garde le dépôt, en évitant les discours vains et profanes, et tout ce qu’oppose une science qui n’en mérite pas le nom ;"
+    },
+    {
+      "id": "1ti.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "quelques-uns, pour en avoir fait profession, ont erré dans[fn:1] la foi.Que la grâce soit avec vous ! [Amen !]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Discours vains</em>, κενοφωνίας, vides de sens ; la Vulg. a lu καινοφωνίας, discours ou mots nouveaux."
+        }
+      ]
+    }
+  ]
+}

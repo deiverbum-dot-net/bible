@@ -1,0 +1,1742 @@
+{
+  "docId": "est",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "est.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "est.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "In diebus Assueri, qui regnavit ab India usque Aethiopiam super centum viginti septem provincias,"
+    },
+    {
+      "id": "est.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "quando sedit in solio regni sui, Susan civitas regni ejus exordium fuit."
+    },
+    {
+      "id": "est.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Tertio igitur anno imperii sui fecit grande convivium cunctis principibus et pueris suis, fortissimis Persarum, et Medorum inclytis, et praefectis provinciarum coram se,"
+    },
+    {
+      "id": "est.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "ut ostenderet divitias gloriae regni sui, ac magnitudinem atque jactantiam potentiae suae, multo tempore, centum videlicet et octoginta diebus."
+    },
+    {
+      "id": "est.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cumque implerentur dies convivii, invitavit omnem populum, qui inventus est in Susan, a maximo usque ad minimum: et jussit septem diebus convivium praeparari in vestibulo horti, et nemoris quod regio cultu et manu consitum erat."
+    },
+    {
+      "id": "est.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et pendebant ex omni parte tentoria aerii coloris et carbasini ac hyacinthini, sustentata funibus byssinis atque purpureis, qui eburneis circulis inserti erant, et columnis marmoreis fulciebantur. Lectuli quoque aurei et argentei, super pavimentum smaragdino et pario stratum lapide, dispositi erant: quod mira varietate pictura decorabat."
+    },
+    {
+      "id": "est.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Bibebant autem qui invitati erant aureis poculis, et aliis atque aliis vasis cibi inferebantur. Vinum quoque, ut magnificentia regia dignum erat, abundans, et praecipuum ponebatur."
+    },
+    {
+      "id": "est.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Nec erat qui nolentes cogeret ad bibendum, sed sicut rex statuerat, praeponens mensis singulos de principibus suis ut sumeret unusquisque quod vellet."
+    },
+    {
+      "id": "est.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Vasthi quoque regina fecit convivium feminarum in palatio, ubi rex Assuerus manere consueverat."
+    },
+    {
+      "id": "est.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Itaque die septimo, cum rex esset hilarior, et post nimiam potationem incaluisset mero, praecepit Maumam, et Bazatha, et Harbona, et Bagatha, et Abgatha, et Zethar, et Charchas, septem eunuchis qui in conspectu ejus ministrabant,"
+    },
+    {
+      "id": "est.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "ut introducerent reginam Vasthi coram rege, posito super caput ejus diademate, ut ostenderet cunctis populis et principibus pulchritudinem illius: erat enim pulchra valde."
+    },
+    {
+      "id": "est.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Quae renuit, et ad regis imperium quod per eunuchos mandaverat, venire contempsit. Unde iratus rex, et nimio furore succensus,"
+    },
+    {
+      "id": "est.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "interrogavit sapientes, qui ex more regio semper ei aderant, et illorum faciebat cuncta consilio, scientium leges, ac jura majorum"
+    },
+    {
+      "id": "est.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "(erant autem primi et proximi, Charsena, et Sethar, et Admatha, et Tharsis, et Mares, et Marsana, et Mamuchan, septem duces Persarum, atque Medorum, qui videbant faciem regis, et primi post eum residere soliti erant):"
+    },
+    {
+      "id": "est.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "cui sententiae Vasthi regina subjaceret, quae Assueri regis imperium, quod per eunuchos mandaverat, facere noluisset."
+    },
+    {
+      "id": "est.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Responditque Mamuchan, audiente rege atque principibus: Non solum regem laesit regina Vasthi, sed et omnes populos et principes qui sunt in cunctis provinciis regis Assueri."
+    },
+    {
+      "id": "est.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Egredietur enim sermo reginae ad omnes mulieres, ut contemnant viros suos, et dicant: Rex Assuerus jussit ut regina Vasthi intraret ad eum, et illa noluit."
+    },
+    {
+      "id": "est.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Atque hoc exemplo omnes principum conjuges Persarum atque Medorum parvipendent imperia maritorum: unde regis justa est indignatio."
+    },
+    {
+      "id": "est.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Si tibi placet, egrediatur edictum a facie tua, et scribatur juxta legem Persarum atque Medorum, quam praeteriri illicitum est, ut nequaquam ultra Vasthi ingrediatur ad regem, sed regnum illius altera, quae melior est illa, accipiat."
+    },
+    {
+      "id": "est.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et hoc in omne (quod latissimum est) provinciarum tuarum divulgetur imperium, et cunctae uxores, tam majorum quam minorum, deferant maritis suis honorem."
+    },
+    {
+      "id": "est.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Placuit consilium ejus regi et principibus: fecitque rex juxta consilium Mamuchan,"
+    },
+    {
+      "id": "est.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "et misit epistolas ad universas provincias regni sui, ut quaeque gens audire et legere poterat, diversis linguis et litteris, esse viros principes ac majores in domibus suis: et hoc per cunctos populos divulgari."
+    },
+    {
+      "id": "est.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "est.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "His ita gestis, postquam regis Assueri indignatio deferbuerat, recordatus est Vasthi, et quae fecisset, vel quae passa esset:"
+    },
+    {
+      "id": "est.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "dixeruntque pueri regis ac ministri ejus: Quaerantur regi puellae virgines ac speciosae,"
+    },
+    {
+      "id": "est.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et mittantur qui considerent per universas provincias puellas speciosas et virgines: et adducant eas ad civitatem Susan, et tradant eas in domum feminarum sub manu Egei eunuchi, qui est praepositus et custos mulierum regiarum: et accipiant mundum muliebrem, et cetera ad usus necessaria."
+    },
+    {
+      "id": "est.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et quaecumque inter omnes oculis regis placuerit, ipsa regnet pro Vasthi. Placuit sermo regi: et ita, ut suggesserant, jussit fieri."
+    },
+    {
+      "id": "est.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Erat vir Judaeus in Susan civitate, vocabulo Mardochaeus filius Jair, filii Semei, filii Cis, de stirpe Jemini,"
+    },
+    {
+      "id": "est.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "qui translatus fuerat de Jerusalem eo tempore quo Jechoniam regem Juda Nabuchodonosor rex Babylonis transtulerat,"
+    },
+    {
+      "id": "est.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "qui fuit nutritius filiae fratris sui Edissae, quae altero nomine vocabatur Esther, et utrumque parentem amiserat: pulchra nimis, et decora facie. Mortuisque patre ejus ac matre, Mardochaeus sibi eam adoptavit in filiam."
+    },
+    {
+      "id": "est.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Cumque percrebruisset regis imperium, et juxta mandatum illius multae pulchrae virgines adducerentur Susan, et Egeo traderentur eunucho, Esther quoque inter ceteras puellas ei tradita est, ut servaretur in numero feminarum."
+    },
+    {
+      "id": "est.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quae placuit ei, et invenit gratiam in conspectu illius. Et praecepit eunucho, ut acceleraret mundum muliebrem, et traderet ei partes suas, et septem puellas speciosissimas de domo regis, et tam ipsam quam pedissequas ejus ornaret atque excoleret."
+    },
+    {
+      "id": "est.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quae noluit indicare ei populum et patriam suam: Mardochaeus enim praeceperat ei, ut de hac re omnino reticeret:"
+    },
+    {
+      "id": "est.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "qui deambulabat quotidie ante vestibulum domus, in qua electae virgines servabantur, curam agens salutis Esther, et scire volens quid ei accideret."
+    },
+    {
+      "id": "est.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Cum autem venisset tempus singularum per ordinem puellarum ut intrarent ad regem, expletis omnibus quae ad cultum muliebrem pertinebant, mensis duodecimus vertebatur: ita dumtaxat, ut sex mensibus oleo ungerentur myrrhino, et aliis sex quibusdam pigmentis et aromatibus uterentur."
+    },
+    {
+      "id": "est.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ingredientesque ad regem, quidquid postulassent ad ornatum pertinens, accipiebant: et ut eis placuerat, compositae de triclinio feminarum ad regis cubiculum transibant."
+    },
+    {
+      "id": "est.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et quae intraverat vespere, egrediebatur mane, atque inde in secundas aedes deducebatur, quae sub manu Susagazi eunuchi erant, qui concubinis regis praesidebat: nec habebat potestatem ad regem ultra redeundi, nisi voluisset rex, et eam venire jussisset ex nomine."
+    },
+    {
+      "id": "est.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Evoluto autem tempore per ordinem, instabat dies quo Esther filia Abihail fratris Mardochaei, quam sibi adoptaverat in filiam, deberet intrare ad regem. Quae non quaesivit muliebrem cultum, sed quaecumque voluit Egeus eunuchus custos virginum, haec ei ad ornatum dedit. Erat enim formosa valde, et incredibili pulchritudine: omnium oculis gratiosa et amabilis videbatur."
+    },
+    {
+      "id": "est.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ducta est itaque ad cubiculum regis Assueri mense decimo, qui vocatur Tebeth, septimo anno regni ejus."
+    },
+    {
+      "id": "est.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et adamavit eam rex plus quam omnes mulieres, habuitque gratiam et misericordiam coram eo super omnes mulieres: et posuit diadema regni in capite ejus, fecitque eam regnare in loco Vasthi."
+    },
+    {
+      "id": "est.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et jussit convivium praeparari permagnificum cunctis principibus et servis suis pro conjunctione et nuptiis Esther. Et dedit requiem universis provinciis, ac dona largitus est juxta magnificentiam principalem."
+    },
+    {
+      "id": "est.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Cumque secundo quaererentur virgines et congregarentur, Mardochaeus manebat ad januam regis:"
+    },
+    {
+      "id": "est.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "necdum prodiderat Esther patriam et populum suum, juxta mandatum ejus. Quidquid enim ille praecipiebat, observabat Esther: et ita cuncta faciebat ut eo tempore solita erat, quo eam parvulam nutriebat."
+    },
+    {
+      "id": "est.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Eo igitur tempore, quo Mardochaeus ad regis januam morabatur, irati sunt Bagathan et Thares duo eunuchi regis, qui janitores erant, et in primo palatii limine praesidebant: volueruntque insurgere in regem, et occidere eum."
+    },
+    {
+      "id": "est.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Quod Mardochaeum non latuit, statimque nuntiavit reginae Esther: et illa regi ex nomine Mardochaei, qui ad se rem detulerat."
+    },
+    {
+      "id": "est.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quaesitum est, et inventum: et appensus est uterque eorum in patibulo. Mandatumque est historiis, et annalibus traditum coram rege."
+    },
+    {
+      "id": "est.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "est.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Post haec rex Assuerus exaltavit Aman filium Amadathi, qui erat de stirpe Agag: et posuit solium ejus super omnes principes quos habebat."
+    },
+    {
+      "id": "est.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cunctique servi regis, qui in foribus palatii versabantur, flectebant genua, et adorabant Aman: sic enim praeceperat eis imperator: solus Mardochaeus non flectebat genu, neque adorabat eum."
+    },
+    {
+      "id": "est.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Cui dixerunt pueri regis, qui ad fores palatii praesidebant: Cur praeter ceteros non observas mandatum regis?"
+    },
+    {
+      "id": "est.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Cumque hoc crebrius dicerent, et ille nollet audire, nuntiaverunt Aman, scire cupientes utrum perseveraret in sententia: dixerat enim eis se esse Judaeum."
+    },
+    {
+      "id": "est.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quod cum audisset Aman, et experimento probasset quod Mardochaeus non flecteret sibi genu, nec se adoraret, iratus est valde,"
+    },
+    {
+      "id": "est.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et pro nihilo duxit in unum Mardochaeum mittere manus suas: audierat enim quod esset gentis Judaeae; magisque voluit omnem Judaeorum, qui erant in regno Assueri, perdere nationem."
+    },
+    {
+      "id": "est.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mense primo (cujus vocabulum est Nisan), anno duodecimo regni Assueri, missa est sors in urnam, quae hebraice dicitur phur, coram Aman, quo die et quo mense gens Judaeorum deberet interfici: et exivit mensis duodecimus, qui vocatur Adar."
+    },
+    {
+      "id": "est.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Dixitque Aman regi Assuero: Est populus per omnes provincias regni tui dispersus, et a se mutuo separatus, novis utens legibus et caeremoniis, insuper et regis scita contemnens: et optime nosti quod non expediat regno tuo ut insolescat per licentiam."
+    },
+    {
+      "id": "est.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Si tibi placet, decerne, ut pereat, et decem millia talentorum appendam arcariis gazae tuae."
+    },
+    {
+      "id": "est.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tulit ergo rex annulum, quo utebatur, de manu sua, et dedit eum Aman filio Amadathi de progenie Agag, hosti Judaeorum,"
+    },
+    {
+      "id": "est.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "dixitque ad eum: Argentum, quod tu polliceris, tuum sit; de populo age quod tibi placet."
+    },
+    {
+      "id": "est.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Vocatique sunt scribae regis mense primo Nisan, tertiadecima die ejusdem mensis: et scriptum est, ut jusserat Aman, ad omnes satrapas regis, et judices provinciarum, diversarumque gentium, ut quaeque gens legere poterat et audire pro varietate linguarum ex nomine regis Assueri: et litterae signatae ipsius annulo"
+    },
+    {
+      "id": "est.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "missae sunt per cursores regis ad universas provincias, ut occiderent atque delerent omnes Judaeos, a puero usque ad senem, parvulos et mulieres, uno die, hoc est tertiodecimo mensis duodecimi, qui vocatur Adar; et bona eorum diriperent."
+    },
+    {
+      "id": "est.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Summa autem epistolarum haec fuit, ut omnes provinciae scirent, et pararent se ad praedictam diem."
+    },
+    {
+      "id": "est.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Festinabant cursores, qui missi erant, regis imperium explere. Statimque in Susan pependit edictum, rege et Aman celebrante convivium, et cunctis Judaeis, qui in urbe erant, flentibus."
+    },
+    {
+      "id": "est.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "est.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quae cum audisset Mardochaeus, scidit vestimenta sua, et indutus est sacco, spargens cinerem capiti: et in platea mediae civitatis voce magna clamabat, ostendens amaritudinem animi sui,"
+    },
+    {
+      "id": "est.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et hoc ejulatu usque ad fores palatii gradiens. Non enim erat licitum indutum sacco aulam regis intrare."
+    },
+    {
+      "id": "est.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "In omnibus quoque provinciis, oppidis, ac locis, ad quae crudele regis dogma pervenerat, planctus ingens erat apud Judaeos, jejunium, ululatus, et fletus, sacco et cinere multis pro strato utentibus."
+    },
+    {
+      "id": "est.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ingressae autem sunt puellae Esther et eunuchi, nuntiaveruntque ei. Quod audiens consternata est, et vestem misit, ut ablato sacco induerent eum: quam accipere noluit."
+    },
+    {
+      "id": "est.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Accitoque Athach eunucho, quem rex ministrum ei dederat, praecepit ei ut iret ad Mardochaeum, et disceret ab eo cur hoc faceret."
+    },
+    {
+      "id": "est.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Egressusque Athach, ivit ad Mardochaeum stantem in platea civitatis, ante ostium palatii:"
+    },
+    {
+      "id": "est.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "qui indicavit ei omnia quae acciderant: quomodo Aman promisisset ut in thesauros regis pro Judaeorum nece inferret argentum."
+    },
+    {
+      "id": "est.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Exemplar quoque edicti, quod pendebat in Susan, dedit ei, ut reginae ostenderet, et moneret eam ut intraret ad regem et deprecaretur eum pro populo suo."
+    },
+    {
+      "id": "est.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Regressus Athach, nuntiavit Esther omnia quae Mardochaeus dixerat."
+    },
+    {
+      "id": "est.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quae respondit ei, et jussit ut diceret Mardochaeo:"
+    },
+    {
+      "id": "est.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Omnes servi regis, et cunctae, quae sub ditione ejus sunt, norunt provinciae, quod sive vir, sive mulier non vocatus, interius atrium regis intraverit, absque ulla cunctatione statim interficiatur: nisi forte rex auream virgam ad eum tetenderit pro signo clementiae, atque ita possit vivere. Ego igitur quomodo ad regem intrare potero, quae triginta jam diebus non sum vocata ad eum?"
+    },
+    {
+      "id": "est.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Quod cum audisset Mardochaeus,"
+    },
+    {
+      "id": "est.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "rursum mandavit Esther, dicens: Ne putes quod animam tuam tantum liberes, quia in domo regis es prae cunctis Judaeis:"
+    },
+    {
+      "id": "est.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "si enim nunc silueris, per aliam occasionem liberabuntur Judaei: et tu, et domus patris tui, peribitis. Et quis novit utrum idcirco ad regnum veneris, ut in tali tempore parareris?"
+    },
+    {
+      "id": "est.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Rursumque Esther haec Mardochaeo verba mandavit:"
+    },
+    {
+      "id": "est.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Vade, et congrega omnes Judaeos quos in Susan repereris, et orate pro me. Non comedatis et non bibatis tribus diebus et tribus noctibus: et ego cum ancillis meis similiter jejunabo, et tunc ingrediar ad regem contra legem faciens, non vocata, tradensque me morti et periculo."
+    },
+    {
+      "id": "est.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ivit itaque Mardochaeus, et fecit omnia quae ei Esther praeceperat."
+    },
+    {
+      "id": "est.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "est.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Die autem tertio induta est Esther regalibus vestimentis, et stetit in atrio domus regiae, quod erat interius, contra basilicam regis: at ille sedebat super solium suum in consistorio palatii contra ostium domus."
+    },
+    {
+      "id": "est.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cumque vidisset Esther reginam stantem, placuit oculis ejus, et extendit contra eam virgam auream, quam tenebat manu: quae accedens, osculata est summitatem virgae ejus."
+    },
+    {
+      "id": "est.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Dixitque ad eam rex: Quid vis, Esther regina? quae est petitio tua? etiam si dimidiam partem regni petieris, dabitur tibi."
+    },
+    {
+      "id": "est.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "At illa respondit: Si regi placet, obsecro ut venias ad me hodie, et Aman tecum, ad convivium quod paravi."
+    },
+    {
+      "id": "est.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Statimque rex: Vocate, inquit, cito Aman ut Esther obediat voluntati. Venerunt itaque rex et Aman ad convivium, quod eis regina paraverat."
+    },
+    {
+      "id": "est.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dixitque ei rex, postquam vinum biberat abundanter: Quid petis ut detur tibi? et pro qua re postulas? etiam si dimidiam partem regni mei petieris, impetrabis."
+    },
+    {
+      "id": "est.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Cui respondit Esther: Petitio mea, et preces sunt istae:"
+    },
+    {
+      "id": "est.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "si inveni in conspectu regis gratiam, et si regi placet ut det mihi quod postulo, et meam impleat petitionem: veniat rex et Aman ad convivium quod paravi eis, et cras aperiam regi voluntatem meam."
+    },
+    {
+      "id": "est.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Egressus est itaque illo die Aman laetus et alacer. Cumque vidisset Mardochaeum sedentem ante fores palatii, et non solum non assurrexisse sibi, sed nec motum quidem de loco sessionis suae, indignatus est valde:"
+    },
+    {
+      "id": "est.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et dissimulata ira reversus in domum suam, convocavit ad se amicos suos, et Zares uxorem suam,"
+    },
+    {
+      "id": "est.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et exposuit illis magnitudinem divitiarum suarum, filiorumque turbam, et quanta eum gloria super omnes principes et servos suos rex elevasset."
+    },
+    {
+      "id": "est.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et post haec ait: Regina quoque Esther nullum alium vocavit ad convivium cum rege praeter me: apud quam etiam cras cum rege pransurus sum."
+    },
+    {
+      "id": "est.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et cum haec omnia habeam, nihil me habere puto, quamdiu videro Mardochaeum Judaeum sedentem ante fores regias."
+    },
+    {
+      "id": "est.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Responderuntque ei Zares uxor ejus, et ceteri amici: Jube parari excelsam trabem, habentem altitudinis quinquaginta cubitos, et dic mane regi ut appendatur super eam Mardochaeus, et sic ibis cum rege laetus ad convivium. Placuit ei consilium, et jussit excelsam parari crucem."
+    },
+    {
+      "id": "est.6",
+      "type": "chapter",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "est.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Noctem illam duxit rex insomnem, jussitque sibi afferri historias et annales priorum temporum. Quae cum illo praesente legerentur,"
+    },
+    {
+      "id": "est.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "ventum est ad illum locum ubi scriptum erat quomodo nuntiasset Mardochaeus insidias Bagathan et Thares eunuchorum, regem Assuerum jugulare cupientium."
+    },
+    {
+      "id": "est.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quod cum audisset rex, ait: Quid pro hac fide honoris ac praemii Mardochaeus consecutus est? Dixerunt ei servi illius ac ministri: Nihil omnino mercedis accepit."
+    },
+    {
+      "id": "est.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Statimque rex: Quis est, inquit, in atrio? Aman quippe interius atrium domus regiae intraverat, ut suggereret regi, et juberet Mardochaeum affigi patibulo, quod ei fuerat praeparatum."
+    },
+    {
+      "id": "est.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Responderunt pueri: Aman stat in atrio. Dixitque rex: Ingrediatur."
+    },
+    {
+      "id": "est.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Cumque esset ingressus, ait illi: Quid debet fieri viro, quem rex honorare desiderat? Cogitans autem in corde suo Aman, et reputans quod nullum alium rex, nisi se, vellet honorare,"
+    },
+    {
+      "id": "est.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "respondit: Homo, quem rex honorare cupit,"
+    },
+    {
+      "id": "est.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "debet indui vestibus regiis, et imponi super equum, qui de sella regis est, et accipere regium diadema super caput suum:"
+    },
+    {
+      "id": "est.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et primus de regiis principibus ac tyrannis teneat equum ejus, et per plateam civitatis incedens clamet, et dicat: Sic honorabitur, quemcumque voluerit rex honorare."
+    },
+    {
+      "id": "est.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Dixitque ei rex: Festina, et sumpta stola et equo, fac, ut locutus es, Mardochaeo Judaeo, qui sedet ante fores palatii. Cave ne quidquam de his, quae locutus es, praetermittas."
+    },
+    {
+      "id": "est.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Tulit itaque Aman stolam et equum, indutumque Mardochaeum in platea civitatis, et impositum equo praecedebat, atque clamabat: Hoc honore condignus est, quemcumque rex voluerit honorare."
+    },
+    {
+      "id": "est.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Reversusque est Mardochaeus ad januam palatii: et Aman festinavit ire in domum suam, lugens et operto capite:"
+    },
+    {
+      "id": "est.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "narravitque Zares uxori suae, et amicis, omnia quae evenissent sibi. Cui responderunt sapientes quos habebat in consilio, et uxor ejus: Si de semine Judaeorum est Mardochaeus, ante quem cadere coepisti, non poteris ei resistere, sed cades in conspectu ejus."
+    },
+    {
+      "id": "est.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Adhuc illis loquentibus, venerunt eunuchi regis, et cito eum ad convivium, quod regina paraverat, pergere compulerunt."
+    },
+    {
+      "id": "est.7",
+      "type": "chapter",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "est.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Intravit itaque rex et Aman, ut biberent cum regina."
+    },
+    {
+      "id": "est.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Dixitque ei rex etiam secunda die, postquam vino incaluerat: Quae est petitio tua, Esther, ut detur tibi? et quid vis fieri? etiam si dimidiam partem regni mei petieris, impetrabis."
+    },
+    {
+      "id": "est.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ad quem illa respondit: Si inveni gratiam in oculis tuis o rex, et si tibi placet, dona mihi animam meam pro qua rogo, et populum meum pro quo obsecro."
+    },
+    {
+      "id": "est.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Traditi enim sumus ego et populus meus, ut conteramur, jugulemur, et pereamus. Atque utinam in servos et famulas venderemur: esset tolerabile malum, et gemens tacerem: nunc autem hostis noster est, cujus crudelitas redundat in regem."
+    },
+    {
+      "id": "est.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Respondensque rex Assuerus, ait: Quis est iste, et cujus potentiae, ut haec audeat facere?"
+    },
+    {
+      "id": "est.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Dixitque Esther: Hostis et inimicus noster pessimus iste est Aman. Quod ille audiens, illico obstupuit, vultum regis ac reginae ferre non sustinens."
+    },
+    {
+      "id": "est.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Rex autem iratus surrexit, et de loco convivii intravit in hortum arboribus consitum. Aman quoque surrexit ut rogaret Esther reginam pro anima sua: intellexit enim a rege sibi paratum malum."
+    },
+    {
+      "id": "est.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Qui cum reversus esset de horto nemoribus consito, et intrasset convivii locum, reperit Aman super lectulum corruisse in quo jacebat Esther, et ait: Etiam reginam vult opprimere, me praesente, in domo mea. Necdum verbum de ore regis exierat, et statim operuerunt faciem ejus."
+    },
+    {
+      "id": "est.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dixitque Harbona, unus de eunuchis, qui stabant in ministerio regis: En lignum quod paraverat Mardochaeo, qui locutus est pro rege, stat in domo Aman, habens altitudinis quinquaginta cubitos. Cui dixit rex: Appendite eum in eo."
+    },
+    {
+      "id": "est.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Suspensus est itaque Aman in patibulo quod paraverat Mardochaeo: et regis ira quievit."
+    },
+    {
+      "id": "est.8",
+      "type": "chapter",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "est.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Die illo dedit rex Assuerus Esther reginae domum Aman adversarii Judaeorum, et Mardochaeus ingressus est ante faciem regis. Confessa est enim ei Esther quod esset patruus suus."
+    },
+    {
+      "id": "est.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tulitque rex annulum, quem ab Aman recipi jusserat, et tradidit Mardochaeo. Esther autem constituit Mardochaeum super domum suam."
+    },
+    {
+      "id": "est.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Nec his contenta, procidit ad pedes regis, flevitque, et locuta ad eum oravit ut malitiam Aman Agagitae, et machinationes ejus pessimas quas excogitaverat contra Judaeos, juberet irritas fieri."
+    },
+    {
+      "id": "est.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "At ille ex more sceptrum aureum protendit manu, quo signum clementiae monstrabatur: illaque consurgens stetit ante eum,"
+    },
+    {
+      "id": "est.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et ait: Si placet regi, et si inveni gratiam in oculis ejus, et deprecatio mea non ei videtur esse contraria, obsecro ut novis epistolis, veteres Aman litterae, insidiatoris et hostis Judaeorum, quibus eos in cunctis regis provinciis perire praeceperat, corrigantur."
+    },
+    {
+      "id": "est.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quomodo enim potero sustinere necem et interfectionem populi mei?"
+    },
+    {
+      "id": "est.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Responditque rex Assuerus Esther reginae, et Mardochaeo Judaeo: Domum Aman concessi Esther, et ipsum jussi affigi cruci, quia ausus est manum mittere in Judaeos."
+    },
+    {
+      "id": "est.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Scribite ergo Judaeis, sicut vobis placet, regis nomine, signantes litteras annulo meo. Haec enim consuetudo erat, ut epistolis, quae ex regis nomine mittebantur et illius annulo signatae erant, nemo auderet contradicere."
+    },
+    {
+      "id": "est.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Accitisque scribis et librariis regis (erat autem tempus tertii mensis, qui appellatur Siban) vigesima et tertia die illius scriptae sunt epistolae, ut Mardochaeus voluerat, ad Judaeos, et ad principes, procuratoresque et judices, qui centum viginti septem provinciis ab India usque ad Aethiopiam praesidebant: provinciae atque provinciae, populo et populo juxta linguas et litteras suas, et Judaeis, prout legere poterant et audire."
+    },
+    {
+      "id": "est.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ipsaeque epistolae, quae regis nomine mittebantur, annulo ipsius obsignatae sunt, et missae per veredarios: qui per omnes provincias discurrentes, veteres litteras novis nuntiis praevenirent."
+    },
+    {
+      "id": "est.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Quibus imperavit rex, ut convenirent Judaeos per singulas civitates, et in unum praeciperent congregari ut starent pro animabus suis, et omnes inimicos suos cum conjugibus ac liberis et universis domibus, interficerent atque delerent, et spolia eorum diriperent."
+    },
+    {
+      "id": "est.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et constituta est per omnes provincias una ultionis dies, id est tertiadecima mensis duodecimi Adar."
+    },
+    {
+      "id": "est.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Summaque epistolae haec fuit, ut in omnibus terris ac populis qui regis Assueri subjacebant imperio, notum fieret paratos esse Judaeos ad capiendam vindictam de hostibus suis."
+    },
+    {
+      "id": "est.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Egressique sunt veredarii celeres nuntia perferentes, et edictum regis pependit in Susan."
+    },
+    {
+      "id": "est.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mardochaeus autem de palatio et de conspectu regis egrediens, fulgebat vestibus regiis, hyacinthinis videlicet et aeriis, coronam auream portans in capite, et amictus serico pallio atque purpureo. Omnisque civitas exultavit atque laetata est."
+    },
+    {
+      "id": "est.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Judaeis autem nova lux oriri visa est, gaudium, honor, et tripudium."
+    },
+    {
+      "id": "est.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Apud omnes populos, urbes, atque provincias, quocumque regis jussa veniebant, mira exultatio, epulae atque convivia, et festus dies: in tantum ut plures alterius gentis et sectae eorum religioni et caeremoniis jungerentur. Grandis enim cunctos judaici nominis terror invaserat."
+    },
+    {
+      "id": "est.9",
+      "type": "chapter",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "est.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Igitur duodecimi mensis, quem Adar vocari ante jam diximus, tertiadecima die, quando cunctis Judaeis interfectio parabatur, et hostes eorum inhiabant sanguini, versa vice Judaei superiores esse coeperunt, et se de adversariis vindicare."
+    },
+    {
+      "id": "est.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Congregatique sunt per singulas civitates, oppida, et loca, ut extenderent manum contra inimicos, et persecutores suos. Nullusque ausus est resistere, eo quod omnes populos magnitudinis eorum formido penetrarat."
+    },
+    {
+      "id": "est.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Nam et provinciarum judices, et duces, et procuratores, omnisque dignitas quae singulis locis ac operibus praeerat, extollebant Judaeos timore Mardochaei,"
+    },
+    {
+      "id": "est.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "quem principem esse palatii, et plurimum posse cognoverant: fama quoque nominis ejus crescebat quotidie, et per cunctorum ora volitabat."
+    },
+    {
+      "id": "est.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Itaque percusserunt Judaei inimicos suos plaga magna, et occiderunt eos, reddentes eis quod sibi paraverant facere:"
+    },
+    {
+      "id": "est.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "in tantum ut etiam in Susan quingentos viros interficerent, extra decem filios Aman Agagitae hostis Judaeorum: quorum ista sunt nomina:"
+    },
+    {
+      "id": "est.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Pharsandatha, et Delphon, et Esphatha,"
+    },
+    {
+      "id": "est.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et Phoratha, et Adalia, et Aridatha,"
+    },
+    {
+      "id": "est.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et Phermesta, et Arisai, et Aridai, et Jezatha."
+    },
+    {
+      "id": "est.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quos cum occidissent, praedas de substantiis eorum tangere noluerunt."
+    },
+    {
+      "id": "est.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Statimque numerus eorum, qui occisi erant in Susan, ad regem relatus est."
+    },
+    {
+      "id": "est.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Qui dixit reginae: In urbe Susan interfecerunt Judaei quingentos viros, et alios decem filios Aman: quantam putas eos exercere caedem in universis provinciis? quid ultra postulas, et quid vis ut fieri jubeam?"
+    },
+    {
+      "id": "est.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Cui illa respondit: Si regi placet, detur potestas Judaeis, ut sicut fecerunt hodie in Susan, sic et cras faciant, et decem filii Aman in patibulis suspendantur."
+    },
+    {
+      "id": "est.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Praecepitque rex ut ita fieret. Statimque in Susan pependit edictum, et decem filii Aman suspensi sunt."
+    },
+    {
+      "id": "est.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Congregatis Judaeis quartadecima die mensis Adar, interfecti sunt in Susan trecenti viri: nec eorum ab illis direpta substantia est."
+    },
+    {
+      "id": "est.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Sed et per omnes provincias quae ditioni regis subjacebant, pro animabus suis steterunt Judaei, interfectis hostibus ac persecutoribus suis: in tantum ut septuaginta quinque millia occisorum implerentur, et nullus de substantiis eorum quidquam contingeret."
+    },
+    {
+      "id": "est.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Dies autem tertiusdecimus mensis Adar primus apud omnes interfectionis fuit, et quartadecima die caedere desierunt. Quem constituerunt esse solemnem, ut in eo omni tempore deinceps vacarent epulis, gaudio, atque conviviis."
+    },
+    {
+      "id": "est.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "At hi, qui in urbe Susan caedem exercuerant, tertiodecimo et quartodecimo die ejusdem mensis in caede versati sunt: quintodecimo autem die percutere desierunt. Et idcirco eumdem diem constituerunt solemnem epularum atque laetitiae."
+    },
+    {
+      "id": "est.9.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Hi vero Judaei, qui in oppidis non muratis ac villis morabantur, quartumdecimum diem mensis Adar conviviorum et gaudii decreverunt, ita ut exultent in eo, et mittant sibi mutuo partes epularum et ciborum."
+    },
+    {
+      "id": "est.9.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Scripsit itaque Mardochaeus omnia haec, et litteris comprehensa misit ad Judaeos qui in omnibus regis provinciis morabantur, tam in vicino positis, quam procul,"
+    },
+    {
+      "id": "est.9.21",
+      "type": "verse",
+      "num": 21,
+      "text": "ut quartamdecimam et quintamdecimam diem mensis Adar pro festis susciperent, et revertente semper anno solemni celebrarent honore:"
+    },
+    {
+      "id": "est.9.22",
+      "type": "verse",
+      "num": 22,
+      "text": "quia in ipsis diebus se ulti sunt Judaei de inimicis suis, et luctus atque tristitia in hilaritatem gaudiumque conversa sunt, essentque dies isti epularum atque laetitiae, et mitterent sibi invicem ciborum partes, et pauperibus munuscula largirentur."
+    },
+    {
+      "id": "est.9.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Susceperuntque Judaei in solemnem ritum cuncta quae eo tempore facere coeperant, et quae Mardochaeus litteris facienda mandaverat."
+    },
+    {
+      "id": "est.9.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Aman enim, filius Amadathi stirpis Agag, hostis et adversarius Judaeorum, cogitavit contra eos malum, ut occideret illos atque deleret: et misit phur, quod nostra lingua vertitur in sortem."
+    },
+    {
+      "id": "est.9.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Et postea ingressa est Esther ad regem, obsecrans ut conatus ejus litteris regis irriti fierent, et malum quod contra Judaeos cogitaverat, reverteretur in caput ejus. Denique et ipsum et filios ejus affixerunt cruci,"
+    },
+    {
+      "id": "est.9.26",
+      "type": "verse",
+      "num": 26,
+      "text": "atque ex illo tempore dies isti appellati sunt phurim, id est sortium: eo quod phur, id est sors, in urnam missa fuerit. Et cuncta quae gesta sunt, epistolae, id est, libri hujus volumine, continentur:"
+    },
+    {
+      "id": "est.9.27",
+      "type": "verse",
+      "num": 27,
+      "text": "quaeque sustinuerunt, et quae deinceps immutata sunt, susceperunt Judaei super se et semen suum, et super cunctos qui religioni eorum voluerunt copulari, ut nulli liceat duos hos dies absque solemnitate transigere, quos scriptura testatur, et certa expetunt tempora, annis sibi jugiter succedentibus."
+    },
+    {
+      "id": "est.9.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Isti sunt dies, quos nulla umquam delebit oblivio, et per singulas generationes cunctae in toto orbe provinciae celebrabunt: nec est ulla civitas, in qua dies phurim, id est sortium, non observentur a Judaeis, et ab eorum progenie, quae his caeremoniis obligata est."
+    },
+    {
+      "id": "est.9.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Scripseruntque Esther regina filia Abihail, et Mardochaeus Judaeus, etiam secundam epistolam, ut omni studio dies ista solemnis sanciretur in posterum:"
+    },
+    {
+      "id": "est.9.30",
+      "type": "verse",
+      "num": 30,
+      "text": "et miserunt ad omnes Judaeos qui in centum viginti septem provinciis regis Assueri versabantur, ut haberent pacem, et susciperent veritatem,"
+    },
+    {
+      "id": "est.9.31",
+      "type": "verse",
+      "num": 31,
+      "text": "observantes dies sortium, et suo tempore cum gaudio celebrarent: sicut constituerant Mardochaeus et Esther, et illi observanda susceperunt a se, et a semine suo, jejunia, et clamores, et sortium dies,"
+    },
+    {
+      "id": "est.9.32",
+      "type": "verse",
+      "num": 32,
+      "text": "et omnia quae libri hujus, qui vocatur Esther, historia continentur."
+    },
+    {
+      "id": "est.10",
+      "type": "chapter",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "est.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Rex vero Assuerus omnem terram et cunctas maris insulas fecit tributarias:"
+    },
+    {
+      "id": "est.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "cujus fortitudo et imperium, et dignitas atque sublimitas, qua exaltavit Mardochaeum, scripta sunt in libris Medorum, atque Persarum:"
+    },
+    {
+      "id": "est.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et quomodo Mardochaeus judaici generis secundus a rege Assuero fuerit, et magnus apud Judaeos, et acceptabilis plebi fratrum suorum, quaerens bona populo suo, et loquens ea quae ad pacem seminis sui pertinerent."
+    },
+    {
+      "id": "est.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Dixitque Mardochaeus: A Deo facta sunt ista."
+    },
+    {
+      "id": "est.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Recordatus sum somnii quod videram, haec eadem significantis: nec eorum quidquam irritum fuit."
+    },
+    {
+      "id": "est.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Parvus fons, qui crevit in fluvium, et in lucem solemque conversus est, et in aquas plurimas redundavit: Esther est quam rex accepit uxorem, et voluit esse reginam."
+    },
+    {
+      "id": "est.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Duo autem dracones: ego sum, et Aman."
+    },
+    {
+      "id": "est.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Gentes, quae convenerant: hi sunt, qui conati sunt delere nomen Judaeorum."
+    },
+    {
+      "id": "est.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Gens autem mea Israël est, quae clamavit ad Dominum, et salvum fecit Dominus populum suum: liberavitque nos ab omnibus malis, et fecit signa magna atque portenta inter gentes:"
+    },
+    {
+      "id": "est.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et duas sortes esse praecepit, unam populi Dei, et alteram cunctarum gentium."
+    },
+    {
+      "id": "est.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Venitque utraque sors in statutum ex illo jam tempore diem coram Deo universis gentibus:"
+    },
+    {
+      "id": "est.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "et recordatus est Dominus populi sui, ac misertus est haereditatis suae."
+    },
+    {
+      "id": "est.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et observabuntur dies isti in mense Adar quartadecima et quintadecima die ejusdem mensis, cum omni studio et gaudio, in unum coetum populi congregati, in cunctas deinceps generationes populi Israël."
+    },
+    {
+      "id": "est.11",
+      "type": "chapter",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "est.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Anno quarto regnantibus Ptolemaeo et Cleopatra, attulerunt Dosithaeus, qui se sacerdotem et Levitici generis ferebat, et Ptolemaeus filius ejus, hanc epistolam phurim, quam dixerunt interpretatum esse Lysimachum Ptolemaei filium in Jerusalem."
+    },
+    {
+      "id": "est.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Anno secundo, regnante Artaxerxe maximo, prima die mensis Nisan, vidit somnium Mardochaeus filius Jairi, filii Semei, filii Cis, de tribu Benjamin:"
+    },
+    {
+      "id": "est.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "homo Judaeus, qui habitabat in urbe Susis, vir magnus, et inter primos aulae regiae."
+    },
+    {
+      "id": "est.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Erat autem de eo numero captivorum, quos transtulerat Nabuchodonosor rex Babylonis de Jerusalem cum Jechonia rege Juda."
+    },
+    {
+      "id": "est.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et hoc ejus somnium fuit: apparuerunt voces, et tumultus, et tonitrua, et terraemotus, et conturbatio super terram:"
+    },
+    {
+      "id": "est.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et ecce duo dracones magni, paratique contra se in praelium."
+    },
+    {
+      "id": "est.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ad quorum clamorem cunctae concitatae sunt nationes, ut pugnarent contra gentem justorum."
+    },
+    {
+      "id": "est.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Fuitque dies illa tenebrarum et discriminis, tribulationis et angustiae, et ingens formido super terram."
+    },
+    {
+      "id": "est.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Conturbataque est gens justorum timentium mala sua, et praeparata ad mortem."
+    },
+    {
+      "id": "est.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Clamaveruntque ad Deum: et illis vociferantibus, fons parvus creavit in fluvium maximum, et in aquas plurimas redundavit."
+    },
+    {
+      "id": "est.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Lux et sol ortus est, et humiles exaltati sunt, et devoraverunt inclytos."
+    },
+    {
+      "id": "est.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Quod cum vidisset Mardochaeus, et surrexisset de strato, cogitabat quid Deus facere vellet: et fixum habebat in animo, scire cupiens quid significaret somnium."
+    },
+    {
+      "id": "est.12",
+      "type": "chapter",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "est.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Morabatur autem eo tempore in aula regis cum Bagatha et Thara eunuchis regis, qui janitores erant palatii."
+    },
+    {
+      "id": "est.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cumque intellexisset cogitationes eorum, et curas diligentius pervidisset, didicit quod conarentur in regem Artaxerxem manus mittere, et nuntiavit super eo regi."
+    },
+    {
+      "id": "est.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Qui de utroque, habita quaestione, confessos jussit duci ad mortem."
+    },
+    {
+      "id": "est.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Rex autem quod gestum erat, scripsit in commentariis: sed et Mardochaeus rei memoriam litteris tradidit."
+    },
+    {
+      "id": "est.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Praecepitque ei rex, ut in aula palatii moraretur, datis ei pro delatione muneribus."
+    },
+    {
+      "id": "est.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Aman vero filius Amadathi Bugaeus erat gloriosissimus coram rege, et voluit nocere Mardochaeo et populo ejus pro duobus eunuchis regis qui fuerant interfecti. Et diripuerunt bona, vel substantias eorum. Epistolae autem hoc exemplar fuit."
+    },
+    {
+      "id": "est.13",
+      "type": "chapter",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "est.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Rex maximus Artaxerxes ab India usque Aethiopiam, centum viginti septem provinciarum principibus et ducibus qui ejus imperio subjecti sunt, salutem."
+    },
+    {
+      "id": "est.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cum plurimis gentibus imperarem, et universum orbem meae ditioni subjugassem, volui nequaquam abuti potentiae magnitudine, sed clementia et lenitate gubernare subjectos, ut absque ullo terrore vitam silentio transigentes, optata cunctis mortalibus pace fruerentur."
+    },
+    {
+      "id": "est.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quaerente autem me a consiliariis meis quomodo posset hoc impleri, unus qui sapientia et fide ceteros praecellebat, et erat post regem secundus, Aman nomine,"
+    },
+    {
+      "id": "est.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "indicavit mihi in toto orbe terrarum populum esse dispersum, qui novis uteretur legibus, et, contra omnium gentium consuetudinem faciens, regum jussa contemneret, et universarum concordiam nationum sua dissensione violaret."
+    },
+    {
+      "id": "est.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quod cum didicissemus, videntes unam gentem rebellem adversus omne hominum genus perversis uti legibus, nostrisque jussionibus contraire, et turbare subjectarum nobis provinciarum pacem atque concordiam,"
+    },
+    {
+      "id": "est.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "jussimus ut quoscumque Aman, qui omnibus provinciis praepositus est et secundus a rege, et quem patris loco colimus, monstraverit, cum conjugibus ac liberis deleantur ab inimicis suis, nullusque eorum misereatur, quartadecima die duodecimi mensis Adar anni praesentis:"
+    },
+    {
+      "id": "est.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "ut nefarii homines uno die ad inferos descendentes, reddant imperio nostro pacem, quam turbaverant. Pergensque Mardochaeus, fecit omnia quae ei mandaverat Esther."
+    },
+    {
+      "id": "est.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mardochaeus autem deprecatus est Dominum, memor omnium operum ejus,"
+    },
+    {
+      "id": "est.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et dixit: Domine, Domine rex omnipotens, in ditione enim tua cuncta sunt posita, et non est qui possit tuae resistere voluntati, si decreveris salvare Israël."
+    },
+    {
+      "id": "est.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tu fecisti caelum et terram, et quidquid caeli ambitu continetur."
+    },
+    {
+      "id": "est.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Dominus omnium es, nec est qui resistat majestati tuae."
+    },
+    {
+      "id": "est.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Cuncta nosti, et scis quia non pro superbia et contumelia, et aliqua gloriae cupiditate, fecerim hoc, ut non adorarem Aman superbissimum"
+    },
+    {
+      "id": "est.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "(libenter enim pro salute Israël etiam vestigia pedum ejus deosculari paratus essem),"
+    },
+    {
+      "id": "est.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "sed timui ne honorem Dei mei transferrem ad hominem, et ne quemquam adorarem, excepto Deo meo."
+    },
+    {
+      "id": "est.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et nunc, Domine rex, Deus Abraham, miserere populi tui, quia volunt nos inimici nostri perdere, et haereditatem tuam delere."
+    },
+    {
+      "id": "est.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ne despicias partem tuam, quam redemisti tibi de Aegypto."
+    },
+    {
+      "id": "est.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Exaudi deprecationem meam, et propitius esto sorti et funiculo tuo, et converte luctum nostrum in gaudium, ut viventes laudemus nomen tuum, Domine: et ne claudas ora te canentium."
+    },
+    {
+      "id": "est.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Omnis quoque Israël pari mente et obsecratione clamavit ad Dominum, eo quod eis certa mors impenderet."
+    },
+    {
+      "id": "est.14",
+      "type": "chapter",
+      "text": "Chapitre 14"
+    },
+    {
+      "id": "est.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Esther quoque regina confugit ad Dominum, pavens periculum quod imminebat."
+    },
+    {
+      "id": "est.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cumque deposuisset vestes regias, fletibus et luctui apta indumenta suscepit, et pro unguentis variis, cinere et stercore implevit caput, et corpus suum humiliavit jejuniis: omniaque loca, in quibus antea laetari consueverat, crinium laceratione complevit."
+    },
+    {
+      "id": "est.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et deprecabatur Dominum Deum Israël, dicens: Domine mi, qui rex noster es solus, adjuva me solitariam, et cujus praeter te nullus est auxiliator alius."
+    },
+    {
+      "id": "est.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Periculum meum in manibus meis est."
+    },
+    {
+      "id": "est.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Audivi a patre meo quod tu, Domine, tulisses Israël de cunctis gentibus, et patres nostros ex omnibus retro majoribus suis, ut possideres haereditatem sempiternam, fecistique eis sicut locutus es."
+    },
+    {
+      "id": "est.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Peccavimus in conspectu tuo, et idcirco tradidisti nos in manus inimicorum nostrorum:"
+    },
+    {
+      "id": "est.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "coluimus enim deos eorum. Justus es Domine:"
+    },
+    {
+      "id": "est.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et nunc non eis sufficit, quod durissima nos opprimunt servitute, sed robur manuum suarum, idolorum potentiae deputantes,"
+    },
+    {
+      "id": "est.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "volunt tua mutare promissa, et delere haereditatem tuam, et claudere ora laudantium te, atque extinguere gloriam templi et altaris tui,"
+    },
+    {
+      "id": "est.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "ut aperiant ora gentium, et laudent idolorum fortitudinem, et praedicent carnalem regem in sempiternum."
+    },
+    {
+      "id": "est.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ne tradas, Domine, sceptrum tuum his, qui non sunt, ne rideant ad ruinam nostram: sed converte consilium eorum super eos, et eum qui in nos coepit saevire, disperde."
+    },
+    {
+      "id": "est.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Memento, Domine, et ostende te nobis in tempore tribulationis nostrae, et da mihi fiduciam, Domine rex deorum, et universae potestatis:"
+    },
+    {
+      "id": "est.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "tribue sermonem compositum in ore meo in conspectu leonis, et transfer cor illius in odium hostis nostri, ut et ipse pereat, et ceteri qui ei consentiunt."
+    },
+    {
+      "id": "est.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Nos autem libera manu tua, et adjuva me, nullum aliud auxilium habentem nisi te, Domine, qui habes omnium scientiam,"
+    },
+    {
+      "id": "est.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et nosti quia oderim gloriam iniquorum, et detester cubile incircumcisorum, et omnis alienigenae."
+    },
+    {
+      "id": "est.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tu scis necessitatem meam, quod abominer signum superbiae et gloriae meae, quod est super caput meum in diebus ostentationis meae, et detester illud quasi pannum menstruatae, et non portem in diebus silentii mei,"
+    },
+    {
+      "id": "est.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "et quod non comederim in mensa Aman, nec mihi placuerit convivium regis, et non biberim vinum libaminum:"
+    },
+    {
+      "id": "est.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et numquam laetata sit ancilla tua, ex quo huc translata sum usque in praesentem diem, nisi in te, Domine Deus Abraham."
+    },
+    {
+      "id": "est.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Deus fortis super omnes, exaudi vocem eorum qui nullam aliam spem habent, et libera nos de manu iniquorum, et erue me a timore meo."
+    },
+    {
+      "id": "est.15",
+      "type": "chapter",
+      "text": "Chapitre 15"
+    },
+    {
+      "id": "est.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et mandavit ei (haud dubium quin esset Mardochaeus) ut ingrederetur ad regem, et rogaret pro populo suo et pro patria sua."
+    },
+    {
+      "id": "est.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Memorare, inquit, dierum humilitatis tuae, quomodo nutrita sis in manu mea, quia Aman secundus a rege locutus est contra nos in mortem:"
+    },
+    {
+      "id": "est.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et tu invoca Dominum, et loquere regi pro nobis, et libera nos de morte."
+    },
+    {
+      "id": "est.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Die autem tertio deposuit vestimenta ornatus sui, et circumdata est gloria sua."
+    },
+    {
+      "id": "est.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cumque regio fulgeret habitu, et invocasset omnium rectorem et salvatorem Deum, assumpsit duas famulas,"
+    },
+    {
+      "id": "est.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et super unam quidem innitebatur, quasi prae deliciis et nimia teneritudine corpus suum ferre non sustinens:"
+    },
+    {
+      "id": "est.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "altera autem famularum sequebatur dominam, defluentia in humum indumenta sustentans."
+    },
+    {
+      "id": "est.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ipsa autem roseo colore vultum perfusa, et gratis ac nitentibus oculis, tristem celabat animum, et nimio timore contractum."
+    },
+    {
+      "id": "est.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ingressa igitur cuncta per ordinem ostia, stetit contra regem, ubi ille residebat super solium regni sui, indutus vestibus regiis, auroque fulgens, et pretiosis lapidibus: eratque terribilis aspectu."
+    },
+    {
+      "id": "est.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Cumque elevasset faciem, et ardentibus oculis furorem pectoris indicasset, regina corruit, et in pallorem colore mutato, lassum super ancillulam reclinavit caput."
+    },
+    {
+      "id": "est.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Convertitque Deus spiritum regis in mansuetudinem, et festinus ac metuens exilivit de solio, et sustentans eam ulnis suis donec rediret ad se, his verbis blandiebatur:"
+    },
+    {
+      "id": "est.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Quid habes, Esther? ego sum frater tuus: noli metuere."
+    },
+    {
+      "id": "est.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Non morieris: non enim pro te, sed pro omnibus haec lex constituta est."
+    },
+    {
+      "id": "est.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Accede igitur, et tange sceptrum."
+    },
+    {
+      "id": "est.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Cumque illa reticeret, tulit auream virgam, et posuit super collum ejus, et osculatus est eam, et ait: Cur mihi non loqueris?"
+    },
+    {
+      "id": "est.15.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Quae respondit: Vidi te, domine, quasi angelum Dei, et conturbatum est cor meum prae timore gloriae tuae."
+    },
+    {
+      "id": "est.15.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Valde enim mirabilis es, domine, et facies tua plena est gratiarum."
+    },
+    {
+      "id": "est.15.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Cumque loqueretur, rursus corruit, et pene exanimata est."
+    },
+    {
+      "id": "est.15.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Rex autem turbabatur, et omnes ministri ejus consolabantur eam."
+    },
+    {
+      "id": "est.16",
+      "type": "chapter",
+      "text": "Chapitre 16"
+    },
+    {
+      "id": "est.16.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Rex magnus Artaxerxes ab India usque Aethiopiam, centum viginti septem provinciarum ducibus ac principibus qui nostrae jussioni obediunt, salutem dicit."
+    },
+    {
+      "id": "est.16.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Multi bonitate principum et honore, qui in eos collatus est, abusi sunt in superbiam:"
+    },
+    {
+      "id": "est.16.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et non solum subjectos regibus nituntur opprimere, sed datam sibi gloriam non ferentes, in ipsos qui dederunt, moliuntur insidias."
+    },
+    {
+      "id": "est.16.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nec contenti sunt gratias non agere beneficiis, et humanitatis in se jura violare, sed Dei quoque cuncta cernentis arbitrantur se posse fugere sententiam."
+    },
+    {
+      "id": "est.16.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et in tantum vesaniae proruperunt, ut eos qui credita sibi officia diligenter observant, et ita cuncta agunt ut omnium laude digni sint, mendaciorum cuniculis conentur subvertere,"
+    },
+    {
+      "id": "est.16.6",
+      "type": "verse",
+      "num": 6,
+      "text": "dum aures principum simplices, et ex sua natura alios aestimantes, callida fraude decipiunt."
+    },
+    {
+      "id": "est.16.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quae res et ex veteribus probatur historiis, et ex his quae geruntur quotidie, quomodo malis quorumdam suggestionibus regum studia depraventur."
+    },
+    {
+      "id": "est.16.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Unde providendum est paci omnium provinciarum."
+    },
+    {
+      "id": "est.16.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Nec putare debetis, si diversa jubeamus, ex animi nostri venire levitate, sed pro qualitate et necessitate temporum, ut reipublicae poscit utilitas, ferre sententiam."
+    },
+    {
+      "id": "est.16.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et ut manifestius quod dicimus intelligatis, Aman filius Amadathi, et animo et gente Macedo, alienusque a Persarum sanguine, et pietatem nostram sua crudelitate commaculans, peregrinus a nobis susceptus est:"
+    },
+    {
+      "id": "est.16.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et tantam in se expertus humanitatem, ut pater noster vocaretur, et adoraretur ab omnibus post regem secundus:"
+    },
+    {
+      "id": "est.16.12",
+      "type": "verse",
+      "num": 12,
+      "text": "qui in tantum arrogantiae tumorem sublatus est, ut regno privare nos niteretur et spiritu."
+    },
+    {
+      "id": "est.16.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Nam Mardochaeum, cujus fide et beneficiis vivimus, et consortem regni nostri Esther cum omni gente sua, novis quibusdam atque inauditis machinis expetivit in mortem:"
+    },
+    {
+      "id": "est.16.14",
+      "type": "verse",
+      "num": 14,
+      "text": "hoc cogitans ut illis interfectis, insidiaretur nostrae solitudini, et regnum Persarum transferret in Macedonas."
+    },
+    {
+      "id": "est.16.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Nos autem a pessimo mortalium Judaeos neci destinatos, in nulla penitus culpa reperimus, sed e contrario justis utentes legibus,"
+    },
+    {
+      "id": "est.16.16",
+      "type": "verse",
+      "num": 16,
+      "text": "et filios altissimi et maximi semperque viventis Dei, cujus beneficio et patribus nostris et nobis regnum est traditum, et usque hodie custoditur."
+    },
+    {
+      "id": "est.16.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Unde eas litteras, quas sub nomine nostro ille direxerat, sciatis esse irritas."
+    },
+    {
+      "id": "est.16.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Pro quo scelere ante portas hujus urbis, id est, Susan, et ipse qui machinatus est, et omnis cognatio ejus pendet in patibulis: non nobis, sed Deo reddente ei quod meruit."
+    },
+    {
+      "id": "est.16.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Hoc autem edictum, quod nunc mittimus, in cunctis urbibus proponatur, ut liceat Judaeis uti legibus suis."
+    },
+    {
+      "id": "est.16.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Quibus debetis esse adminiculo, ut eos qui se ad necem eorum paraverant, possint interficere tertiadecima die mensis duodecimi, qui vocatur Adar."
+    },
+    {
+      "id": "est.16.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Hanc enim diem, Deus omnipotens, moeroris et luctus, eis vertit in gaudium."
+    },
+    {
+      "id": "est.16.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Unde et vos inter ceteros festos dies, hanc habetote diem, et celebrate eam cum omni laetitia, ut et in posterum cognoscatur,"
+    },
+    {
+      "id": "est.16.23",
+      "type": "verse",
+      "num": 23,
+      "text": "omnes qui fideliter Persis obediunt, dignam pro fide recipere mercedem; qui autem insidiantur regno eorum, perire pro scelere."
+    },
+    {
+      "id": "est.16.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Omnis autem provincia et civitas quae noluerit solemnitatis hujus esse particeps, gladio et igne pereat, et sic deleatur, ut non solum hominibus, sed etiam bestiis invia sit in sempiternum, pro exemplo contemptus et inobedientiae."
+    }
+  ]
+}

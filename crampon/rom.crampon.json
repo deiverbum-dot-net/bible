@@ -1,0 +1,3800 @@
+{
+  "docId": "rom",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "rom.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "PRÉAMBULE. [I, 1 — 17]"
+    },
+    {
+      "type": "heading",
+      "text": "Adresse et salutation (1-7). Exorde : Amour de S. Paul pour les chrétiens de Rome (8-15). Proposition du sujet : La justice par la foi (16-17)."
+    },
+    {
+      "id": "rom.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Paul, serviteur du Christ-Jésus, apôtre par son appel, mis à part pour annoncer l’Évangile de Dieu[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "S. Paul est <em>serviteur de J.-C.</em>, dans le sens qu’a ce mot dans <a class=\"xr\" href=\"/bible/deu-34-5\">Deut. xxxiv, 5</a> ; <a class=\"xr\" href=\"/bible/jer-7-25\">Jér. vii, 25</a> ; <a class=\"xr\" href=\"/bible/isa-4-13\">Is. iv, 13 sv.</a>, c’est-à-dire son ministre, son représentant et son organe. Il est de plus Apôtre, appelé par Jésus-Christ lui-même comme le furent les Douze (<a class=\"xr\" href=\"/bible/1co-9-1\">I Cor. i, 1</a> ; <a class=\"xr\" href=\"/bible/gal-1-1\">Gal. i, 1</a>), instruit par sa révélation immédiate (<a class=\"xr\" href=\"/bible/gal-1-12\">Gal. i, 12</a> ; Comp. <a class=\"xr\" href=\"/bible/1co-9-1\">I Cor. ix, 1</a> ; <a class=\"xr\" href=\"/bible/1co-15-8\">xv, 8</a>) et investi par lui de la mission de prêcher son Évangile (<a class=\"xr\" href=\"/bible/act-26-16\">Act. xxvi, 16 sv.</a> etc. ; <a class=\"xr\" href=\"/bible/act-13-2\">Act. xiii, 2</a> ; <a class=\"xr\" href=\"/bible/gal-1-15\">Gal. i, 15</a>.)"
+        }
+      ]
+    },
+    {
+      "id": "rom.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Évangile que Dieu avait promis auparavant par ses prophètes dans les saintes Écritures,"
+    },
+    {
+      "id": "rom.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "touchant son Fils (né de la postérité de David selon la chair,"
+    },
+    {
+      "id": "rom.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "et déclaré Fils de Dieu miraculeusement, selon l’Esprit de sainteté, par une résurrection d’entre les morts), Jésus-Christ Notre-Seigneur[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Déclaré</em> (ou démontré) avec puissance : Au lieu de déclaré, il y a dans la Vulgate prédestiné, qui s’explique difficilement, comme s’il y avait προὁρισθέντος. S. Paul veut dire que Jésus, vrai homme, né de la race de David, a été déclaré et manifesté, aux yeux de tous, Fils de Dieu par le miracle de sa résurrection. Le πνεῦμα ἁγιωσύνης n’est pas le ἀγιον πνεῦμα ou l’Esprit-Saint, ni la nature divine, mais désigne l’esprit de sainteté, c’est-à-dire la sainteté exceptionnelle qui était en l’âme de Jésus-Christ et qui a été, d’après S. Paul, la cause morale de sa résurrection (Cf. <a class=\"xr\" href=\"/bible/rom-8-11\">Rom. viii, 11</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "par qui nous avons reçu la grâce et l’apostolat, pour amener en son nom à l’obéissance de la foi tous les Gentils[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Tous les Gentils</em>, les païens : c’était le domaine spécial assigné à son apostolat (<a class=\"xr\" href=\"/bible/gal-1-16\">Gal. i, 16</a> ; <a class=\"xr\" href=\"/bible/gal-2-2\">ii, 2, 8, 9</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "du nombre desquels vous êtes, vous aussi, par appel de Jésus-Christ, —"
+    },
+    {
+      "id": "rom.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "à tous les bien-aimés de Dieu, les saints appelés par lui, qui sont à Rome : grâce et paix à vous de la part de Dieu notre Père et du Seigneur Jésus-Christ ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Saints :</em>Israël, séparé des autres peuples et consacré au Seigneur, reçoit le nom de saint dans l’Ancien Testament ; c’est dans le même sens que les premiers fidèles sont le peuple saint du Nouveau Testament."
+        }
+      ]
+    },
+    {
+      "id": "rom.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et d’abord je rends grâce à mon Dieu, par Jésus-Christ, au sujet de vous tous, de ce que votre foi est renommée dans le monde entier."
+    },
+    {
+      "id": "rom.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Dieu m’en est témoin, ce Dieu que je sers en mon esprit par la prédication de l’Évangile de son Fils, sans cesse je fais mémoire de vous,"
+    },
+    {
+      "id": "rom.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "demandant continuellement dans mes prières d’avoir enfin, par sa volonté, quelque heureuse occasion de me rendre auprès de vous."
+    },
+    {
+      "id": "rom.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car j’ai un grand désir de vous voir, pour vous communiquer quelque don spirituel, capable de vous affermir,"
+    },
+    {
+      "id": "rom.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "je veux dire, de nous encourager ensemble au milieu de vous par la foi qui nous est commune, à vous et à moi."
+    },
+    {
+      "id": "rom.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Je ne veux pas vous laisser ignorer, frères, que je me suis souvent proposé d’aller vous voir, — mais j’en ai été empêché jusqu’ici, — afin de recueillir aussi quelques fruits parmi vous, comme parmi les autres nations[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Voy. <a class=\"xr\" href=\"/bible/rom-15-20\">xv, 20 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "rom.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je me dois aux Grecs et aux Barbares, aux savants et aux ignorants."
+    },
+    {
+      "id": "rom.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ainsi, autant qu’il est en moi, je suis prêt à vous annoncer aussi l’Évangile, à vous qui êtes à Rome."
+    },
+    {
+      "id": "rom.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car je n’ai point honte de l’Évangile ; c’est une force divine pour le salut de tout homme qui croit, premièrement du Juif, puis du Grec[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Au vers. 14, S. Paul, se plaçant au point de vue grec, partageait l’humanité en Grecs et en Barbares ; ici, du point de vue juif ou religieux, il la divise en Juifs et en Grecs."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE [DOGMATIQUE]. [I, 18 — XI, 36.] DE LA JUSTIFICATION PAR LA FOI."
+    },
+    {
+      "type": "heading",
+      "text": "SECTION 1 [I, 18 — IV, 25.] Nécessité de la justification."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 18-32. Les peuples païens : Méconnaissance coupable du vrai Dieu (18-25). Le jugement divin (24-32)."
+    },
+    {
+      "id": "rom.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "En effet, en lui est révélée une justice de Dieu qui vient de la foi et est destinée à la foi, selon qu’il est écrit : « Le juste vivra par la foi[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Une justice de Dieu, c’est-à-dire une justice venant de Dieu et communiquée à l’homme. C’est une justice qui vient de la foi, a son principe dans la foi <em>ex fide</em>, et est destinée à la foi in fidem, c’est-à-dire est accordée à la foi. La suite de l’Épître explique les caractères de cette justice brièvement résumée en ces deux termes ex fide, in fidem."
+        }
+      ]
+    },
+    {
+      "id": "rom.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "En effet, la colère de Dieu éclate du haut du ciel contre toute impiété et toute injustice des hommes, qui, par leur injustice, retiennent la vérité captive ;"
+    },
+    {
+      "id": "rom.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "car ce qui se peut connaître de Dieu, est manifeste parmi eux : Dieu le leur a manifesté[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Ce qui se peut connaître, ce que la raison naturelle nous apprend de son existence et de sa nature."
+        }
+      ]
+    },
+    {
+      "id": "rom.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "En effet ses perfections invisibles, son éternelle puissance et sa divinité sont, depuis la création du monde, rendues visibles à l’intelligence par le moyen de ses œuvres. Ils sont donc inexcusables,"
+    },
+    {
+      "id": "rom.1.21",
+      "type": "verse",
+      "num": 21,
+      "text": "puisque, ayant connu Dieu, ils ne l’ont pas glorifié comme Dieu et ne lui ont pas rendu grâces ; mais ils sont devenus vains dans leurs pensées, et leur cœur sans intelligence s’est enveloppé de ténèbres."
+    },
+    {
+      "id": "rom.1.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Se vantant d’être sages, ils sont devenus fous ;"
+    },
+    {
+      "id": "rom.1.23",
+      "type": "verse",
+      "num": 23,
+      "text": "et ils ont échangé la majesté du Dieu incorruptible pour des images représentant l’homme corruptible, des oiseaux, des quadrupèdes et des reptiles[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/wis-13-2\">Sag. xiii, 2, 10</a> ; <a class=\"xr\" href=\"/bible/wis-14-14\">xiv, 14 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "rom.1.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Aussi Dieu les a-t-il livrés, au milieu des convoitises de leurs cœurs, à l’impureté, en sorte qu’ils déshonorent entre eux leurs propres corps,"
+    },
+    {
+      "id": "rom.1.25",
+      "type": "verse",
+      "num": 25,
+      "text": "eux qui ont échangé le Dieu véritable pour le mensonge, et qui ont adoré et servi la créature de préférence au Créateur[fn:1], (lequel est béni éternellement. Amen !)",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Doxologie familière aux Orientaux quand ils prononcent le nom de Dieu, surtout s’ils ont à relater quelque chose d’injurieux pour la divinité."
+        }
+      ]
+    },
+    {
+      "id": "rom.1.26",
+      "type": "verse",
+      "num": 26,
+      "text": "C’est pourquoi Dieu les a livrés à des passions d’ignominie : leurs femmes ont changé l’usage naturel en celui qui est contre nature ;"
+    },
+    {
+      "id": "rom.1.27",
+      "type": "verse",
+      "num": 27,
+      "text": "de même aussi les hommes, au lieu d’user de la femme selon l’ordre de la nature, ont, dans leurs désirs, brûlé les uns pour les autres, ayant hommes avec hommes un commerce infâme, et recevant, dans une mutuelle dégradation, le juste salaire de leur égarement."
+    },
+    {
+      "id": "rom.1.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Et comme ils ne se sont pas souciés de bien connaître Dieu, Dieu les a livrés à leur sens pervers pour faire ce qui ne convient pas,"
+    },
+    {
+      "id": "rom.1.29",
+      "type": "verse",
+      "num": 29,
+      "text": "étant remplis de toute espèce d’iniquité, de malice, [de fornication], de cupidité, de méchanceté, pleins d’envie, de pensées homicides, de querelle, de fraude, de malignité,"
+    },
+    {
+      "id": "rom.1.30",
+      "type": "verse",
+      "num": 30,
+      "text": "semeurs de faux bruits, calomniateurs, haïs de Dieu, arrogants, hautains, fanfarons, ingénieux au mal, rebelles à leurs parents,"
+    },
+    {
+      "id": "rom.1.31",
+      "type": "verse",
+      "num": 31,
+      "text": "sans intelligence, sans loyauté, [implacables], sans affection, sans pitié[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Implacables</em>, mot ajouté dans quelques manuscrits pour expliquer sans loyauté (littér. infidèles aux traités), et que la Vulg. a traduit absque foedere, qui refuse de se réconcilier, de faire la paix par un traité.Sur les vers. 29-31 comp. <a class=\"xr\" href=\"/bible/wis-14-22\">Sag. xiv, 22 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "rom.1.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Et bien qu’ils connaissent le jugement de Dieu déclarant dignes de mort ceux qui commettent de telles choses, non seulement ils les font, mais encore ils approuvent ceux qui les font[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "La Vulgate : <em>Ayant connu la justice de Dieu, ils n’ont pas compris que ceux qui font ces choses sont dignes de mort, et non seulement ceux qui les font, mais encore ceux qui approuvent ceux qui les font.</em>"
+        }
+      ]
+    },
+    {
+      "id": "rom.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii, 1 — iii, 20. — a) Transition des Gentils aux Juifs. Chacun sera jugé selon ses œuvres (ii, 1-8), les Juifs sur les prescriptions de la Loi écrite, comme les païens sur celles de la loi naturelle (9-16). — b) Les Juifs. — Loin de les couvrir, la loi aggravera leur condamnation (17-24.) C’est en vain qu’ils se confient dans les prérogatives de leur race, la circoncision (25-29) et les promesses (iii, 1-8). — c) Conclusion : Tous les hommes, les Juifs non moins que les Gentils, sont convaincus de péché par l’Écriture (9-20)."
+    },
+    {
+      "id": "rom.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ainsi, qui que tu sois, ô homme, toi qui juges, tu es inexcusable ; car, en jugeant les autres, tu te condamnes toi-même, puisque tu fais les mêmes choses, toi qui juges[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>O homme</em> désigne les Juifs. — Vulg., <em>Puisque tu fais les choses mêmes que tu condamnes.</em>"
+        }
+      ]
+    },
+    {
+      "id": "rom.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Car nous savons que le jugement de Dieu est selon la vérité contre ceux qui commettent de telles choses."
+    },
+    {
+      "id": "rom.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et tu penses, ô homme, toi qui juges ceux qui les commettent, et qui les fais toi-même, que tu échapperas au jugement de Dieu ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Les Juifs des derniers temps se flattaient de n’avoir rien à craindre, sous prétexte qu’ils étaient les enfants d’Abraham, <em>les fils du royaume</em>, <a class=\"xr\" href=\"/bible/mat-8-12\">Matth. viii, 12</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ou méprises-tu les richesses de sa bonté, de sa patience et de sa longanimité ? et ne sais-tu pas que la bonté de Dieu t’invite à la pénitence ?"
+    },
+    {
+      "id": "rom.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Par ton endurcissement et ton cœur impénitent, tu t’amasses un trésor de colère pour le jour de la colère et de la manifestation du juste jugement de Dieu,"
+    },
+    {
+      "id": "rom.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "qui rendra à chacun selon ses œuvres :"
+    },
+    {
+      "id": "rom.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "la vie éternelle à ceux qui, par la persévérance dans le bien, cherchent la gloire, l’honneur et l’immortalité ;"
+    },
+    {
+      "id": "rom.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "mais la colère et l’indignation aux enfants de contention, indociles à la vérité, dociles à l’iniquité."
+    },
+    {
+      "id": "rom.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Oui, tribulation et angoisse sur tout homme qui fait le mal, sur le Juif premièrement, puis sur le Grec ;"
+    },
+    {
+      "id": "rom.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "gloire, honneur et paix pour quiconque fait le bien, pour le Juif premièrement, puis pour le Grec."
+    },
+    {
+      "id": "rom.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car Dieu ne fait pas acception des personnes."
+    },
+    {
+      "id": "rom.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Tous ceux qui ont péché sans loi périront aussi sans loi, et tous ceux qui ont péché avec une loi seront jugés par cette loi."
+    },
+    {
+      "id": "rom.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ce ne sont pas, en effet, ceux qui écoutent une loi qui sont justes devant Dieu ; mais ce sont ceux qui la mettent en pratique qui seront justifiés."
+    },
+    {
+      "id": "rom.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Quand des païens, qui n’ont pas la loi, accomplissent naturellement ce que la Loi commande, n’ayant pas la loi, ils se tiennent lieu de loi à eux-mêmes[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Naturellement</em>, avec la lumière intérieure de la conscience (natura duce), sans l’enseignement extérieur d’une loi écrite. S’il arrive que des Gentils qui n’ont pas la loi de Moïse, mais, guidés par la lumière de leur raison, de leur conscience, pratiquent des choses que la loi ordonne, c’est-à-dire certains devoirs, cela montre qu’ils ont une loi gravée au fond de leur cœur. Le Juif ne peut donc se prévaloir d’avoir une loi, puisque les païens en ont une aussi ; car il ne suffit pas d’avoir une loi, il faut l’observer."
+        }
+      ]
+    },
+    {
+      "id": "rom.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "ils montrent que ce que la Loi ordonne est écrit dans leurs cœurs, leur conscience rendant en même temps témoignage par des pensées qui, de part et d’autre, les accusent ou les défendent."
+    },
+    {
+      "id": "rom.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "C’est ce qui paraîtra au jour où, selon mon Évangile, Dieu jugera par Jésus-Christ les actions secrètes des hommes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Selon mon Évangile</em>, ma prédication."
+        }
+      ]
+    },
+    {
+      "id": "rom.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Toi qui portes le nom de Juif, qui te reposes sur la Loi, qui te glorifies en Dieu, qui connais sa volonté[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Après cette transition du païen au juif (1-16) pour montrer qu’ils sont dans une situation équivalente, S. Paul en vient directement aux Juifs."
+        }
+      ]
+    },
+    {
+      "id": "rom.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "qui sais discerner ce qu’il y a de meilleur, instruit que tu es par la Loi ;"
+    },
+    {
+      "id": "rom.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "toi qui te flattes d’être le guide des aveugles, la lumière de ceux qui sont dans les ténèbres, le docteur des ignorants,"
+    },
+    {
+      "id": "rom.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "le maître des enfants, ayant dans la Loi la règle de la science et de la vérité : —"
+    },
+    {
+      "id": "rom.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "toi donc qui enseignes les autres, tu ne t’enseignes pas toi-même ! Toi qui prêches de ne pas dérober, tu dérobes ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Apodose. Sens général des vers. 21 sv. : Pourquoi donc ne conformes-tu pas ta conduite à la connaissance que tu as de la Loi ?"
+        }
+      ]
+    },
+    {
+      "id": "rom.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Toi qui défends de commettre l’adultère, tu commets l’adultère ! Toi qui as les idoles en abomination, tu profanes le temple ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Le temple du vrai Dieu : comp. <a class=\"xr\" href=\"/bible/mat-21-13\">Matth. xxi, 13</a>. D’autres : <em>Tu pilles leurs temples</em>, les temples des idoles, pour t’en approprier les dépouilles : comp. Josèphe, Antiq. IV, viii, 10."
+        }
+      ]
+    },
+    {
+      "id": "rom.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Toi qui te fais une gloire d’avoir une loi, tu déshonores Dieu en la transgressant !"
+    },
+    {
+      "id": "rom.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car « le nom de Dieu est blasphémé à cause de vous parmi les nations, » comme dit l’Écriture[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "S. Paul cite <a class=\"xr\" href=\"/bible/isa-52-5\">Is. lii, 5</a>, d’après les LXX, pour exprimer sa pensée avec des paroles de la sainte Écriture. Comp. <a class=\"xr\" href=\"/bible/eze-36-20\">Ezéch. xxxvi, 20</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "La circoncision est utile, il est vrai, si tu observes la Loi ; mais si tu transgresses la Loi, tu n’es plus, avec ta circoncision, qu’un incirconcis."
+    },
+    {
+      "id": "rom.2.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Si donc l’incirconcis observe les préceptes de la Loi, son incirconcision ne sera-t-elle pas réputée circoncision ?"
+    },
+    {
+      "id": "rom.2.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Bien plus, l’homme incirconcis de naissance, s’il observe la Loi, te jugera, toi qui, avec la lettre de la Loi et la circoncision, transgresses la Loi."
+    },
+    {
+      "id": "rom.2.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Le vrai Juif, ce n’est pas celui qui l’est au dehors, et la vraie circoncision, ce n’est pas celle qui paraît dans la chair."
+    },
+    {
+      "id": "rom.2.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Mais le Juif, c’est celui qui l’est intérieurement, et la circoncision, c’est celle du cœur, dans l’esprit, et non dans la lettre : ce Juif aura sa louange, non des hommes, mais de Dieu."
+    },
+    {
+      "id": "rom.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "rom.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quel est donc l’avantage du Juif ? ou quelle est l’utilité de la circoncision ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "S. Paul répond ici à une objection."
+        }
+      ]
+    },
+    {
+      "id": "rom.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cet avantage est grand de toute manière. Et d’abord c’est qu’à eux ont été confiés les oracles de Dieu."
+    },
+    {
+      "id": "rom.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Mais quoi ? Si quelques-uns n’ont pas cru, leur incrédulité anéantira-t-elle la fidélité de Dieu ?"
+    },
+    {
+      "id": "rom.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Loin de là ! Mais plutôt que Dieu soit reconnu pour vrai, et tout homme pour menteur, selon qu’il est écrit : « Afin, ô Dieu,que tu sois trouvé juste dans tes paroles et que tu triomphes lorsqu’on te juge.[fn:1] »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Ps. li (50), 6 cité d’après les LXX. Averti de son crime par Nathan (<a class=\"xr\" href=\"/bible/2sa-12-7\">II Sam. xii, 7 sv.</a>) David le déteste ; il exprime l’espoir qu’il en obtiendra le pardon, en considération de son repentir et de la gloire qui en rejaillira sur la justice divine. — <em>Que tu triomphes.</em> En hébr. que tu sois trouvé pur lorsque tu juges. Sens : David confesse humblement son péché afin qu’il apparaisse à tous que Dieu est irréprochable dans le jugement sévère qu’il vient de porter contre lui."
+        }
+      ]
+    },
+    {
+      "id": "rom.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Mais si notre injustice démontre la justice de Dieu, que dirons-nous ? Dieu n’est-il pas injuste en donnant cours à sa colère ?"
+    },
+    {
+      "id": "rom.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "(je parle à la manière des hommes.) Loin de là ! Autrement, comment Dieu jugera-t-il le monde ?"
+    },
+    {
+      "id": "rom.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car si, par mon mensonge, la vérité de Dieu éclate davantage pour sa gloire, pourquoi, après cela, suis-je moi-même condamné comme pécheur ?"
+    },
+    {
+      "id": "rom.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et pourquoi ne ferions-nous pas le mal afin qu’il en arrive du bien, comme la calomnie nous en accuse, et comme quelques-uns prétendent, que nous l’enseignons ? ceux-là, leur condamnation est juste !"
+    },
+    {
+      "id": "rom.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Eh bien donc ? Avons-nous quelque supériorité ? Non, aucune ; car nous venons de prouver que tous, Juifs et Grecs sont sous le péché[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Avons-nous quelque supériorité ?</em> La Vulg. ajoute : sur eux."
+        }
+      ]
+    },
+    {
+      "id": "rom.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "selon qu’il est écrit : « Il n’y a point de juste, pas même un seul[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Les passages groupés ici (vers. 10-18) sont empruntés à divers Psaumes (<a class=\"xr\" href=\"/bible/psa-13-3\">Ps. xiv, 3</a> ; <a class=\"xr\" href=\"/bible/psa-5-10\">v, 10</a> ; cxl, 4 ; <a class=\"xr\" href=\"/bible/psa-9B-7\">x, 7</a>) et à <a class=\"xr\" href=\"/bible/isa-59-7\">Is. lix, 7</a> ; <a class=\"xr\" href=\"/bible/pro-1-16\">Prov. 1, 16</a> etc. Mais à la suite du verset 3 tiré par S. Paul du <a class=\"xr\" href=\"/bible/psa-13-1\">Ps. xiii,</a> les copistes ont introduit par inadvertance dans ce Psaume (Vulg.) toutes les autres citations de l’Épître."
+        }
+      ]
+    },
+    {
+      "id": "rom.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "il n’y en a point qui ait de l’intelligence, il n’y en a point qui cherche Dieu."
+    },
+    {
+      "id": "rom.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Tous sont sortis de la voie, tous sont pervertis ; il n’y a personne qui fasse le bien, pas même un seul. »"
+    },
+    {
+      "id": "rom.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "« Sépulcre ouvert est leur gosier ; ils se servent de leurs langues pour tromper. » « Un venin d’aspic est sous leurs lèvres. »"
+    },
+    {
+      "id": "rom.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "« Leur bouche est pleine de malédiction et d’amertume. »"
+    },
+    {
+      "id": "rom.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "« Ils ont les pieds agiles pour répandre le sang."
+    },
+    {
+      "id": "rom.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "La désolation et le malheur sont dans leurs voies."
+    },
+    {
+      "id": "rom.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ils ne connaissent pas le chemin de la paix. »"
+    },
+    {
+      "id": "rom.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "« La crainte de Dieu n’est pas devant leurs yeux. »"
+    },
+    {
+      "id": "rom.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Or nous savons que tout ce que dit la Loi, elle le dit à ceux qui sont sous la Loi, afin que toute bouche soit fermée, et que le monde entier soit sous le coup de la justice de Dieu."
+    },
+    {
+      "type": "heading",
+      "text": "Chap. iii, 21 — iv, 25 : a) La véritable justice est gratuitement conférée à tous par le moyen de la foi en Jésus-Christ, à l’exclusion du mérite antérieur des œuvres (iii, 21-30). — b) Cette doctrine est enseignée dans l’Écriture : exemple d’Abraham justifié non par les œuvres, mais par la foi (iii, 31 — iv, 8), et avant qu’il fût circoncis (9-12). Héritage messianique et postérité, promis à sa foi (13-25)."
+    },
+    {
+      "id": "rom.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "En effet, nul homme ne sera justifié devant lui par les œuvres de la Loi, car la loi ne fait que donner la connaissance du péché."
+    },
+    {
+      "id": "rom.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mais maintenant, sans la Loi, a été manifestée une justice de Dieu à laquelle rendent témoignage la Loi et les Prophètes,"
+    },
+    {
+      "id": "rom.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "justice de Dieu par la foi en Jésus-Christ pour tous ceux et à tous ceux qui croient ; il n’y a point de distinction,"
+    },
+    {
+      "id": "rom.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "car tous ont péché et sont privés de la gloire de Dieu ;"
+    },
+    {
+      "id": "rom.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "et ils sont justifiés gratuitement par sa grâce, par le moyen de la rédemption qui est en Jésus-Christ."
+    },
+    {
+      "id": "rom.3.25",
+      "type": "verse",
+      "num": 25,
+      "text": "C’est lui que Dieu a donné comme victime propitiatoire par son sang moyennant la foi, afin de manifester sa justice, ayant, au temps de sa patience, laissé impunis les péchés précédents[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Vulgate <em>pour la rémission…</em> Mais le grec porte : διὰ τὲν πἀρεσιν, ayant laissé passer, tandis que l’idée de rémission est exprimée ailleurs par ἄφεσιν (<a class=\"xr\" href=\"/bible/col-1-14\">Col. i, 14</a> ; <a class=\"xr\" href=\"/bible/heb-9-22\">Hébr. ix, 22</a> ; <a class=\"xr\" href=\"/bible/heb-10-18\">x, 18</a>. Comp. <a class=\"xr\" href=\"/bible/mat-26-28\">Matth. xxvi, 28</a> ; <a class=\"xr\" href=\"/bible/mar-1-4\">Marc, i, 4</a> ; <a class=\"xr\" href=\"/bible/luk-1-77\">Luc, i, 77</a> etc.)."
+        }
+      ]
+    },
+    {
+      "id": "rom.3.26",
+      "type": "verse",
+      "num": 26,
+      "text": "afin, dis-je de manifester sa justice dans le temps présent, de manière à être reconnu juste et justifiant celui qui croit [en Jésus-Christ]."
+    },
+    {
+      "id": "rom.3.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Où est donc la jactance ? Elle est exclue. Par quelle loi ? Par la loi des œuvres ? Non, mais par loi de la foi[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>La jactance</em> (Vulg. ta jactance, ô Juif). — La loi de la foi, qui fait dépendre la justification de la foi en J.-C. ; cette foi, étant un don gratuit de Dieu, exclut toute vaine gloire."
+        }
+      ]
+    },
+    {
+      "id": "rom.3.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Car nous tenons pour certain que l’homme est justifié par la foi, à l’exclusion des œuvres de la Loi."
+    },
+    {
+      "id": "rom.3.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Ou bien Dieu n’est-il que le Dieu des Juifs ? et n’est-il pas aussi le Dieu des Gentils ?"
+    },
+    {
+      "id": "rom.3.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Oui, il est aussi le Dieu des Gentils, puisqu’il y a un seul Dieu qui justifiera les circoncis par principe de foi et les incirconcis par la foi."
+    },
+    {
+      "id": "rom.3.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Détruisons-nous donc la Loi par la foi ? Loin de là ! Nous la confirmons, au contraire."
+    },
+    {
+      "id": "rom.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "rom.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quel avantage dirons-nous donc qu’Abraham, notre père, ait obtenu selon la chair ?"
+    },
+    {
+      "id": "rom.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Si Abraham a été justifié par les œuvres, il a sujet de se glorifier. Mais il n’en a pas sujet devant Dieu."
+    },
+    {
+      "id": "rom.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "En effet, que dit l’Écriture ? « Abraham crut à Dieu, et cela lui fut imputé à justice.[fn:1] »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>L’Écriture</em>, citation de <a class=\"xr\" href=\"/bible/gen-15-6\">Gen. xv, 6</a>. L’historien sacré rapporte en cet endroit l’acte de foi par lequel Abraham acquiesça à la parole de Dieu qui lui promettait une nombreuse postérité. Toutefois la pensée de l’Apôtre ne s’arrête pas à cet acte unique. Elle se porte sur tous les actes par lesquels Abraham, depuis sa vocation, soumit à Dieu son intelligence et sa volonté. Comp. vers. 17 et <a class=\"xr\" href=\"/bible/gen-17-4\">Gen. xvii, 4</a>, <a class=\"xr\" href=\"/bible/gen-17-21\">19-21</a> et <a class=\"xr\" href=\"/bible/gen-17-15\">Gen. xvii, 15 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "rom.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Or, à celui qui fait une œuvre, le salaire est imputé, non comme une grâce, mais comme une chose due ;"
+    },
+    {
+      "id": "rom.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et à celui qui ne fait aucune œuvre, mais qui croit en celui qui justifie l’impie, sa foi lui est imputée à justice[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "La locution <em>croit en</em> dit plus que croit à ; elle ajoute une idée de confiance et d’amour. — La Vulgate ajoute : <em>selon le décret de la grâce de Dieu</em>, paroles qui sans appartenir au texte original, ont la valeur d’une excellente glose, reçue depuis les premiers siècles dans le texte latin."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "C’est ainsi que David proclame la béatitude de l’homme à qui Dieu impute la justice indépendamment des œuvres :"
+    },
+    {
+      "id": "rom.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Heureux ceux dont les iniquités sont pardonnées, et dont les péchés ont été couverts !"
+    },
+    {
+      "id": "rom.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Heureux l’homme à qui le Seigneur n’impute pas son péché ! »"
+    },
+    {
+      "id": "rom.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ce bonheur n’est-il que pour les circoncis, ou est-il également pour les incirconcis ?"
+    },
+    {
+      "id": "rom.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car nous disons que la foi fut imputée à justice à Abraham. Comment donc lui fut-elle imputée ? Était-ce en l’état de circoncision, ou en l’état d’incirconcision ? Ce ne fut pas dans l’état de circoncision, il était encore incirconcis[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Ce n’est que quatorze ans plus tard (<a class=\"xr\" href=\"/bible/gen-15-1\">Gen. xv</a> et <a class=\"xr\" href=\"/bible/gen-17-1\">xvii</a>), qu’il est question de la circoncision d’Abraham."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Il reçut ensuite le signe de la circoncision comme sceau de la justice qu’il avait obtenue par la foi quand il était incirconcis, afin d’être le père de tous ceux qui ont la foi bien qu’incirconcis, pour que la justice leur soit aussi imputée[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Afin de</em>, marque le dessein de Dieu. Ainsi est élargie la paternité d’Abraham ; elle sort du cadre étroit des conceptions juives ; de charnelle, elle devient spirituelle et s’étend à tout les croyants, juifs et païens. Comp. <a class=\"xr\" href=\"/bible/gal-3-7\">Gal. iii, 7</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "et le père des circoncis, de ceux qui ne sont pas seulement circoncis, mais qui marchent en même temps sur les traces de la foi qu’avait notre père Abraham lorsqu’il était incirconcis[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "La Vulgate, <em>et non seulement des circoncis</em> (des Juifs), mais encore de tous ceux (des païens) qui marchent, etc."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "En effet, ce n’est point par la Loi que l’héritage du monde a été promis à Abraham et à sa postérité ; c’est par la justice de la foi[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>La Loi</em> mosaïque : Abraham ne vivait pas sous la Loi quand Dieu lui fit la promesse. Ce n’est donc pas sur la Loi, comme se le persuadaient faussement les Juifs, que se fonde le droit à l’héritage promis à Abraham. L’Apôtre semble avoir en vue principalement la promesse relative à la possession de la terre de Chanaan, figure du royaume messianique (<a class=\"xr\" href=\"/bible/gen-13-15\">Gen. xiii, 15</a> et <a class=\"xr\" href=\"/bible/gen-17-8\">xvii, 8</a>). Ailleurs (<a class=\"xr\" href=\"/bible/gen-12-3\">Gen. xii, 3-7</a> ; xviii, 18 et xxii, 18 etc.) les bénédictions divines sont promises à toutes les nations en Abraham : ici, à Abraham et à sa postérité. Il est vrai, la Vulgate reproduisant trop servilement le texte grec traduit : ou à sa postérité ; mais l’on sait que dans les phrases négatives la particule grecque ἤ, équivaut à et (<a class=\"xr\" href=\"/bible/rom-9-11\">ix, 11</a> ; <a class=\"xr\" href=\"/bible/eph-5-3\">Eph. v, 3</a> ; <a class=\"xr\" href=\"/bible/act-1-7\">Act. i, 7 etc.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car si ceux qui ont la Loi sont héritiers, la foi est vaine et la promesse est sans effet, parce que la loi produit la colère,"
+    },
+    {
+      "id": "rom.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et que là où il n’y a pas de loi, il n’y a pas non plus de transgression[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Et là où il n’y a pas de loi</em>, en disant avec le texte reçu ; οὖ γὰρ, leçon suivie par la Vulgate. De bons manuscrits, l’ancienne Itala et plusieurs Pères ont lu : οὖ δι, or là où il n’y a pas… Sens : Là ou la promesse est absolue et indépendante de la Loi, là il ne saurait y avoir de prévarication qui empêche Dieu de donner l’héritage promis."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Donc c’est bien par la foi, afin que ce soit par grâce, pour que la promesse soit assurée à toute la postérité, non seulement à ceux qui relèvent de la Loi, mais encore à ceux qui relèvent de la foi d’Abraham, notre père à tous, selon qu’il est écrit :"
+    },
+    {
+      "id": "rom.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "« Je t’ai fait père d’un grand nombre de nations.[fn:1] »Il l’est devant celui auquel il a cru, devant Dieu, qui donne la vie aux morts et qui appelle les choses qui ne sont point comme si elles étaient.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/gen-17-4\">Gen. xvii, 4, 5</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Espérant contre toute espérance, il crut, en sorte qu’il devint le père d’un grand nombre de nations, selon ce qui lui avait été dit[fn:1] :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Dit</em>. <a class=\"xr\" href=\"/bible/gen-15-5\">Gen. xv, 5</a>. Le passage étant bien connu de ses lecteurs, S. Paul n’en cite que les derniers mots."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "« Telle sera ta postérité. » Et, inébranlable dans sa foi, il ne considéra pas que son corps était déjà éteint, puisqu’il avait près de cent ans, ni que le sein de Sara était épuisé[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <em>Il ne considéra pas</em>, ou d’après une autre leçon préférée par les meilleurs critiques : il considéra sans trouble. La promesse de Dieu fut l’occasion pour Abraham d’un moment de surprise (<a class=\"xr\" href=\"/bible/gen-17-17\">Gen. xvii, 17</a> ; Comp. <a class=\"xr\" href=\"/bible/gen-17-17\">xv, 5</a>), mais non pas d’hésitation. Aussi Dieu ne le reprit-il pas comme il le fit pour Sara. (<a class=\"xr\" href=\"/bible/gen-10-10\">Gen. xviii, 10 sv</a>.)."
+        }
+      ]
+    },
+    {
+      "id": "rom.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Devant la promesse de Dieu, il n’eut ni hésitation ni défiance ; mais puisant sa force dans la foi, il rendit gloire à Dieu,"
+    },
+    {
+      "id": "rom.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "pleinement convaincu qu’il saura accomplir la promesse qu’il a faite."
+    },
+    {
+      "id": "rom.4.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et voilà pourquoi sa foi lui fut imputée à justice."
+    },
+    {
+      "id": "rom.4.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Or ce n’est pas pour lui seul qu’il est écrit qu’elle lui fut imputée à justice mais c’est aussi pour nous,"
+    },
+    {
+      "id": "rom.4.24",
+      "type": "verse",
+      "num": 24,
+      "text": "à qui elle doit être imputée, pour nous qui croyons en celui qui a ressuscité d’entre les morts Jésus-Christ, Notre-Seigneur,"
+    },
+    {
+      "id": "rom.4.25",
+      "type": "verse",
+      "num": 25,
+      "text": "lequel a été livré pour nos offenses, et est ressuscité pour notre justification."
+    },
+    {
+      "id": "rom.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "SECTION 2 [V, 1 — VIII, 39.] Excellence et efficacité de la justice par la foi."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. v. — Premier fruit de la justification : la réconciliation avec Dieu et l’assurance du ciel (1-5) Amour de Dieu prouvé par le don qu’il nous a fait de Jésus-Christ (6-11). Parallèle entre Jésus-Christ, auteur de notre salut, et Adam, auteur de notre ruine (12-21)."
+    },
+    {
+      "id": "rom.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Étant donc justifiés par la foi, nous avons la paix avec Dieu par Notre-Seigneur Jésus-Christ[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 1. <em>Nous avons.</em> Vulg. ayons."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "à qui nous devons d’avoir eu accès par la foi à cette grâce dans laquelle nous demeurons fermes, et de nous glorifier dans l’espérance de la gloire de Dieu[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>D’avoir eu.</em> Vulg. d’avoir accès : allusion à l’office de grand prêtre rempli par N.-S. (<a class=\"xr\" href=\"/bible/heb-10-29\">Hébr. x, 29</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Bien plus, nous nous glorifions même dans les tribulations, sachant que la tribulation produit la constance,"
+    },
+    {
+      "id": "rom.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "la constance une vertu éprouvée, et la vertu éprouvée l’espérance."
+    },
+    {
+      "id": "rom.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Or, l’espérance ne trompe point, parce que l’amour de Dieu est répandu dans nos cœurs par l’Esprit-Saint qui nous a été donné."
+    },
+    {
+      "id": "rom.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car, lorsque nous étions encore impuissants, le Christ, au temps marqué, est mort pour des impies."
+    },
+    {
+      "id": "rom.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "C’est à peine si l’on meurt pour un juste, et peut-être quelqu’un saurait-il mourir pour un homme de bien."
+    },
+    {
+      "id": "rom.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais Dieu montre son amour envers nous en ce que, lorsque nous étions encore des pécheurs, [ou temps marqué]"
+    },
+    {
+      "id": "rom.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Jésus-Christ est mort pour nous. À plus forte raison donc, maintenant que nous sommes justifiés dans son sang, serons-nous sauvés par lui de la colère."
+    },
+    {
+      "id": "rom.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car si, lorsque nous étions ennemis, nous avons été réconciliés avec Dieu par la mort de son Fils, à plus forte raison, étant réconciliés, serons-nous sauvés par sa vie[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Suit (vers. 12-21) un parallèle entre J.-C. et Adam : de même qu’Adam a été le représentant de l’humanité pour sa perte, ainsi le Christ est le représentant de l’humanité pour son salut, la source inépuisable de la grâce et de la justice."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Bien plus, nous nous glorifions même en Dieu par Notre-Seigneur Jésus-Christ, par qui maintenant nous avons obtenu la réconciliation."
+    },
+    {
+      "id": "rom.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ainsi donc, comme par un seul homme le péché est entré dans le monde, et par le péché la mort… Et ainsi la mort a passé dans tous les hommes parce que tous ont péché[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. S. Paul, pressé de prouver ce qu’il vient d’avancer, oublie qu’il a commencé une comparaison et n’achève pas sa phrase ou plutôt il poursuit son raisonnement et il reprend sa phrase et l’achève au vers. 18. Au vers. 12 le second membre de la comparaison amenait ceci : <em>de même par un seul homme, Jésus-Christ, la justice est entrée dans le monde et par la justice la vie.</em> — Le <em>péché</em> personnifié, (è amartia avec l’art.) considéré comme une puissance qui règne et domine dans le monde (vers. 21 ; <a class=\"xr\" href=\"/bible/rom-6-12\">vi, 12, 14</a> ; <a class=\"xr\" href=\"/bible/rom-7-8\">vii, 8, 9, 17</a>), — <em>Parce que tous ont péché,</em> en et avec ce seul homme, Adam, le représentant de l’humanité. Vulgate, en qui (dans ce seul homme) tous ont péché : Elle énonce explicitement ce que le grec ne dit qu’implicitement et indirectement. On pourrait même la ramener au grec, en traduisant in quo dans le sens de in eo quod, quatenus, en fr. sur ce que, parce que."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car jusqu’à la Loi le péché était dans le monde ; or le péché n’est pas imputé lorsqu’il n’y a point de loi[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13-14. La mort pour S. Paul est la peine de la transgression d’une loi positive. Cependant il n’y a pas eu de loi positive d’Adam à Moïse, et cependant la mort régnait. Elle était donc l’effet du premier péché."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Cependant la mort a régné depuis Adam jusqu’à Moïse, même sur ceux qui n’avaient pas péché, par une transgression semblable à celle d’Adam, lequel est la figure de celui qui devait venir."
+    },
+    {
+      "id": "rom.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mais il n’en est pas du don gratuit comme de la faute ; car si, par la faute d’un seul, tous les hommes sont morts, à plus forte raison la grâce de Dieu et le don se sont, par la grâce d’un seul homme, Jésus-Christ, abondamment répandus sur tous les hommes[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. (et au vers. 19) <em>tous les hommes</em>, en gr. οι πολλοι, la multitude des enfants d’Adam. La Vulg. traduit multi, beaucoup. L’Apôtre met en opposition un et la multitude, la masse, le genre humain, comme un seul et tous."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et il n’en est pas du don comme des suites du péché d’un seul[fn:1] ; car le jugement a été porté à cause d’une seule faute pour la condamnation, tandis que le don amène la justification de beaucoup de fautes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Par un seul qui a péché ;</em> Vulg., par un seul péché ;même sens au fond."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "En effet, si, par la faute d’un seul, la mort a régné par ce seul homme, à plus forte raison ceux qui reçoivent l’abondance de la grâce et du don de la justice régneront-ils dans la vie par le seul Jésus-Christ."
+    },
+    {
+      "id": "rom.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ainsi donc, comme par la faute d’un seul la condamnation est venue sur tous les hommes, ainsi par la justice d’un seul vient à tous les hommes la justification qui donne la vie."
+    },
+    {
+      "id": "rom.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "De même en effet, que par la désobéissance d’un seul homme, tous ont été constitués pécheurs, de même par l’obéissance d’un seul tous seront constitués justes."
+    },
+    {
+      "id": "rom.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "La loi est intervenue pour faire abonder la faute ; mais là où le péché a abondé, la grâce a surabondé[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Intervenue</em>, entre Adam et J.-C. D’autres, est venue en outre (gr. παρεισῆλθεν), à côté du péché qui était déjà entré εισῆλθεν) : comp. v. 12. — Vulgate, <em>est venue comme à la dérobée</em>, sens qui ne va guère ici. Comp. <a class=\"xr\" href=\"/bible/gal-2-4\">Gal. ii, 4</a>. — Pour faire abonder la faute : l’effet immédiat de la Loi fut d’augmenter le nombre des offenses, soit en faisant connaître et souvent désirer le péché à ceux qui l’ignoraient, soit même en multipliant par ses préceptes positifs, les occasions de chute et par suite les actes défendus. Ainsi en faisant sentir à l’homme sa misère elle eut pour effet, en fait et dans l’intention divine, de lui faire désirer le Sauveur ; elle fut par là un <em>pédagogue conduisant à J.-C</em>. Voy. <a class=\"xr\" href=\"/bible/gal-3-19\">Gal. iii, 19 sv</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "afin que, comme le péché a régné par la mort, ainsi la grâce régnât par la justice pour la vie éternelle, par"
+    },
+    {
+      "id": "rom.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. vi. — Deuxième fruit de la justification. Le chrétien est affranchi de la servitude du péché : inséré en Jésus-Christ par le Baptême, il est mort au péché et ressuscité à une vie nouvelle (1-11) ; il ne doit donc plus obéir au péché (12-14). Devenu esclave de la justice il est tenu désormais de vivre saintement (15-23)."
+    },
+    {
+      "id": "rom.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Que dirons-nous donc ? Demeurerons-nous dans le péché, afin que la grâce abonde ?"
+    },
+    {
+      "id": "rom.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Loin de là ! Nous qui sommes morts au péché, comment vivrons-nous encore dans le péché ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Mourir</em> ou vivre à quelqu’un ou à quelque chose sont des expressions familières à S. Paul ; elles signifient : rompre ou entretenir un commerce, des relations assidues avec cette personne ou cette chose. Comp. <a class=\"xr\" href=\"/bible/1pe-2-24\">I Pier. ii, 24</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ne savez-vous pas que nous tous qui avons été baptisés en Jésus-Christ, c’est en sa mort que nous avons été baptisés ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Dans les premiers siècles, le baptême se conférait par immersion ; le catéchumène était entièrement plongé dans l’eau, d’où il sortait aussitôt. Paul ne voit pas seulement dans ce double rite un symbole extérieur de la mort (suivie de la sépulture) et de la résurrection (sortie du sépulcre) de J.-C. ; il y attache une signification plus intime : l’immersion, c’est la mort au péché, c’est le vieil homme, l’homme selon la nature, qui disparaît sous les eaux et s’ensevelit comme dans un sépulcre ; l’émersion, c’est la naissance de l’homme nouveau, de l’homme régénéré par l’Esprit-Saint.<em>En J.-C.</em>, (in Christum et non in Christo, comme traduit la Vulg.), insérés en J.-C. devenus ainsi ses membres et vivant de sa vie. Comp. <a class=\"xr\" href=\"/bible/joh-15-1\">Jean, xv, 1 sv</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nous avons donc été ensevelis avec lui par le baptême en sa mort, afin que, comme le Christ est ressuscité des morts par la gloire du Père, nous aussi nous marchions dans une vie nouvelle."
+    },
+    {
+      "id": "rom.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Si, en effet, nous avons été greffés sur lui[fn:1], par la ressemblance de sa mort, nous le serons aussi par celle de sa résurrection :",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Greffés</em> ; c’est la signification littérale du grec σύμφυτοι. D’autres : dans notre union intime avec lui. Vulgate : Si nous sommes devenus une même plante avec lui pour la ressemblance de sa mort, nous le serons aussi par la ressemblance de sa résurrection."
+        }
+      ]
+    },
+    {
+      "id": "rom.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "sachant que notre vieil homme a été crucifié avec lui, afin que le corps du péché fût détruit, pour que nous ne soyons plus les esclaves du péché[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Le <em>vieil homme</em> désigne dans S. Paul l’homme naturel, tel qu’il naît et vit moralement, avant d’être régénéré en J.-C. (<a class=\"xr\" href=\"/bible/joh-3-3\">Jean, iii, 3</a> ; <a class=\"xr\" href=\"/bible/tit-3-5\">Tit. iii, 5</a>). — <em>Le corps du péché</em>, la nature déchue, prise dans son ensemble, siège de la concupiscence. Comp. <a class=\"xr\" href=\"/bible/gal-5-24\">Gal. v, 24</a>. Ailleurs, S. Paul dit : Le corps de la chair (<a class=\"xr\" href=\"/bible/col-2-11\">Col. ii, 11</a>), ou simplement la chair."
+        }
+      ]
+    },
+    {
+      "id": "rom.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "car celui qui est mort est affranchi du péché."
+    },
+    {
+      "id": "rom.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Mais si nous sommes morts avec le Christ, nous croyons que nous vivrons avec lui,"
+    },
+    {
+      "id": "rom.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "sachant que le Christ ressuscité des morts ne meurt plus ; la mort n’a plus sur lui d’empire."
+    },
+    {
+      "id": "rom.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car sa mort fut une mort au péché une fois pour toutes, et sa vie est une vie pour Dieu[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Dans la Vulgate, la virgule devrait être avant, non après <em>peccato</em>."
+        }
+      ]
+    },
+    {
+      "id": "rom.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Ainsi vous-mêmes regardez-vous comme morts au péché, et comme vivants pour Dieu en Jésus-Christ [Notre-Seigneur][fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>En J.-C.</em>, étant incorporés à J.-C., qui par sa grâce a fait de vous une créature nouvelle (<a class=\"xr\" href=\"/bible/2co-5-17\">II Cor. v, 17</a>) et vit lui-même en vous (<a class=\"xr\" href=\"/bible/gal-2-20\">Gal. ii, 20</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Que le péché ne règne donc point dans votre corps mortel, de sorte que vous obéissiez à ses convoitises."
+    },
+    {
+      "id": "rom.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ne livrez pas vos membres au péché pour être des instruments d’iniquité, mais offrez-vous vous-mêmes à Dieu comme étant vivants, de morts que vous étiez, et offrez-lui vos membres pour être des instruments de justice."
+    },
+    {
+      "id": "rom.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Car le péché n’aura pas d’empire sur vous, parce que vous n’êtes pas sous la Loi, mais sous la grâce."
+    },
+    {
+      "id": "rom.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Quoi donc ! Pécherons-nous, parce que nous ne sommes pas sous la Loi mais sous la grâce ?"
+    },
+    {
+      "id": "rom.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Loin de là ! Ne savez-vous pas que, si vous vous livrez à quelqu’un comme esclaves pour lui obéir, vous êtes esclaves de celui à qui vous obéissez, soit du péché pour la mort, soit de l’obéissance à Dieu pour la justice ?"
+    },
+    {
+      "id": "rom.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Mais grâces soient rendues à Dieu de ce que, après avoir été les esclaves du péché, vous avez obéi de cœur à la règle de doctrine qui vous a été enseignée."
+    },
+    {
+      "id": "rom.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ainsi, ayant été affranchis du péché, vous êtes devenus les esclaves de la justice. —"
+    },
+    {
+      "id": "rom.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Je parle à la manière des hommes, à cause de la faiblesse de votre chair. — De même que vous avez livré vos membres comme esclaves à l’impureté et à l’injustice, pour arriver à l’injustice, de même livrez maintenant vos membres comme esclaves à la justice, pour arriver à la sainteté."
+    },
+    {
+      "id": "rom.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Car, lorsque vous étiez les esclaves du péché, vous étiez libres à l’égard de la justice."
+    },
+    {
+      "id": "rom.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Quel fruit aviez-vous alors des choses dont vous rougissez aujourd’hui ? Car la fin de ces choses, c’est la mort[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. Tischendorf ponctue autrement : <em>Quel fruit aviez-vous alors ?</em> (un fruit tel que) vous en rougissez maintenant."
+        }
+      ]
+    },
+    {
+      "id": "rom.6.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Mais maintenant, affranchis du péché et devenus les esclaves de Dieu, vous avez pour fruit la sainteté, et pour fin la vie éternelle."
+    },
+    {
+      "id": "rom.6.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Car le salaire du péché c’est la mort ; mais le don de Dieu c’est la vie éternelle en Jésus-Christ Notre-Seigneur[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. Le <em>salaire</em> strictement dû (grec τὰ ὀψώνια, la solde) que le péché, maître cruel, donne à ses sujets."
+        }
+      ]
+    },
+    {
+      "id": "rom.7",
+      "type": "chapter",
+      "label": "7",
+      "text": "Chapitre 7"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. vii. — Troisième fruit de la justification. Le chrétien est affranchi de la servitude de la Loi. Le justifié est délié de la Loi par une mort mystique (1-6). Bienfait de cet affranchissement. La Loi, quoique sainte provoque des transgressions (7-13). Impuissance de la Loi dans la lutte de la chair contre l’esprit (14-25)."
+    },
+    {
+      "id": "rom.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ignorez-vous, mes frères — car je parle à des hommes qui connaissent la Loi, — que l’homme est sous l’empire de la loi aussi longtemps qu’il vit ?"
+    },
+    {
+      "id": "rom.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ainsi une femme mariée est liée par la loi à son mari tant qu’il est vivant ; mais si le mari meurt, elle est dégagée de la loi qui la liait à son mari."
+    },
+    {
+      "id": "rom.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Si donc, du vivant de son mari, elle épouse un autre homme, elle sera appelée adultère ; mais si son mari meurt, elle est affranchie de la loi, en sorte qu’elle n’est plus adultère en devenant la femme d’un autre mari."
+    },
+    {
+      "id": "rom.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ainsi, mes frères, vous aussi vous êtes morts à la Loi, par le corps de Jésus-Christ, pour que vous soyez à un autre, à celui qui est ressuscité des morts, afin que nous portions des fruits pour Dieu."
+    },
+    {
+      "id": "rom.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Car, lorsque nous étions dans la chair, les passions qui engendrent les péchés, excitées par la Loi, agissaient dans nos membres, de manière à produire des fruits pour la mort."
+    },
+    {
+      "id": "rom.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mais maintenant nous avons été dégagés de la Loi[fn:1], étant morts à la Loi, sous l’autorité de laquelle nous étions tenus, de sorte que nous servons Dieu dans un esprit nouveau, et non selon une lettre surannée.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VII, 6. <em>Dégagés de la Loi</em> : c'est le même mot qu’au verset 2. Vulgate, nous avons été délivrés de la Loi {produisant des fruits) 'de mort, sous laquelle, etc. S. Paul explique ensuite (7-25) le véritable rapport de la loi mosaïque avec l’humanité.L’Apôtre, qui a fait dans sa vie antérieure l’expérience de ces vérités, parle à la première personne, mais c’est l’homme en général qu’il décrit, l’homme tel que l’a fait sa naissance naturelle, le juif, le pharisien en face de la loi, l'homme sans J.-C."
+        }
+      ]
+    },
+    {
+      "id": "rom.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Que dirons-nous donc ? La loi est-elle péché ? Loin de là ! Mais je n’ai connu le péché que par la Loi ; par exemple, je n’aurais pas connu la convoitise, si la Loi ne disait : « Tu ne convoiteras point. »"
+    },
+    {
+      "id": "rom.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Puis le péché, saisissant l’occasion, a fait naître en moi, par le commandement, toutes sortes de convoitises ; car, sans la Loi, le péché est mort."
+    },
+    {
+      "id": "rom.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Pour moi, je vivais autrefois sans la Loi ; mais le commandement étant venu, le péché a pris vie,"
+    },
+    {
+      "id": "rom.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et moi, je suis mort. Ainsi le commandement qui devait conduire à la vie, s’est trouvé pour moi conduire à la mort."
+    },
+    {
+      "id": "rom.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car le péché, saisissant l’occasion qu’offrait le commandement, m’a séduit et par lui m’a donné la mort."
+    },
+    {
+      "id": "rom.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ainsi donc la Loi est sainte, et le commandement est saint, juste et bon."
+    },
+    {
+      "id": "rom.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Une chose bonne a donc été pour moi une cause de mort ? Loin de là ! Mais c’est le péché qui m’a donné la mort, afin de se montrer péché en me donnant la mort par le moyen d’une chose bonne, et de se développer à l’excès comme péché par le moyen du commandement[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>C’est le péché</em>, è amartia. la concupiscence mauvaise, effet et signe du péché originel… afin de se montrer péché amartia sans article) c.-à-d. opposée à la Loi de Dieu. — Par le commandement, bon en lui-même, que le péché a fait servir, non au bien, mais au mal et à la mort. Il entrait dans les desseins de Dieu (<em>afin de</em>) que la profondeur de la corruption humaine fût ainsi révélée à toute conscience."
+        }
+      ]
+    },
+    {
+      "id": "rom.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Nous savons, en effet, que la Loi est spirituelle ; mais moi, je suis charnel, vendu au péché."
+    },
+    {
+      "id": "rom.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car je ne sais pas ce que je fais : je ne fais pas ce que je veux, et je fais ce que je hais."
+    },
+    {
+      "id": "rom.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Or, si je fais ce que je ne voudrais pas, je reconnais par là que la Loi est bonne."
+    },
+    {
+      "id": "rom.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Mais alors ce n’est plus moi qui le fais, c’est le péché qui habite en moi."
+    },
+    {
+      "id": "rom.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car je sais que le bien n’habite pas en moi, c’est-à-dire dans ma chair ; le vouloir est à ma portée, mais non le pouvoir de l’accomplir."
+    },
+    {
+      "id": "rom.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Car je ne fais pas le bien que je veux, et je fais le mal que je ne veux pas."
+    },
+    {
+      "id": "rom.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Or, si je fais ce que je ne veux pas, ce n’est plus moi qui le fais, c’est le péché qui habite en moi."
+    },
+    {
+      "id": "rom.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Je trouve donc cette loi en moi : quand je veux faire le bien, le mal est près de moi."
+    },
+    {
+      "id": "rom.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Car je prends plaisir à la loi de Dieu, selon l’homme intérieur[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>L’homme intérieur</em>, non pas ici l’homme régénéré, que Paul appelle l’homme nouveau (<a class=\"xr\" href=\"/bible/eph-2-10\">Eph. ii, 10</a> ; <a class=\"xr\" href=\"/bible/eph-4-24\">iv, 24</a>), ou spirituel (Comp. <a class=\"xr\" href=\"/bible/rom-8-9\">Rom. viii, 9 sv</a>.), parce qu’il est transformé et régi par l’Esprit-Saint qui est en lui, mais simplement l’homme dans sa partie la plus noble, l’homme raisonnable (mens, vers. 23), par opposition à l’homme extérieur, à la chair."
+        }
+      ]
+    },
+    {
+      "id": "rom.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "mais je vois dans mes membres une autre loi qui lutte contre la loi de ma raison, et qui me rend captif de la loi du péché qui est dans mes membres."
+    },
+    {
+      "id": "rom.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Malheureux que je suis ! Qui me délivrera de ce corps de mort[fn:1] ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>De ce corps de mort ;</em> litt. du corps de cette mort (comp. corps du péché ch. vi, 6). Sens : qui me délivrera de la loi du péché qui est dans mes membres, de telle sorte que mon corps, ma chair, ne soit plus le siège de la puissance victorieuse du péché, et par suite de la mort (de cette mort honteuse !) spirituelle ou éternelle. L’idée de délivrance par la mort physique est étrangère au contexte."
+        }
+      ]
+    },
+    {
+      "id": "rom.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Grâces soient rendues à Dieu par Jésus-Christ Notre-Seigneur ! Ainsi donc moi-même, par l’esprit, je suis l’esclave de la loi de Dieu, et par la chair l’esclave de la loi du péché[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Au lieu d’exprimer la réponse d’une manière directe (Vulgate : <em>C’est la grâce de Dieu Par J.-C. Notre-Seigneur</em>), S. Paul laisse échapper de son cœur ému un cri de reconnaissance : Grâces, etc. Puis il résume, sous la forme d’une conclusion, ce qu’il vient d’enseigner (vers. 14-24)."
+        }
+      ]
+    },
+    {
+      "id": "rom.8",
+      "type": "chapter",
+      "label": "8",
+      "text": "Chapitre 8"
+    },
+    {
+      "type": "heading",
+      "text": "4. Chap. viii. — Quatrième fruit de la justification. Heureux état du chrétien justifié. Plus aucun sujet de condamnation (1-4). Sanctification efficace par le Saint-Esprit (5-11). Adoption filiale de la part de Dieu et droit à l’héritage céleste (12-18). Quatre raisons d’espérer fermement cette gloire future : l’attente de la création (19-22), le désir des fidèles (23-25), la prière du Saint-Esprit en nous (26-27), l’amour de Dieu pour ses élus (28-29)."
+    },
+    {
+      "id": "rom.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Il n’y a donc maintenant aucune condamnation pour ceux qui sont en Jésus-Christ, [qui ne marchent pas selon la chair]."
+    },
+    {
+      "id": "rom.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "En effet, la loi de l’Esprit de la vie m’a affranchi en Jésus-Christ de la loi du péché et de la mort[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>La loi de l’Esprit</em>, etc., la puissance, le règne du Saint-Esprit vivant dans l’âme du chrétien et lui communiquant la véritable vie (<a class=\"xr\" href=\"/bible/2co-3-6\">II Cor. iii, 6</a>), m’a affranchi, a rendu sans force la loi, la puissance du péché ; elle m’aide à triompher de cette tyrannie. — <em>En J.-C.</em> : il faut être uni à J.-C. par la foi et l’amour pour avoir part à cette délivrance."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car, ce qui était impossible à la Loi parce qu’elle était sans force à cause de la chair, Dieu l’a fait : en envoyant, pour le péché, son propre Fils dans une chair semblable à celle du péché, et il a condamné le péché dans la chair,"
+    },
+    {
+      "id": "rom.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "afin que la justice de la loi fût accomplie en nous, qui marchons, non selon la chair, mais selon l’Esprit."
+    },
+    {
+      "id": "rom.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ceux, en effet, qui vivent selon la chair, s’affectionnent aux choses de la chair ; mais ceux qui vivent selon l’Esprit s’affectionnent aux choses de l’Esprit."
+    },
+    {
+      "id": "rom.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Et les affections de la chair, c’est la mort, tandis que les affections de l’Esprit, c’est la vie et la paix :"
+    },
+    {
+      "id": "rom.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "parce que les affections de la chair sont inimitié contre Dieu, car elles ne se soumettent pas à la loi divine, et elles ne le peuvent même pas."
+    },
+    {
+      "id": "rom.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Or ceux qui vivent dans la chair ne sauraient plaire à Dieu."
+    },
+    {
+      "id": "rom.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Pour vous, vous ne vivez point dans la chair, mais dans l’Esprit, si du moins l’Esprit de Dieu habite en vous. Si quelqu’un n’a pas l’Esprit du Christ, il ne lui appartient pas."
+    },
+    {
+      "id": "rom.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mais si le Christ est en vous, le corps, il est vrai, est mort à cause du péché, mais l’esprit est vie à cause de la justice."
+    },
+    {
+      "id": "rom.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et si l’Esprit de celui qui a ressuscité Jésus d’entre les morts habite en vous, celui qui a ressuscité le Christ d’entre les morts rendra aussi la vie à vos corps mortels, à cause de son Esprit qui habite en vous[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Si l’Esprit du Père qui</em>, etc. Jésus, comme Dieu, est sorti du tombeau par sa propre vertu (<a class=\"xr\" href=\"/bible/joh-10-18\">Jean, x, 18</a>) ; comme homme, sa résurrection est l’œuvre du Père, auquel on attribue les œuvres de puissance. — <em>À cause de l'Esprit-Saint</em>, dont l’habitation dans notre âme communique au corps lui-même un principe d’immortalité."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ainsi donc, mes frères, nous ne sommes point redevables à la chair pour vivre selon la chair."
+    },
+    {
+      "id": "rom.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car si vous vivez, selon la chair, vous mourrez ; mais si, par l’Esprit, vous faites mourir les œuvres du corps, vous vivrez ;"
+    },
+    {
+      "id": "rom.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "car tous ceux qui sont conduits par l’Esprit de Dieu sont fils de Dieu."
+    },
+    {
+      "id": "rom.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "En effet, vous n’avez point reçu un Esprit de servitude, pour être encore dans la crainte ; mais vous avez reçu un Esprit d’adoption, en qui nous crions : Abba ! Père ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Un Esprit d’adoption</em>, l’Esprit-Saint donné aux fils adoptifs (<a class=\"xr\" href=\"/bible/gal-4-6\">Gal. iv, 6</a>), comme sceau de leur adoption et comme gage de l’héritage céleste (<a class=\"xr\" href=\"/bible/eph-1-13\">Eph. i, 13 sv</a>.)."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Cet Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "L’Esprit-Saint qui opère en nous excite ce mouvement d’amour et nous rend ainsi un témoignage immédiat de notre amitié avec Dieu et de notre filiation divine."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Or, si nous sommes enfants, nous sommes aussi héritiers, héritiers de Dieu et cohéritiers du Christ, si toutefois nous souffrons avec lui, pour être glorifiés avec lui."
+    },
+    {
+      "id": "rom.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car j’estime que les souffrances du temps présent sont sans proportion avec la gloire à venir qui sera manifestée en nous."
+    },
+    {
+      "id": "rom.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Aussi la création attend-elle avec un ardent désir la manifestation des enfants de Dieu[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Avec un ardent désir</em>. La Vulg. assez faiblement : est dans l’attente."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "La création, en effet, a été assujettie à la vanité, — non de son gré, mais par la volonté de celui qui l’y a soumise[fn:1], — avec l’espérance",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Les créatures sont <em>assujetties à la vanité</em>, à la caducité ou bien aux vaines fantaisies et aux passions dépravées de l’homme pécheur, contraintes de servir à ses viles satisfactions et à ses vices, au lieu d’atteindre la fin pour laquelle Dieu les avait faites, c.-à-d. le glorifier par l’entremise de l’homme. Comp. <a class=\"xr\" href=\"/bible/eph-4-17\">Eph. iv, 17</a>. D’après le texte, l’état de souffrance, de violence dans lequel se trouve actuellement la création ne lui est pas naturel."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "qu’elle aussi sera affranchie de la servitude de la corruption, pour avoir part à la liberté glorieuse des enfants de Dieu."
+    },
+    {
+      "id": "rom.8.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Car nous savons que, jusqu’à ce jour, la création tout entière gémit et souffre les douleurs de l’enfantement."
+    },
+    {
+      "id": "rom.8.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et ce n’est pas elle seulement ; nous aussi, qui avons les prémices de l’Esprit, nous gémissons en nous-mêmes, attendant l’adoption [des enfants de Dieu], la rédemption de notre corps."
+    },
+    {
+      "id": "rom.8.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Car c’est en espérance que nous sommes sauvés. Or, voir ce qu’on espère, ce n’est plus espérer : car ce qu’on voit pourquoi l’espérer encore ?"
+    },
+    {
+      "id": "rom.8.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Mais si nous espérons ce que nous ne voyons pas, nous l’attendons avec patience."
+    },
+    {
+      "id": "rom.8.26",
+      "type": "verse",
+      "num": 26,
+      "text": "De même aussi l’Esprit vient en aide à notre faiblesse, car nous ne savons pas ce que nous devons, selon nos besoins, demander dans nos prières. Mais l’Esprit lui-même prie pour nous par des gémissements ineffables[fn:1] ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Ineffables</em>, inexprimables, ou inexprimés."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.27",
+      "type": "verse",
+      "num": 27,
+      "text": "et celui qui sonde les cœurs connaît quels sont les désirs de l’Esprit ; il sait qu’il prie selon Dieu pour des saints."
+    },
+    {
+      "id": "rom.8.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Nous savons d’ailleurs que toutes choses concourent au bien de ceux qui aiment Dieu, de ceux qui sont appelés selon son éternel dessein."
+    },
+    {
+      "id": "rom.8.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Car ceux qu’il a connus d’avance, il les a aussi prédestinés à être conformes à l’image de son Fils, afin que son Fils soit le premier-né d’un grand nombre de frères."
+    },
+    {
+      "id": "rom.8.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Et ceux qu’il a prédestinés, il les a aussi appelés ; et ceux qu’il a appelés, il les a aussi justifiés ; et ceux qu’il a justifiés il les a glorifiés."
+    },
+    {
+      "id": "rom.8.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Que dirons-nous donc après cela ? Si Dieu est pour nous, qui sera contre nous[fn:1] ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Après cela</em>, ou à ce propos, relativement à ces choses. Le chrétien n’a donc plus rien à craindre, mais tout à espérer, son salut éternel reposant sur le fondement inébranlable de l’amour de Dieu et de J.-C.Les vers. 33-43 pourraient être ponctués : Qui accusera les élus de Dieu ? Sera-ce Dieu qui les justifie ? Qui les condamnera ? Sera-ce le Christ qui est mort ? etc."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Lui qui n’a pas épargné son propre Fils, mais qui l’a livré à la mort pour nous tous, comment avec lui ne nous donnera-t-il pas toutes choses ?"
+    },
+    {
+      "id": "rom.8.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Qui accusera des élus de Dieu ? C’est Dieu qui les justifie !"
+    },
+    {
+      "id": "rom.8.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Qui les condamnera ? Le Christ est mort, bien plus il est ressuscité, il est à la droite de Dieu, il intercède pour nous !"
+    },
+    {
+      "id": "rom.8.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Qui nous séparera de l’amour du Christ ? Sera-ce la tribulation, ou l’angoisse, ou la persécution, ou la faim, ou la nudité, ou le péril, ou l’épée[fn:1] ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>L’amour du Christ</em> désigne tout d’abord l’amour de J.-C. pour nous, mais en tant que reçu dans la conscience du fidèle, où il allume un amour réciproque."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.36",
+      "type": "verse",
+      "num": 36,
+      "text": "Selon qu’il est écrit : « À cause de toi, tout le jour nous sommes livrés à la mort, et on nous regarde comme des brebis destinées à la boucherie[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/psa-43-23\">Ps. xliv (43), 23</a>, cité d’après les Septante."
+        }
+      ]
+    },
+    {
+      "id": "rom.8.37",
+      "type": "verse",
+      "num": 37,
+      "text": "Mais dans toutes ces épreuves nous sommes plus que vainqueurs, par celui qui nous a aimés."
+    },
+    {
+      "id": "rom.8.38",
+      "type": "verse",
+      "num": 38,
+      "text": "Car j’ai l’assurance que ni la mort, ni la vie, ni les anges, ni les principautés, ni les choses présentes, ni les choses à venir, ni les puissances,"
+    },
+    {
+      "id": "rom.8.39",
+      "type": "verse",
+      "num": 39,
+      "text": "ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l’amour de Dieu dans le Christ Jésus Notre-Seigneur[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Pensée : aucune puissance, quelle qu’elle soit, quelle que puisse la concevoir notre imagination, ne pourra faire que Dieu abandonne les justifiés, — si eux-mêmes ne l’abandonnent les premiers."
+        }
+      ]
+    },
+    {
+      "id": "rom.9",
+      "type": "chapter",
+      "label": "9",
+      "text": "Chapitre 9"
+    },
+    {
+      "type": "heading",
+      "text": "SECTION 3 [IX, 1 — XI, 36.] La situation d’Israël vis-à-vis de la justice par la foi ; ou le problème du rejet des Juifs."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, ix, 1-29. — Exorde (1-5). La participation au salut promis n’est pas attachée à la descendance selon la chair, mais dépend du choix gratuit de Dieu (6-13), qui peut, sans être injuste, préférer qui il veut (14-24). L’heure du salut devancée pour les Gentils par suite de l’endurcissement d’Israël (25-29)."
+    },
+    {
+      "id": "rom.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je dis la vérité dans le Christ, je ne mens point, ma conscience m’en rend témoignage par l’Esprit-Saint :"
+    },
+    {
+      "id": "rom.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "j’éprouve une grande tristesse et j’ai au cœur une douleur incessante."
+    },
+    {
+      "id": "rom.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car je souhaiterais d’être moi-même anathème, loin du Christ, pour mes frères, mes parents selon la chair,"
+    },
+    {
+      "id": "rom.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "qui sont Israélites, à qui appartiennent l’adoption, et la gloire, et les alliances, et la Loi, et le culte, et les promesses[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Israélites</em>, nom honorifique des Juifs (<a class=\"xr\" href=\"/bible/gen-32-28\">Gen. xxxii, 28</a>). — <em>L’adoption</em> : « Israël, mon premier-né, dit Dieu à Moïse (<a class=\"xr\" href=\"/bible/exo-4-22\">Exod. iv, 22</a>). » Les Hébreux avaient été spécialement choisis de Dieu comme son peuple, parmi toutes les nations. Comp. <a class=\"xr\" href=\"/bible/exo-19-5\">Exod. xix, 5</a> ; <a class=\"xr\" href=\"/bible/deu-14-1\">Deut. xiv, 1</a>. — Vulgate, l’<em>alliance</em> que Dieu fit avec Abraham ; d’après une autre leçon plus autorisée, les alliances, parce que cette alliance fut renouvelée avec Isaac et Jacob : Comp. <a class=\"xr\" href=\"/bible/exo-2-24\">Exod. ii, 24</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et les patriarches, et de qui est issu le Christ selon la chair, lequel est au-dessus de toutes choses, Dieu, béni éternellement[fn:1]. Amen !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Est Dieu</em> : Comp. <a class=\"xr\" href=\"/bible/col-1-18\">Col. 1, 16-17</a>. Voy. des doxologies semblables en l’honneur du Christ : <a class=\"xr\" href=\"/bible/heb-13-21\">Hébr. xiii, 21</a> ; <a class=\"xr\" href=\"/bible/1pe-4-11\">I Pier. iv, 11</a> ; <a class=\"xr\" href=\"/bible/2pe-3-18\">II, iii, 18</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ce n’est pas que la parole de Dieu ait failli. Car tous ceux qui descendent d’Israël ne sont pas le véritable Israël[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>La parole</em>, la promesse que le peuple juif aurait part au salut messianique. — <em>D’Israël</em>, de Jacob (<a class=\"xr\" href=\"/bible/gen-32-28\">Gen. xxxii, 28</a>). — <em>Le véritable Israël</em>, l’Israël selon l’esprit, héritier des promesses. Comp. <a class=\"xr\" href=\"/bible/1co-10-18\">I Cor. x, 18</a> ; <a class=\"xr\" href=\"/bible/gal-4-29\">Gal. iv, 29</a> ; <a class=\"xr\" href=\"/bible/gal-6-16\">vi, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "et pour être la postérité d’Abraham, tous ne sont pas ses enfants ; mais « C’est la postérité d’Isaac qui sera dite ta postérité »,"
+    },
+    {
+      "id": "rom.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "c’est-à-dire que ce sont pas les enfants de la chair qui sont enfants de Dieu, mais ce sont les enfants de la promesse qui sont regardés comme la postérité d’Abraham."
+    },
+    {
+      "id": "rom.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Voici en effet les termes d’une promesse : « Je reviendrai à cette même époque, et Sara aura un fils[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Citation libre de <a class=\"xr\" href=\"/bible/gen-18-10\">Gen. xviii, 10 et 14</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et non seulement Sara ; mais il en fut encore ainsi de Rebecca qui conçut deux enfants d’un seul homme, d’Isaac notre père ;"
+    },
+    {
+      "id": "rom.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "car, avant même que les enfants fussent nés, et qu’ils eussent rien fait, ni bien ni mal, — afin que le dessein électif de Dieu fût reconnu ferme, non en vertu des œuvres, mais par le choix de celui qui appelle, —"
+    },
+    {
+      "id": "rom.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "il fut dit à Rebecca : « L’aîné sera assujetti au plus jeune »[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/gen-18-22\">Gen. xxv, 22-23</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "selon qu’il est écrit : « J’ai aimé Jacob, et j’ai haï Esaü. »[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/mal-1-3\">Mal. i, 3</a>. — <em>J’ai aimé</em>, préféré… j’ai haï, moins aimé, hébraïsme."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Que dirons-nous donc ? Y a-t-il de l’injustice en Dieu ? Loin de là !"
+    },
+    {
+      "id": "rom.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car il dit à Moïse : « Je ferai miséricorde à qui je veux faire miséricorde, et j’aurai compassion de qui je veux avoir compassion[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/exo-33-19\">Exod. xxxiii, 19</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ainsi donc l’élection ne dépend ni de la volonté, ni des efforts, mais de Dieu qui fait miséricorde."
+    },
+    {
+      "id": "rom.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Car l’Écriture dit à Pharaon : « Je t’ai suscité, pour montrer en toi ma puissance[fn:1] et pour que mon nom soit célébré sur toute la terre. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/exo-9-16\">Exod. ix, 16</a>. Les LXX : <em>Je t’ai conservé en vie.</em> S. Paul se rapprochant de l’hébreu, dit : je t’ai suscité (gr. ἐξήγειρά), c’est-à-dire élevé à la dignité souveraine et conservé pour etc."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Ainsi il fait miséricorde à qui il veut, et il endurcit qui il veut[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Il endurcit</em>, de fait, non d’intention, en posant des moyens destinés à convertir Pharaon, mais qui, rendus impuissants par la faute de ce dernier, sont devenus l’occasion ou la cause négative de son endurcissement. Voilà pourquoi l’Écriture dit en maints endroits que Pharaon endurcit son cœur ou s’endurcit lui-même (<a class=\"xr\" href=\"/bible/exo-8-15\">Exod. viii, 15</a> ; <a class=\"xr\" href=\"/bible/exo-9-12\">ix, 12</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Tu me diras : De quoi donc Dieu se plaint-il encore ? Car qui peut s’opposer à sa volonté ?"
+    },
+    {
+      "id": "rom.9.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Mais plutôt, ô homme, qui es-tu pour contester avec Dieu ? Est-ce que le vase d’argile dit à celui qui l’a façonné : Pourquoi m’as-tu fait ainsi ?"
+    },
+    {
+      "id": "rom.9.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Le potier n’est-il pas maître de son argile, pour faire de la même masse un vase d’honneur et un vase d’ignominie[fn:1] ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <a class=\"xr\" href=\"/bible/wis-15-7\">Sag. xv, 7</a> ; <a class=\"xr\" href=\"/bible/sir-23-13\">Eccli. xxxiii, 13</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et si Dieu, voulant montrer sa colère et faire connaître sa puissance, a supporté avec une grande patience des vases de colère, formés pour la perdition,"
+    },
+    {
+      "id": "rom.9.23",
+      "type": "verse",
+      "num": 23,
+      "text": "et s’il a voulu faire connaître aussi les richesses de sa gloire à l’égard des vases de miséricorde qu’il a d’avance préparés pour la gloire[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/eph-3-16\">Eph. iii, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.24",
+      "type": "verse",
+      "num": 24,
+      "text": "envers nous, qu’il a appelés, non seulement d’entre les Juifs, mais encore d’entre les Gentils, où est l’injustice ?"
+    },
+    {
+      "id": "rom.9.25",
+      "type": "verse",
+      "num": 25,
+      "text": "C’est ainsi qu’il dit dans Osée : « Celui qui n’était pas mon peuple, je l’appellerai mon peuple et celle qui n’était pas la bien-aimée, je l’appellerai bien-aimée[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "25. <a class=\"xr\" href=\"/bible/hos-2-25\">Osée, ii, 25</a>, cité librement. Dans le sens propre et littéral, il s’agit des dix tribus, corrompues et idolâtres, véritables païens séparés de Yahweh. Leur conversion, qui leur rendra la prérogative de peuple de Dieu, se présente à l’esprit de Paul comme la figure de celle des gentils. Comp. <a class=\"xr\" href=\"/bible/1pe-2-10\">I Pier. ii, 10</a>. La Vulg. ajoute : et <em>celle qui n’a pas obtenu miséricorde</em>, je l’appellerai, objet de miséricorde, leçon conforme à l’hébreu, mais qui fait double emploi avec l’incise précédente."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.26",
+      "type": "verse",
+      "num": 26,
+      "text": "« Et dans le lieu où il leur fut dit : Vous n’êtes pas mon peuple, là même on les appellera fils du Dieu vivant[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "26. Autre citation d’<a class=\"xr\" href=\"/bible/hos-1-10\">Osée, i, 10</a>, parlant encore des dix tribus."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.27",
+      "type": "verse",
+      "num": 27,
+      "text": "D’autre part, Isaïe s’écrie au sujet d’Israël : « Quand le nombre des fils d’Israël serait comme le sable de la mer, un faible reste seulement sera sauvé[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "27. <a class=\"xr\" href=\"/bible/isa-10-22\">Is. x, 22</a>, cité d’après les Septante, avec une légère modification empruntée à <a class=\"xr\" href=\"/bible/hos-1-10\">Osée, i, 10</a>. — <em>Un faible reste</em> : <a class=\"xr\" href=\"/bible/isa-1-10\">Is. i, 10, 25</a> ; <a class=\"xr\" href=\"/bible/isa-7-3\">vii, 3</a>, etc."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Car accomplissant sa parole pleinement et promptement, il l’exécutera sur la terre [en toute justice][fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "28. Vulg. <em>C’est une décision arrêtée et qu’il accomplira promptement en toute justice ; oui, c’est un oracle hâtif</em> (c’est-à-dire qui mûrit vite pour l’accomplissement), que le Seigneur accomplira sur la terre. Les Septante ont assez mal traduit l’hébreu.Dans le sens historique, cette prédiction a pour objet les calamités qui désolèrent le royaume de Juda sous Ézéchias, par suite de l’expédition de Sennachérib (<a class=\"xr\" href=\"/bible/2ki-18-13\">II Rois, xviii, 13</a>). Le petit nombre de ceux qui échapperont au désastre est aux yeux de S. Paul une figure du petit nombre des Juifs qui croiront en J.-C. et seront sauvés."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ix, 30 — x, 21. — L’infidélité d’Israël, cause de sa réprobation. Attaches à la justice des œuvres, ils ont dédaigné la justice par la foi en Jésus-Christ (30-33). Cependant la Loi même pour laquelle ils ont eu un zèle louable leur montrait en Jésus-Christ le terme de ces prescriptions (x, 1-8a) et dans la foi en lui la voie unique et universelle du salut (8b-13). Leur ignorance est sans excuse (14-21)."
+    },
+    {
+      "id": "rom.9.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Et comme Isaïe l’avait prédit : « Si le Seigneur des armées ne nous avait laissé un rejeton, nous serions devenus comme Sodome, et nous aurions été semblables à Gomorrhe[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "29. <a class=\"xr\" href=\"/bible/isa-1-9\">Is. i, 9</a>, cité d’après les Septante."
+        }
+      ]
+    },
+    {
+      "id": "rom.9.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Que dirons-nous donc ? Que les Gentils, qui ne cherchaient pas la justice, on atteint la justice, mais la justice qui vient de la foi,"
+    },
+    {
+      "id": "rom.9.31",
+      "type": "verse",
+      "num": 31,
+      "text": "tandis qu’Israël, qui cherchait une loi de justice, n’est point parvenu à une loi de justice."
+    },
+    {
+      "id": "rom.9.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Pourquoi ? parce qu’il a cherché à l’atteindre, non par la foi, mais comme s’il avait pu arriver par les œuvres. Il s’est heurté contre la pierre d’achoppement,"
+    },
+    {
+      "id": "rom.9.33",
+      "type": "verse",
+      "num": 33,
+      "text": "selon qu’il est écrit : « Voici que je mets en Sion une pierre d’achoppement et un rocher de scandale, mais quiconque croit en lui ne sera pas confondu[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "33. L’Apôtre fond ensemble deux versets d’<a class=\"xr\" href=\"/bible/isa-8-14\">Is. (viii, 14</a> et <a class=\"xr\" href=\"/bible/isa-28-16\">xxviii, 16</a>) qui, dans le sens littéral, se rapportent à Yahweh et à la théocratie de l’ancienne alliance, et, dans le sens typique, au Messie. Comp. <a class=\"xr\" href=\"/bible/1co-1-23\">I Cor. i, 23</a> ; <a class=\"xr\" href=\"/bible/mat-11-6\">Matth. xi, 6</a> ; <a class=\"xr\" href=\"/bible/1pe-2-6\">I Pier. ii, 6 sv</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.10",
+      "type": "chapter",
+      "label": "10",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "rom.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Frères, le vœu de mon cœur et ma prière à Dieu pour eux, c’est qu’ils soient sauvés[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "X, 1. <em>Le vœu</em>, Vulg. l’inclination de mon cœur."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Car je leur rends le témoignage qu’ils ont du zèle pour Dieu, mais c’est un zèle mal éclairé."
+    },
+    {
+      "id": "rom.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ne connaissant pas la justice de Dieu, et cherchant à établir leur propre justice, ils ne se sont pas soumis à la justice de Dieu."
+    },
+    {
+      "id": "rom.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "C’est qu’en effet la fin de la Loi c’est le Christ, pour la justification de tout homme qui croit."
+    },
+    {
+      "id": "rom.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "En effet, Moïse dit de la justice qui vient de la Loi : « L’homme qui mettra ces choses en pratique vivra par elles[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/lev-18-5\">Lév. xviii, 5</a> ; <a class=\"xr\" href=\"/bible/gal-3-10\">Gal. iii, 10 sv</a>. À côté de la justice par les œuvres, Moïse mentionne une justice par la foi. Pour expliquer sa pensée S. Paul se sert de quatre versets du <a class=\"xr\" href=\"/bible/deu-30-11\">Deutéronome (xxx, 11-14</a>) ; mais au lieu de les amener par la formule ordinaire, il personnifie la justice par la foi et la fait elle-même parler. De plus il se contente d’accommoder à son sujet, en les citant avec assez de liberté, les paroles sacrées. On s’explique ainsi l’omission de toute formule de citation et les changements notables introduits dans le texte."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mais voici comment parle la justice qui vient de la foi : « Ne dis pas dans ton cœur : Qui montera au Ciel » Ce qui signifie en faire descendre le Christ ;"
+    },
+    {
+      "id": "rom.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "ou : « Qui descendra dans l’abîme ? » Ce qui signifie faire remonter le Christ d’entre les morts."
+    },
+    {
+      "id": "rom.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Que dit-elle donc ? « Près de toi est la parole, dans ta bouche et dans ton cœur. » C’est la parole de la foi que nous prêchons[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Que dit-elle</em>, la justice. Vulg. l’Écriture."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Si tu confesses de ta bouche Jésus comme Seigneur, et si tu crois dans ton cœur que Dieu l’a ressuscité des morts tu seras sauvé."
+    },
+    {
+      "id": "rom.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car c’est en croyant de cœur qu’on parvient à la justice, et c’est en confessant de bouche qu’on parvient au salut,"
+    },
+    {
+      "id": "rom.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "selon ce que dit l’Écriture : « Quiconque croit en lui ne sera pas confondu[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "L’Écriture, <a class=\"xr\" href=\"/bible/isa-28-16\">Is. xxviii, 16</a>, cité d’après les Septante, Comp. <a class=\"xr\" href=\"/bible/1pe-2-6\">I Pier. ii, 6</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Il n’y a pas de différence entre le Juif et le Gentil, parce que le même Christ est le Seigneur de tous, étant riche envers tous ceux qui l’invoquent."
+    },
+    {
+      "id": "rom.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Car « quiconque invoquera le nom du Seigneur sera sauvé[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "S. Paul incorpore dans son discours, sans la formule ordinaire d’introduction, ce passage de Joël (<a class=\"xr\" href=\"/bible/joe-2-32\">ii, 32</a>. Comp. <a class=\"xr\" href=\"/bible/act-2-21\">Act. ii, 21</a>) connu de tous."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Comment donc invoquera-t-on celui en qui on n’a pas encore cru ? Et comment croira-t-on en celui dont on n’a pas entendu parler ? Et comment en entendra-t-on parler s’il n’y a pas de prédicateur ?"
+    },
+    {
+      "id": "rom.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et comment seront-ils prédicateurs, s’ils ne sont pas envoyés ? selon qu’il est écrit : « Qu’ils sont beaux les pieds de ceux qui annoncent le bonheur[fn:1] ! »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/isa-3-7\">Is. iii, 7</a>, cité librement."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mais tous n’ont pas obéi à l’Évangile ; car Isaïe dit : « Seigneur, qui a cru à notre prédication[fn:1] ? »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Vulg. <em>n’obéissent pas</em>. Mais l’Amiatinus porte comme le gr. n’ont pas obéi. — <a class=\"xr\" href=\"/bible/isa-53-1\">Is. liii, 1</a>. Comp. <a class=\"xr\" href=\"/bible/joh-12-38\">Jean, xii, 38</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ainsi la foi vient de la prédication entendue, et la prédication se fait par la parole de Dieu."
+    },
+    {
+      "id": "rom.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mais je demande : n’ont-ils pas entendu ? Au contraire : « Leur voix est allée par toute la terre, et leurs paroles jusqu’aux extrémités du monde[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Leur voix</em>, citation du <a class=\"xr\" href=\"/bible/psa-18-5\">Ps. xix (18), 5</a>, d’après les Septante. Au sens littéral, il s’agit de la révélation de Dieu et de ses attributs dans la nature, et spécialement dans les astres ; mais le monde physique étant, sous beaucoup de rapports, l’image du monde invisible et surnaturel, S. Paul voit dans les astres la figure des saints, notamment des Apôtres, que le Sauveur appelle la lumière des hommes (<a class=\"xr\" href=\"/bible/mat-8-14\">Matth. v, 14</a>). Du reste il faut voir dans cette citation, comme plus haut vers. 6, une accommodation."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Je demande encore : Israël n’en a-t-il pas eu connaissance ? Moïse le premier a dit : « J’exciterai votre jalousie contre une nation qui n’en est pas une ; j’exciterai votre colère contre une nation sans intelligence[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/deu-32-21\">Deut. xxxii, 21</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et Isaïe pousse la hardiesse jusqu’à dire : « J’ai été trouvé par ceux qui ne me cherchaient pas, je me suis manifesté à ceux qui ne me demandaient pas[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/isa-65-1\">Is. lxv, 1</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.10.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mais au sujet d’Israël il dit : « J’ai tendu mes mains tout le jour vers un peuple incroyant et rebelle. »"
+    },
+    {
+      "id": "rom.11",
+      "type": "chapter",
+      "label": "11",
+      "text": "Chapitre 11"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. xi. — Motifs de consolation pour Israël. Une partie des Juifs appelés au salut messianique (1-10). La réprobation du plus grand nombre a servi au salut des Gentils (11-24). À la fin tout Israël sera sauvé (25-32). Épilogue : Hymne à la divine sagesse dont les desseins sont impénétrables (33-36)."
+    },
+    {
+      "id": "rom.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je dis donc : Est-ce que Dieu a rejeté son peuple ? Loin de là ! Car moi aussi, je suis Israélite, de la postérité d’Abraham, de la race de Benjamin."
+    },
+    {
+      "id": "rom.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Non, Dieu n’a pas rejeté son peuple, qu’il a connu d’avance. Ne savez-vous pas ce que l’Écriture rapporte dans le chapitre d’Élie, comment il adresse à Dieu cette plainte contre Israël :"
+    },
+    {
+      "id": "rom.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "« Seigneur, ils ont tué vos prophètes, ils ont renversé vos autels, je suis resté moi seul, et ils en veulent à ma vie[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/1ki-18-4\">I Rois, xviii, 4</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mais que lui répond la voix divine ? « Je me suis réservé sept mille hommes qui n’ont pas fléchi le genou devant Baal. »"
+    },
+    {
+      "id": "rom.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "De même aussi, dans le temps présent, il y a une réserve selon un choix de grâce."
+    },
+    {
+      "id": "rom.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Or, si c’est par grâce, ce n’est plus par les œuvres[fn:1] ; autrement la grâce cesse d’être une grâce. [Et si c’est par les œuvres, ce n’est plus une grâce ; autrement l’œuvre cesse d’être une œuvre.]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "La phrase mise entre parenthèses se lit dans le texte reçu, dans le manuscrit du Vatican et dans bon nombre d’autres manuscrits grecs. Toutefois, d’après l’opinion la plus générale, ce n’est qu’une glose marginale, anciennement introduite dans le texte. — Vulg. <em>Un reste a été sauvé</em>, addition empruntée probablement à ix, 27."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Que dirons-nous donc ? Ce qu’Israël cherche, il ne l’a pas obtenu ; mais ceux que Dieu a choisis l’ont obtenu, tandis que les autres ont été aveuglés,"
+    },
+    {
+      "id": "rom.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "selon qu’il est écrit : « Dieu leur a donné un esprit d’étourdissement, des yeux pour ne point voir, et des oreilles pour ne point entendre, jusqu’à ce jour[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/deu-29-3\">Deut. xxix, 3</a> ; <a class=\"xr\" href=\"/bible/isa-29-10\">Is. xxix, 10</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et David dit : « Que leur table leur devienne un piège, un lacet, un trébuchet et un juste châtiment[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/psa-68-23\">Ps. lxix (68), 23</a>, cité librement d’après les Septante qui eux-mêmes traduisent peu littéralement l’hébreu."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Que leurs yeux soient obscurcis pour ne point voir ; tiens leur dos continuellement courbé ! »"
+    },
+    {
+      "id": "rom.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Je demande donc : Ont-ils bronché, afin de tomber pour toujours ? Loin de là ! mais par leur chute, le salut est arrivé aux Gentils, de manière à exciter la jalousie d’Israël."
+    },
+    {
+      "id": "rom.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Or, si leur chute a été la richesse du monde, et leur amoindrissement la richesse des Gentils, que ne sera pas leur plénitude !"
+    },
+    {
+      "id": "rom.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "En effet, je vous le dis, à vous, chrétiens nés dans la gentilité : moi-même, en tant qu’apôtre des Gentils, je m’efforce de rendre mon ministère glorieux,"
+    },
+    {
+      "id": "rom.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "afin, s’il est possible, d’exciter la jalousie de ceux de mon sang, et d’en sauver quelques-uns."
+    },
+    {
+      "id": "rom.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Car si leur rejet a été la réconciliation du monde, que sera leur réintégration, sinon une résurrection d’entre les morts[fn:1] ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Rejet</em> (ἡ ἀποβολὴ). Comp. <a class=\"xr\" href=\"/bible/act-22-2\">Act. xxii, 2</a>. Vulg. Leur perte."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Si les prémices sont saintes, la masse l’est aussi ; et si la racine est sainte, les branches le sont aussi."
+    },
+    {
+      "id": "rom.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Mais si quelques-unes des branches ont été retranchées, et si toi, qui n’étais qu’un olivier sauvage, tu as été enté à leur place et rendu participant de la racine et de la sève de l’olivier,"
+    },
+    {
+      "id": "rom.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "ne te glorifie pas à l’encontre des branches. Si tu te glorifies, sache que ce n’est pas toi qui portes la racine, mais que c’est la racine qui te porte."
+    },
+    {
+      "id": "rom.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Tu diras donc : Ces branches ont été retranchées, afin que moi je fusse enté."
+    },
+    {
+      "id": "rom.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Cela est vrai ; ils ont été retranchés à cause de leur incrédulité, et toi, tu subsistes par la foi ; garde-toi de pensées orgueilleuses, mais crains."
+    },
+    {
+      "id": "rom.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Car si Dieu n’a pas épargné les branches naturelles, crains qu’il ne t’épargne pas non plus."
+    },
+    {
+      "id": "rom.11.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Considère donc la bonté et la sévérité de Dieu : sa sévérité envers ceux qui sont tombés, et sa bonté envers toi, si tu te maintiens dans cette bonté ; autrement toi aussi tu seras retranché."
+    },
+    {
+      "id": "rom.11.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Eux aussi, s’ils ne persévèrent pas dans leur incrédulité, ils seront entés ; car Dieu est puissant pour les enter de nouveau."
+    },
+    {
+      "id": "rom.11.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Si toi, tu as été coupé sur un olivier de nature sauvage, et enté, contrairement à ta nature, sur l’olivier franc, à plus forte raison les branches naturelles seront-elles entées sur leur propre olivier."
+    },
+    {
+      "id": "rom.11.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Car je ne veux pas, frères, que vous ignoriez ce mystère, afin que vous ne soyez pas sages à vos propres yeux : c’est qu’une partie d’Israël est tombée dans l’aveuglement jusqu’à ce que la masse des Gentils soit entrée."
+    },
+    {
+      "id": "rom.11.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Et ainsi tout Israël sera sauvé, selon qu’il est écrit : « Le libérateur viendra de Sion, et il éloignera de Jacob toute impiété ;"
+    },
+    {
+      "id": "rom.11.27",
+      "type": "verse",
+      "num": 27,
+      "text": "et ce sera mon alliance avec eux, lorsque j’aurai ôté leurs péchés[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Tout Israël</em> ici au sens propre, Israël selon la chair (<a class=\"xr\" href=\"/bible/1co-10-18\">I Cor. x, 18</a>) ; tout, c’est-à-dire, l’ensemble, l’universalité morale, non chaque individu. <a class=\"xr\" href=\"/bible/isa-59-20\">Is. lix, 20 sv.</a> et <a class=\"xr\" href=\"/bible/isa-27-9\">xxvii, 9</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Il est vrai, en ce qui concerne l’Évangile, ils sont encore ennemis à cause de vous ; mais eu égard au choix divin, ils sont aimés à cause de leurs pères."
+    },
+    {
+      "id": "rom.11.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Car les dons et la vocation de Dieu sont sans repentance."
+    },
+    {
+      "id": "rom.11.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Et comme vous-mêmes autrefois vous avez désobéi à Dieu, et que, par le fait de leur désobéissance, vous avez maintenant obtenu miséricorde,"
+    },
+    {
+      "id": "rom.11.31",
+      "type": "verse",
+      "num": 31,
+      "text": "de même, eux aussi, ils ont maintenant désobéi, à cause de la miséricorde qui vous a été faite, afin qu’ils obtiennent également miséricorde[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Afin que</em> : voy. vers. 11. D’autres : De même eux aussi ont désobéi maintenant par (ou à cause de) la miséricorde qui vous a été faite. Vulgate : Ils n’ont pas cru pour votre miséricorde, ce qui forme tautologie avec la fin du vers. 30 ; ou bien, en votre miséricorde, c’est-à-dire, que vous ayez obtenu miséricorde."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.32",
+      "type": "verse",
+      "num": 32,
+      "text": "Car Dieu a enfermé tous les hommes dans la désobéissance, pour faire miséricorde à tous."
+    },
+    {
+      "id": "rom.11.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Ô profondeur inépuisable et de la sagesse et de la science de Dieu ! Que ses jugements sont insondables et ses voies incompréhensibles[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>La richesse</em> serait, selon quelques-uns, la miséricorde et la grâce (comp. <a class=\"xr\" href=\"/bible/rom-10-12\">Rom. x, 12</a> ; <a class=\"xr\" href=\"/bible/eph-3-8\">Eph. iii, 8</a> ; <a class=\"xr\" href=\"/bible/phi-4-19\">Phil. iv, 19</a>). Mais profondeur de richesse est plutôt un hébraïsme : profondes richesses. Ainsi Vulg., des richesses (des trésors) de la sagesse, etc."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.34",
+      "type": "verse",
+      "num": 34,
+      "text": "Car « qui a connu la pensée du Seigneur ou qui a été son conseiller ? »"
+    },
+    {
+      "id": "rom.11.35",
+      "type": "verse",
+      "num": 35,
+      "text": "Ou bien « qui lui a donné le premier, pour qu’il ait à recevoir en retour[fn:1] ? »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/isa-40-13\">Is. xl, 13</a> ; <a class=\"xr\" href=\"/bible/job-12-2\">Job, xii, 2</a> (héb.)."
+        }
+      ]
+    },
+    {
+      "id": "rom.11.36",
+      "type": "verse",
+      "num": 36,
+      "text": "De lui, par lui et pour lui sont toutes choses. À lui la gloire dans tous les siècles ! Amen[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>De lui</em>, qui les a créées de rien ; par lui, qui les conserve et les gouverne ; pour lui, comme pour leur fin dernière."
+        }
+      ]
+    },
+    {
+      "id": "rom.12",
+      "type": "chapter",
+      "label": "12",
+      "text": "Chapitre 12"
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE [MORALE]. [XII, i — XV, 33.]"
+    },
+    {
+      "type": "heading",
+      "text": "I — EXHORTATIONS ET PRÉCEPTES."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, xii, 1 — xiii, 14 : Devoirs dont l’obligation concerne tout le monde. — Que chacun se contente de la condition que la grâce lui a faite (1-8). Applications multiples de la charité (9-21). Soumission aux autorités (xiii, 1-7). Amour mutuel (8-10). Vigilance et pureté (11-14)."
+    },
+    {
+      "id": "rom.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je vous exhorte donc, mes frères, par la miséricorde de Dieu, à offrir vos corps comme une hostie vivante, sainte, agréable à Dieu : c’est là le culte spirituel que vous lui devez[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XII, 1. <em>Offrir</em> : le gr. παραστῆσαι exprime, dans les sacrifices anciens, l’action d’amener et de présenter devant l’autel la victime destinée à l’immolation. — Pour les uns le <em>culte spirituel</em> λογικὴν, rationabile. Pour d’autres, le culte logique qui vous convient. Comp. <a class=\"xr\" href=\"/bible/1pe-2-2\">I Pier. ii, 2</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Et ne vous conformez pas au siècle présent, mais transformez-vous par le renouvellement de l’esprit, afin que vous éprouviez quelle est la volonté de Dieu, ce qui est bon, ce qui lui est agréable, ce qui est parfait[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. Plusieurs mss. comme le <em>Vaticanus</em>, etc. omettent ὑμῶν (votre) que lit le texte reçu avec la plupart des autres mss. et la Vulgate. — Les trois adjectifs τὸ ἀγαθὸν καὶ εὐάρεστον καὶ τέλειον, pris substantivement, sont une opposition explicative du terme précédent : la volonté de Dieu. Vulgate : afin que vous examiniez, avec un cœur docile, quelle est la volonté de Dieu bonne, agréable et parfaite."
+        }
+      ]
+    },
+    {
+      "id": "rom.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "En vertu de la grâce qui m’a été donnée, je dis à chacun de vous de ne pas s’estimer plus qu’il ne faut ; mais d’avoir des sentiments modestes, chacun selon la mesure de la foi que Dieu lui a départie."
+    },
+    {
+      "id": "rom.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car, de même que nous avons plusieurs membres dans un seul corps, et que tous les membres n’ont pas la même fonction,"
+    },
+    {
+      "id": "rom.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "ainsi, nous qui sommes plusieurs, nous ne faisons qu’un seul corps dans le Christ, et chacun en particulier nous sommes membres les uns des autres ;"
+    },
+    {
+      "id": "rom.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et nous avons des dons différents selon la grâce qui nous a été donnée : soit de prophétie, selon la mesure de notre foi[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>De prophétie</em>, le don du discours inspiré (<a class=\"xr\" href=\"/bible/1co-12-10\">I Cor. xii, 10, 28</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "soit de ministère, pour nous contenir dans le ministère ; celui-ci a reçu le don d’enseigner : qu’il enseigne ;"
+    },
+    {
+      "id": "rom.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "celui-là, le don d’exhorter : qu’il exhorte ; un autre distribue : qu’il s’en acquitte avec simplicité ; un autre préside : qu’il le fasse avec zèle ; un autre exerce les œuvres de miséricorde : qu’il s’y livre avec joie."
+    },
+    {
+      "id": "rom.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Que votre charité soit sans hypocrisie. Ayez le mal en horreur ; attachez-vous fortement au bien."
+    },
+    {
+      "id": "rom.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quant à l’amour fraternel, soyez pleins d’affection les uns pour les autres, vous prévenant d’honneur les uns les autres ;"
+    },
+    {
+      "id": "rom.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "pour ce qui est du zèle, ne soyez pas nonchalants. Soyez fervents d’esprit ; c’est le Seigneur que vous servez[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Au lieu de κυρίῳ, <em>Domino servientes</em> on lit dans certains mss. καιρῶ, tempori servientes profitant du temps favorable, vous conformant aux besoins du moment."
+        }
+      ]
+    },
+    {
+      "id": "rom.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Soyez pleins de la joie que donne l’espérance, patients dans l’affliction, assidus à la prière,"
+    },
+    {
+      "id": "rom.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "prêts à subvenir aux nécessités des saints, empressés à donner l’hospitalité."
+    },
+    {
+      "id": "rom.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Bénissez ceux qui vous persécutent : bénissez et ne maudissez pas."
+    },
+    {
+      "id": "rom.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Réjouissez-vous avec ceux qui sont dans la joie ; pleurez avec ceux qui pleurent."
+    },
+    {
+      "id": "rom.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Ayez les mêmes sentiments entre vous ; n’aspirez pas à ce qui est élevé, mais laissez-vous attirer par ce qui est humble. Ne soyez point sages à vos propres yeux ;"
+    },
+    {
+      "id": "rom.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "ne rendez à personne le mal pour le mal ; veillez à faire ce qui est bien devant tous les hommes."
+    },
+    {
+      "id": "rom.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "S’il est possible, autant qu’il dépend de vous, soyez en paix avec tous."
+    },
+    {
+      "id": "rom.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ne vous vengez point vous-mêmes, bien-aimés ; mais laissez agir la colère de Dieu ; car il est écrit : « À moi la vengeance ; c’est moi qui rétribuerai, dit le Seigneur[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. <a class=\"xr\" href=\"/bible/deu-32-35\">Deut. xxxii, 35</a>, cité librement d’après les Septante."
+        }
+      ]
+    },
+    {
+      "id": "rom.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Si ton ennemi a faim, donne-lui à manger ; s’il a soif, donne-lui à boire ; car en agissant ainsi, tu amasseras des charbons de feu sur sa tête[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Emprunt fait au livre des <a class=\"xr\" href=\"/bible/pro-25-21\">Prov. (xxv, 21 sv.</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.12.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Ne te laisse pas vaincre par le mal, mais triomphe du mal par le bien."
+    },
+    {
+      "id": "rom.13",
+      "type": "chapter",
+      "label": "13",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "rom.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Que toute âme soit soumise aux autorités supérieures ; car il n’y a point d’autorité qui ne vienne de Dieu, et celles qui existent ont été instituées par lui[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "XIII, 1. <em>Supérieures</em> : ce mot est ajouté pour insinuer la raison de l’obéissance des inférieurs, et désigne, dit S. Thomas, tout homme dépositaire de l’autorité (temporelle ou séculière), non seulement les chefs suprêmes, comme semblerait l’indiquer l’expression un peu inexacte de la Vulgate (sublimioribus), mais aussi les magistrats d’un rang moins élevé."
+        }
+      ]
+    },
+    {
+      "id": "rom.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "C’est pourquoi celui qui résiste à l’autorité, résiste à l’ordre que Dieu a établi et ceux qui résistent, attireront sur eux-mêmes une condamnation."
+    },
+    {
+      "id": "rom.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car les magistrats ne sont point à redouter pour les bonnes actions, mais pour les mauvaises. Veux-tu ne pas craindre l’autorité ? Fais le bien, et tu auras son approbation ;"
+    },
+    {
+      "id": "rom.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "car le prince est pour toi ministre de Dieu pour le bien. Mais si tu fais le mal, crains ; car ce n’est pas en vain qu’il porte l’épée, étant ministre de Dieu pour tirer vengeance de celui qui fait le mal, et le punir."
+    },
+    {
+      "id": "rom.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Il est nécessaire d’être soumis, non seulement par crainte du châtiment, mais aussi par motif de conscience[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Vulgate, <em>soyez soumis par nécessité</em>, ce qui ne peut s’entendre que d’une nécessité morale. — <em>De conscience</em> : S. Pierre (<a class=\"xr\" href=\"/bible/1pe-1-13\">I, ii, 13</a>) : À cause de Dieu, dans le même sens."
+        }
+      ]
+    },
+    {
+      "id": "rom.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "C’est aussi pour cette raison que vous payez les impôts ; car les magistrats sont des ministres de Dieu, entièrement appliqués à cette fonction[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Ministres</em> : l’expression gr. λειτουργοὶ (au vers. 4 il y avait seulement διάκονός) désigne proprement les ministres du culte."
+        }
+      ]
+    },
+    {
+      "id": "rom.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Rendez [donc] à tous ce qui leur est dû : à qui l’impôt, l’impôt ; à qui le tribut, le tribut ; à qui la crainte, la crainte ; à qui l’honneur, l’honneur."
+    },
+    {
+      "id": "rom.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ne soyez en dette avec personne, si ce n’est de l’amour mutuel ; car celui qui aime son prochain a accompli la loi."
+    },
+    {
+      "id": "rom.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "En effet, ces commandements : « Tu ne commettras point d’adultère ; tu ne tueras point ; tu ne déroberas point ; [tu ne diras point de faux témoignage] ; tu ne convoiteras point, » et ceux qu’on pourrait citer encore, se résument dans cette parole : « Tu aimeras ton prochain comme toi-même. »"
+    },
+    {
+      "id": "rom.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "L’amour ne fait point de mal au prochain ; l’amour[fn:1] est donc la plénitude de la loi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>L’amour</em> pour celui qui aime. Comp. (<a class=\"xr\" href=\"/bible/1co-13-4\">1 Cor. xiii, 4-7</a>). Vulgate l’amour du prochain ne fait pas de mal."
+        }
+      ]
+    },
+    {
+      "id": "rom.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Cela importe d’autant plus, que vous savez en quel temps[fn:1] nous sommes : c’est l’heure de nous réveiller enfin du sommeil ; car maintenant le salut est plus près de nous que lorsque nous avons embrassé la foi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "De quel <em>temps</em> s’agit-il ? De l’approche de la parousie, dit S. Jean Chrysostome, c.-à-d. du retour glorieux du Sauveur pour le jugement final (<a class=\"xr\" href=\"/bible/mat-24-33\">Matth. xxiv, 33</a>). C’était une opinion assez générale dans la primitive Église que l’intervalle qui devait s’écouler entre le premier et le second avènement de J.-C. serait court. Comme le Seigneur avait affirmé que nul ne sait le temps de ce second avènement, mais qu’il fallait veiller et se tenir prêt (<a class=\"xr\" href=\"/bible/mat-24-36\">Matth. xxiv, 36, 51</a> ; <a class=\"xr\" href=\"/bible/mar-13-32\">Marc, xiii, 32-33</a> ; <a class=\"xr\" href=\"/bible/luk-21-34\">Luc, xxi, 34-36</a>), S. Paul, sans se prononcer sur sa proximité, ni sur son éloignement, tire de la possibilité d’un avènement plus ou moins prochain un motif pour exciter les fidèles à pratiquer la vertu. (Cf. <a class=\"xr\" href=\"/bible/phi-4-5\">Phil. iv, 5</a> ; <a class=\"xr\" href=\"/bible/1th-5-1\">I Thes. v, 1-10</a> ; <a class=\"xr\" href=\"/bible/heb-10-25\">Hébr. x, 25, 37</a> ; <a class=\"xr\" href=\"/bible/1pe-4-5\">I Pier. iv, 5 et 7</a>). Il est à remarquer que dans son Homélie sur ce passage, S. Jean Chrysostome du retour glorieux du Christ passe sans transition à la parousie individuelle. Comme le jour du Seigneur approche sans cesse, nous allons aussi à lui par la mort, qui est pour l’individu ce que la parousie est pour l’Église, la rencontre avec le Seigneur."
+        }
+      ]
+    },
+    {
+      "id": "rom.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "La nuit est avancée, et le jour approche. Dépouillons-nous donc des œuvres des ténèbres et revêtons les armes de la lumière."
+    },
+    {
+      "id": "rom.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Marchons honnêtement, comme en plein jour, ne nous laissant point aller aux excès de la table et du vin, à la luxure et à l’impudicité, aux querelles et aux jalousies."
+    },
+    {
+      "id": "rom.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Mais revêtez-vous du Seigneur Jésus-Christ, et ne prenez pas soin de la chair, de manière à en exciter les convoitises."
+    },
+    {
+      "id": "rom.14",
+      "type": "chapter",
+      "label": "14",
+      "text": "Chapitre 14"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. xiv, 1 — xv, 13 : Conduite à tenir envers ceux qui sont encore faibles dans la foi. — Ne pas se juger les uns les autres (xiv, 1-12). Se garder de scandaliser les faibles (13-23). À l’exemple de Jésus-Christ, les supporter et les accueillir (xv, 1-13)."
+    },
+    {
+      "id": "rom.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quant à celui qui est faible dans la foi, accueillez-le sans discuter ses opinions."
+    },
+    {
+      "id": "rom.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tel croit pouvoir manger de tout ; tel autre, qui est faible, se nourrit de légumes."
+    },
+    {
+      "id": "rom.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Que celui qui mange ne méprise point celui qui ne mange pas, et que celui qui ne mange pas ne juge point celui qui mange, car Dieu l’a accueilli parmi les siens."
+    },
+    {
+      "id": "rom.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Qui es-tu, toi qui juges le serviteur d’autrui ? S’il se tient debout, ou s’il tombe, cela regarde son maître. Mais il se tiendra debout, car Dieu a le pouvoir de le soutenir."
+    },
+    {
+      "id": "rom.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Tel met de la différence entre les jours ; tel autre les estime tous pareils : que chacun ait dans son esprit une pleine conviction[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Conviction</em> : quand il s’agit de choses indifférentes ou non commandées par une loi, le principal est que chacun se forme la conscience et la suive. Vulgate : Que chacun abonde dans son sens ; elle traduit mieux ailleurs (<a class=\"xr\" href=\"/bible/rom-4-21\">iv, 21</a>) le même verbe grec."
+        }
+      ]
+    },
+    {
+      "id": "rom.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Celui qui observe tel ou tel jour, l’observe en vue du Seigneur ; et celui qui mange, mange en vue du Seigneur, car il rend grâces à Dieu ; et celui qui ne mange pas, c’est en vue du Seigneur qu’il ne mange pas, et il rend aussi grâces à Dieu."
+    },
+    {
+      "id": "rom.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "En effet, nul de nous ne vit pour soi-même, et nul ne meurt pour soi-même."
+    },
+    {
+      "id": "rom.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Car, soit que nous vivions, nous vivons pour le Seigneur ; soit que nous mourrions, nous mourons pour le Seigneur. Soit donc que nous vivions, soit que nous mourions, nous appartenons au Seigneur."
+    },
+    {
+      "id": "rom.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Car le Christ est mort et a vécu afin d’être le Seigneur et des morts et des vivants[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>A vécu</em> (Vulg. est ressuscité) comprend la vie de Jésus sur la terre et sa résurrection. Les morts sont les âmes dans le scheol, les limbes (<a class=\"xr\" href=\"/bible/phi-2-10\">Phil. ii, 10</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mais toi, pourquoi juges-tu ton frère ? Toi, aussi, pourquoi méprises-tu ton frère ? puisque nous paraîtrons tous devant le tribunal du Christ ;"
+    },
+    {
+      "id": "rom.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "car il est écrit : « Je suis vivant, dit le Seigneur ; tout genou fléchira devant moi, et toute langue donnera gloire à Dieu[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. Écrit. <a class=\"xr\" href=\"/bible/isa-13-23\">Is. xlv, 23</a>, cité librement. — <em>Je suis vivant</em> : formule abrégée de serment, dont l’expression complète serait : Aussi vrai que je suis vivant, il est vrai que tout genou, etc. Cf. <a class=\"xr\" href=\"/bible/heb-6-13\">Hébr. vi, 13</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ainsi chacun de nous rendra compte à Dieu pour soi-même."
+    },
+    {
+      "id": "rom.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ne nous jugeons donc plus les uns les autres ; mais jugez plutôt qu’il ne faut rien faire qui soit pour votre frère une pierre d’achoppement ou une occasion de chute."
+    },
+    {
+      "id": "rom.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je sais et je suis persuadé dans le Seigneur Jésus que rien n’est impur en soi ; néanmoins, si quelqu’un estime qu’une chose est impure, elle est impure pour lui."
+    },
+    {
+      "id": "rom.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Or, si pour un aliment, tu contristes ton frère, tu ne marches plus selon la charité ; n’entraîne pas à la perdition, par ton aliment, un homme pour lequel le Christ est mort."
+    },
+    {
+      "id": "rom.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Que votre bien ne soit pas un sujet de blasphème !"
+    },
+    {
+      "id": "rom.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Car le royaume de Dieu ce n’est pas le manger et le boire ; mais la justice et la paix et la joie dans l’Esprit-Saint."
+    },
+    {
+      "id": "rom.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Celui qui sert le Christ de cette manière est agréable à Dieu et approuvé des hommes."
+    },
+    {
+      "id": "rom.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Recherchons donc ce qui contribue à la paix et à l’édification mutuelle."
+    },
+    {
+      "id": "rom.14.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Garde-toi, pour un aliment, de détruire l’œuvre de Dieu. Il est vrai que toutes choses sont pures, mais il est mal à un homme de devenir en mangeant une pierre d’achoppement."
+    },
+    {
+      "id": "rom.14.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Ce qui est bien, c’est de ne pas manger de viande, de ne pas boire de vin, de ne rien faire qui soit pour ton frère une occasion de chute, [de scandale ou de faiblesse]."
+    },
+    {
+      "id": "rom.14.22",
+      "type": "verse",
+      "num": 22,
+      "text": "As-tu une conviction ? Garde-la pour toi-même devant Dieu. Heureux celui qui ne se condamne pas dans l’acte qu’il approuve."
+    },
+    {
+      "id": "rom.14.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Mais celui qui a des doutes, s’il mange, il est condamné, parce qu’il n’agit pas par conviction ; tout ce qui ne procède pas d’une conviction est péché."
+    },
+    {
+      "id": "rom.15",
+      "type": "chapter",
+      "label": "15",
+      "text": "Chapitre 15"
+    },
+    {
+      "id": "rom.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Nous devons, nous qui sommes forts, supporter les faiblesses de ceux qui ne le sont pas, et ne pas nous plaire à nous-mêmes."
+    },
+    {
+      "id": "rom.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Que chacun de nous cherche à complaire au prochain pour le bien, afin de l’édifier."
+    },
+    {
+      "id": "rom.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car le Christ n’a pas eu de complaisance pour lui-même ; mais, selon qu’il est écrit : « Les outrages de ceux qui t’outragent sont tombés sur moi[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <a class=\"xr\" href=\"/bible/psa-68-10\">Ps. lxix (68), 10</a>, où le juste persécuté figure le Messie."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Car tout ce qui a été écrit avant nous l’a été pour notre instruction, afin que, par la patience et la consolation que donnent les Écritures, nous possédions l’espérance."
+    },
+    {
+      "id": "rom.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Que le Dieu de la patience et de la consolation vous donne d’avoir les uns envers les autres les mêmes sentiments selon Jésus-Christ,"
+    },
+    {
+      "id": "rom.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "afin que, d’un même cœur et d’une même bouche, vous glorifiez Dieu, le Père de Notre-Seigneur Jésus-Christ."
+    },
+    {
+      "id": "rom.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Accueillez-vous donc les uns les autres, comme le Christ vous a accueillis, pour la gloire de Dieu."
+    },
+    {
+      "id": "rom.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "J’affirme, en effet, que le Christ a été ministre des circoncis, pour montrer la véracité de Dieu, en accomplissant les promesses faites à leurs pères[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Ministre des circoncis</em> : la fonction du Messie, conformément aux promesses, était de consacrer son activité au salut de la nation juive."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "tandis que les Gentils glorifient Dieu à cause de sa miséricorde, selon qu’il est écrit : « C’est pourquoi je te louerai parmi les nations, et je chanterai à la gloire de ton nom[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <a class=\"xr\" href=\"/bible/psa-17-50\">Ps. xviii (17), 50</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "L’Écriture dit encore : « Nations, réjouissez-vous avec son peuple[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>L’Écriture</em>, <a class=\"xr\" href=\"/bible/deu-32-43\">Deut. xxxii, 43</a>, d’après les Septante."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et ailleurs : « Nations, louez toutes le Seigneur ; peuples, célébrez-le tous[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Et ailleurs</em>, <a class=\"xr\" href=\"/bible/psa-116-1\">Ps. cxvii (116), i</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Isaïe dit aussi : « Il paraîtra, le rejeton de Jessé, celui qui se lève pour régner sur les nations ; en lui les nations mettront leur espérance[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <a class=\"xr\" href=\"/bible/isa-11-12\">Is. xi, 12</a>, d’après les Septante."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "II. — EXPLICATIONS PERSONNELLES."
+    },
+    {
+      "type": "heading",
+      "text": "Chap, xv, 14 — xvi, 27. — Situation de Paul vis-à-vis de l’Église de Rome ; projets de voyage (xv, 14-33)."
+    },
+    {
+      "id": "rom.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Que le Dieu de l’espérance vous remplisse de toute joie et de toute paix dans la foi, afin que, par la vertu de l’Esprit-Saint, vous abondiez en espérance !"
+    },
+    {
+      "id": "rom.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Moi aussi, mes frères, j’ai de vous cette persuasion que vous êtes de vous-mêmes pleins de bons sentiments, remplis de toute connaissance, et capables de vous avertir les uns les autres."
+    },
+    {
+      "id": "rom.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Cependant je vous ai écrit plus librement, comme pour raviver en partie vos souvenirs, — à cause de la grâce que Dieu m’a faite"
+    },
+    {
+      "id": "rom.15.16",
+      "type": "verse",
+      "num": 16,
+      "text": "d’être ministre de Jésus-Christ, pour les Gentils, — en m’acquittant du divin service de l’Évangile de Dieu, afin que l’offrande des Gentils soit agréée, étant sanctifiée par le Saint-Esprit."
+    },
+    {
+      "id": "rom.15.17",
+      "type": "verse",
+      "num": 17,
+      "text": "J’ai donc sujet de me glorifier en Jésus-Christ pour ce qui regarde le service de Dieu."
+    },
+    {
+      "id": "rom.15.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car je n’oserais point parler de choses que le Christ n’aurait pas faites par mon ministère pour amener les païens à obéir à l’Évangile, par la parole et par l’action,"
+    },
+    {
+      "id": "rom.15.19",
+      "type": "verse",
+      "num": 19,
+      "text": "par la vertu des miracles et des prodiges, par la puissance de l’Esprit-Saint : si bien que, depuis Jérusalem et les pays voisins jusqu’à l’Illyrie, j’ai porté partout l’Évangile du Christ[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/act-9-26\">Act. ix, 26 sv.</a> ; <a class=\"xr\" href=\"/bible/act-26-20\">Act. xxvi, 20</a> ; <a class=\"xr\" href=\"/bible/act-20-1\">Act. xx, 1-3</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.20",
+      "type": "verse",
+      "num": 20,
+      "text": "mettant toutefois mon honneur à prêcher l’Évangile là où le Christ n’avait pas encore été nommé, afin de ne pas bâtir sur le fondement qu’un autre aurait posé[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Mettant mon honneur</em>. La Vulgate, qui rend très bien ce mot <a class=\"xr\" href=\"/bible/2co-5-9\">II Cor. v, 9</a> ; <a class=\"xr\" href=\"/bible/1th-4-11\">I Thess. iv, 11</a>, l’omet ici."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.21",
+      "type": "verse",
+      "num": 21,
+      "text": "mais selon qu’il est écrit : « Ceux à qui il n’avait pas été annoncé le verront, et ceux qui n’en avaient pas entendu parler le connaîtront[fn:1]. »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<a class=\"xr\" href=\"/bible/isa-52-15\">Is. lii, 15</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.22",
+      "type": "verse",
+      "num": 22,
+      "text": "C’est ce qui m’a souvent empêché d’aller chez vous[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Chez vous</em>. La Vulgate ajoute, et je ne l’ai pu faire jusqu’à cette heure. Ces mots manquent dans tous les manuscrits grecs, dans toutes les versions anciennes, et dans plusieurs manuscrits même de la Vulgate."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Mais maintenant n’ayant plus rien qui me retienne dans ces contrées, et ayant depuis plusieurs années le désir d’aller vers vous,"
+    },
+    {
+      "id": "rom.15.24",
+      "type": "verse",
+      "num": 24,
+      "text": "j’espère vous voir en passant, quand je me rendrai en Espagne, et y être accompagné par vous, après que j’aurai satisfait, en partie du moins, mon désir de me trouver parmi vous."
+    },
+    {
+      "id": "rom.15.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Présentement je vais à Jérusalem, pour venir en aide aux saints."
+    },
+    {
+      "id": "rom.15.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Car la Macédoine et l’Achaïe ont bien voulu faire une collecte en faveur des saints de Jérusalem qui sont dans la pauvreté."
+    },
+    {
+      "id": "rom.15.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Elles l’ont bien voulu ; aussi bien elles le leur devaient ; car si les Gentils ont eu part à leurs biens spirituels, ils doivent à leur tour les assister de leurs biens temporels[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Les assister</em>, litt. les servir religieusement de leurs biens temporels, comme on fait une offrande à Dieu."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Dès que j’aurai terminé cette affaire et que j’aurai consigné ce don[fn:1] entre leurs mains, je partirai pour l’Espagne et passerai chez vous.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Ce don</em>, litt. ce fruit de leur charité, ou de la collecte."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Or je sais qu’en allant chez vous, j’y viendrai avec une abondante bénédiction du Christ."
+    },
+    {
+      "id": "rom.15.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Je vous exhorte, mes frères, par Notre-Seigneur Jésus-Christ et par la charité du Saint-Esprit, à combattre avec moi, en adressant pour moi des prières à Dieu[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Paul avait le pressentiment des persécutions qui l’attendaient à Jérusalem (<a class=\"xr\" href=\"/bible/act-20-22\">Act. xx, 22 sv.</a> ; <a class=\"xr\" href=\"/bible/act-21-10\">xxi, 10 sv.</a>). — <em>Combattre avec moi</em>, comp. <a class=\"xr\" href=\"/bible/col-4-12\">Col. iv, 12</a>. Vulg. de m’aider."
+        }
+      ]
+    },
+    {
+      "id": "rom.15.31",
+      "type": "verse",
+      "num": 31,
+      "text": "afin que j’échappe aux incrédules qui sont en Judée, et que l’offrande que je porte à Jérusalem soit agréable aux saints,"
+    },
+    {
+      "id": "rom.15.32",
+      "type": "verse",
+      "num": 32,
+      "text": "en sorte que j’arrive chez vous dans la joie, si c’est la volonté de Dieu, et que je goûte quelque repos au milieu de vous."
+    },
+    {
+      "id": "rom.15.33",
+      "type": "verse",
+      "num": 33,
+      "text": "Que le Dieu de paix soit avec vous tous ! Amen ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Comp. <a class=\"xr\" href=\"/bible/1co-16-33\">I Cor. xiv, 33</a> ; <a class=\"xr\" href=\"/bible/2co-13-11\">II Cor. xiii, 11</a> ; <a class=\"xr\" href=\"/bible/phi-26-9\">Phil. iv, 9</a> ; <a class=\"xr\" href=\"/bible/1th-5-23\">I Thess. v, 23</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.16",
+      "type": "chapter",
+      "label": "16",
+      "text": "Chapitre 16"
+    },
+    {
+      "type": "heading",
+      "text": "ÉPILOGUE. [XVI.]"
+    },
+    {
+      "id": "rom.16.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je vous recommande Phoebé, notre sœur, qui est diaconesse de l’Église de Cenchrées,"
+    },
+    {
+      "id": "rom.16.2",
+      "type": "verse",
+      "num": 2,
+      "text": "afin que vous la receviez en Notre-Seigneur d’une manière digne des saints, et que vous l’assistiez dans toutes les choses où elle pourrait avoir besoin de vous, car elle aussi a donné aide à plusieurs et à moi-même."
+    },
+    {
+      "id": "rom.16.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Saluez Prisca et Aquila, mes coopérateurs en Jésus-Christ[fn:1],",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Prisca</em>, la même que Priscille, et Aquila, son époux. Voy. <a class=\"xr\" href=\"/bible/act-18-1\">Act. xviii</a> ; <a class=\"xr\" href=\"/bible/1co-16-19\">I Cor. xvi, 19</a> ; <a class=\"xr\" href=\"/bible/2ti-4-19\">II Tim. iv, 19</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.4",
+      "type": "verse",
+      "num": 4,
+      "text": "eux qui, pour sauver ma vie, ont exposé leur tête[fn:1] ; ce n’est pas moi seul qui leur rend grâces, ce sont encore toutes les Églises des Gentils.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. Mot à mot <em>mettre le cou sous la hache</em>, c’est-à-dire exposer leur vie ; peut-être à Éphèse, <a class=\"xr\" href=\"/bible/1co-15-32\">I Cor. xv, 32</a> ; <a class=\"xr\" href=\"/bible/1co-1-8\">II Cor. i, 8</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Saluez aussi l’Église qui est dans leur maison[fn:1]. — Saluez Epénète, mon bien-aimé, qui a été pour le Christ les prémices de l’Asie. —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "À Rome, comme à Éphèse (<a class=\"xr\" href=\"/bible/1co-16-19\">I Cor. xvi, 19</a> ; <a class=\"xr\" href=\"/bible/col-4-13\">Col. iv, 13</a> ; <a class=\"xr\" href=\"/bible/phm-1-2\">Philém. 2</a>), Aquila et Prisca tenaient dans leur maison des assemblées de fidèles qui s’y réunissaient pour le service divin."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Saluez Marie, qui a pris beaucoup de peine pour vous[fn:1]. —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Pour vous</em>, ou pour nous, ou parmi vous (Vulg.), selon d’autres leçons. Comp. <a class=\"xr\" href=\"/bible/luk-8-3\">Luc, viii, 3</a> ; <a class=\"xr\" href=\"/bible/joh-19-25\">Jean, xix, 25</a>."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Saluez Andronique et Junias, mes parents et mes compagnons de captivité, qui jouissent d’une grande considération parmi les apôtres et qui même ont été dans le Christ avant moi[fn:1]. —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Συγγενεις μου peut signifier <em>mes parents</em> ou mes compatriotes, <a class=\"xr\" href=\"/bible/rom-9-3\">ix, 3</a>. Comme au vers. 11 et 21, ce mot s’applique à diverses personnes dont deux sont de Macédoine, <a class=\"xr\" href=\"/bible/act-18-5\">Act. xviii, 5</a> ; <a class=\"xr\" href=\"/bible/act-20-4\">xx, 4</a>, le sens plus large de compatriotes est plus probable."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Saluez Amplias, mon bien-aimé dans le Seigneur. —"
+    },
+    {
+      "id": "rom.16.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Saluez Urbain, notre coopérateur dans le Christ, et Stachys, mon bien-aimé. —"
+    },
+    {
+      "id": "rom.16.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Saluez Apelle, qui a fait ses preuves dans le Christ. Saluez ceux de la maison d’Aristobule. —"
+    },
+    {
+      "id": "rom.16.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Saluez Hérodion, mon parent. Saluez ceux de la maison de Narcisse qui sont dans le Seigneur. —"
+    },
+    {
+      "id": "rom.16.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Saluez Tryphène et Tryphose, qui travaillent dans le Seigneur. Saluez Perside, la bien-aimée qui a beaucoup travaillé dans le Seigneur. —"
+    },
+    {
+      "id": "rom.16.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Saluez Rufus, distingué dans le Seigneur, et sa mère, qui est aussi la mienne[fn:1]. —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Rufus</em>, probablement le fils de Simon de Cyrène (<a class=\"xr\" href=\"/bible/mar-15-21\">Marc, xv, 21</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Saluez Asyncrite, Phlégon, Hermés, Patrobas, Hermas, et les frères qui sont avec eux. —"
+    },
+    {
+      "id": "rom.16.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Saluez Philologue et Julie, Nérée et sa sœur, ainsi qu’Olympias, et tous les saints qui sont avec eux."
+    },
+    {
+      "id": "rom.16.16",
+      "type": "verse",
+      "num": 16,
+      "text": "— Saluez-vous les uns les autres par un saint baiser.Toutes les Églises du Christ vous saluent."
+    },
+    {
+      "id": "rom.16.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Je vous exhorte, mes frères, à prendre garde à ceux qui causent les divisions et les scandales, en s’écartant de l’enseignement que vous avez reçu ; éloignez-vous d’eux."
+    },
+    {
+      "id": "rom.16.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Car de tels hommes ne servent point le Christ Notre-Seigneur, mais leur propre ventre, et avec leurs paroles douces et leur langage flatteur, ils séduisent les cœurs des simples[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Leur ventre</em>, toutes les passions basses (<a class=\"xr\" href=\"/bible/1ti-6-5\">I Tim. vi, 5</a> ; <a class=\"xr\" href=\"/bible/tit-1-11\">Tit. i, 11</a>)."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Car votre obéissance est arrivée aux oreilles de tous ; je me réjouis donc à votre sujet ; mais je désire que vous soyez prudents pour le bien et simple pour le mal."
+    },
+    {
+      "id": "rom.16.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Le Dieu de paix écrasera bientôt Satan sous vos pieds.Que la grâce de Notre-Seigneur Jésus-Christ soit avec vous ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Entre cette bénédiction et la doxologie (vers. 25 sv.), Paul se trouve amené à ajouter encore quelques salutations."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Timothée, le compagnon de mes travaux, vous salue, ainsi que Lucius, Jason et Sosipater, mes parents. —"
+    },
+    {
+      "id": "rom.16.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Je vous salue dans le Seigneur, moi Tertius, qui ai écrit cette lettre. —"
+    },
+    {
+      "id": "rom.16.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Caïus, mon hôte et celui de l’Église, vous salue. Eraste, le trésorier de la ville, vous salue, ainsi que Quartus, notre frère[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "<em>Caius</em> ou Gaius, le même que <a class=\"xr\" href=\"/bible/1co-1-14\">I Cor. i, 14</a> ; Paul logeait chez lui."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.24",
+      "type": "verse",
+      "num": 24,
+      "text": "[Que la grâce de Notre-Seigneur Jésus-Christ soit avec vous tous ! Amen ! ][fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "Ce verset, <em>répétition</em> du verset 20, qu’on lit dans le texte reçu, ne se trouve pas à cette place dans les meilleurs manuscrits."
+        }
+      ]
+    },
+    {
+      "id": "rom.16.25",
+      "type": "verse",
+      "num": 25,
+      "text": "À celui qui peut vous affermir selon mon Évangile et la prédication de Jésus-Christ, — conformément à la révélation du mystère resté caché durant de longs siècles,"
+    },
+    {
+      "id": "rom.16.26",
+      "type": "verse",
+      "num": 26,
+      "text": "mais manifesté maintenant, et, selon l’ordre du Dieu éternel, porté par les écrits des prophètes, à la connaissance de toutes les nations pour qu’elles obéissent à la foi, —"
+    },
+    {
+      "id": "rom.16.27",
+      "type": "verse",
+      "num": 27,
+      "text": "à Dieu, seul sage, soit la gloire par Jésus-Christ aux siècles des siècles ! Amen !"
+    }
+  ]
+}

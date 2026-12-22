@@ -1,0 +1,1236 @@
+{
+  "docId": "sol",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "sol.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "INTRODUCTION. [I, 2-4.]"
+    },
+    {
+      "id": "sol.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Cantique des Cantiques[fn:1], de Salomon.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 1. <em>Cantique des Cantiques</em> ; forme hébraïque du superlatif. Le sens est : cantique excellent. Le cantique par excellence. — Le caractère même de ce petit livre fait qu’il ne comporte pas d’analyse à la façon des autres écrits de l’Ancien Testament. Nous indiquons les changements de personnages d’après le P. Jouon, Le Cantique des Cantiques. Toutefois nous n’avons mis aucune indication pour les vers. 2-4. Jouon les attribue au chœur des filles de Jérusalem, et cette attribution semble appuyée par le vers. 5 ; mais elle entraîne des modifications du texte qui la rendent assez douteuse. — Dans la Vulg., ce titre est détaché du texte si bien que i, 1 correspond à i, 2 de l’hébreu ; de la sorte, la Vulg. est, dans tout le chap., en retard d’un vers. sur l’hébreu."
+        }
+      ]
+    },
+    {
+      "id": "sol.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Qu’il me baise des baisers de sa bouche !\nCar ton amour[fn:1] est meilleur que le vin ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Ton amour.</em> LXX et Vulg. (avec une autre ponctuation des consonnes), tes mamelles."
+        }
+      ]
+    },
+    {
+      "id": "sol.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "tes parfums[fn:1] ont une odeur suave,\nton nom est une huile épandue ;\nc’est pourquoi les jeunes filles t’aiment.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Tes parfums</em> etc. Vulg. (rattachant ces mots à ubera), parfumées d’excellents parfums."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. [I, 5 — V, 1.]"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Entraîne-moi après toi ; courons !\nLe roi m’a fait entrer dans ses appartements ;\nnous tressaillirons, nous nous réjouirons en toi :\nnous célébrerons ton amour plus que le vin.\nQu’on a raison de t’aimer ![fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Ton amour.</em> LXX et Vulg. comme au vers. 2. Qu’on a raison de t’aimer ; m. à m., on t’aime avec raison. Vulg. les justes (recti) t’aiment."
+        }
+      ]
+    },
+    {
+      "id": "sol.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Je suis noire[fn:1], mais belle, filles de Jérusalem,\ncomme les tentes de Cédar, comme les pavillons de Salomon.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Noire</em> ; exactement brune, brunie. — <em>Les tentes de Cédar</em> : les tentes des nomades du désert, formées de peaux de chèvres, étaient noires. — <em>Les pavillons,</em> litt. les rideaux des pavillons."
+        }
+      ]
+    },
+    {
+      "id": "sol.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ne prenez pas garde à mon teint noir,\nc’est le soleil qui m’a brûlée ;\nles fils de ma mère se sont irrités contre moi ;\nils m’ont mise à garder des vignes ;\nma vigne, à moi, je ne l’ai pas gardée."
+    },
+    {
+      "type": "heading",
+      "text": "LE CHŒUR."
+    },
+    {
+      "id": "sol.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Dis-moi, ô toi que mon cœur aime,\noù tu mènes paître tes brebis,\noù tu les fais reposer à midi,\npour que je ne sois pas comme une égarée,\nautour des troupeaux de tes compagnons."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Si tu ne le sais pas[fn:1], ô la plus belle des femmes,\nsors sur les traces de ton troupeau,\net mène paître tes chevreaux près des huttes des bergers.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Si tu ne le sais pas.</em> LXX et Vulg., si tu ne te connais pas."
+        }
+      ]
+    },
+    {
+      "id": "sol.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "À ma cavale, quand elle est attelée aux chars de Pharaon,\nje te compare, ô mon amie."
+    },
+    {
+      "id": "sol.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Tes joues sont belles au milieu des colliers,[fn:1]\nton cou est beau au milieu des rangées de perles.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Au milieu des colliers.</em> LXX et Vulg. ont la beauté de la tourterelle."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Nous te ferons des colliers d’or, pointillés d’argent[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Pointillés d’argent,</em> m. à m. avec des points d’argent. D’autres, et des colliers d’argent."
+        }
+      ]
+    },
+    {
+      "id": "sol.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Tandis que le roi était à son divan,\nmon nard a donné son parfum."
+    },
+    {
+      "id": "sol.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mon bien-aimé est pour moi un sachet de myrrhe,\nqui repose entre mes seins."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Mon bien-aimé est pour moi une grappe de cypre,\ndans les vignes d’Engaddi."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Oui, tu es belle, mon amie ; oui, tu es belle !\nTes yeux sont des yeux de colombe.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. Des yeux de <em>colombes.</em> La comparaison est peut-être directement avec l’oiseau lui-même, à cause de son éclat chatoyant."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Oui, tu es beau, mon bien-aimé ; oui, tu es charmant !\nNotre lit est un lit de verdure."
+    },
+    {
+      "id": "sol.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Les poutres de nos maisons sont des cèdres,\nnos lambris sont des cyprès."
+    },
+    {
+      "id": "sol.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je suis le narcisse de Saron,\nle lis des vallées."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Comme un lis[fn:1] au milieu des épines,\ntelle est mon amie parmi les jeunes filles.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 2. D’autres. <em>Comme le lis</em> l’emporte sur les épines, ainsi mon amie sur les jeunes filles. Ce serait une réplique de l’époux à l’épouse qui vient de parler ; de même i, 17 par rapport à i, 16. D’autres font de i, 16 — ii, i un discours continu de l’épouse."
+        }
+      ]
+    },
+    {
+      "id": "sol.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Comme un pommier au milieu des arbres de la forêt,\ntel est mon bien-aimé parmi les jeunes hommes.\nJ’ai désiré m’asseoir à son ombre,\net son fruit est doux à mon palais.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Même remarque pour le sens qu’au vers. 2. — <em>J’ai désiré m’asseoir</em> ; ou, selon mon désir, je me suis assise."
+        }
+      ]
+    },
+    {
+      "id": "sol.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Il m’a fait entrer dans son cellier,\net la bannière qu’il lève sur moi, c’est l’amour."
+    },
+    {
+      "id": "sol.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Soutenez-moi avec des gâteaux de raisin,\nfortifiez-moi avec des pommes,\ncar je suis malade d’amour."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Que sa main gauche soutienne ma tête,\net que sa droite me tienne embrassée."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Je vous en conjure, filles de Jérusalem,\npar les gazelles et les biches des champs,\nn’éveillez pas, ne réveillez pas la bien-aimée,\navant qu’elle le veuille."
+    },
+    {
+      "id": "sol.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "La voix de mon bien-aimé ! Voici qu’il vient,\nbondissant sur les montagnes,\nsautant sur les collines."
+    },
+    {
+      "id": "sol.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Mon bien-aimé est semblable à la gazelle,\nou au faon des biches.\nLe voici, il est derrière notre mur,\nregardant par la fenêtre,\népiant par le treillis."
+    },
+    {
+      "id": "sol.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mon bien-aimé a pris la parole, il m’a dit :\n« Lève-toi[fn:1], mon amie, ma belle, et viens !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Lève-toi</em> etc. Vulg. Lève-toi, hâte-toi mon amie, ma colombe, ma belle, et viens."
+        }
+      ]
+    },
+    {
+      "id": "sol.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car voici que l’hiver est fini ;\nla pluie a cessé, elle a disparu."
+    },
+    {
+      "id": "sol.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Les fleurs ont paru sur la terre,\nle temps des chants[fn:1] est arrivé ;\nla voix de la tourterelle s’est fait entendre dans nos campagnes ;",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Le temps des chants.</em> LXX et Vulg. Le temps de la taille."
+        }
+      ]
+    },
+    {
+      "id": "sol.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "le figuier pousse ses fruits naissants,\nla vigne en fleur donne son parfum.\nLève-toi, mon amie, ma belle, et viens !"
+    },
+    {
+      "id": "sol.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ma colombe, qui te tiens dans la fente du rocher,\ndans l’abri des parois escarpées.\nmontre-moi ton visage,\nfais-moi entendre ta voix ;\ncar ta voix est douce,\net ton visage charmant."
+    },
+    {
+      "id": "sol.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Prenez-nous les renards,\nles petits renards,\nqui ravagent les vignes,\ncar nos vignes sont en fleur. »"
+    },
+    {
+      "id": "sol.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Mon bien-aimé est à moi, et je suis à lui ;\nil fait paître son troupeau parmi les lis."
+    },
+    {
+      "id": "sol.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Avant que vienne la fraîcheur du jour[fn:1],\net que les ombres fuient,\nreviens !... Sois semblable, mon bien-aimé,\nà la gazelle ou au faon des biches,\nsur les montagnes ravinées.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Que vienne la fraîcheur du jour,</em> m. à m., que le jour souffle. — Montagnes ravinées, Vulg. montagnes de Bether."
+        }
+      ]
+    },
+    {
+      "id": "sol.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "sol.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sur ma couche, pendant la nuit,\nj’ai cherché celui que mon cœur aime ;\nje l’ai cherché et je ne l’ai point trouvé."
+    },
+    {
+      "id": "sol.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "« Levons-nous, me suis-je dit, parcourons la ville,\nles rues et les places,\ncherchons celui que mon Cœur aime. »\nJe l’ai cherché et je ne l’ai point trouvé."
+    },
+    {
+      "id": "sol.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Les gardes m’ont rencontrée,\nceux qui font la ronde dans la ville :\n« Avez-vous vu celui que mon cœur aime ? »"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "À peine les avais-je dépassés,\nque j’ai trouvé celui que mon cœur aime.\nJe l’ai saisi et je ne le lâcherai pas[fn:1],\njusqu’à ce que je l’aie introduit dans la maison de ma mère,\net dans la chambre de celle qui m’a donné le jour.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 4. <em>Et je ne le lâcherai pas</em> etc. On pourrait aussi traduire : Et je ne l’ai point lâché, que je ne l’aie introduit etc."
+        }
+      ]
+    },
+    {
+      "id": "sol.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Je vous en conjure, filles de Jérusalem,[fn:1]\npar les gazelles et les biches des champs,\nn’éveillez pas, ne réveillez pas la bien-aimée,\navant qu’elle le veuille.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. Répétition de ii, 7."
+        }
+      ]
+    },
+    {
+      "id": "sol.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quelle est celle-ci qui monte du désert,[fn:1]\ncomme une colonne de fumée,\nexhalant la myrrhe et l’encens,\ntous les aromates des marchands ? –",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Quelle est celle-ci…</em> Plusieurs commentateurs modernes, avec une légère correction du texte, lisent : Qu’est ce qui monte… Cette leçon paraît mieux répondre à la suite du contexte."
+        }
+      ]
+    },
+    {
+      "id": "sol.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Voici le palanquin de Salomon ;\nautour de lui, soixante braves,\nd’entre les vaillants d’Israël ;"
+    },
+    {
+      "id": "sol.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "tous sont armés de l’épée,\nexercés au combat ;\nchacun porte son épée sur sa hanche,\npour écarter les alarmes de la nuit."
+    },
+    {
+      "id": "sol.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Le roi Salomon s’est fait une litière\ndes bois du Liban."
+    },
+    {
+      "id": "sol.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Il en a fait les colonnes d’argent,\nle dossier d’or, le siège de pourpre ;\nau milieu est une broderie,[fn:1]\nœuvre d’amour des filles de Jérusalem.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Au milieu est une broderie</em> etc. Vulg. Il a paré le milieu d’amour, à cause des filles de Jérusalem."
+        }
+      ]
+    },
+    {
+      "id": "sol.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Sortez, filles de Sion, et voyez le roi Salomon,\navec la couronne dont sa mère l’a couronné,\nle jour de ses épousailles,\nle jour de la joie de son cœur."
+    },
+    {
+      "id": "sol.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "sol.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Oui, tu es belle, mon amie ; oui, tu es belle !\nTes yeux sont des yeux de colombes derrière ton voile[fn:1] ;\ntes cheveux sont comme un troupeau de chèvres,\nsuspendues aux flancs de la montagne de Galaad.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 1. <em>Derrière ton voile.</em> Vulg. sans ce qui est caché au dedans."
+        }
+      ]
+    },
+    {
+      "id": "sol.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Tes dents sont comme un troupeau de brebis tondues,\nqui remontent du lavoir ;\nchacune porte deux jumeaux,\net, parmi elles, il n’est pas de stérile."
+    },
+    {
+      "id": "sol.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Tes lèvres sont comme un fil de pourpre,\net ta bouche est charmante ;\nta joue[fn:1] est comme une moitié de grenade,\nderrière ton voile.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Ta joue,</em> litt. ta tempe."
+        }
+      ]
+    },
+    {
+      "id": "sol.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ton cou est comme la tour de David,\nbâtie pour servir d’arsenal[fn:1] ;\nmille boucliers y sont suspendus,\ntous les boucliers des braves.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Bâtie pour servir d’arsenal.</em> Vulg. qui est bâtie avec des défenses."
+        }
+      ]
+    },
+    {
+      "id": "sol.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Tes deux seins sont comme deux faons,\njumeaux d’une gazelle,\nqui paissent au milieu des lis."
+    },
+    {
+      "id": "sol.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Avant que vienne la fraîcheur du jour,\net que les ombres fuient,\nj’irai à la montagne de la myrrhe,\net à la colline de l’encens."
+    },
+    {
+      "id": "sol.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Tu es toute belle, mon amie,\net il n’y a pas de tache en toi !"
+    },
+    {
+      "id": "sol.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Avec moi, viens du Liban, ma fiancée,\nviens avec moi du Liban !\nRegarde du sommet de l’Amana[fn:1],\ndu sommet du Sanir et de l’Hermon,\ndes tanières des lions,\ndes montagnes des léopards.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Regarde du sommet</em> etc, Vulg. tu seras couronnée du sommet etc. — <em>L’Amana,</em> partie de l’Anti-Liban qui regarde Damas. — <em>Sanir</em>, nom amorrhéen de l’Hermon, appelé aussi Sirion."
+        }
+      ]
+    },
+    {
+      "id": "sol.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Tu m’as ravi le cœur, ma sœur fiancée\ntu m’as ravi le cœur par un seul de tes regards,\npar une seule des perles de ton collier."
+    },
+    {
+      "id": "sol.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Que ton amour[fn:1] a de charme, ma sœur fiancée !\nCombien ton amour est meilleur que le vin,\net l’odeur de tes parfums, que tous les aromates !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Ton amour.</em> LXX et Vulg. tes mamelles."
+        }
+      ]
+    },
+    {
+      "id": "sol.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Tes lèvres distillent le miel, ma fiancée,\nle miel et le lait sont sous ta langue,\net l’odeur de tes vêtements est comme l’odeur du Liban."
+    },
+    {
+      "id": "sol.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "C’est un jardin fermé que ma sœur fiancée,\nune source fermée, une fontaine scellée."
+    },
+    {
+      "id": "sol.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tes pousses sont un bosquet de grenadiers,\navec les fruits les plus exquis ;\nle cypre avec le nard,"
+    },
+    {
+      "id": "sol.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "le nard et le safran,\nla cannelle et le cinnamome,\navec tous les arbres à encens,\nla myrrhe et l’aloès,\navec tous les meilleurs baumiers."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Source de jardins,\npuits d’eaux vives,\nruisseau qui coule du Liban !"
+    },
+    {
+      "id": "sol.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Levez-vous aquilons ; venez autans ![fn:1]\nSoufflez sur mon jardin, et que ses baumiers exsudent !\nQue mon bien-aimé entre dans son jardin,\net qu’il mange de ses beaux fruits !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. La deuxième partie du vers. est, dans la Vulg., rattachée au vers. v, 1."
+        }
+      ]
+    },
+    {
+      "id": "sol.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE. [V, 2 — VIII, 7.]"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Je suis entré dans mon jardin, ma sœur fiancée,\nj’ai cueilli ma myrrhe avec mon baume ;\nj’ai mangé mon rayon avec mon miel,\nj’ai bu mon vin avec mon lait !…\nMangez, amis, buvez, enivrez-vous, mes bien-aimés."
+    },
+    {
+      "id": "sol.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Je dors mais mon cœur veille…\nC’est la voix de mon bien-aimé ! Il frappe :[fn:1]\n« Ouvre-moi, ma sœur, mon amie,\nma colombe, mon immaculée ;\ncar ma tête est couverte de rosée,\nles boucles de mes cheveux sont trempées des gouttes de la nuit. » —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 2. Le mouvement de la deuxième partie est sensiblement le même que celui de la première."
+        }
+      ]
+    },
+    {
+      "id": "sol.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "J’ai ôté ma tunique, comment la remettre ?\nJ’ai lavé mes pieds, comment les salirais-je ?"
+    },
+    {
+      "id": "sol.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Mon bien-aimé a passé la main par le trou de la serrure,\net mes entrailles se sont émues sur lui[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Émues sur lui.</em> Vulg émues en l’entendant frapper."
+        }
+      ]
+    },
+    {
+      "id": "sol.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Je me suis levée pour ouvrir à mon bien-aimé,\net de mes mains a dégoutté la myrrhe,\nde mes doigts la myrrhe exquise,\nsur la poignée du verrou[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Sur la poignée du verrou</em> (6). J’ouvre à mon bien-aimé. Vulg. J’ai levé le verrou de ma porte pour mon bien-aimé."
+        }
+      ]
+    },
+    {
+      "id": "sol.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "J’ouvre à mon bien-aimé ;\nmais mon bien-aimé avait disparu, il avait fui.\nJ’étais hors de moi[fn:1] quand il me parlait.\nJe l’ai cherché, et ne l’ai pas trouvé ;\nje l’ai appelé, il ne m’a pas répondu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>J’étais hors de moi</em> ; m. à m., mon âme était sortie."
+        }
+      ]
+    },
+    {
+      "id": "sol.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Les gardes m’ont rencontrée,\nceux qui font la ronde dans la ville ;\nils m’ont frappée, ils m’ont meurtrie ;\nIls m’ont enlevé mon manteau,[fn:1]\nceux qui gardent la muraille.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Mon manteau,</em> ou mon voile."
+        }
+      ]
+    },
+    {
+      "id": "sol.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je vous en conjure, filles de Jérusalem,\nsi vous trouvez mon bien-aimé,\nque lui direz-vous ?…\nQue je suis malade d’amour !"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qu’a donc ton bien-aimé de plus qu’un autre bien-aimé,\nô la plus belle des femmes ?\nQu’a donc ton bien-aimé de plus qu’un autre bien-aimé,\npour que tu nous conjures de la sorte ?"
+    },
+    {
+      "id": "sol.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mon bien-aimé est frais et vermeil ;\nil se distingue entre dix mille."
+    },
+    {
+      "id": "sol.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Sa tête est de l’or pur,\nses boucles de cheveux, flexibles comme des palmes,\nsont noires comme le corbeau."
+    },
+    {
+      "id": "sol.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ses yeux sont comme des colombes au bord des ruisseaux,\nse baignant dans le lait,\nposées sur les rives."
+    },
+    {
+      "id": "sol.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ses joues sont comme des parterres de baumiers[fn:1],\ndes carrés de plantes odorantes ;\nses lèvres sont des lis,\nd’où découle la myrrhe la plus pure.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Des parterres de baumiers, des carrés de plantes odorantes.</em> LXX des vases de parfums, produisant des onguents. Vulg. des parterres d’aromates, plantés par des parfumeurs."
+        }
+      ]
+    },
+    {
+      "id": "sol.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Ses mains sont des cylindres d’or,\némaillés de pierres de Tharsis ;\nson sein est un chef-d’œuvre d’ivoire,\ncouvert de saphirs."
+    },
+    {
+      "id": "sol.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Ses jambes sont des colonnes d’albâtre,\nposées sur des bases d’or pur.\nSon aspect est celui du Liban,\nélégant comme le cèdre."
+    },
+    {
+      "id": "sol.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Son palais n’est que douceur,\net toute sa personne n’est que charme.\nTel est mon bien-aimé, tel est mon ami,\nfilles de Jérusalem."
+    },
+    {
+      "id": "sol.6",
+      "type": "chapter",
+      "label": "6",
+      "text": "Chapitre 6"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Où est allé ton bien-aimé,\nô la plus belle des femmes ?\nDe quel côté ton bien-aimé s’est-il tourné,\npour que nous le cherchions avec toi ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VI, 1 de l’hébreu est rattaché à v (vers. 17) dans la Vulg., en sorte que, dans tout le chap. vi, la Vulg. est en retard d’un vers, sur l’hébreu."
+        }
+      ]
+    },
+    {
+      "id": "sol.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Mon bien-aimé est descendu dans son jardin,\naux parterres de baumiers,\npour faire paître[fn:1] son troupeau dans les jardins,\net pour cueillir des lis.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. Pour <em>faire paître.</em> Vulg. pour être nourri."
+        }
+      ]
+    },
+    {
+      "id": "sol.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Je suis à mon bien-aimé, et mon bien-aimé est à moi ;\nil fait paître son troupeau parmi les lis."
+    },
+    {
+      "id": "sol.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Tu es belle, mon amie, comme Thirsa[fn:1],\ncharmante comme Jérusalem,\nmais terrible comme des bataillons.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Comme Thirsa.</em> LXX comme la bonne volonté, la bienveillance. Vulg. et douce."
+        }
+      ]
+    },
+    {
+      "id": "sol.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Détourne de moi tes yeux,\ncar ils me troublent.\nTes cheveux sont comme un troupeau de chèvres,\nsuspendues aux flancs de la montagne de Galaad."
+    },
+    {
+      "id": "sol.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Tes dents sont comme un troupeau de brebis,\nqui remontent du lavoir ;\nchacune porte deux jumeaux ;\net parmi elles, il n’est pas de stérile."
+    },
+    {
+      "id": "sol.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ta joue est comme une moitié de grenade,\nderrière ton voile."
+    },
+    {
+      "id": "sol.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Il y a soixante reines, quatre-vingts concubines,\net des jeunes filles sans nombre :"
+    },
+    {
+      "id": "sol.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "une seule est ma colombe, mon immaculée ;\nelle est l’unique de sa mère,\nla préférée de celle qui lui donna le jour.\nLes jeunes filles l’ont vue et l’ont proclamée bienheureuse ;\nles reines et les concubines l’ont vue et l’ont louée :"
+    },
+    {
+      "id": "sol.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "« Quelle est celle-ci qui apparaît comme l’aurore,\nbelle comme la lune, pure comme le soleil,\nmais terrible comme des bataillons ? »"
+    },
+    {
+      "id": "sol.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "J’étais descendu au jardin des noyers,\npour voir les herbes de la vallée,\npour voir si la vigne pousse,\nsi les grenadiers sont en fleurs."
+    },
+    {
+      "id": "sol.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Je ne sais, mais mon amour[fn:1] m’a fait monter\nsur les chars de mon noble peuple.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Mon amour,</em> litt. mon âme. Vulg. Je ne sais, mon âme m’a troublée, à cause des chars d’Aminadab. Texte difficile et incertain."
+        }
+      ]
+    },
+    {
+      "id": "sol.7",
+      "type": "chapter",
+      "label": "7",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "sol.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Reviens, reviens, Sulamite ?\nReviens, reviens, afin que nous te regardions.[fn:1]\nPourquoi regardez-vous la Sulamite,\ncomme une danse de Machanaïm.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VII, 1. La première partie de ce verset forme dans la Vulg. le vers. 12 du chap. vi. — <em>Comme une danse de Machanaün.</em> D’autres : Comme une danse à deux chœurs. Phrase très difficile. LXX : Que voyez-vous dans la Sulamite. qui vient comme des chœurs de camp ? Vulg. Que verras-tu dans la Sulamite, si ce n’est des chœurs de camps ?"
+        }
+      ]
+    },
+    {
+      "id": "sol.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Que tes pieds sont beaux dans tes sandales, fille de prince !\nLa courbure de tes reins est comme un collier,[fn:1]\nœuvre d’un artiste.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2 constitue, avec la fin du vers. 1, le vers. vii, 1 de la Vulg. ; de ce fait, la Vulg. est, dans tout ce chap., en retard d’un vers. sur l’hébreu. — <em>De tes reins.</em> D’autres : de tes jambes. Vulg., les jointures de tes jambes. — Un collier, ou, en un sens plus général, un ornement."
+        }
+      ]
+    },
+    {
+      "id": "sol.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ton nombril est une coupe arrondie,\noù le vin aromatisé ne manque pas.\nTon ventre est un monceau de froment,\nentouré de lis."
+    },
+    {
+      "id": "sol.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Tes deux seins sont comme deux faons,\njumeaux d’une gazelle."
+    },
+    {
+      "id": "sol.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Ton cou est comme une tour d’ivoire ;\ntes yeux sont comme les piscines d’Hésébon,\nprès de la porte[fn:1] de cette ville populeuse.\nTon nez est comme la Tour du Liban,\nqui surveille le côté de Damas.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Près de la porte de cette ville populeuse.</em> D’autres voient ici un nom propre : près de la porte de Bath Rabbim (peut être allusion à une porte d’Hésébon, d’où partait la route de Rabbat-Ammon)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ta tête est posée sur toi comme le Carmel,\nla chevelure de ta tête[fn:1] est comme la pourpre rouge :\nun roi est enchaîné à ses boucles.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>La chevelure de ta tête est comme la pourpre</em> etc. La Vulg. a compris et coupé autrement : Comme la pourpre du roi liée (dans) les canaux (où on la teint)."
+        }
+      ]
+    },
+    {
+      "id": "sol.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Que tu es belle, que tu es charmante,\nmon amour, au milieu des délices !"
+    },
+    {
+      "id": "sol.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ta taille[fn:1] ressemble au palmier,\net tes seins à ses grappes.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Ta taille</em> litt., celle-ci ta taille, ta taille que voici, que je vois."
+        }
+      ]
+    },
+    {
+      "id": "sol.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "J’ai dit : je monterai au palmier,\nj’en saisirai les régimes.\nQue tes seins soient comme les grappes de la vigne,\nle parfum de ton souffle comme celui des pommes,"
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et ton palais comme un vin exquis !…\nQui coule aisément pour mon bien-aimé,\nqui glisse sur les lèvres de ceux qui s’endorment[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Qui glisse sur les lèvres de ceux qui s’endorment.</em> LXX : suffisant à mes lèvres et à mes dents. Vulg. à ses lèvres et à ses dents."
+        }
+      ]
+    },
+    {
+      "id": "sol.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Je suis à mon bien-aimé,\net c’est vers moi qu’il porte ses désirs."
+    },
+    {
+      "id": "sol.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Viens, mon bien-aimé, sortons dans les champs,\npassons la nuit dans les villages."
+    },
+    {
+      "id": "sol.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Dès le matin nous irons aux vignes,\nnous verrons si la vigne bourgeonne,\nsi les bourgeons se sont ouverts,\nsi les grenadiers sont en fleurs ;\nlà je te donnerai mon amour[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "13. <em>Mon amour.</em> Vulg. mes mamelles."
+        }
+      ]
+    },
+    {
+      "id": "sol.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Les mandragores font sentir leur parfum,\net nous avons à nos portes tous les meilleurs fruits,\nles nouveaux et aussi les vieux :\nmon bien-aimé, je les ai gardés pour toi."
+    },
+    {
+      "id": "sol.8",
+      "type": "chapter",
+      "label": "8",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "sol.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Oh ! que ne m’es-tu un frère,\nqui aurait sucé les mamelles de ma mère !\nTe rencontrant dehors, je t’embrasserais,\net on ne pourrait me mépriser."
+    },
+    {
+      "id": "sol.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Je t’amènerais, je t’introduirais dans la maison de ma mère :\ntu m’enseignerais ;\net je te ferais boire du vin aromatisé,\nle jus de mes grenades."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Sa main gauche est sous ma tête,\net sa droite me tient embrassée."
+    },
+    {
+      "type": "heading",
+      "text": "LE CHŒUR."
+    },
+    {
+      "id": "sol.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Je vous en conjure, filles de Jérusalem,\nn’éveillez pas, ne réveillez pas la bien-aimée,\navant qu’elle le veuille."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quelle est celle-ci qui monte du désert,[fn:1]\nappuyée sur son bien-aimé ?\nJe t’ai réveillée sous le pommier,\nlà, ta mère t’a conçue ;\nlà, elle t’a conçue, là, elle t’a donné le jour.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "VIII, 5a. <em>Du désert.</em> Vulg. ajoute : abondant en délices. — 5b-7. Ces paroles sont généralement mises sur les lèvres de l’époux s’adressant à son épouse. Si cette interprétation est exacte, il faut reconnaître que les pronoms suffixes de l’hébreu sont mal ponctués dans la Massore. — <em>Là, ta mère t’a conçue</em> etc. Vulg., Ibi corrupta est mater tua, ibi violata est genitrix tua."
+        }
+      ]
+    },
+    {
+      "id": "sol.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mets-moi comme un sceau sur ton cœur,\ncomme un sceau sur ton bras ;\ncar l’amour est fort comme la mort,\nla jalousie est inflexible comme le schéol.\nSes ardeurs[fn:1] sont des ardeurs de feu,\nune flamme de Yahweh.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Ses ardeurs</em> etc. Vulg., ses lampes sont des lampes de feu et de flamme."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "APPENDICES. [VIII, 8 — 14.]"
+    },
+    {
+      "type": "heading",
+      "text": "LE CHŒUR."
+    },
+    {
+      "id": "sol.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Les grandes eaux ne sauraient éteindre l’amour,\net les fleuves ne le submergeraient pas.\nUn homme donnerait-il pour l’amour toutes les richesses de sa maison,\non ne ferait que le mépriser[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>On ne ferait que le mépriser.</em> Vulg., il (l’homme) le (l’amour) mépriserait comme rien."
+        }
+      ]
+    },
+    {
+      "id": "sol.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Nous avons une petite sœur,\nqui n’a pas encore de mamelles :\nque ferons-nous à notre sœur,\nle jour où on la recherchera ?[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Ce passage, jusqu’à la fin du poème, est obscur, et le lien des idées bien difficile à marquer."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Si elle est un mur,\nnous lui ferons un couronnement d’argent ;\nsi elle est une porte,\nnous la fermerons avec des ais de cèdre.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. « Une fille à marier, une femme sans mari, est comme un mur sans tours et sans défense… Il lui faut un homme riche, puissant, illustre, qualités figurées par les tours et les créneaux d’argent. » (Dom Calmet.)"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "LE CHŒUR."
+    },
+    {
+      "id": "sol.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Je suis un mur,\net mes seins sont comme des tours,\naussi suis-je, à ses yeux, celle qui a trouvé la paix."
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "[fn:1]Salomon avait une vigne à Baal-Hamon,[fn:2]\nil remit la vigne à des gardiens,\net pour son fruit chacun devait lui apporter mille\nsicles d’argent.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11 sv. « C’est ici une fiction poétique, où l’Époux, sous la personne d’un homme de campagne, compare son bien à celui du roi Salomon et dit qu’il ne donnerait point sa vigne (il entend son Épouse) pour toutes celles de Salomon. » (Dom Calmet.)"
+        },
+        {
+          "n": 2,
+          "label": "2",
+          "text": "11. <em>Salomon avait une vigne à Baal-Hamon,</em> Vulg. (en traduisant étymologiquement les noms propres). Le pacifique avait une vigne dans celle (la terre) qui a des peuples."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUX."
+    },
+    {
+      "id": "sol.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "La vigne qui est à moi, j’en dispose :\nà toi, Salomon, les milles sicles[fn:1],\net deux cents aux gardiens de son fruit.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>À toi Salomon, les mille sicles.</em> Vulg. Mille tui pacifici."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "L’ÉPOUSE."
+    },
+    {
+      "id": "sol.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Toi qui habites les jardins,\nles compagnons prêtent l’oreille à ta voix :\ndaigne me la faire entendre."
+    },
+    {
+      "id": "sol.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Cours, mon bien aimé,\net sois semblable à la gazelle,\nou au faon des biches,\nsur les montagnes des baumiers !"
+    }
+  ]
+}

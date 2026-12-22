@@ -1,0 +1,682 @@
+{
+  "docId": "joe",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "joe.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "Chap. I, 1 : Titre"
+    },
+    {
+      "type": "heading",
+      "text": "PREMIÈRE PARTIE. [I, 2 — II, 17.] LES JUGEMENTS DE DIEU. APPEL AU REPENTIR."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 2-20 : La calamité présente, appel au repentir. — Une terrible invasion de sauterelles (i, 2-4) jette partout le deuil (i, 5-12). Que, pour conjurer le jour de Yahweh, les prêtres convoquent le peuple à la pénitence (i, 13-15) ! La sécheresse achève l’œuvre de la destruction (i, 16-20)."
+    },
+    {
+      "id": "joe.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Parole de Yahweh qui fut adressée à Joël, fils de Phatuel."
+    },
+    {
+      "id": "joe.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Écoutez ceci, vieillards ;\nprêtez l’oreille, vous tous habitants du pays !\nPareille chose est-elle arrivée de vos jours,\nou bien dans les jours de vos pères ?"
+    },
+    {
+      "id": "joe.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Faites-en le récit à vos enfants,\net vos enfants à leurs enfants,\net leurs enfants à une autre génération."
+    },
+    {
+      "id": "joe.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ce qu’a laissé le gazam, la sauterelle l’a dévoré ;\nce qu’a laissé la sauterelle, le yéleq l’a dévoré ; ce qu’a laissé le yéleq, le chasil l’a dévoré."
+    },
+    {
+      "id": "joe.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Réveillez-vous, ivrognes, et pleurez ;\nvous tous, buveurs de vin, lamentez-vous,\nà cause du vin nouveau ;\ncar il vous est retiré de la bouche."
+    },
+    {
+      "id": "joe.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Car un peuple est monté sur mon pays,\npuissant et innombrable ; ses dents sont des dents de lion,\net il a des mâchoires de lionne."
+    },
+    {
+      "id": "joe.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Il a dévasté ma vigne,\net mis en morceaux mon figuier ;\nil les a pelés complètement et abattus ;\nles rameaux sont devenus tout blancs."
+    },
+    {
+      "id": "joe.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Désole-toi comme une vierge revêtue du sac,\npour pleurer l’époux de sa jeunesse.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8-10. Interruption du service divin."
+        }
+      ]
+    },
+    {
+      "id": "joe.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Offrandes et libations ont été retranchées de la maison de Yahweh[fn:1] ;\nils sont dans le deuil les prêtres,\nministres de Yahweh !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. La matière des <em>offrandes et libations</em> était fournie par les produits du sol."
+        }
+      ]
+    },
+    {
+      "id": "joe.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Les champs sont ravagés,\nle sol est dans le deuil ;\ncar le blé est détruit,\nle vin nouveau est dans la confusion[fn:1],\nl’huile languit.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Est dans la confusion</em> — La forme <em>hôbîsch</em>, peut se rattacher à yâbêsch, être sec. ou à bôsch, être confus. Cette forme se rencontre cinq fois dans les vers. 10-17. Au vers. 11, il ne peut être question que de confusion, c’est aussi le sens le plus facilement acceptable aux vers. 10 et 12 (2e fois) Nous avons adopté cette traduction aux vers 12 (1re fois) et au vers 17. bien qu’à ces endroits, l’idée de sécheresse puisse être préférée."
+        }
+      ]
+    },
+    {
+      "id": "joe.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Soyez confus, laboureurs,\nlamentez-vous, vignerons,\nà cause du froment et de l’orge ;\ncar la moisson des champs est anéantie."
+    },
+    {
+      "id": "joe.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "La vigne est dans la confusion,\net les figuiers languissent ;\nle grenadier, et aussi le palmier et le pommier,\ntous les arbres des champs sont desséchés ;\nla joie s’est retirée confuse,\nloin des enfants des hommes."
+    },
+    {
+      "id": "joe.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Prêtres, ceignez-vous et poussez des plaintes ;\nlamentez-vous, ministres de l’autel !\nVenez, passez la nuit vêtus du sac,\nministres de mon Dieu ;\ncar l’offrande et la libation\nsont retenues loin de la maison de votre Dieu."
+    },
+    {
+      "id": "joe.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Publiez[fn:1] un jeûne,\nconvoquez une assemblée ;\nréunissez les anciens,\ntous ceux qui habitent le pays,\ndans la maison de Yahweh, votre Dieu,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Publiez</em>, litt. sanctifiez."
+        }
+      ]
+    },
+    {
+      "id": "joe.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et criez à Yahweh : « Ah ! quel jour !… »[fn:1]\nCar le jour de Yahweh est proche !\nIl vient comme un ravage, de la part du Tout-Puissant !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "15. <em>Le tout de Yahweh</em>. Terme solennel, d’un usage fréquent dans les prophètes, et désignant, soit le grand jour qui mettra fin à l’existence terrestre de l’humanité par le châtiment des ennemis de Dieu et la récompense de ses serviteurs, soit les jugements partiels, amenant sur un peuple quelque catastrophe extraordinaire. Ces derniers jours du Seigneur sont censés être le prélude du grand jour de la justice définitive."
+        }
+      ]
+    },
+    {
+      "id": "joe.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "La nourriture[fn:1] n’a-t-elle pas été retranchée sous nos yeux,\nainsi que la joie et l’allégresse, de la maison de notre Dieu ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>La nourriture</em>. L’ensemble du vers. 16 montre qu’il s’agit surtout des sacrifices."
+        }
+      ]
+    },
+    {
+      "id": "joe.1.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Les semences ont séché sous leurs mottes[fn:1] ;\nles greniers sont vides,\nles magasins tombent en ruines,\nparce que le blé est dans la confusion.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Les semences ont séché sous leurs mottes</em> : au fléau des sauterelles est venu s’ajouter celui de la sécheresse. Toutefois ce membre de phrase est difficile en hébreu, et la traduction en est incertaine."
+        }
+      ]
+    },
+    {
+      "id": "joe.1.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Comme les bêtes gémissent ![fn:1] Les troupeaux de bœufs sont effarés, parce qu’ils n’ont point de pâture ; même les troupeaux de brebis pâtissent.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Comme les bêtes gémissent</em> ! LXX, qu’avons-nous à y déposer (dans les magasins) ?"
+        }
+      ]
+    },
+    {
+      "id": "joe.1.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Je crie vers vous, Yahweh ;\ncar le feu a dévoré les pâturages du désert,\nla flamme a brûlé tous les arbres des champs."
+    },
+    {
+      "id": "joe.1.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Les bêtes sauvages mêmes brament après vous,\nparce que les courants d’eau sont à sec,\net que le feu a dévoré les pâturages du désert."
+    },
+    {
+      "id": "joe.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. ii, 1-17 : Imminence du jour de Yahweh : on peut encore le conjurer. — L’armée au service de Yahweh (ii 1, 2) ; l’invasion (ii, 3-5), l’assaut victorieux (ii, 6-9) ; la nature s’associe à la terreur universelle (ii, 10, 11). Mais, par la pénitence, on peut encore toucher la miséricorde de Yahweh (ii, 12-14), que tous y participent (ii, 15-17) !"
+    },
+    {
+      "id": "joe.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sonnez du cor[fn:1] en Sion,\net sonnez de la trompette sur ma sainte montagne !\nQue tous les habitants du pays tremblent,\ncar le jour de Yahweh vient, car il est proche !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>Sonnez du cor</em> (hébr. schôphar, trompette recourbée), comme on le fait pour convoquer le peuple (<a class=\"xr\" href=\"/bible/num-10-2\">Nombr. x, 2 sv.</a>), afin de lui donner un solennel avertissement. — <em>Le jour de Yahweh</em> ; la nouvelle description semble se rapporter au même événement que la précédente."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Jour de ténèbres et d’obscurité,\njour de nuages et de sombre nuée !\nComme l’aurore qui s’étend sur les montagnes,\nun peuple vient, nombreux et fort,\ntel qu’il n’y en a jamais eu depuis l’origine,\net qu’il n’y en aura pas après lui,\njusqu’aux années des âges les plus lointains."
+    },
+    {
+      "id": "joe.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Devant lui le feu dévore, et derrière lui la flamme brûle.\nLe pays est comme un jardin d’Éden devant lui,\net derrière lui, c’est un désert dévasté ;\nrien ne lui échappe."
+    },
+    {
+      "id": "joe.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Son aspect est comme l’aspect des chevaux[fn:1],\net ils courent comme des cavaliers.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Son aspect est comme l’aspect des chevaux</em> : l’aspect des sauterelles présente une certaine analogie, surtout dans la forme de la tête, avec celui des chevaux."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "On entend comme un bruit de chars,\nqui bondiraient sur les sommets des montagnes !\nc’est comme le bruit de la flamme de feu, qui dévore le chaume ;\nc’est comme un peuple robuste, rangé en bataille."
+    },
+    {
+      "id": "joe.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Devant lui les peuples tremblent d’effroi,\ntous les visages pâlissent[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Palissent</em> ; m. à m, condensent (retirent) leur grâce."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Ils courent comme des héros ;\nils escaladent la muraille comme des hommes de guerre ;\nils marchent chacun dans leurs sentiers,\nils ne confondent pas leurs routes."
+    },
+    {
+      "id": "joe.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Ils ne se poussent point les uns les autres,\nchacun va dans son chemin ;\nils se précipitent au travers des traits,\net ils ne rompent point leurs rangs."
+    },
+    {
+      "id": "joe.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ils se répandent dans la ville,\nils courent sur le mur, ils montent dans les maisons ;\nils entrent par les fenêtres, comme le voleur."
+    },
+    {
+      "id": "joe.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Devant lui la terre tremble,\nles cieux s’ébranlent,\nle soleil et la lune s’obscurcissent,\nles étoiles perdent leur éclat[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. <em>Perdent leur éclat</em> ; litt., font rendre leur éclat."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Yahweh fait entendre sa voix à la tête de son armée ;\ncar immense est son camp,\ncar puissant est l’exécuteur de sa parole.\nCar le jour de Yahweh est grand et très redoutable ;\net qui pourrait le soutenir ?"
+    },
+    {
+      "id": "joe.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Mais maintenant encore — oracle de Yahweh,\nrevenez à moi de tout votre cœur,\navec des jeûnes, avec des larmes et des lamentations."
+    },
+    {
+      "id": "joe.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Déchirez vos cœurs, et non vos vêtements,\net revenez à Yahweh, votre Dieu ;\ncar il est miséricordieux et compatissant,\nlent à la colère et riche en bonté,\net il s’afflige du mal qu’il envoie."
+    },
+    {
+      "id": "joe.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Qui sait s’il ne reviendra pas et ne se repentira pas,\net s’il ne laissera pas après lui une bénédiction[fn:1],\nl’offrande et la libation pour Yahweh, notre Dieu ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Une bénédiction</em>, en un sens concret : de quoi faire l’offrande et la libation."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Sonnez de la trompette en Sion,\npubliez un jeûne,\nconvoquez une assemblée."
+    },
+    {
+      "id": "joe.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Assemblez le peuple,\npubliez une sainte réunion,\nrassemblez les vieillards,\nréunissez les enfants\net les nourrissons à la mamelle.\nQue le nouvel époux quitte sa chambre,\net l’épouse son pavillon."
+    },
+    {
+      "type": "heading",
+      "text": "DEUXIÈME PARTIE. [II, 18 — IV, 21.] RETOUR DE LA FAVEUR DIVINE."
+    },
+    {
+      "type": "heading",
+      "text": "I. Chap. ii, 18-27 : Bénédictions terrestres. — Yahweh va éloigner le fléau (ii, 18-20) et rétablir la prospérité (ii, 21-26), en preuve de sa présence en Israël (ii, 27)."
+    },
+    {
+      "id": "joe.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Qu’entre le portique et l’autel, les prêtres,\nministres de Yahweh, pleurent,\net qu’ils disent : « Yahweh, épargnez votre peuple,\net ne livrez pas votre héritage à l’opprobre,\npour être l’objet des moqueries[fn:1] des nations.\nPourquoi dirait-on parmi les peuples :\nOù est leur Dieu ? »",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Entre le portique du temple et l’autel des holocaustes</em>. — <em>Pour être l’objet des moqueries</em> (selon un sens du verbe mâschal). D’autres : pour que dominent sur eux (selon un autre sens de mâschal)."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Yahweh a été ému de jalousie pour son pays,\net il a eu pitié de son peuple."
+    },
+    {
+      "id": "joe.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Yahweh a répondu et dit à son peuple :\nVoici que je vais vous envoyer le blé,\nle vin nouveau et l’huile,\net vous en serez rassasiés ;\net je ne ferai plus de vous un sujet d’opprobre parmi les nations."
+    },
+    {
+      "id": "joe.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Celui qui vient du septentrion,\nje l’éloignerai de vous,\net je le chasserai vers une terre aride et déserte,\nl’avant garde vers la mer Orientale,\nl’arrière-garde vers la mer occidentale ;\nil s’en élèvera une infection[fn:1],\net sa puanteur montera, car il a fait grand !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. <em>Celui qui vient du septentrion</em>. Les sauterelles n’arrivent d’ordinaire en Palestine que par le sud ou le sud-est ; parfois néanmoins ces animaux font invasion par le nord ou les autres frontières. — <em>La mer orientale</em>, la mer Morte. — <em>La mer occidentale</em>, la Méditerranée. — <em>Une infection</em> : trait pris des sauterelles que le vent pousse dans une mer ou un lac ; leurs cadavres rejetés sur le rivage répandent une horrible infection."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Terre, ne crains pas,\nsois dans l’allégresse et réjouis-toi ;\ncar Yahweh a fait grand !"
+    },
+    {
+      "id": "joe.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Ne craignez point, bêtes des champs,\ncar les pâturages du désert ont reverdi,\ncar l’arbre porte son fruit,\nle figuier et la vigne donnent leurs richesses."
+    },
+    {
+      "id": "joe.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et vous, enfants de Sion, soyez dans l’allégresse\net réjouissez-vous en Yahweh, votre Dieu ;\ncar il vous a donné le docteur[fn:1] pour vous enseigner la justice,\net il fait descendre pour vous l’ondée,\npluie d’automne et pluie du printemps, comme autrefois.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "23. <em>Le docteur pour la justice</em>. LXX : il vous a donné des aliments de justice. La plupart des modernes traduisent : Il vous a donné la pluie d’automne, comme il convient, propr. comme de juste. — <em>Pluie du Printemps comme autrefois</em> ; on traduirait plus littéralement, pluie du printemps, au premier mois."
+        }
+      ]
+    },
+    {
+      "id": "joe.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Vos aires se rempliront de froment,\net les cuves regorgeront de vin nouveau et d’huile."
+    },
+    {
+      "id": "joe.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Je vous compenserai les années\nqu’ont dévorées la sauterelle,\nle yélek, le chasil et le gazam,\nma grande armée, que j’avais envoyée sur vous."
+    },
+    {
+      "id": "joe.2.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Vous mangerez abondamment et vous serez rassasiés,\net vous louerez le nom de Yahweh, votre Dieu,\nqui a fait pour vous des merveilles ;\net mon peuple ne sera plus jamais confus."
+    },
+    {
+      "id": "joe.2.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et vous saurez que je suis au milieu d’Israël !\nMoi, je suis Yahweh, votre Dieu,\net il n’y en a point d’autre,\net mon peuple ne sera plus jamais confus !"
+    },
+    {
+      "id": "joe.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, iii, 1 — 5 : Bénédictions spirituelles ; signes précurseurs du jugement suprême.[17]"
+    },
+    {
+      "id": "joe.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Et il arrivera après cela\nque je répandrai mon Esprit sur toute chair[fn:1].\nEt vos fils et vos filles prophétiseront,\nvos vieillards auront des songes,\nvos jeunes gens verront des visions.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "1. À la restauration dans l’ordre temporel succédera, par la puissance de l’Esprit de Dieu, une admirable floraison spirituelle, qui s’étendra à toutes les classes du nouveau peuple de Dieu. À tous, Dieu parlera par des songes et des visions, c.-à-d. par les deux formes principales des révélations prophétiques, qui n’étaient accordées auparavant qu’à un petit nombre d’hommes."
+        }
+      ]
+    },
+    {
+      "id": "joe.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Même sur les serviteurs et sur les servantes,\nen ces jours-là je répandrai mon esprit."
+    },
+    {
+      "id": "joe.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Je ferai paraître des prodiges dans les cieux et sur la terre,\ndu sang, du feu et des colonnes de fumée."
+    },
+    {
+      "id": "joe.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Le soleil se changera en ténèbres,\net la lune en sang,\navant que vienne le jour de Yahweh,\ngrand et terrible.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3, 4. Signes précurseurs du jugement. Le jour de Yahweh dont il est ici question n’est pas, à tous égards, le même que celui dont il est parlé chap, ii, 11. Ici, c’est plutôt le grand jour du jugement final. Mais, les plans ne sont pas distingués avec précision."
+        }
+      ]
+    },
+    {
+      "id": "joe.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et quiconque invoquera le nom de Yahweh sera sauvé[fn:1] ;\ncar sur la montagne de Sion et de Jérusalem,\nil y aura une réunion de sauvés, comme l’a dit Yahweh,\net parmi les survivants que Yahweh appelle !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Quiconque invoquera le nom de Yahweh sera sauvé</em>, quiconque se sera soumis à l’action de l’Esprit sera sauvé. — <em>La montagne de Sion</em>, Jérusalem, l’endroit où Yahweh a sa demeure et son sanctuaire. — <em>Comme l’a dit Yahweh</em> : Comp <a class=\"xr\" href=\"/bible/oba-1-17\">Abd. 17</a> ; <a class=\"xr\" href=\"/bible/isa-2-3\">Is. ii, 3</a> ; <a class=\"xr\" href=\"/bible/isa-4-1\">iv</a> ; <a class=\"xr\" href=\"/bible/isa-37-32\">xxxvii, 32</a> — <em>Les survivants</em>, propr. ceux qui restent après une sanglante bataille, après un jugement divin. — <em>Que Yahweh appelle</em>, les Juifs répandus au milieu des païens, et ces derniers eux-mêmes que Yahweh veut associer à son royaume, et qui répondent à cet appel."
+        }
+      ]
+    },
+    {
+      "id": "joe.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap, iv, 1-21 : Consommation du règne de Dieu. — Les nations réunies dans la vallée de Josaphat, leurs forfaits contre Israël (iv, 1-3). Leur châtiment et la délivrance des Israélites (iv, 4-8). L’assaut des nations (iv, 9-11), leur déroute, salut d’Israël (iv, 12-16). Sécurité et prospérité du peuple de Dieu, détresse des ennemis (iv, 17-21)."
+    },
+    {
+      "id": "joe.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Car voici qu’en ces jours-là[fn:1] et en ce temps-là,\noù je ramènerai les captifs de Juda et de Jérusalem,",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 1. <em>En ces jours-là</em>, dans la période messianique. — <em>Je ramènerai les captifs</em>. D’autres : j’accomplirai la restauration. Cette expression parait avoir le sens général d’une entière restauration."
+        }
+      ]
+    },
+    {
+      "id": "joe.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "j’assemblerai toutes les nations,\net je les ferai descendre dans la vallée de Josaphat[fn:1] ;\net là j’entrerai en jugement avec elles,\nau sujet de mon peuple et de mon héritage d’Israël,\nqu’elles ont dispersé parmi les nations,\net de mon pays qu’elles ont partagé.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Vallée de Josaphat</em>. Cette dénomination est symbolique (le mot Josaphat veut dire Yahweh juge), et désigne le théâtre de la dernière défaite du monde païen en lutte avec les serviteurs de Dieu."
+        }
+      ]
+    },
+    {
+      "id": "joe.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car ils ont jeté le sort[fn:1] sur mon peuple,\nils ont donné le jeune garçon pour une courtisane,\net ils ont vendu la jeune fille pour du vin, et ils ont bu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Jeté le sort</em> : les vainqueurs se partageaient les prisonniers de guerre en les tirant au sort."
+        }
+      ]
+    },
+    {
+      "id": "joe.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et vous aussi, qu’êtes-vous pour moi, Tyr et Sidon,\net tous les districts de Philistie ?\nEst-ce que vous tireriez de moi une vengeance ?\nQue si vous me provoquez, je ferai vite,\npromptement retomber votre provocation sur votre tête ;"
+    },
+    {
+      "id": "joe.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "vous qui avez pris mon argent et mon or, et qui avez emporté dans vos temples mes joyaux les plus précieux ;"
+    },
+    {
+      "id": "joe.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "vous qui avez vendu aux fils de Javan, les fils de Juda et les fils de Jérusalem, pour qu’on les éloigne de leur pays !"
+    },
+    {
+      "id": "joe.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Voici que je vais les faire lever du lieu où vous les avez vendus,\net je ferai retomber votre provocation sur votre tête."
+    },
+    {
+      "id": "joe.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Je vendrai vos fils et vos filles aux mains des enfants de Juda,\nqui les vendront aux Sabéens[fn:1],\nà un peuple lointain ;\ncar Yahweh a parlé.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Les Sabéens</em>, peuple d’Arabie, seraient nommés comme commerçants célèbres, peut-être aussi comme marchands d’esclaves."
+        }
+      ]
+    },
+    {
+      "id": "joe.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Publiez ceci parmi les nations :\nPréparez la guerre !\nFaites lever les vaillants !\nQu’ils s’approchent, qu’ils montent,\ntous les hommes de guerre !"
+    },
+    {
+      "id": "joe.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "De vos socs forgez des épées,\net de vos serpes des lances ;\nque le faible dise : « Je suis un brave ! »"
+    },
+    {
+      "id": "joe.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Hâtez-vous et venez,\nvous toutes, nations d’alentour, et rassemblez-vous !\nLà même, Yahweh, faites descendre vos braves !"
+    },
+    {
+      "id": "joe.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Que les nations se lèvent et qu’elles montent\nà la vallée de Josaphat !\nCar c’est là que je siégerai pour juger\ntoutes les nations d’alentour."
+    },
+    {
+      "id": "joe.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Mettez la faucille,\ncar la moisson est mûre ; venez, foulez,\ncar le pressoir est rempli ;\nles cuves regorgent,\ncar leur méchanceté est grande."
+    },
+    {
+      "id": "joe.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Des foules, des foules\ndans la vallée de la décision[fn:1] !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Vallée de la décision</em> : du jugement définitif."
+        }
+      ]
+    },
+    {
+      "id": "joe.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Le soleil et la lune se sont obscurcis,\net les étoiles ont perdu leur éclat."
+    },
+    {
+      "id": "joe.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "De Sion Yahweh rugira,\nde Jérusalem il fera entendre sa voix ;\nles cieux et la terre trembleront.\nMais Yahweh sera un refuge pour son peuple,\nune retraite pour les enfants d’Israël."
+    },
+    {
+      "id": "joe.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et vous saurez que je suis Yahweh, votre Dieu,\nqui habite Sion, ma montagne sainte ;\nJérusalem sera un sanctuaire,\net les étrangers n’y passeront plus."
+    },
+    {
+      "id": "joe.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "En ce jour-là, les montagnes dégoutteront de vin nouveau,\nles collines ruisselleront de lait,\net tous les torrents de Juda ruisselleront d’eau.\nUne source sortira de la maison de Yahweh,\net elle arrosera la vallée des Acacias."
+    },
+    {
+      "id": "joe.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "L’Égypte deviendra une terre dévastée,\nEdom un désert de dévastation,\nà cause des violences commises contre les enfants de Juda,\nparce qu’ils ont répandu dans leur pays le sang innocent."
+    },
+    {
+      "id": "joe.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Mais Juda sera habité éternellement,\net Jérusalem d’âge en âge."
+    },
+    {
+      "id": "joe.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et je laverai leur sang que je n’avais pas encore lavé[fn:1].\nEt Yahweh habitera en Sion.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "21. <em>Et je laverai leur sang que je n’avais pas encore lavé</em>, LXX (et à peu près de même la version syriaque et le Targum), et je vengerai leur sang, et je n’accorderai pat l’impunité."
+        }
+      ]
+    }
+  ]
+}

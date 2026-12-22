@@ -1,0 +1,889 @@
+{
+  "docId": "1jo",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "1jo.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "EXORDE. [I. 1 — 4.]"
+    },
+    {
+      "id": "1jo.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Ce qui était dès le commencement, ce que nous avons entendu, ce que nous avons vu de nos yeux, ce que nous avons contemplé et ce que nos mains ont touché, du Verbe de vie,[fn:1] —",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 1. <a class=\"xr\" href=\"/bible/joh-1-1\">Jean, i, 1 sv.</a> ; <a class=\"xr\" href=\"/bible/luk-24-39\">Luc, xxiv, 39</a> ; comp. <a class=\"xr\" href=\"/bible/joh-20-27\">Jean, xx, 27</a>."
+        }
+      ]
+    },
+    {
+      "id": "1jo.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "car la Vie a été manifestée, et nous l’avons vue, et nous lui rendons témoignage, et nous vous annonçons la Vie éternelle, qui était dans le sein du Père et qui nous a été manifestée —"
+    },
+    {
+      "id": "1jo.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "ce que nous avons vu et entendu, nous vous l’annonçons, afin que vous aussi vous soyez en communion avec nous[fn:1], et que notre communion soit avec le Père et avec son Fils Jésus-Christ.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. <em>Et que notre communion soit</em>, etc. <a class=\"xr\" href=\"/bible/joh-17-21\">Jean, xvii, 21</a>. D’après une autre leçon : Et notre communion est avec le Père, etc."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "I. — DIEU EST LUMIÈRE : LES CHRÉTIENS DOIVENT ÊTRE DES ENFANTS DE LUMIÈRE."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, i, 5 — ii, 11 : Les devoirs du chrétien qui marche dans la lumière. — Énoncé de la proposition (5-7). — A. Devoirs positifs : Confesser ses péchés et s’en purifier (8 — ii, 2) ; et observer les commandements (ii, 3-6), spécialement le commandement de la charité (7-11)."
+    },
+    {
+      "id": "1jo.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et nous vous écrivons ces choses, afin que votre joie soit complète."
+    },
+    {
+      "id": "1jo.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Le message qu’il nous a fait entendre, et que nous vous annonçons à notre tour, c’est que Dieu est lumière, et qu’il n’y a point en lui de ténèbres."
+    },
+    {
+      "id": "1jo.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Si nous disons que nous sommes en communion avec lui, et que nous marchions dans les ténèbres, nous mentons, et nous ne pratiquons pas la vérité."
+    },
+    {
+      "id": "1jo.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mais si nous marchons dans la lumière, comme il est lui-même dans la lumière, nous sommes en communion les uns avec les autres, et le sang de Jésus[-Christ][fn:1], son Fils, nous purifie de tout péché.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Christ</em> du texte reçu n’est pas dans les meilleurs manuscrits."
+        }
+      ]
+    },
+    {
+      "id": "1jo.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Si nous disons que nous sommes sans péché, nous nous séduisons nous-mêmes, et la vérité n’est point en nous."
+    },
+    {
+      "id": "1jo.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Si nous confessons nos péchés, Dieu est fidèle et juste pour nous les pardonner, et pour nous purifier de toute iniquité."
+    },
+    {
+      "id": "1jo.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Si nous disons que nous sommes sans péché, nous le faisons menteur, et sa parole n’est point en nous.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Comp. <a class=\"xr\" href=\"/bible/joh-9-41\">Jean, ix, 41</a> ; <a class=\"xr\" href=\"/bible/luk-5-31\">Luc, v, 31</a>."
+        }
+      ]
+    },
+    {
+      "id": "1jo.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "1jo.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Mes petits enfants, je vous écris ces choses[fn:1], afin que vous ne péchiez point. Et si quelqu’un a péché, nous avons un avocat auprès du Père, Jésus-Christ, le juste.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1. <em>Ces choses</em>, chap. i, 7-10. — <em>Avocat</em> : voyez <a class=\"xr\" href=\"/bible/joh-16-16\">Jean, xiv, 16</a>."
+        }
+      ]
+    },
+    {
+      "id": "1jo.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Il est lui-même une victime de propitiation pour nos péchés, non seulement pour les nôtres, mais pour ceux du monde entier."
+    },
+    {
+      "id": "1jo.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et voici par quoi nous savons que nous le connaissons : si nous gardons ses commandements."
+    },
+    {
+      "id": "1jo.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Celui qui dit le connaître et ne garde pas ses commandements, est un menteur, et la vérité n’est point en lui.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <a class=\"xr\" href=\"/bible/joh-15-11\">Jean, xv, 11</a> ; <a class=\"xr\" href=\"/bible/joh-15-11\">xvi, 22</a>."
+        }
+      ]
+    },
+    {
+      "id": "1jo.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Mais celui qui garde sa parole, c’est en lui véritablement que l’amour de Dieu est parfait ; par là nous connaissons que nous sommes en lui."
+    },
+    {
+      "id": "1jo.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Celui qui dit demeurer en lui doit lui aussi marcher[fn:1] comme il a marché lui-même.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. <em>Marcher</em>, se conduire : hébraïsme."
+        }
+      ]
+    },
+    {
+      "id": "1jo.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mes bien-aimés, ce n’est pas un commandement nouveau que je vous écris, c’est un commandement ancien, que vous avez reçu dès le commencement ; ce commandement ancien, c’est la parole que vous avez entendue."
+    },
+    {
+      "id": "1jo.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "D’un autre côté, c’est un commandement nouveau que je vous écris, lequel s’est vérifié en Jésus-Christ et en vous, car les ténèbres se dissipent et déjà brille la véritable lumière."
+    },
+    {
+      "id": "1jo.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Celui qui dit être dans la lumière et qui hait son frère est encore dans les ténèbres."
+    },
+    {
+      "id": "1jo.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Celui qui aime son frère, demeure dans la lumière, et il n’y a en lui aucun sujet de chute."
+    },
+    {
+      "id": "1jo.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mais celui qui hait son frère est dans les ténèbres ; il marche dans les ténèbres, sans savoir où il va, parce que les ténèbres ont aveuglé ses yeux."
+    },
+    {
+      "id": "1jo.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Je vous écris, petits enfants, parce que vos péchés vous sont remis à cause de son nom."
+    },
+    {
+      "id": "1jo.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Je vous écris, pères, parce que vous avez connu celui qui est dès le commencement. Je vous écris, jeunes gens, parce que vous avez vaincu le malin."
+    },
+    {
+      "id": "1jo.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Je vous ai écrit, petits enfants, parce que vous avez connu le Père. Je vous ai écrit, pères, parce que vous avez connu celui qui est dès le commencement. Je vous ai écrit, jeunes gens, parce que vous êtes forts et que la parole de Dieu demeure en vous, et que vous avez vaincu le malin."
+    },
+    {
+      "id": "1jo.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "N’aimez point le monde, ni ce qui est dans le monde. Si quelqu’un aime le monde, l’amour du Père n’est point en lui."
+    },
+    {
+      "id": "1jo.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Car tout ce qui est dans le monde, la concupiscence de la chair, la concupiscence des yeux, et l’orgueil de la vie, ne vient point du Père, mais du monde.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. Vulg. <em>Tout ce qui est dans le monde est concupiscence de la chair… de la vie : cela ne vient point, etc.</em> — Ἐπιθυμία, convoitise, passion, concupiscence."
+        }
+      ]
+    },
+    {
+      "id": "1jo.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Le monde passe, et sa concupiscence aussi ; mais celui qui fait la volonté de Dieu demeure éternellement."
+    },
+    {
+      "id": "1jo.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mes petits enfants, c’est la dernière heure. Comme vous avez appris que l’antéchrist doit venir, aussi y a-t-il maintenant plusieurs antéchrists : par là nous connaissons que c’est la dernière heure.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. Cf. <a class=\"xr\" href=\"/bible/2th-2-4\">II Thess. ii, 4</a>. Quelques manuscrits ont l’article devant ἀντίχριστος."
+        }
+      ]
+    },
+    {
+      "id": "1jo.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ils sont sortis du milieu de nous, mais ils n’étaient pas des nôtres ; car s’ils eussent été des nôtres, ils seraient demeurés avec nous ; mais ils en sont sortis, afin qu’il soit manifeste que tous ne sont pas des nôtres."
+    },
+    {
+      "id": "1jo.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Pour vous, c’est du Saint que vous avez reçu l’onction, et vous connaissez tout."
+    },
+    {
+      "id": "1jo.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Je vous ai écrit, non que vous ne connaissiez pas la vérité, mais parce que vous la connaissez, et que vous savez qu’aucun mensonge ne vient de la vérité."
+    },
+    {
+      "id": "1jo.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Qui est le menteur, sinon celui qui nie que Jésus est le Christ ? Celui-là est l’antéchrist, qui nie le Père et le Fils."
+    },
+    {
+      "id": "1jo.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quiconque nie le Fils, n’a pas non plus le Père ; celui qui confesse le Fils, a aussi le Père."
+    },
+    {
+      "id": "1jo.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Pour vous, que ce que vous avez entendu dès le commencement demeure en vous. Si ce que vous avez entendu dès le commencement demeure en vous, vous demeurez aussi dans le Fils et dans le Père."
+    },
+    {
+      "id": "1jo.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Et la promesse que lui-même nous a faite, c’est la vie éternelle."
+    },
+    {
+      "id": "1jo.2.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Voilà ce que j’avais à vous écrire sur ceux qui vous séduisent."
+    },
+    {
+      "id": "1jo.2.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Pour vous, l’onction que vous avez reçue de lui demeure en vous, et vous n’avez pas besoin que personne vous enseigne ; mais comme son onction vous enseigne sur toute chose, cet enseignement est véritable et n’est point un mensonge ; et selon qu’elle vous a enseignés, demeurez en lui."
+    },
+    {
+      "type": "heading",
+      "text": "II. — DIEU EST PÈRE : LES CHRÉTIENS DOIVENT SE CONDUIRE EN VÉRITABLES ENFANTS DE DIEU."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap, ii, 29-iii, 10 : Les enfants de Dieu doivent être saints. — Le fait de l’adoption et la haute dignité des enfants de Dieu (ii, 29 — iii, 2). La sainteté, caractéristique des enfants de Dieu (3-7), et le péché, caractéristique des enfants du diable (8-10)."
+    },
+    {
+      "id": "1jo.2.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Et maintenant, mes petits enfants, demeurez en lui, afin que, lorsqu’il paraîtra, nous ayons de l’assurance, et que nous ne soyons pas, à son avènement, rejetés loin de lui avec confusion."
+    },
+    {
+      "id": "1jo.2.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Si vous savez qu’il est juste, reconnaissez que quiconque pratique la justice est né de lui."
+    },
+    {
+      "id": "1jo.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "1jo.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Voyez quel amour le Père nous a témoigné, que nous soyons appelés enfants de Dieu, et que nous le soyons en effet ! Si le monde ne nous connaît pas, c’est qu’il ne l’a pas connu."
+    },
+    {
+      "id": "1jo.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Mes bien-aimés, nous sommes maintenant enfants de Dieu, et ce que nous serons un jour n’a pas encore été manifesté ; mais nous savons qu’au temps de cette manifestation, nous lui serons semblables, parce que nous le verrons tel qu’il est.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 2. Comp. <a class=\"xr\" href=\"/bible/2pe-1-4\">II Pier. i, 4</a>."
+        }
+      ]
+    },
+    {
+      "id": "1jo.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quiconque a cette espérance en lui, se rend pur, comme lui-même est pur."
+    },
+    {
+      "id": "1jo.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quiconque commet le péché transgresse la loi, et le péché est la transgression de la loi."
+    },
+    {
+      "id": "1jo.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Or vous savez que Jésus a paru pour ôter les péchés[fn:1], et que le péché n’est point en lui.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Les péchés</em> ; Vulgate, nos péchés."
+        }
+      ]
+    },
+    {
+      "id": "1jo.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Quiconque demeure en lui ne pèche point ; quiconque pèche, ne l’a pas vu et ne l’a pas connu."
+    },
+    {
+      "id": "1jo.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Petits enfants, que personne ne vous séduise. Celui qui pratique la justice est juste, comme lui-même est juste."
+    },
+    {
+      "id": "1jo.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Celui qui commet le péché est du diable, car le diable pèche dès le commencement. C’est pour détruire les œuvres du diable que le Fils de Dieu a paru."
+    },
+    {
+      "id": "1jo.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quiconque est né de Dieu ne commet point le péché, parce que la semence[fn:1] de Dieu demeure en lui ; et il ne peut pécher, parce qu’il est né de Dieu.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>La semence de Dieu</em>. la grâce sanctifiante et par suite l’Esprit-Saint qui met dans nos cœurs la foi, l’espérance et la charité, et nous fait enfants de Dieu."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. iii, 11-24 : Les enfants de Dieu doivent s’aimer entre eux. — La charité fraternelle, signe et gage de la vie divine (11-15). Elle se reconnaît aux œuvres (16-18), et a pour fruit la confiance filiale à l’égard de Dieu (19-24)."
+    },
+    {
+      "id": "1jo.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "C’est à cela que l’on reconnaît les enfants de Dieu et les enfants du diable. Quiconque ne pratique pas la justice n’est pas de Dieu, non plus que celui qui n’aime pas son frère."
+    },
+    {
+      "id": "1jo.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Car le message que vous avez entendu dès le commencement, c’est que nous nous aimions les uns les autres ;"
+    },
+    {
+      "id": "1jo.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "non point comme Caïn, qui était du malin et qui tua son frère. Et pourquoi le tua-t-il ? Parce que ses œuvres étaient mauvaises, tandis que celles de son frère étaient justes."
+    },
+    {
+      "id": "1jo.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Ne vous étonnez pas, mes frères, si le monde vous hait."
+    },
+    {
+      "id": "1jo.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Nous, nous savons que nous sommes passés de la mort à la vie, parce que nous aimons nos frères. Celui qui n’aime pas demeure dans la mort."
+    },
+    {
+      "id": "1jo.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Quiconque hait son frère est un meurtrier, et vous savez qu’aucun meurtrier n’a la vie éternelle demeurant en lui."
+    },
+    {
+      "id": "1jo.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "À ceci nous avons connu l’amour, c’est que Lui a donné sa vie pour nous. Nous aussi, nous devons donner notre vie pour nos frères.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>L’amour</em> (la Vulgate ajoute, de Dieu) : il s’agit de l’amour, de la charité en général. ἐκεῖνος, celui-ci, évidemment Jésus Christ."
+        }
+      ]
+    },
+    {
+      "id": "1jo.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Si quelqu’un possède les biens de ce monde et que, voyant son frère dans la nécessité, il lui ferme ses entrailles, comment l’amour de Dieu demeure-t-il en lui ?"
+    },
+    {
+      "id": "1jo.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Mes petits enfants, n’aimons pas de parole et de langue, mais en action et en vérité.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. Comp. <a class=\"xr\" href=\"/bible/jam-2-15\">Jacq. ii, 15 sv.</a>"
+        }
+      ]
+    },
+    {
+      "id": "1jo.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Par là nous connaissons que nous sommes de la vérité, et nous pouvons rassurer nos cœurs devant Dieu ;"
+    },
+    {
+      "id": "1jo.3.20",
+      "type": "verse",
+      "num": 20,
+      "text": "car si notre cœur nous condamne, Dieu est plus grand que notre cœur, et il connaît toutes choses."
+    },
+    {
+      "id": "1jo.3.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mes bien-aimés, si notre cœur ne nous condamne pas, nous pouvons nous adresser à Dieu avec assurance."
+    },
+    {
+      "id": "1jo.3.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Quoi que ce soit que nous demandions, nous le recevons de lui, parce que nous gardons ses commandements, et que nous faisons ce qui est agréable à ses yeux."
+    },
+    {
+      "id": "1jo.3.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et son commandement est que nous croyions au nom de son Fils, Jésus-Christ, et que nous nous aimions les uns les autres, comme il nous en a donné le commandement."
+    },
+    {
+      "id": "1jo.3.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Celui qui garde ses commandements, demeure en Dieu et Dieu en lui, et nous connaissons qu’il demeure en nous par l’Esprit qu’il nous a donné."
+    },
+    {
+      "id": "1jo.4",
+      "type": "chapter",
+      "label": "4",
+      "text": "Chapitre 4"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iv, 1-6. Ne pas croire à tout esprit : l’esprit de vérité et l’esprit d’erreur."
+    },
+    {
+      "id": "1jo.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Mes bien-aimés, ne croyez pas à tout esprit ; mais voyez par l’épreuve si les esprits sont de Dieu, car plusieurs faux prophètes sont venus dans le monde."
+    },
+    {
+      "id": "1jo.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Vous reconnaîtrez à ceci l’esprit de Dieu : tout esprit qui confesse Jésus-Christ venu en chair est de Dieu ;"
+    },
+    {
+      "id": "1jo.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et tout esprit qui ne confesse pas ce Jésus n’est pas de Dieu : c’est celui de l’antéchrist ; dont on vous a annoncé la venue, et qui maintenant est déjà dans le monde.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "IV, 3. Vulgate : <em>Tout esprit qui divise Jésus</em>, en mettant en lui deux personnes, c’est l’anté-christ."
+        }
+      ]
+    },
+    {
+      "id": "1jo.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Vous, mes petits enfants, vous êtes de Dieu, et vous les avez vaincus[fn:1], parce que celui qui est en vous est plus grand que celui qui est dans le monde.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Vous les avez vaincus</em>, ces faux prophètes. Vulgate, vous l’avez vaincu, l’antéchrist."
+        }
+      ]
+    },
+    {
+      "id": "1jo.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Eux, ils sont du monde ; c’est pourquoi ils parlent le langage du monde, et le monde les écoute."
+    },
+    {
+      "type": "heading",
+      "text": "III. — DIEU EST CHARITÉ : LES CHRÉTIENS DOIVENT AIMER DIEU ET LE PROCHAIN."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. iv, 7-21 : Motif, fruits précieux et signes de la charité. — a) Motif : Dieu nous a aimés le premier (7-11). — b) Fruits : la demeure de Dieu en nous (12-16) ; plus aucune crainte (17-19). — c) Signe : l’amour de nos frères (20-21)."
+    },
+    {
+      "id": "1jo.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Mais nous, nous sommes de Dieu ; celui qui connaît Dieu nous écoute ; celui qui n’est pas de Dieu ne nous écoute point : c’est par là que nous connaissons l’esprit de la vérité et l’esprit de l’erreur."
+    },
+    {
+      "id": "1jo.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Mes bien-aimés, aimons-nous les uns les autres, car l’amour vient de Dieu, et quiconque aime est né de Dieu et connaît Dieu."
+    },
+    {
+      "id": "1jo.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Celui qui n’aime pas n’a pas connu Dieu, car Dieu est amour."
+    },
+    {
+      "id": "1jo.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Il a manifesté son amour pour nous en envoyant son Fils unique dans le monde, afin que nous vivions par lui."
+    },
+    {
+      "id": "1jo.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Et cet amour consiste en ce que ce n’est pas nous qui avons aimé Dieu, mais lui qui nous a aimés et qui a envoyé son Fils comme victime de propitiation pour nos péchés."
+    },
+    {
+      "id": "1jo.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Mes bien-aimés, si Dieu nous a ainsi aimés, nous devons aussi nous aimer les uns les autres."
+    },
+    {
+      "id": "1jo.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Personne n’a jamais vu Dieu ; mais si nous nous aimons les uns les autres, Dieu demeure en nous, et son amour est parfait en nous."
+    },
+    {
+      "id": "1jo.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Nous connaissons que nous demeurons en lui et qu’il demeure en nous, en ce qu’il nous donne de son Esprit."
+    },
+    {
+      "id": "1jo.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et nous, nous avons contemplé et nous attestons que le Père nous a envoyé le Fils comme Sauveur du monde."
+    },
+    {
+      "id": "1jo.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Celui qui confessera que Jésus est le Fils de Dieu, Dieu demeure en lui et lui en Dieu."
+    },
+    {
+      "id": "1jo.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et nous, nous avons connu l’amour que Dieu a pour nous, et nous y avons cru. Dieu est amour ; et celui qui demeure dans l’amour demeure en Dieu, et Dieu demeure en lui."
+    },
+    {
+      "id": "1jo.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "La perfection de l’amour en nous, c’est que nous ayons une confiance assurée au jour du jugement ; car tel est Jésus-Christ, tels nous sommes aussi dans ce monde."
+    },
+    {
+      "id": "1jo.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Il n’y a point de crainte dans l’amour ; mais l’amour parfait bannit la crainte, car la crainte suppose un châtiment ; celui qui craint n’est pas parfait dans l’amour.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>La crainte suppose, renferme un châtiment</em>, en ce sens qu’elle a conscience de mériter un châtiment."
+        }
+      ]
+    },
+    {
+      "id": "1jo.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Nous donc, aimons Dieu, puisque Dieu nous a aimés le premier.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "19. Quelques manuscrits suppriment le premier <em>Dieu</em>, d’autres donc, ce qui amène ce sens : Nous, chrétiens, nous aimons, parce que, etc."
+        }
+      ]
+    },
+    {
+      "id": "1jo.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Si quelqu’un dit : « J’aime Dieu », et qu’il haïsse son frère, c’est un menteur ; comment celui qui n’aime pas son frère qu’il voit, peut-il aimer Dieu qu’il ne voit pas ?"
+    },
+    {
+      "id": "1jo.4.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et nous avons reçu de lui ce commandement : « Que celui qui aime Dieu aime aussi son frère. »"
+    },
+    {
+      "id": "1jo.5",
+      "type": "chapter",
+      "label": "5",
+      "text": "Chapitre 5"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap. v, 1-12 : La foi en Jésus-Christ, racine de la charité. — La foi en Jésus-Christ, condition de la filiation adoptive (1-5). Jésus est vraiment le Christ : les trois témoins célestes (6-12)."
+    },
+    {
+      "id": "1jo.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Quiconque croit que Jésus est le Christ, est né de Dieu ; et quiconque aime celui qui l’a engendré, aime aussi celui qui est né de lui."
+    },
+    {
+      "id": "1jo.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "À cette marque nous connaissons que nous aimons les enfants de Dieu, si nous aimons Dieu, et si nous observons ses commandements."
+    },
+    {
+      "id": "1jo.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car c’est aimer Dieu que de garder ses commandements. Et ses commandements ne sont pas pénibles,"
+    },
+    {
+      "id": "1jo.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "parce que tout ce qui est né de Dieu remporte la victoire sur le monde ; et la victoire qui a vaincu le monde, c’est notre foi."
+    },
+    {
+      "id": "1jo.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Qui est celui qui est vainqueur du monde, sinon celui qui croit que Jésus est le Fils de Dieu ?"
+    },
+    {
+      "id": "1jo.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "C’est ce même Jésus-Christ qui est venu par l’eau et par le sang, non avec l’eau seulement, mais avec l’eau et avec le sang. Et c’est l’Esprit qui rend témoignage, parce que l’Esprit est la vérité.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "V, 6. Allusion à l’eau et au sang que la lance d’un soldat fit jaillir du côté de Jésus sur la croix. — <em>L’Esprit</em>-Saint, témoin particulièrement autorisé, puisqu’il est la vérité même (<a class=\"xr\" href=\"/bible/joh-14-17\">Jean, xiv, 17</a> ; <a class=\"xr\" href=\"/bible/joh-16-13\">xvi, 13</a>), atteste que le Christ est vraiment le Messie, Fils de Dieu : il lui a rendu ce témoignage soit au moment de son Baptême par le précurseur (<a class=\"xr\" href=\"/bible/mat-3-16\">Matth. iii, 16</a>) ; soit dans la résurrection et au jour de la Pentecôte, confirmant par l’effusion de ses dons et l’éclat de ses miracles la prédication des Apôtres. — La Vulgate : <em>C’est l’Esprit qui atteste que le Christ est la vérité</em> (comp. <a class=\"xr\" href=\"/bible/joh-14-6\">Jean, xiv, 6</a> ; <a class=\"xr\" href=\"/bible/joh-18-37\">xviii, 37</a>)."
+        }
+      ]
+    },
+    {
+      "id": "1jo.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Car il y en a trois qui rendent témoignage [dans le ciel : le Père, le Verbe et l’Esprit ; et ces trois sont un.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. C’était chez les Juifs un principe de droit qu’aucun litige ne pouvait se décider que sur le témoignage concordant de deux ou trois témoins (<a class=\"xr\" href=\"/bible/deu-17-6\">Deut. xvii, 6</a> ; <a class=\"xr\" href=\"/bible/deu-19-15\">xix, 15</a>. Comp. <a class=\"xr\" href=\"/bible/mat-18-16\">Matth. xviii, 16</a>). S. Jean produit aussi trois témoins qui proclament d’une voix unanime que Jésus est le Messie. — <em>Dans le ciel</em> : On ne trouve les mots mis entre crochets dans aucun manuscrit grec antérieur au XVe siècle, et dans aucun manuscrit de la Vulgate antérieur au VIIIe."
+        }
+      ]
+    },
+    {
+      "id": "1jo.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et il y en a trois qui rendent témoignage sur la terre] : l’Esprit, l’eau et le sang ; et ces trois sont d’accord."
+    },
+    {
+      "id": "1jo.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Si nous recevons le témoignage des hommes, le témoignage de Dieu est plus grand ; et c’est bien là le témoignage de Dieu, qui a rendu témoignage à son Fils."
+    },
+    {
+      "id": "1jo.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Celui qui croit au Fils de Dieu a ce témoignage (de Dieu) en lui-même ; celui qui ne croit pas Dieu, le fait menteur, puisqu’il n’a pas cru au témoignage que Dieu a rendu à son Fils."
+    },
+    {
+      "id": "1jo.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Et voici ce témoignage, c’est que, Dieu nous a donné la vie éternelle, et que cette vie est dans son Fils."
+    },
+    {
+      "type": "heading",
+      "text": "ÉPILOGUE."
+    },
+    {
+      "type": "heading",
+      "text": "Ceux qui aiment Dieu ont tout pouvoir sur lui (13-15), spécialement pour la conversion des pécheurs (16-17). Dernières recommandations (18-21)."
+    },
+    {
+      "id": "1jo.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Celui qui a le Fils a la vie ; celui qui n’a pas le Fils de Dieu n’a pas la vie."
+    },
+    {
+      "id": "1jo.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Je vous ai écrit ces choses, afin que vous sachiez que vous avez la vie éternelle, vous qui croyez au nom du Fils de Dieu."
+    },
+    {
+      "id": "1jo.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et nous avons auprès de Dieu cette pleine confiance, que, si nous demandons quelque chose selon sa volonté, il nous écoute."
+    },
+    {
+      "id": "1jo.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et si nous savons qu’il nous écoute, quelque chose que nous lui demandions, nous savons que nous obtenons ce que nous avons demandé."
+    },
+    {
+      "id": "1jo.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Si quelqu’un voit son frère commettre un péché qui ne va pas à la mort, qu’il prie, et Dieu donnera la vie à ce frère, [à tous ceux dont le péché ne va pas à la mort]. Il y a tel péché qui va à la mort[fn:1] ; ce n’est point pour ce péché-là que je dis de prier.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Le péché qui va à la mort</em>, qui éloigne tellement de Dieu qu’il ne laisse guère d’espoir de retour."
+        }
+      ]
+    },
+    {
+      "id": "1jo.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Toute iniquité[fn:1] est un péché, et il y a tel péché qui ne va pas à la mort.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "17. <em>Toute iniquité</em>, toute injustice ou violation de la loi, est un péché, doit être évitée ; cependant tout péché ne va pas à la mort. La Vulg. n’a pas lu la négation dans le second membre."
+        }
+      ]
+    },
+    {
+      "id": "1jo.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Nous savons que quiconque est né de Dieu ne pèche point ; mais celui qui est né de Dieu se garde lui-même[fn:1], et le malin ne le touche pas.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "18. <em>Se garde lui-même</em> ; Vulgate, la naissance qu’il a reçue de Dieu le garde."
+        }
+      ]
+    },
+    {
+      "id": "1jo.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Nous savons que nous sommes de Dieu et que le monde entier est plongé dans le mal."
+    },
+    {
+      "id": "1jo.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Mais nous savons que le Fils de Dieu est venu, et qu’il nous a donné l’intelligence pour connaître le vrai Dieu, et nous sommes en ce vrai Dieu, étant en son Fils Jésus-Christ. C’est lui qui est le Dieu véritable et la vie éternelle.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "20. Vulgate : <em>Afin que nous connaissions le vrai Dieu, et que nous soyons en son vrai Fils. — Connaître le Véritable</em>, le vrai (Dieu) c. à d. non pas un dieu fictif, mais le seul vrai."
+        }
+      ]
+    },
+    {
+      "id": "1jo.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Mes petits-enfants, gardez-vous des idoles."
+    }
+  ]
+}

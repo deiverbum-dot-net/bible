@@ -1,0 +1,2741 @@
+{
+  "docId": "wis",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "wis.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "wis.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Diligite justitiam, qui judicatis terram. Sentite de Domino in bonitate, et in simplicitate cordis quaerite illum:"
+    },
+    {
+      "id": "wis.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "quoniam invenitur ab his qui non tentant illum, apparet autem eis qui fidem habent in illum."
+    },
+    {
+      "id": "wis.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Perversae enim cogitationes separant a Deo; probata autem virtus corripit insipientes."
+    },
+    {
+      "id": "wis.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quoniam in malevolam animam non introibit sapientia, nec habitabit in corpore subdito peccatis."
+    },
+    {
+      "id": "wis.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Spiritus enim sanctus disciplinae effugiet fictum, et auferet se a cogitationibus quae sunt sine intellectu, et corripietur a superveniente iniquitate."
+    },
+    {
+      "id": "wis.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Benignus est enim spiritus sapientiae, et non liberabit maledicum a labiis suis: quoniam renum illius testis est Deus, et cordis illius scrutator est verus, et linguae ejus auditor."
+    },
+    {
+      "id": "wis.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quoniam spiritus Domini replevit orbem terrarum, et hoc quod continet omnia, scientiam habet vocis."
+    },
+    {
+      "id": "wis.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Propter hoc qui loquitur iniqua non potest latere, nec praeteriet illum corripiens judicium."
+    },
+    {
+      "id": "wis.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "In cogitationibus enim impii interrogatio erit; sermonum autem illius auditio ad Deum veniet, ad correptionem iniquitatum illius."
+    },
+    {
+      "id": "wis.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Quoniam auris zeli audit omnia, et tumultus murmurationum non abscondetur."
+    },
+    {
+      "id": "wis.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Custodite ergo vos a murmuratione quae nihil prodest, et a detractione parcite linguae: quoniam sermo obscurus in vacuum non ibit, os autem quod mentitur occidit animam."
+    },
+    {
+      "id": "wis.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Nolite zelare mortem in errore vitae vestrae, neque acquiratis perditionem in operibus manuum vestrarum."
+    },
+    {
+      "id": "wis.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quoniam Deus mortem non fecit, nec laetatur in perditione vivorum."
+    },
+    {
+      "id": "wis.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Creavit enim ut essent omnia, et sanabiles fecit nationes orbis terrarum: et non est in illis medicamentum exterminii, nec inferorum regnum in terra."
+    },
+    {
+      "id": "wis.1.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Justitia enim perpetua est, et immortalis."
+    },
+    {
+      "id": "wis.1.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Impii autem manibus et verbis accersierunt illam, et aestimantes illam amicam, defluxerunt; et sponsiones posuerunt ad illam, quoniam digni sunt qui sint ex parte illius."
+    },
+    {
+      "id": "wis.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "wis.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Dixerunt enim cogitantes apud se non recte: Exiguum et cum taedio est tempus vitae nostrae, et non est refrigerium in fine hominis, et non est qui agnitus sit reversus ab inferis."
+    },
+    {
+      "id": "wis.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Quia ex nihilo nati sumus, et post hoc erimus tamquam non fuerimus. Quoniam fumus flatus est in naribus nostris, et sermo scintilla ad commovendum cor nostrum:"
+    },
+    {
+      "id": "wis.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "qua extincta, cinis erit corpus nostrum, et spiritus diffundetur tamquam mollis aër; et transibit vita nostra tamquam vestigium nubis, et sicut nebula dissolvetur quae fugata est a radiis solis, et a calore illius aggravata."
+    },
+    {
+      "id": "wis.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Et nomen nostrum oblivionem accipiet per tempus, et nemo memoriam habebit operum nostrorum."
+    },
+    {
+      "id": "wis.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Umbrae enim transitus est tempus nostrum, et non est reversio finis nostri: quoniam consignata est, et nemo revertitur."
+    },
+    {
+      "id": "wis.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Venite ergo, et fruamur bonis quae sunt, et utamur creatura tamquam in juventute celeriter."
+    },
+    {
+      "id": "wis.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Vino pretioso et unguentis nos impleamus, et non praetereat nos flos temporis."
+    },
+    {
+      "id": "wis.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Coronemus nos rosis antequam marcescant; nullum pratum sit quod non pertranseat luxuria nostra:"
+    },
+    {
+      "id": "wis.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "nemo nostrum exsors sit luxuriae nostrae. Ubique relinquamus signa laetitiae, quoniam haec est pars nostra, et haec est sors."
+    },
+    {
+      "id": "wis.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Opprimamus pauperem justum, et non parcamus viduae, nec veterani revereamur canos multi temporis:"
+    },
+    {
+      "id": "wis.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "sit autem fortitudo nostra lex justitiae; quod enim infirmum est, inutile invenitur."
+    },
+    {
+      "id": "wis.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Circumveniamus ergo justum, quoniam inutilis est nobis, et contrarius est operibus nostris, et improperat nobis peccata legis, et diffamat in nos peccata disciplinae nostrae."
+    },
+    {
+      "id": "wis.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Promittit se scientiam Dei habere, et filium Dei se nominat."
+    },
+    {
+      "id": "wis.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Factus est nobis in traductionem cogitationum nostrarum."
+    },
+    {
+      "id": "wis.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Gravis est nobis etiam ad videndum, quoniam dissimilis est aliis vita illius, et immutatae sunt viae ejus."
+    },
+    {
+      "id": "wis.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tamquam nugaces aestimati sumus ab illo, et abstinet se a viis nostris tamquam ab immunditiis, et praefert novissima justorum, et gloriatur patrem se habere Deum."
+    },
+    {
+      "id": "wis.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Videamus ergo si sermones illius veri sint, et tentemus quae ventura sunt illi, et sciemus quae erunt novissima illius."
+    },
+    {
+      "id": "wis.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Si enim est verus filius Dei, suscipiet illum, et liberabit eum de manibus contrariorum."
+    },
+    {
+      "id": "wis.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Contumelia et tormento interrogemus eum, ut sciamus reverentiam ejus, et probemus patientiam illius."
+    },
+    {
+      "id": "wis.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Morte turpissima condemnemus eum; erit enim ei respectus ex sermonibus illius."
+    },
+    {
+      "id": "wis.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Haec cogitaverunt, et erraverunt: excaecavit enim illos malitia eorum."
+    },
+    {
+      "id": "wis.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et nescierunt sacramenta Dei: neque mercedem speraverunt justitiae, nec judicaverunt honorem animarum sanctarum."
+    },
+    {
+      "id": "wis.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quoniam Deus creavit hominem inexterminabilem, et ad imaginem similitudinis suae fecit illum."
+    },
+    {
+      "id": "wis.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Invidia autem diaboli mors introivit in orbem terrarum:"
+    },
+    {
+      "id": "wis.2.25",
+      "type": "verse",
+      "num": 25,
+      "text": "imitantur autem illum qui sunt ex parte illius."
+    },
+    {
+      "id": "wis.3",
+      "type": "chapter",
+      "text": "Chapitre 3"
+    },
+    {
+      "id": "wis.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Justorum autem animae in manu Dei sunt, et non tanget illos tormentum mortis."
+    },
+    {
+      "id": "wis.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Visi sunt oculis insipientium mori, et aestimata est afflictio exitus illorum,"
+    },
+    {
+      "id": "wis.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "et quod a nobis est iter exterminium; illi autem sunt in pace:"
+    },
+    {
+      "id": "wis.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "etsi coram hominibus tormenta passi sunt, spes illorum immortalitate plena est."
+    },
+    {
+      "id": "wis.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "In paucis vexati sunt, in multis bene disponentur, quoniam Deus tentavit eos, et invenit illos dignos se."
+    },
+    {
+      "id": "wis.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Tamquam aurum in fornace probavit illos, et quasi holocausti hostiam accepit illos, et in tempore erit respectus illorum."
+    },
+    {
+      "id": "wis.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Fulgebunt justi et tamquam scintillae in arundineto discurrent."
+    },
+    {
+      "id": "wis.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Judicabunt nationes, et dominabuntur populis, et regnabit Dominus illorum in perpetuum."
+    },
+    {
+      "id": "wis.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Qui confidunt in illo intelligent veritatem, et fideles in dilectione acquiescent illi, quoniam donum et pax est electis ejus."
+    },
+    {
+      "id": "wis.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Impii autem secundum quae cogitaverunt correptionem habebunt: qui neglexerunt justum, et a Domino recesserunt."
+    },
+    {
+      "id": "wis.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Sapientiam enim et disciplinam qui abjicit infelix est: et vacua est spes illorum, et labores sine fructu, et inutilia opera eorum."
+    },
+    {
+      "id": "wis.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Mulieres eorum insensatae sunt, et nequissimi filii eorum."
+    },
+    {
+      "id": "wis.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Maledicta creatura eorum, quoniam felix est sterilis; et incoinquinata, quae nescivit thorum in delicto, habebit fructum in respectione animarum sanctarum;"
+    },
+    {
+      "id": "wis.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et spado qui non operatus est per manus suas iniquitatem, nec cogitavit adversus Deum nequissima: dabitur enim illi fidei donum electum, et sors in templo Dei acceptissima."
+    },
+    {
+      "id": "wis.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Bonorum enim laborum gloriosus est fructus, et quae non concidat radix sapientiae."
+    },
+    {
+      "id": "wis.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Filii autem adulterorum in inconsummatione erunt, et ab iniquo thoro semen exterminabitur."
+    },
+    {
+      "id": "wis.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et si quidem longae vitae erunt, in nihilum computabuntur, et sine honore erit novissima senectus illorum:"
+    },
+    {
+      "id": "wis.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et si celerius defuncti fuerint, non habebunt spem, nec in die agnitionis allocutionem."
+    },
+    {
+      "id": "wis.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Nationis enim iniquae dirae sunt consummationes."
+    },
+    {
+      "id": "wis.4",
+      "type": "chapter",
+      "text": "Chapitre 4"
+    },
+    {
+      "id": "wis.4.1",
+      "type": "verse",
+      "num": 1,
+      "text": "O quam pulchra est casta generatio, cum claritate! immortalis est enim memoria illius, quoniam et apud Deum nota est, et apud homines."
+    },
+    {
+      "id": "wis.4.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Cum praesens est, imitantur illam, et desiderant eam cum se eduxerit; et in perpetuum coronata triumphat, incoinquinatorum certaminum praemium vincens."
+    },
+    {
+      "id": "wis.4.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Multigena autem impiorum multitudo non erit utilis, et spuria vitulamina non dabunt radices altas, nec stabile firmamentum collocabunt."
+    },
+    {
+      "id": "wis.4.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Etsi in ramis in tempore germinaverint, infirmiter posita, a vento commovebuntur, et a nimietate ventorum eradicabuntur."
+    },
+    {
+      "id": "wis.4.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Confringentur enim rami inconsummati; et fructus illorum inutiles et acerbi ad manducandum, et ad nihilum apti."
+    },
+    {
+      "id": "wis.4.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ex iniquis enim somnis filii qui nascuntur, testes sunt nequitiae adversus parentes in interrogatione sua."
+    },
+    {
+      "id": "wis.4.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Justus autem si morte praeoccupatus fuerit, in refrigerio erit;"
+    },
+    {
+      "id": "wis.4.8",
+      "type": "verse",
+      "num": 8,
+      "text": "senectus enim venerabilis est non diuturna, neque annorum numero computata: cani autem sunt sensus hominis,"
+    },
+    {
+      "id": "wis.4.9",
+      "type": "verse",
+      "num": 9,
+      "text": "et aetas senectutis vita immaculata."
+    },
+    {
+      "id": "wis.4.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Placens Deo factus est dilectus, et vivens inter peccatores translatus est."
+    },
+    {
+      "id": "wis.4.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Raptus est, ne malitia mutaret intellectum ejus, aut ne fictio deciperet animam illius."
+    },
+    {
+      "id": "wis.4.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Fascinatio enim nugacitatis obscurat bona, et inconstantia concupiscentiae transvertit sensum sine malitia."
+    },
+    {
+      "id": "wis.4.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Consummatus in brevi, explevit tempora multa;"
+    },
+    {
+      "id": "wis.4.14",
+      "type": "verse",
+      "num": 14,
+      "text": "placita enim erat Deo anima illius: propter hoc properavit educere illum de medio iniquitatum. Populi autem videntes, et non intelligentes, nec ponentes in praecordiis talia,"
+    },
+    {
+      "id": "wis.4.15",
+      "type": "verse",
+      "num": 15,
+      "text": "quoniam gratia Dei et misericordia est in sanctos ejus, et respectus in electos illius."
+    },
+    {
+      "id": "wis.4.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Condemnat autem justus mortuus vivos impios, et juventus celerius consummata longam vitam injusti."
+    },
+    {
+      "id": "wis.4.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Videbunt enim finem sapientis, et non intelligent quid cogitaverit de illo Deus, et quare munierit illum Dominus."
+    },
+    {
+      "id": "wis.4.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Videbunt, et contemnent eum; illos autem Dominus irridebit."
+    },
+    {
+      "id": "wis.4.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et erunt post haec decidentes sine honore, et in contumelia inter mortuos in perpetuum: quoniam disrumpet illos inflatos sine voce, et commovebit illos a fundamentis, et usque ad supremum desolabuntur, et erunt gementes, et memoria illorum peribit."
+    },
+    {
+      "id": "wis.4.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Venient in cogitatione peccatorum suorum timidi, et traducent illos ex adverso iniquitates ipsorum."
+    },
+    {
+      "id": "wis.5",
+      "type": "chapter",
+      "text": "Chapitre 5"
+    },
+    {
+      "id": "wis.5.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Tunc stabunt justi in magna constantia adversus eos qui se angustiaverunt, et qui abstulerunt labores eorum."
+    },
+    {
+      "id": "wis.5.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Videntes turbabuntur timore horribili, et mirabuntur in subitatione insperatae salutis;"
+    },
+    {
+      "id": "wis.5.3",
+      "type": "verse",
+      "num": 3,
+      "text": "dicentes intra se, poenitentiam agentes, et prae angustia spiritus gementes: Hi sunt quos habuimus aliquando in derisum, et in similitudinem improperii."
+    },
+    {
+      "id": "wis.5.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Nos insensati, vitam illorum aestimabamus insaniam, et finem illorum sine honore;"
+    },
+    {
+      "id": "wis.5.5",
+      "type": "verse",
+      "num": 5,
+      "text": "ecce quomodo computati sunt inter filios Dei, et inter sanctos sors illorum est."
+    },
+    {
+      "id": "wis.5.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Ergo erravimus a via veritatis, et justitiae lumen non luxit nobis, et sol intelligentiae non est ortus nobis."
+    },
+    {
+      "id": "wis.5.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Lassati sumus in via iniquitatis et perditionis, et ambulavimus vias difficiles: viam autem Domini ignoravimus."
+    },
+    {
+      "id": "wis.5.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Quid nobis profuit superbia? aut divitiarum jactantia quid contulit nobis?"
+    },
+    {
+      "id": "wis.5.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Transierunt omnia illa tamquam umbra, et tamquam nuntius percurrens,"
+    },
+    {
+      "id": "wis.5.10",
+      "type": "verse",
+      "num": 10,
+      "text": "et tamquam navis quae pertransit fluctuantem aquam, cujus cum praeterierit non est vestigium invenire, neque semitam carinae illius in fluctibus;"
+    },
+    {
+      "id": "wis.5.11",
+      "type": "verse",
+      "num": 11,
+      "text": "aut tamquam avis quae transvolat in aëre, cujus nullum invenitur argumentum itineris, sed tantum sonitus alarum verberans levem ventum, et scindens per vim itineris aërem: commotis alis transvolavit, et post hoc nullum signum invenitur itineris illius;"
+    },
+    {
+      "id": "wis.5.12",
+      "type": "verse",
+      "num": 12,
+      "text": "aut tamquam sagitta emissa in locum destinatum, divisus aër continuo in se reclusus est, ut ignoretur transitus illius:"
+    },
+    {
+      "id": "wis.5.13",
+      "type": "verse",
+      "num": 13,
+      "text": "sic et nos nati continuo desivimus esse; et virtutis quidem nullum signum valuimus ostendere, in malignitate autem nostra consumpti sumus."
+    },
+    {
+      "id": "wis.5.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Talia dixerunt in inferno hi qui peccaverunt:"
+    },
+    {
+      "id": "wis.5.15",
+      "type": "verse",
+      "num": 15,
+      "text": "quoniam spes impii tamquam lanugo est quae a vento tollitur, et tamquam spuma gracilis quae a procella dispergitur, et tamquam fumus qui a vento diffusus est, et tamquam memoria hospitis unius diei praetereuntis."
+    },
+    {
+      "id": "wis.5.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Justi autem in perpetuum vivent, et apud Dominum est merces eorum, et cogitatio illorum apud Altissimum."
+    },
+    {
+      "id": "wis.5.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ideo accipient regnum decoris, et diadema speciei de manu Domini: quoniam dextera sua teget eos, et brachio sancto suo defendet illos."
+    },
+    {
+      "id": "wis.5.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Accipiet armaturam zelus illius, et armabit creaturam ad ultionem inimicorum."
+    },
+    {
+      "id": "wis.5.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Induet pro thorace justitiam, et accipiet pro galea judicium certum;"
+    },
+    {
+      "id": "wis.5.20",
+      "type": "verse",
+      "num": 20,
+      "text": "sumet scutum inexpugnabile aequitatem."
+    },
+    {
+      "id": "wis.5.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Acuet autem duram iram in lanceam, et pugnabit cum illo orbis terrarum contra insensatos."
+    },
+    {
+      "id": "wis.5.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Ibunt directe emissiones fulgurum, et tamquam a bene curvato arcu nubium exterminabuntur, et ad certum locum insilient."
+    },
+    {
+      "id": "wis.5.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Et a petrosa ira plenae mittentur grandines; excandescet in illos aqua maris, et flumina concurrent duriter."
+    },
+    {
+      "id": "wis.5.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Contra illos stabit spiritus virtutis, et tamquam turbo venti dividet illos; et ad eremum perducet omnem terram iniquitas illorum, et malignitas evertet sedes potentium."
+    },
+    {
+      "id": "wis.6",
+      "type": "chapter",
+      "text": "Chapitre 6"
+    },
+    {
+      "id": "wis.6.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Melior est sapientia quam vires, et vir prudens quam fortis."
+    },
+    {
+      "id": "wis.6.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Audite ergo, reges, et intelligite; discite, judices finium terrae."
+    },
+    {
+      "id": "wis.6.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Praebete aures, vos qui continetis multitudines, et placetis vobis in turbis nationum."
+    },
+    {
+      "id": "wis.6.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quoniam data est a Domino potestas vobis, et virtus ab Altissimo: qui interrogabit opera vestra, et cogitationes scrutabitur."
+    },
+    {
+      "id": "wis.6.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Quoniam cum essetis ministri regni illius, non recte judicastis, nec custodistis legem justitiae, neque secundum voluntatem Dei ambulastis."
+    },
+    {
+      "id": "wis.6.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Horrende et cito apparebit vobis, quoniam judicium durissimum his qui praesunt fiet."
+    },
+    {
+      "id": "wis.6.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Exiguo enim conceditur misericordia; potentes autem potenter tormenta patientur."
+    },
+    {
+      "id": "wis.6.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Non enim subtrahet personam cujusquam Deus, nec verebitur magnitudinem ejus cujusquam, quoniam pusillum et magnum ipse fecit, et aequaliter cura est illi de omnibus."
+    },
+    {
+      "id": "wis.6.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Fortioribus autem fortior instat cruciatio."
+    },
+    {
+      "id": "wis.6.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Ad vos ergo, reges, sunt hi sermones mei: ut discatis sapientiam, et non excidatis."
+    },
+    {
+      "id": "wis.6.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Qui enim custodierint justa juste, justificabuntur; et qui didicerint ista, invenient quid respondeant."
+    },
+    {
+      "id": "wis.6.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Concupiscite ergo sermones meos; diligite illos, et habebitis disciplinam."
+    },
+    {
+      "id": "wis.6.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Clara est, et quae numquam marcescit, sapientia: et facile videtur ab his qui diligunt eam, et invenitur ab his qui quaerunt illam."
+    },
+    {
+      "id": "wis.6.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Praeoccupat qui se concupiscunt, ut illis se prior ostendat."
+    },
+    {
+      "id": "wis.6.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Qui de luce vigilaverit ad illam non laborabit; assidentem enim illam foribus suis inveniet."
+    },
+    {
+      "id": "wis.6.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Cogitare ergo de illa sensus est consummatus, et qui vigilaverit propter illam cito securus erit."
+    },
+    {
+      "id": "wis.6.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Quoniam dignos se ipsa circuit quaerens, et in viis ostendit se hilariter, et in omni providentia occurrit illis."
+    },
+    {
+      "id": "wis.6.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Initium enim illius verissima est disciplinae concupiscentia."
+    },
+    {
+      "id": "wis.6.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Cura ergo disciplinae dilectio est, et dilectio custodia legum illius est; custoditio autem legum consummatio incorruptionis est;"
+    },
+    {
+      "id": "wis.6.20",
+      "type": "verse",
+      "num": 20,
+      "text": "incorruptio autem facit esse proximum Deo."
+    },
+    {
+      "id": "wis.6.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Concupiscentia itaque sapientiae deducit ad regnum perpetuum."
+    },
+    {
+      "id": "wis.6.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Si ergo delectamini sedibus et sceptris, o reges populi, diligite sapientiam, ut in perpetuum regnetis:"
+    },
+    {
+      "id": "wis.6.23",
+      "type": "verse",
+      "num": 23,
+      "text": "diligite lumen sapientiae, omnes qui praeestis populis."
+    },
+    {
+      "id": "wis.6.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Quid est autem sapientia, et quemadmodum facta sit, referam, et non abscondam a vobis sacramenta Dei: sed ab initio nativitatis investigabo, et ponam in lucem scientiam illius, et non praeteribo veritatem."
+    },
+    {
+      "id": "wis.6.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Neque cum invidia tabescente iter habebo, quoniam talis homo non erit particeps sapientiae."
+    },
+    {
+      "id": "wis.6.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Multitudo autem sapientium sanitas est orbis terrarum, et rex sapiens stabilimentum populi est."
+    },
+    {
+      "id": "wis.6.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Ergo accipite disciplinam per sermones meos, et proderit vobis."
+    },
+    {
+      "id": "wis.7",
+      "type": "chapter",
+      "text": "Chapitre 7"
+    },
+    {
+      "id": "wis.7.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sum quidem et ego mortalis homo, similis omnibus, et ex genere terreni illius qui prior factus est: et in ventre matris figuratus sum caro;"
+    },
+    {
+      "id": "wis.7.2",
+      "type": "verse",
+      "num": 2,
+      "text": "decem mensium tempore coagulatus sum in sanguine: ex semine hominis, et delectamento somni conveniente."
+    },
+    {
+      "id": "wis.7.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et ego natus accepi communem aërem, et in similiter factam decidi terram, et primam vocem similem omnibus emisi plorans."
+    },
+    {
+      "id": "wis.7.4",
+      "type": "verse",
+      "num": 4,
+      "text": "In involumentis nutritus sum, et curis magnis:"
+    },
+    {
+      "id": "wis.7.5",
+      "type": "verse",
+      "num": 5,
+      "text": "nemo enim ex regibus aliud habuit nativitatis initium."
+    },
+    {
+      "id": "wis.7.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Unus ergo introitus est omnibus ad vitam, et similis exitus."
+    },
+    {
+      "id": "wis.7.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Propter hoc optavi, et datus est mihi sensus; et invocavi, et venit in me spiritus sapientiae:"
+    },
+    {
+      "id": "wis.7.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et praeposui illam regnis et sedibus, et divitias nihil esse duxi in comparatione illius."
+    },
+    {
+      "id": "wis.7.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Nec comparavi illi lapidem pretiosum, quoniam omne aurum in comparatione illius arena est exigua, et tamquam lutum aestimabitur argentum in conspectu illius."
+    },
+    {
+      "id": "wis.7.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Super salutem et speciem dilexi illam, et proposui pro luce habere illam, quoniam inextinguibile est lumen illius."
+    },
+    {
+      "id": "wis.7.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Venerunt autem mihi omnia bona pariter cum illa, et innumerabilis honestas per manus illius;"
+    },
+    {
+      "id": "wis.7.12",
+      "type": "verse",
+      "num": 12,
+      "text": "et laetatus sum in omnibus, quoniam antecedebat me ista sapientia, et ignorabam quoniam horum omnium mater est."
+    },
+    {
+      "id": "wis.7.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quam sine fictione didici, et sine invidia communico, et honestatem illius non abscondo."
+    },
+    {
+      "id": "wis.7.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Infinitus enim thesaurus est hominibus; quo qui usi sunt, participes facti sunt amicitiae Dei, propter disciplinae dona commendati."
+    },
+    {
+      "id": "wis.7.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Mihi autem dedit Deus dicere ex sententia, et praesumere digna horum quae mihi dantur: quoniam ipse sapientiae dux est, et sapientium emendator."
+    },
+    {
+      "id": "wis.7.16",
+      "type": "verse",
+      "num": 16,
+      "text": "In manu enim illius et nos et sermones nostri, et omnis sapientia, et operum scientia, et disciplina."
+    },
+    {
+      "id": "wis.7.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Ipse enim dedit mihi horum quae sunt scientiam veram, ut sciam dispositionem orbis terrarum, et virtutes elementorum,"
+    },
+    {
+      "id": "wis.7.18",
+      "type": "verse",
+      "num": 18,
+      "text": "initium, et consummationem, et medietatem temporum, vicissitudinum permutationes, et commutationes temporum,"
+    },
+    {
+      "id": "wis.7.19",
+      "type": "verse",
+      "num": 19,
+      "text": "anni cursus, et stellarum dispositiones,"
+    },
+    {
+      "id": "wis.7.20",
+      "type": "verse",
+      "num": 20,
+      "text": "naturas animalium, et iras bestiarum, vim ventorum, et cogitationes hominum, differentias virgultorum, et virtutes radicum."
+    },
+    {
+      "id": "wis.7.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et quaecumque sunt absconsa et improvisa didici: omnium enim artifex docuit me sapientia."
+    },
+    {
+      "id": "wis.7.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Est enim in illa spiritus intelligentiae, sanctus, unicus, multiplex, subtilis, disertus, mobilis, incoinquinatus, certus, suavis, amans bonum, acutus, quem nihil vetat, benefaciens,"
+    },
+    {
+      "id": "wis.7.23",
+      "type": "verse",
+      "num": 23,
+      "text": "humanus, benignus, stabilis, certus, securus, omnem habens virtutem, omnia prospiciens, et qui capiat omnes spiritus, intelligibilis, mundus, subtilis."
+    },
+    {
+      "id": "wis.7.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Omnibus enim mobilibus mobilior est sapientia: attingit autem ubique propter suam munditiam."
+    },
+    {
+      "id": "wis.7.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Vapor est enim virtutis Dei, et emanatio quaedam est claritatis omnipotentis Dei sincera, et ideo nihil inquinatum in eam incurrit:"
+    },
+    {
+      "id": "wis.7.26",
+      "type": "verse",
+      "num": 26,
+      "text": "candor est enim lucis aeternae, et speculum sine macula Dei majestatis, et imago bonitatis illius."
+    },
+    {
+      "id": "wis.7.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Et cum sit una, omnia potest; et in se permanens omnia innovat: et per nationes in animas sanctas se transfert; amicos Dei et prophetas constituit."
+    },
+    {
+      "id": "wis.7.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Neminem enim diligit Deus, nisi eum qui cum sapientia inhabitat."
+    },
+    {
+      "id": "wis.7.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Est enim haec speciosior sole, et super omnem dispositionem stellarum: luci comparata, invenitur prior."
+    },
+    {
+      "id": "wis.7.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Illi enim succedit nox; sapientiam autem non vincit malitia."
+    },
+    {
+      "id": "wis.8",
+      "type": "chapter",
+      "text": "Chapitre 8"
+    },
+    {
+      "id": "wis.8.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Attingit ergo a fine usque ad finem fortiter, et disponit omnia suaviter."
+    },
+    {
+      "id": "wis.8.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Hanc amavi, et exquisivi a juventute mea, et quaesivi sponsam mihi eam assumere, et amator factus sum formae illius."
+    },
+    {
+      "id": "wis.8.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Generositatem illius glorificat, contubernium habens Dei; sed et omnium Dominus dilexit illam."
+    },
+    {
+      "id": "wis.8.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Doctrix enim est disciplinae Dei, et electrix operum illius."
+    },
+    {
+      "id": "wis.8.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et si divitiae appetuntur in vita, quid sapientia locupletius quae operatur omnia?"
+    },
+    {
+      "id": "wis.8.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Si autem sensus operatur, quis horum quae sunt magis quam illa est artifex?"
+    },
+    {
+      "id": "wis.8.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et si justitiam quis diligit, labores hujus magnas habent virtutes: sobrietatem enim et prudentiam docet, et justitiam, et virtutem, quibus utilius nihil est in vita hominibus."
+    },
+    {
+      "id": "wis.8.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et si multitudinem scientiae desiderat quis, scit praeterita, et de futuris aestimat; scit versutias sermonum, et dissolutiones argumentorum; signa et monstra scit antequam fiant, et eventus temporum et saeculorum."
+    },
+    {
+      "id": "wis.8.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Proposui ergo hanc adducere mihi ad convivendum, sciens quoniam mecum communicabit de bonis, et erit allocutio cogitationis et taedii mei."
+    },
+    {
+      "id": "wis.8.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Habebo propter hanc claritatem ad turbas, et honorem apud seniores juvenis;"
+    },
+    {
+      "id": "wis.8.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et acutus inveniar in judicio, et in conspectu potentium admirabilis ero, et facies principum mirabuntur me:"
+    },
+    {
+      "id": "wis.8.12",
+      "type": "verse",
+      "num": 12,
+      "text": "tacentem me sustinebunt, et loquentem me respicient, et sermocinante me plura, manus ori suo imponent."
+    },
+    {
+      "id": "wis.8.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Praeterea habebo per hanc immortalitatem, et memoriam aeternam his qui post me futuri sunt relinquam."
+    },
+    {
+      "id": "wis.8.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Disponam populos, et nationes mihi erunt subditae:"
+    },
+    {
+      "id": "wis.8.15",
+      "type": "verse",
+      "num": 15,
+      "text": "timebunt me audientes reges horrendi. In multitudine videbor bonus, et in bello fortis."
+    },
+    {
+      "id": "wis.8.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Intrans in domum meam, conquiescam cum illa: non enim habet amaritudinem conversatio illius, nec taedium convictus illius, sed laetitiam et gaudium."
+    },
+    {
+      "id": "wis.8.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Haec cogitans apud me et commemorans in corde meo, quoniam immortalitas est in cognatione sapientiae,"
+    },
+    {
+      "id": "wis.8.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et in amicitia illius delectatio bona, et in operibus manuum illius honestas sine defectione, et in certamine loquelae illius sapientia, et praeclaritas in communicatione sermonum ipsius: circuibam quaerens, ut mihi illam assumerem."
+    },
+    {
+      "id": "wis.8.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Puer autem eram ingeniosus, et sortitus sum animam bonam."
+    },
+    {
+      "id": "wis.8.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Et cum essem magis bonus, veni ad corpus incoinquinatum."
+    },
+    {
+      "id": "wis.8.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et ut scivi quoniam aliter non possem esse continens, nisi Deus det; et hoc ipsum erat sapientiae, scire cujus esset hoc donum: adii Dominum, et deprecatus sum illum, et dixi ex totis praecordiis meis:"
+    },
+    {
+      "id": "wis.9",
+      "type": "chapter",
+      "text": "Chapitre 9"
+    },
+    {
+      "id": "wis.9.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Deus patrum meorum, et Domine misericordiae, qui fecisti omnia verbo tuo,"
+    },
+    {
+      "id": "wis.9.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et sapientia tua constituisti hominem, ut dominaretur creaturae quae a te facta est,"
+    },
+    {
+      "id": "wis.9.3",
+      "type": "verse",
+      "num": 3,
+      "text": "ut disponat orbem terrarum in aequitate et justitia, et in directione cordis judicium judicet:"
+    },
+    {
+      "id": "wis.9.4",
+      "type": "verse",
+      "num": 4,
+      "text": "da mihi sedium tuarum assistricem sapientiam, et noli me reprobare a pueris tuis:"
+    },
+    {
+      "id": "wis.9.5",
+      "type": "verse",
+      "num": 5,
+      "text": "quoniam servus tuus sum ego, et filius ancillae tuae; homo infirmus, et exigui temporis, et minor ad intellectum judicii et legum."
+    },
+    {
+      "id": "wis.9.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Nam etsi quis erit consummatus inter filios hominum, si ab illo abfuerit sapientia tua, in nihilum computabitur."
+    },
+    {
+      "id": "wis.9.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Tu elegisti me regem populo tuo, et judicem filiorum tuorum et filiarum:"
+    },
+    {
+      "id": "wis.9.8",
+      "type": "verse",
+      "num": 8,
+      "text": "et dixisti me aedificare templum in monte sancto tuo, et in civitate habitationis tuae altare: similitudinem tabernaculi sancti tui quod praeparasti ab initio."
+    },
+    {
+      "id": "wis.9.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Et tecum sapientia tua, quae novit opera tua, quae et affuit tunc cum orbem terrarum faceres, et sciebat quid esset placitum oculis tuis, et quid directum in praeceptis tuis."
+    },
+    {
+      "id": "wis.9.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Mitte illam de caelis sanctis tuis, et a sede magnitudinis tuae, ut mecum sit et mecum laboret, ut sciam quid acceptum sit apud te:"
+    },
+    {
+      "id": "wis.9.11",
+      "type": "verse",
+      "num": 11,
+      "text": "scit enim illa omnia, et intelligit, et deducet me in operibus meis sobrie, et custodiet me in sua potentia."
+    },
+    {
+      "id": "wis.9.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et erunt accepta opera mea, et disponam populum tuum juste, et ero dignus sedium patris mei."
+    },
+    {
+      "id": "wis.9.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Quis enim hominum poterit scire consilium Dei? aut quis poterit cogitare quid velit Deus?"
+    },
+    {
+      "id": "wis.9.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Cogitationes enim mortalium timidae, et incertae providentiae nostrae;"
+    },
+    {
+      "id": "wis.9.15",
+      "type": "verse",
+      "num": 15,
+      "text": "corpus enim quod corrumpitur aggravat animam, et terrena inhabitatio deprimit sensum multa cogitantem."
+    },
+    {
+      "id": "wis.9.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et difficile aestimamus quae in terra sunt, et quae in prospectu sunt invenimus cum labore: quae autem in caelis sunt, quis investigabit?"
+    },
+    {
+      "id": "wis.9.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Sensum autem tuum, quis sciet, nisi tu dederis sapientiam, et miseris spiritum sanctum tuum de altissimis,"
+    },
+    {
+      "id": "wis.9.18",
+      "type": "verse",
+      "num": 18,
+      "text": "et sic correctae sint semitae eorum qui sunt in terris, et quae tibi placent didicerint homines?"
+    },
+    {
+      "id": "wis.9.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Nam per sapientiam sanati sunt quicumque placuerunt tibi, Domine, a principio."
+    },
+    {
+      "id": "wis.10",
+      "type": "chapter",
+      "text": "Chapitre 10"
+    },
+    {
+      "id": "wis.10.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Haec illum qui primus formatus est a Deo patre orbis terrarum, cum solus esset creatus, custodivit,"
+    },
+    {
+      "id": "wis.10.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et eduxit illum a delicto suo, et dedit illi virtutem continendi omnia."
+    },
+    {
+      "id": "wis.10.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Ab hac ut recessit injustus in ira sua, per iram homicidii fraterni deperiit."
+    },
+    {
+      "id": "wis.10.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Propter quem cum aqua deleret terram, sanavit iterum sapientia, per contemptibile lignum justum gubernans."
+    },
+    {
+      "id": "wis.10.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Haec et in consensu nequitiae, cum se nationes contulissent, scivit justum, et conservavit sine querela Deo, et in filii misericordia fortem custodivit."
+    },
+    {
+      "id": "wis.10.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Haec justum a pereuntibus impiis liberavit fugientem, descendente igne in Pentapolim:"
+    },
+    {
+      "id": "wis.10.7",
+      "type": "verse",
+      "num": 7,
+      "text": "quibus in testimonium nequitiae fumigabunda constat deserta terra, et incerto tempore fructus habentes arbores: et incredibilis animae memoria stans figmentum salis."
+    },
+    {
+      "id": "wis.10.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sapientiam enim praetereuntes, non tantum in hoc lapsi sunt ut ignorarent bona, sed et insipientiae suae reliquerunt hominibus memoriam, ut in his quae peccaverunt nec latere potuissent."
+    },
+    {
+      "id": "wis.10.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Sapientia autem hos qui se observant a doloribus liberavit."
+    },
+    {
+      "id": "wis.10.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Haec profugum irae fratris justum deduxit per vias rectas, et ostendit illi regnum Dei, et dedit illi scientiam sanctorum; honestavit illum in laboribus, et complevit labores illius."
+    },
+    {
+      "id": "wis.10.11",
+      "type": "verse",
+      "num": 11,
+      "text": "In fraude circumvenientium illum affuit illi, et honestum fecit illum."
+    },
+    {
+      "id": "wis.10.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Custodivit illum ab inimicis, et a seductoribus tutavit illum: et certamen forte dedit illi ut vinceret, et sciret quoniam omnium potentior est sapientia."
+    },
+    {
+      "id": "wis.10.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Haec venditum justum non dereliquit, sed a peccatoribus liberavit eum; descenditque cum illo in foveam,"
+    },
+    {
+      "id": "wis.10.14",
+      "type": "verse",
+      "num": 14,
+      "text": "et in vinculis non dereliquit illum, donec afferret illi sceptrum regni, et potentiam adversus eos qui eum deprimebant: et mendaces ostendit qui maculaverunt illum, et dedit illi claritatem aeternam."
+    },
+    {
+      "id": "wis.10.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Haec populum justum et semen sine querela liberavit a nationibus quae illum deprimebant."
+    },
+    {
+      "id": "wis.10.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Intravit in animam servi Dei, et stetit contra reges horrendos in portentis et signis."
+    },
+    {
+      "id": "wis.10.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et reddidit justis mercedem laborum suorum, et deduxit illos in via mirabili: et fuit illis in velamento diei, et in luce stellarum per noctem;"
+    },
+    {
+      "id": "wis.10.18",
+      "type": "verse",
+      "num": 18,
+      "text": "transtulit illos per mare Rubrum, et transvexit illos per aquam nimiam."
+    },
+    {
+      "id": "wis.10.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Inimicos autem illorum demersit in mare, et ab altitudine inferorum eduxit illos. Ideo justi tulerunt spolia impiorum,"
+    },
+    {
+      "id": "wis.10.20",
+      "type": "verse",
+      "num": 20,
+      "text": "et decantaverunt, Domine, nomen sanctum tuum, et victricem manum tuam laudaverunt pariter:"
+    },
+    {
+      "id": "wis.10.21",
+      "type": "verse",
+      "num": 21,
+      "text": "quoniam sapientia aperuit os mutorum, et linguas infantium fecit disertas."
+    },
+    {
+      "id": "wis.11",
+      "type": "chapter",
+      "text": "Chapitre 11"
+    },
+    {
+      "id": "wis.11.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Direxit opera eorum in manibus prophetae sancti."
+    },
+    {
+      "id": "wis.11.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Iter fecerunt per deserta quae non habitabantur, et in locis desertis fixerunt casas."
+    },
+    {
+      "id": "wis.11.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Steterunt contra hostes, et de inimicis se vindicaverunt."
+    },
+    {
+      "id": "wis.11.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Sitierunt, et invocaverunt te, et data est illis aqua de petra altissima, et requies sitis de lapide duro."
+    },
+    {
+      "id": "wis.11.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Per quae enim poenas passi sunt inimici illorum a defectione potus sui, et in eis cum abundarent filii Israël laetati sunt:"
+    },
+    {
+      "id": "wis.11.6",
+      "type": "verse",
+      "num": 6,
+      "text": "per haec, cum illis deessent, bene cum illis actum est."
+    },
+    {
+      "id": "wis.11.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Nam pro fonte quidem sempiterni fluminis, humanum sanguinem dedisti injustis."
+    },
+    {
+      "id": "wis.11.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Qui cum minuerentur in traductione infantium occisorum, dedisti illis abundantem aquam insperate,"
+    },
+    {
+      "id": "wis.11.9",
+      "type": "verse",
+      "num": 9,
+      "text": "ostendens per sitim quae tunc fuit, quemadmodum tuos exaltares, et adversarios illorum necares."
+    },
+    {
+      "id": "wis.11.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Cum enim tentati sunt, et quidem cum misericordia disciplinam accipientes, scierunt quemadmodum cum ira judicati impii tormenta paterentur."
+    },
+    {
+      "id": "wis.11.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Hos quidem tamquam pater monens probasti; illos autem tamquam durus rex interrogans condemnasti."
+    },
+    {
+      "id": "wis.11.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Absentes enim, et praesentes, similiter torquebantur."
+    },
+    {
+      "id": "wis.11.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Duplex enim illos acceperat taedium et gemitus, cum memoria praeteritorum."
+    },
+    {
+      "id": "wis.11.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Cum enim audirent per sua tormenta bene secum agi, commemorati sunt Dominum, admirantes in finem exitus."
+    },
+    {
+      "id": "wis.11.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Quem enim in expositione prava projectum deriserunt, in finem eventus mirati sunt, non similiter justis sitientes."
+    },
+    {
+      "id": "wis.11.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Pro cogitationibus autem insensatis iniquitatis illorum, quod quidam errantes colebant mutos serpentes et bestias supervacuas, immisisti illis multitudinem mutorum animalium in vindictam;"
+    },
+    {
+      "id": "wis.11.17",
+      "type": "verse",
+      "num": 17,
+      "text": "ut scirent quia per quae peccat quis, per haec et torquetur."
+    },
+    {
+      "id": "wis.11.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Non enim impossibilis erat omnipotens manus tua, quae creavit orbem terrarum ex materia invisa, immittere illis multitudinem ursorum, aut audaces leones,"
+    },
+    {
+      "id": "wis.11.19",
+      "type": "verse",
+      "num": 19,
+      "text": "aut novi generis ira plenas ignotas bestias, aut vaporem ignium spirantes, aut fumi odorem proferentes, aut horrendas ab oculis scintillas emittentes;"
+    },
+    {
+      "id": "wis.11.20",
+      "type": "verse",
+      "num": 20,
+      "text": "quarum non solum laesura poterat illos exterminare, sed et aspectus per timorem occidere."
+    },
+    {
+      "id": "wis.11.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Sed et sine his uno spiritu poterant occidi, persecutionem passi ab ipsis factis suis, et dispersi per spiritum virtutis tuae: sed omnia in mensura, et numero et pondere disposuisti."
+    },
+    {
+      "id": "wis.11.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Multum enim valere, tibi soli supererat semper: et virtuti brachii tui quis resistet?"
+    },
+    {
+      "id": "wis.11.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Quoniam tamquam momentum staterae, sic est ante te orbis terrarum, et tamquam gutta roris antelucani quae descendit in terram."
+    },
+    {
+      "id": "wis.11.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Sed misereris omnium, quia omnia potes; et dissimulas peccata hominum, propter poenitentiam."
+    },
+    {
+      "id": "wis.11.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Diligis enim omnia quae sunt, et nihil odisti eorum quae fecisti; nec enim odiens aliquid constituisti aut fecisti."
+    },
+    {
+      "id": "wis.11.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Quomodo autem posset aliquid permanere, nisi tu voluisses? aut quod a te vocatum non esset conservaretur?"
+    },
+    {
+      "id": "wis.11.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Parcis autem omnibus, quoniam tua sunt, Domine, qui amas animas."
+    },
+    {
+      "id": "wis.12",
+      "type": "chapter",
+      "text": "Chapitre 12"
+    },
+    {
+      "id": "wis.12.1",
+      "type": "verse",
+      "num": 1,
+      "text": "O quam bonus et suavis est, Domine, spiritus tuus in omnibus!"
+    },
+    {
+      "id": "wis.12.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Ideoque eos qui exerrant partibus corripis, et de quibus peccant admones et alloqueris, ut relicta malitia credant in te, Domine."
+    },
+    {
+      "id": "wis.12.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Illos enim antiquos inhabitatores terrae sanctae tuae, quos exhorruisti,"
+    },
+    {
+      "id": "wis.12.4",
+      "type": "verse",
+      "num": 4,
+      "text": "quoniam odibilia opera tibi faciebant per medicamina et sacrificia injusta,"
+    },
+    {
+      "id": "wis.12.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et filiorum suorum necatores sine misericordia, et comestores viscerum hominum, et devoratores sanguinis a medio sacramento tuo,"
+    },
+    {
+      "id": "wis.12.6",
+      "type": "verse",
+      "num": 6,
+      "text": "et auctores parentes animarum inauxiliatarum, perdere voluisti per manus parentum nostrorum:"
+    },
+    {
+      "id": "wis.12.7",
+      "type": "verse",
+      "num": 7,
+      "text": "ut dignam perciperent peregrinationem puerorum Dei, quae tibi omnium carior est terra."
+    },
+    {
+      "id": "wis.12.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sed et his tamquam hominibus pepercisti, et misisti antecessores exercitus tui vespas, ut illos paulatim exterminarent."
+    },
+    {
+      "id": "wis.12.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Non quia impotens eras in bello subjicere impios justis, aut bestiis saevis, aut verbo duro simul exterminare:"
+    },
+    {
+      "id": "wis.12.10",
+      "type": "verse",
+      "num": 10,
+      "text": "sed partibus judicans, dabas locum poenitentiae, non ignorans quoniam nequam est natio eorum, et naturalis malitia ipsorum, et quoniam non poterat mutari cogitatio illorum in perpetuum."
+    },
+    {
+      "id": "wis.12.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Semen enim erat maledictum ab initio; nec timens aliquem, veniam dabas peccatis illorum."
+    },
+    {
+      "id": "wis.12.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Quis enim dicet tibi: Quid fecisti? aut quis stabit contra judicium tuum? aut quis in conspectu tuo veniet vindex iniquorum hominum? aut quis tibi imputabit, si perierint nationes quas tu fecisti?"
+    },
+    {
+      "id": "wis.12.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Non enim est alius deus quam tu, cui cura est de omnibus, ut ostendas quoniam non injuste judicas judicium."
+    },
+    {
+      "id": "wis.12.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Neque rex, neque tyrannus in conspectu tuo inquirent de his quos perdidisti."
+    },
+    {
+      "id": "wis.12.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Cum ergo sis justus, juste omnia disponis; ipsum quoque qui non debet puniri, condemnare, exterum aestimas a tua virtute."
+    },
+    {
+      "id": "wis.12.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Virtus enim tua justitiae initium est, et ob hoc quod Dominus es, omnibus te parcere facis."
+    },
+    {
+      "id": "wis.12.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Virtutem enim ostendis tu, qui non crederis esse in virtute consummatus, et horum qui te nesciunt audaciam traducis."
+    },
+    {
+      "id": "wis.12.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Tu autem dominator virtutis, cum tranquillitate judicas, et cum magna reverentia disponis nos: subest enim tibi, cum volueris posse."
+    },
+    {
+      "id": "wis.12.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Docuisti autem populum tuum per talia opera, quoniam oportet justum esse et humanum; et bonae spei fecisti filios tuos, quoniam judicans das locum in peccatis poenitentiae."
+    },
+    {
+      "id": "wis.12.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Si enim inimicos servorum tuorum, et debitos morti, cum tanta cruciasti attentione, dans tempus et locum per quae possent mutari a malitia:"
+    },
+    {
+      "id": "wis.12.21",
+      "type": "verse",
+      "num": 21,
+      "text": "cum quanta diligentia judicasti filios tuos, quorum parentibus juramenta et conventiones dedisti bonarum promissionum!"
+    },
+    {
+      "id": "wis.12.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Cum ergo das nobis disciplinam, inimicos nostros multipliciter flagellas, ut bonitatem tuam cogitemus judicantes, et cum de nobis judicatur, speremus misericordiam tuam."
+    },
+    {
+      "id": "wis.12.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Unde et illis qui in vita sua insensate et injuste vixerunt, per haec quae coluerunt dedisti summa tormenta."
+    },
+    {
+      "id": "wis.12.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Etenim in erroris via diutius erraverunt, deos aestimantes haec quae in animalibus sunt supervacua, infantium insensatorum more viventes."
+    },
+    {
+      "id": "wis.12.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Propter hoc tamquam pueris insensatis judicium in derisum dedisti."
+    },
+    {
+      "id": "wis.12.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Qui autem ludibriis et increpationibus non sunt correcti, dignum Dei judicium experti sunt."
+    },
+    {
+      "id": "wis.12.27",
+      "type": "verse",
+      "num": 27,
+      "text": "In quibus enim patientes indignabantur per haec quos putabant deos, in ipsis cum exterminarentur videntes, illum quem olim negabant se nosse, verum Deum agnoverunt; propter quod et finis condemnationis eorum venit super illos."
+    },
+    {
+      "id": "wis.13",
+      "type": "chapter",
+      "text": "Chapitre 13"
+    },
+    {
+      "id": "wis.13.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Vani autem sunt omnes homines in quibus non subest scientia Dei; et de his quae videntur bona, non potuerunt intelligere eum qui est, neque operibus attendentes agnoverunt quis esset artifex:"
+    },
+    {
+      "id": "wis.13.2",
+      "type": "verse",
+      "num": 2,
+      "text": "sed aut ignem, aut spiritum, aut citatum aërem, aut gyrum stellarum, aut nimiam aquam, aut solem et lunam, rectores orbis terrarum deos putaverunt."
+    },
+    {
+      "id": "wis.13.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Quorum si specie delectati, deos putaverunt, sciant quanto his dominator eorum speciosior est: speciei enim generator haec omnia constituit."
+    },
+    {
+      "id": "wis.13.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Aut si virtutem et opera eorum mirati sunt, intelligant ab illis quoniam qui haec fecit fortior est illis:"
+    },
+    {
+      "id": "wis.13.5",
+      "type": "verse",
+      "num": 5,
+      "text": "a magnitudine enim speciei et creaturae cognoscibiliter poterit creator horum videri."
+    },
+    {
+      "id": "wis.13.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Sed tamen adhuc in his minor est querela; et hi enim fortasse errant, Deum quaerentes, et volentes invenire."
+    },
+    {
+      "id": "wis.13.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Etenim cum in operibus illius conversentur inquirunt, et persuasum habent quoniam bona sunt quae videntur."
+    },
+    {
+      "id": "wis.13.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Iterum autem nec his debet ignosci."
+    },
+    {
+      "id": "wis.13.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Si enim tantum potuerunt scire ut possent aestimare saeculum, quomodo hujus Dominum non facilius invenerunt?"
+    },
+    {
+      "id": "wis.13.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Infelices autem sunt, et inter mortuos spes illorum est, qui appellaverunt deos opera manuum hominum: aurum et argentum, artis inventionem, et similitudines animalium, aut lapidem inutilem, opus manus antiquae."
+    },
+    {
+      "id": "wis.13.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Aut si quis artifex faber de silva lignum rectum secuerit, et hujus docte eradat omnem corticem, et arte sua usus diligenter fabricet vas utile in conversationem vitae;"
+    },
+    {
+      "id": "wis.13.12",
+      "type": "verse",
+      "num": 12,
+      "text": "reliquiis autem ejus operis ad praeparationem escae abutatur,"
+    },
+    {
+      "id": "wis.13.13",
+      "type": "verse",
+      "num": 13,
+      "text": "et reliquum horum quod ad nullos usus facit, lignum curvum et vorticibus plenum sculpat diligenter per vacuitatem suam, et per scientiam suae artis figuret illud, et assimilet illud imagini hominis,"
+    },
+    {
+      "id": "wis.13.14",
+      "type": "verse",
+      "num": 14,
+      "text": "aut alicui ex animalibus illud comparet: perliniens rubrica, et rubicundum faciens fuco colorem illius, et omnem maculam quae in illo est perliniens;"
+    },
+    {
+      "id": "wis.13.15",
+      "type": "verse",
+      "num": 15,
+      "text": "et faciat ei dignam habitationem, et in pariete ponens illud, et confirmans ferro"
+    },
+    {
+      "id": "wis.13.16",
+      "type": "verse",
+      "num": 16,
+      "text": "ne forte cadat, prospiciens illi: sciens quoniam non potest adjuvare se: imago enim est, et opus est illi adjutorium."
+    },
+    {
+      "id": "wis.13.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et de substantia sua, et de filiis suis, et de nuptiis votum faciens inquirit: non erubescit loqui cum illo qui sine anima est."
+    },
+    {
+      "id": "wis.13.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et pro sanitate quidem infirmum deprecatur, et pro vita rogat mortuum, et in adjutorium inutilem invocat."
+    },
+    {
+      "id": "wis.13.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et pro itinere petit ab eo qui ambulare non potest; et de acquirendo, et de operando, et de omnium rerum eventu, petit ab eo qui in omnibus est inutilis."
+    },
+    {
+      "id": "wis.14",
+      "type": "chapter",
+      "text": "Chapitre 14"
+    },
+    {
+      "id": "wis.14.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Iterum alius navigare cogitans, et per feros fluctus iter facere incipiens, ligno portante se, fragilius lignum invocat."
+    },
+    {
+      "id": "wis.14.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Illud enim cupiditas acquirendi excogitavit, et artifex sapientia fabricavit sua."
+    },
+    {
+      "id": "wis.14.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Tua autem, Pater, providentia gubernat: quoniam dedisti et in mari viam, et inter fluctus semitam firmissimam,"
+    },
+    {
+      "id": "wis.14.4",
+      "type": "verse",
+      "num": 4,
+      "text": "ostendens quoniam potens es ex omnibus salvare, etiam si sine arte aliquis adeat mare."
+    },
+    {
+      "id": "wis.14.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Sed ut non essent vacua sapientiae tuae opera, propter hoc etiam et exiguo ligno credunt homines animas suas, et transeuntes mare per ratem liberati sunt."
+    },
+    {
+      "id": "wis.14.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Sed et ab initio cum perirent superbi gigantes, spes orbis terrarum ad ratem confugiens, remisit saeculo semen nativitatis quae manu tua erat gubernata."
+    },
+    {
+      "id": "wis.14.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Benedictum est enim lignum per quod fit justitia;"
+    },
+    {
+      "id": "wis.14.8",
+      "type": "verse",
+      "num": 8,
+      "text": "per manus autem quod fit idolum, maledictum est et ipsum, et qui fecit illud: quia ille quidem operatus est, illud autem cum esset fragile, deus cognominatus est."
+    },
+    {
+      "id": "wis.14.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Similiter autem odio sunt Deo impius et impietas ejus;"
+    },
+    {
+      "id": "wis.14.10",
+      "type": "verse",
+      "num": 10,
+      "text": "etenim quod factum est, cum illo qui fecit tormenta patietur."
+    },
+    {
+      "id": "wis.14.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Propter hoc et in idolis nationum non erit respectus, quoniam creaturae Dei in odium factae sunt, et in tentationem animabus hominum, et in muscipulam pedibus insipientium."
+    },
+    {
+      "id": "wis.14.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Initium enim fornicationis est exquisitio idolorum, et adinventio illorum corruptio vitae est:"
+    },
+    {
+      "id": "wis.14.13",
+      "type": "verse",
+      "num": 13,
+      "text": "neque enim erant ab initio, neque erunt in perpetuum."
+    },
+    {
+      "id": "wis.14.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Supervacuitas enim hominum haec advenit in orbem terrarum, et ideo brevis illorum finis est inventus."
+    },
+    {
+      "id": "wis.14.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Acerbo enim luctu dolens pater, cito sibi rapti filii fecit imaginem; et illum qui tunc quasi homo mortuus fuerat, nunc tamquam deum colere coepit, et constituit inter servos suos sacra et sacrificia."
+    },
+    {
+      "id": "wis.14.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Deinde interveniente tempore, convalescente iniqua consuetudine, hic error tamquam lex custoditus est, et tyrannorum imperio colebantur figmenta."
+    },
+    {
+      "id": "wis.14.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Et hos quos in palam homines honorare non poterant propter hoc quod longe essent, e longinquo figura eorum allata, evidentem imaginem regis quem honorare volebant fecerunt, ut illum qui aberat, tamquam praesentem colerent sua sollicitudine."
+    },
+    {
+      "id": "wis.14.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Provexit autem ad horum culturam et hos qui ignorabant artificis eximia diligentia."
+    },
+    {
+      "id": "wis.14.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ille enim, volens placere illi qui se assumpsit, elaboravit arte sua ut similitudinem in melius figuraret."
+    },
+    {
+      "id": "wis.14.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Multitudo autem hominum, abducta per speciem operis, eum qui ante tempus tamquam homo honoratus fuerat, nunc deum aestimaverunt."
+    },
+    {
+      "id": "wis.14.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et haec fuit vitae humanae deceptio, quoniam aut affectui aut regibus deservientes homines, incommunicabile nomen lapidibus et lignis imposuerunt."
+    },
+    {
+      "id": "wis.14.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Et non suffecerat errasse eos circa Dei scientiam, sed et in magno viventes inscientiae bello, tot et tam magna mala pacem appellant."
+    },
+    {
+      "id": "wis.14.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Aut enim filios suos sacrificantes, aut obscura sacrificia facientes, aut insaniae plenas vigilias habentes,"
+    },
+    {
+      "id": "wis.14.24",
+      "type": "verse",
+      "num": 24,
+      "text": "neque vitam, neque nuptias mundas jam custodiunt: sed alius alium per invidiam occidit, aut adulterans contristat,"
+    },
+    {
+      "id": "wis.14.25",
+      "type": "verse",
+      "num": 25,
+      "text": "et omnia commista sunt: sanguis, homicidium, furtum et fictio, corruptio et infidelitas, turbatio et perjurium, tumultus bonorum,"
+    },
+    {
+      "id": "wis.14.26",
+      "type": "verse",
+      "num": 26,
+      "text": "Dei immemoratio, animarum inquinatio, nativitatis immutatio, nuptiarum inconstantia, inordinatio moechiae et impudicitiae."
+    },
+    {
+      "id": "wis.14.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Infandorum enim idolorum cultura omnis mali causa est, et initium et finis."
+    },
+    {
+      "id": "wis.14.28",
+      "type": "verse",
+      "num": 28,
+      "text": "Aut enim dum laetantur insaniunt, aut certe vaticinantur falsa, aut vivunt injuste, aut pejerant cito."
+    },
+    {
+      "id": "wis.14.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Dum enim confidunt in idolis quae sine anima sunt, male jurantes noceri se non sperant."
+    },
+    {
+      "id": "wis.14.30",
+      "type": "verse",
+      "num": 30,
+      "text": "Utraque ergo illis evenient digne, quoniam male senserunt de Deo, attendentes idolis, et juraverunt injuste, in dolo contemnentes justitiam."
+    },
+    {
+      "id": "wis.14.31",
+      "type": "verse",
+      "num": 31,
+      "text": "Non enim juratorum virtus, sed peccantium poena, perambulat semper injustorum praevaricationem."
+    },
+    {
+      "id": "wis.15",
+      "type": "chapter",
+      "text": "Chapitre 15"
+    },
+    {
+      "id": "wis.15.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Tu autem, Deus noster, suavis et verus es, patiens, et in misericordia disponens omnia."
+    },
+    {
+      "id": "wis.15.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Etenim si peccaverimus, tui sumus, scientes magnitudinem tuam; et si non peccaverimus, scimus quoniam apud te sumus computati."
+    },
+    {
+      "id": "wis.15.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Nosse enim te, consummata justitia est; et scire justitiam et virtutem tuam, radix est immortalitatis."
+    },
+    {
+      "id": "wis.15.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Non enim in errorem induxit nos hominum malae artis excogitatio, nec umbra picturae labor sine fructu, effigies sculpta per varios colores:"
+    },
+    {
+      "id": "wis.15.5",
+      "type": "verse",
+      "num": 5,
+      "text": "cujus aspectus insensato dat concupiscentiam, et diligit mortuae imaginis effigiem sine anima."
+    },
+    {
+      "id": "wis.15.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Malorum amatores digni sunt qui spem habeant in talibus, et qui faciunt illos, et qui diligunt, et qui colunt."
+    },
+    {
+      "id": "wis.15.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Sed et figulus mollem terram premens, laboriose fingit ad usus nostros unumquodque vas; et de eodem luto fingit quae munda sunt in usum vasa, et similiter quae his sunt contraria: horum autem vasorum quis sit usus, judex est figulus."
+    },
+    {
+      "id": "wis.15.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et cum labore vano deum fingit de eodem luto ille qui paulo ante de terra factus fuerat, et post pusillum reducit se unde acceptus est, repetitus animae debitum quam habebat."
+    },
+    {
+      "id": "wis.15.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Sed cura est illi non quia laboraturus est, nec quoniam brevis illi vita est: sed concertatur aurificibus et argentariis; sed et aerarios imitatur, et gloriam praefert, quoniam res supervacuas fingit."
+    },
+    {
+      "id": "wis.15.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Cinis est enim cor ejus, et terra supervacua spes illius, et luto vilior vita ejus:"
+    },
+    {
+      "id": "wis.15.11",
+      "type": "verse",
+      "num": 11,
+      "text": "quoniam ignoravit qui se finxit, et qui inspiravit illi animam quae operatur, et qui insufflavit ei spiritum vitalem."
+    },
+    {
+      "id": "wis.15.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Sed et aestimaverunt ludum esse vitam nostram, et conversationem vitae compositam ad lucrum, et oportere undecumque etiam ex malo acquirere."
+    },
+    {
+      "id": "wis.15.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Hic enim scit se super omnes delinquere, qui ex terrae materia fragilia vasa et sculptilia fingit."
+    },
+    {
+      "id": "wis.15.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Omnes enim insipientes, et infelices supra modum animae superbi, sunt inimici populi tui, et imperantes illi:"
+    },
+    {
+      "id": "wis.15.15",
+      "type": "verse",
+      "num": 15,
+      "text": "quoniam omnia idola nationum deos aestimaverunt, quibus neque oculorum usus est ad videndum, neque nares ad percipiendum spiritum, neque aures ad audiendum, neque digiti manuum ad tractandum, sed et pedes eorum pigri ad ambulandum."
+    },
+    {
+      "id": "wis.15.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Homo enim fecit illos; et qui spiritum mutuatus est, is finxit illos. Nemo enim sibi similem homo poterit deum fingere."
+    },
+    {
+      "id": "wis.15.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Cum enim sit mortalis, mortuum fingit manibus iniquis. Melior enim est ipse his quos colit, quia ipse quidem vixit, cum esset mortalis, illi autem numquam."
+    },
+    {
+      "id": "wis.15.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Sed et animalia miserrima colunt; insensata enim comparata his, illis sunt deteriora."
+    },
+    {
+      "id": "wis.15.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Sed nec aspectu aliquis ex his animalibus bona potest conspicere: effugerunt autem Dei laudem et benedictionem ejus."
+    },
+    {
+      "id": "wis.16",
+      "type": "chapter",
+      "text": "Chapitre 16"
+    },
+    {
+      "id": "wis.16.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Propter haec et per his similia passi sunt digne tormenta, et per multitudinem bestiarum exterminati sunt."
+    },
+    {
+      "id": "wis.16.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Pro quibus tormentis bene disposuisti populum tuum, quibus dedisti concupiscentiam delectamenti sui novum saporem, escam parans eis ortygometram:"
+    },
+    {
+      "id": "wis.16.3",
+      "type": "verse",
+      "num": 3,
+      "text": "ut illi quidem, concupiscentes escam propter ea quae illis ostensa et missa sunt, etiam a necessaria concupiscentia averterentur. Hi autem in brevi inopes facti, novam gustaverunt escam."
+    },
+    {
+      "id": "wis.16.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Oportebat enim illis sine excusatione quidem supervenire interitum exercentibus tyrannidem; his autem tantum ostendere quemadmodum inimici eorum exterminabantur."
+    },
+    {
+      "id": "wis.16.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Etenim cum illis supervenit saeva bestiarum ira, morsibus perversorum colubrorum exterminabantur."
+    },
+    {
+      "id": "wis.16.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Sed non in perpetuum ira tua permansit, sed ad correptionem in brevi turbati sunt, signum habentes salutis ad commemorationem mandati legis tuae."
+    },
+    {
+      "id": "wis.16.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Qui enim conversus est, non per hoc quod videbat sanabatur, sed per te, omnium salvatorem."
+    },
+    {
+      "id": "wis.16.8",
+      "type": "verse",
+      "num": 8,
+      "text": "In hoc autem ostendisti inimicis nostris quia tu es qui liberas ab omni malo."
+    },
+    {
+      "id": "wis.16.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Illos enim locustarum et muscarum occiderunt morsus, et non est inventa sanitas animae illorum, quia digni erant ab hujuscemodi exterminari."
+    },
+    {
+      "id": "wis.16.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Filios autem tuos nec draconum venenatorum vicerunt dentes: misericordia enim tua adveniens sanabat illos."
+    },
+    {
+      "id": "wis.16.11",
+      "type": "verse",
+      "num": 11,
+      "text": "In memoria enim sermonum tuorum examinabantur, et velociter salvabantur: ne in altam incidentes oblivionem non possent tuo uti adjutorio."
+    },
+    {
+      "id": "wis.16.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Etenim neque herba, neque malagma sanavit eos: sed tuus, Domine, sermo, qui sanat omnia."
+    },
+    {
+      "id": "wis.16.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Tu es enim, Domine, qui vitae et mortis habes potestatem, et deducis ad portas mortis, et reducis."
+    },
+    {
+      "id": "wis.16.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Homo autem occidit quidem per malitiam; et cum exierit spiritus, non revertetur, nec revocabit animam quae recepta est."
+    },
+    {
+      "id": "wis.16.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Sed tuam manum effugere impossibile est."
+    },
+    {
+      "id": "wis.16.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Negantes enim te nosse impii, per fortitudinem brachii tui flagellati sunt: novis aquis, et grandinibus, et pluviis persecutionem passi, et per ignem consumpti."
+    },
+    {
+      "id": "wis.16.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Quod enim mirabile erat, in aqua, quae omnia extinguit, plus ignis valebat: vindex est enim orbis justorum."
+    },
+    {
+      "id": "wis.16.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Quodam enim tempore mansuetabatur ignis, ne comburerentur quae ad impios missa erant animalia, sed ut ipsi videntes scirent quoniam Dei judicio patiuntur persecutionem."
+    },
+    {
+      "id": "wis.16.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Et quodam tempore in aqua supra virtutem ignis exardescebat undique, ut iniquae terrae nationem exterminaret."
+    },
+    {
+      "id": "wis.16.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Pro quibus angelorum esca nutrivisti populum tuum, et paratum panem de caelo praestitisti illis sine labore, omne delectamentum in se habentem, et omnis saporis suavitatem."
+    },
+    {
+      "id": "wis.16.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Substantia enim tua dulcedinem tuam, quam in filios habes, ostendebat; et deserviens uniuscujusque voluntati, ad quod quisque volebat convertebatur."
+    },
+    {
+      "id": "wis.16.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Nix autem et glacies sustinebant vim ignis, et non tabescebant: ut scirent quoniam fructus inimicorum exterminabat ignis ardens in grandine et pluvia coruscans;"
+    },
+    {
+      "id": "wis.16.23",
+      "type": "verse",
+      "num": 23,
+      "text": "hic autem iterum ut nutrirentur justi, etiam suae virtutis oblitus est."
+    },
+    {
+      "id": "wis.16.24",
+      "type": "verse",
+      "num": 24,
+      "text": "Creatura enim tibi factori deserviens, exardescit in tormentum adversus injustos, et lenior fit ad benefaciendum pro his qui in te confidunt."
+    },
+    {
+      "id": "wis.16.25",
+      "type": "verse",
+      "num": 25,
+      "text": "Propter hoc et tunc in omnia transfigurata, omnium nutrici gratiae tuae deserviebat, ad voluntatem eorum qui a te desiderabant:"
+    },
+    {
+      "id": "wis.16.26",
+      "type": "verse",
+      "num": 26,
+      "text": "ut scirent filii tui quos dilexisti, Domine, quoniam non nativitatis fructus pascunt homines, sed sermo tuus hos qui in te crediderint conservat."
+    },
+    {
+      "id": "wis.16.27",
+      "type": "verse",
+      "num": 27,
+      "text": "Quod enim ab igne non poterat exterminari, statim ab exiguo radio solis calefactum tabescebat:"
+    },
+    {
+      "id": "wis.16.28",
+      "type": "verse",
+      "num": 28,
+      "text": "ut notum omnibus esset quoniam oportet praevenire solem ad benedictionem tuam, et ad ortum lucis te adorare."
+    },
+    {
+      "id": "wis.16.29",
+      "type": "verse",
+      "num": 29,
+      "text": "Ingrati enim spes tamquam hibernalis glacies tabescet, et disperiet tamquam aqua supervacua."
+    },
+    {
+      "id": "wis.17",
+      "type": "chapter",
+      "text": "Chapitre 17"
+    },
+    {
+      "id": "wis.17.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Magna sunt enim judicia tua, Domine, et inenarrabilia verba tua: propter hoc indisciplinatae animae erraverunt."
+    },
+    {
+      "id": "wis.17.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Dum enim persuasum habent iniqui posse dominari nationi sanctae, vinculis tenebrarum et longae noctis compediti, inclusi sub tectis, fugitivi perpetuae providentiae jacuerunt."
+    },
+    {
+      "id": "wis.17.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et dum putant se latere in obscuris peccatis, tenebroso oblivionis velamento dispersi sunt, paventes horrende, et cum admiratione nimia perturbati."
+    },
+    {
+      "id": "wis.17.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Neque enim quae continebat illos spelunca sine timore custodiebat, quoniam sonitus descendens perturbabat illos, et personae tristes illis apparentes pavorem illis praestabant."
+    },
+    {
+      "id": "wis.17.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et ignis quidem nulla vis poterat illis lumen praebere, nec siderum limpidae flammae illuminare poterant illam noctem horrendam."
+    },
+    {
+      "id": "wis.17.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Apparebat autem illis subitaneus ignis, timore plenus; et timore perculsi illius quae non videbatur faciei, aestimabant deteriora esse quae videbantur."
+    },
+    {
+      "id": "wis.17.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Et magicae artis appositi erant derisus, et sapientiae gloriae correptio cum contumelia."
+    },
+    {
+      "id": "wis.17.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Illi enim qui promittebant timores et perturbationes expellere se ab anima languente, hi cum derisu pleni timore languebant."
+    },
+    {
+      "id": "wis.17.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Nam etsi nihil illos ex monstris perturbabat, transitu animalium et serpentium sibilatione commoti, tremebundi peribant, et aërem quem nulla ratione quis effugere posset, negantes se videre."
+    },
+    {
+      "id": "wis.17.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Cum sit enim timida nequitia, dat testimonium condemnationis: semper enim praesumit saeva, perturbata conscientia:"
+    },
+    {
+      "id": "wis.17.11",
+      "type": "verse",
+      "num": 11,
+      "text": "nihil enim est timor nisi proditio cogitationis auxiliorum."
+    },
+    {
+      "id": "wis.17.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et dum ab intus minor est exspectatio, majorem computat inscientiam ejus causae, de qua tormentum praestat."
+    },
+    {
+      "id": "wis.17.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Illi autem qui impotentem vere noctem, et ab infimis et ab altissimis inferis supervenientem, eumdem somnum dormientes,"
+    },
+    {
+      "id": "wis.17.14",
+      "type": "verse",
+      "num": 14,
+      "text": "aliquando monstrorum exagitabantur timore, aliquando animae deficiebant traductione: subitaneus enim illis et insperatus timor supervenerat."
+    },
+    {
+      "id": "wis.17.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Deinde si quisquam ex illis decidisset, custodiebatur in carcere sine ferro reclusus."
+    },
+    {
+      "id": "wis.17.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Si enim rusticus quis erat, aut pastor, aut agri laborum operarius praeoccupatus esset, ineffugibilem sustinebat necessitatem;"
+    },
+    {
+      "id": "wis.17.17",
+      "type": "verse",
+      "num": 17,
+      "text": "una enim catena tenebrarum omnes erant colligati. Sive spiritus sibilans, aut inter spissos arborum ramos avium sonus suavis, aut vis aquae decurrentis nimium,"
+    },
+    {
+      "id": "wis.17.18",
+      "type": "verse",
+      "num": 18,
+      "text": "aut sonus validus praecipitatarum petrarum, aut ludentium animalium cursus invisus, aut mugientium valida bestiarum vox, aut resonans de altissimis montibus echo: deficientes faciebant illos prae timore."
+    },
+    {
+      "id": "wis.17.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Omnis enim orbis terrarum limpido illuminabatur lumine, et non impeditis operibus continebatur."
+    },
+    {
+      "id": "wis.17.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Solis autem illis superposita erat gravis nox, imago tenebrarum quae superventura illis erat: ipsi ergo sibi erant graviores tenebris."
+    },
+    {
+      "id": "wis.18",
+      "type": "chapter",
+      "text": "Chapitre 18"
+    },
+    {
+      "id": "wis.18.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Sanctis autem tuis maxima erat lux, et horum quidem vocem audiebant, sed figuram non videbant. Et quia non et ipsi eadem passi erant, magnificabant te;"
+    },
+    {
+      "id": "wis.18.2",
+      "type": "verse",
+      "num": 2,
+      "text": "et qui ante laesi erant, quia non laedebantur, gratias agebant, et ut esset differentia, donum petebant."
+    },
+    {
+      "id": "wis.18.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Propter quod ignis ardentem columnam ducem habuerunt ignotae viae, et solem sine laesura boni hospitii praestitisti."
+    },
+    {
+      "id": "wis.18.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Digni quidem illi carere luce, et pati carcerem tenebrarum, qui inclusos custodiebant filios tuos, per quos incipiebat incorruptum legis lumen saeculo dari."
+    },
+    {
+      "id": "wis.18.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Cum cogitarent justorum occidere infantes, et uno exposito filio et liberato, in traductionem illorum, multitudinem filiorum abstulisti, et pariter illos perdidisti in aqua valida."
+    },
+    {
+      "id": "wis.18.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Illa enim nox ante cognita est a patribus nostris, ut vere scientes quibus juramentis crediderunt, animaequiores essent."
+    },
+    {
+      "id": "wis.18.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Suscepta est autem a populo tuo sanitas quidem justorum, injustorum autem exterminatio."
+    },
+    {
+      "id": "wis.18.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Sicut enim laesisti adversarios, sic et nos provocans magnificasti."
+    },
+    {
+      "id": "wis.18.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Absconse enim sacrificabant justi pueri bonorum, et justitiae legem in concordia disposuerunt; similiter et bona et mala recepturos justos, patrum jam decantantes laudes."
+    },
+    {
+      "id": "wis.18.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Resonabat autem inconveniens inimicorum vox, et flebilis audiebatur planctus ploratorum infantium."
+    },
+    {
+      "id": "wis.18.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Simili autem poena servus cum domino afflictus est, et popularis homo regi similia passus."
+    },
+    {
+      "id": "wis.18.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Similiter ergo omnes, uno nomine mortis, mortuos habebant innumerabiles: nec enim ad sepeliendum vivi sufficiebant, quoniam uno momento quae erat praeclarior natio illorum exterminata est."
+    },
+    {
+      "id": "wis.18.13",
+      "type": "verse",
+      "num": 13,
+      "text": "De omnibus enim non credentes, propter veneficia; tunc vero primum cum fuit exterminium primogenitorum, spoponderunt populum Dei esse."
+    },
+    {
+      "id": "wis.18.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Cum enim quietum silentium contineret omnia, et nox in suo cursu medium iter haberet,"
+    },
+    {
+      "id": "wis.18.15",
+      "type": "verse",
+      "num": 15,
+      "text": "omnipotens sermo tuus de caelo, a regalibus sedibus, durus debellator in mediam exterminii terram prosilivit,"
+    },
+    {
+      "id": "wis.18.16",
+      "type": "verse",
+      "num": 16,
+      "text": "gladius acutus insimulatum imperium tuum portans: et stans, replevit omnia morte, et usque ad caelum attingebat stans in terra."
+    },
+    {
+      "id": "wis.18.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Tunc continuo visus somniorum malorum turbaverunt illos, et timores supervenerunt insperati."
+    },
+    {
+      "id": "wis.18.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Et alius alibi projectus semivivus, propter quam moriebatur causam demonstrabat mortis."
+    },
+    {
+      "id": "wis.18.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Visiones enim quae illos turbaverunt haec praemonebant, ne inscii quare mala patiebantur perirent."
+    },
+    {
+      "id": "wis.18.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Tetigit autem tunc et justos tentatio mortis, et commotio in eremo facta est multitudinis: sed non diu permansit ira tua."
+    },
+    {
+      "id": "wis.18.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Prosperans enim homo sine querela deprecari pro populis, proferens servitutis suae scutum, orationem et per incensum deprecationem allegans, restitit irae, et finem imposuit necessitati, ostendens quoniam tuus est famulus."
+    },
+    {
+      "id": "wis.18.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Vicit autem turbas non in virtute corporis, nec armaturae potentia: sed verbo illum qui se vexabat subjecit, juramenta parentum et testamentum commemorans."
+    },
+    {
+      "id": "wis.18.23",
+      "type": "verse",
+      "num": 23,
+      "text": "Cum enim jam acervatim cecidissent super alterutrum mortui, interstitit, et amputavit impetum, et divisit illam quae ad vivos ducebat viam."
+    },
+    {
+      "id": "wis.18.24",
+      "type": "verse",
+      "num": 24,
+      "text": "In veste enim poderis quam habebat, totus erat orbis terrarum; et parentum magnalia in quatuor ordinibus lapidum erant sculpta, et magnificentia tua in diademate capitis illius sculpta erat."
+    },
+    {
+      "id": "wis.18.25",
+      "type": "verse",
+      "num": 25,
+      "text": "His autem cessit qui exterminabat, et haec extimuit: erat enim sola tentatio irae sufficiens."
+    },
+    {
+      "id": "wis.19",
+      "type": "chapter",
+      "text": "Chapitre 19"
+    },
+    {
+      "id": "wis.19.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Impiis autem usque in novissimum sine misericordia ira supervenit. Praesciebat enim et futura illorum:"
+    },
+    {
+      "id": "wis.19.2",
+      "type": "verse",
+      "num": 2,
+      "text": "quoniam cum ipsi permisissent ut se educerent, et cum magna sollicitudine praemisissent illos, consequebantur illos, poenitentia acti."
+    },
+    {
+      "id": "wis.19.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Adhuc enim inter manus habentes luctum, et deplorantes ad monumenta mortuorum, aliam sibi assumpserunt cogitationem inscientiae, et quos rogantes projecerant, hos tamquam fugitivos persequebantur."
+    },
+    {
+      "id": "wis.19.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Ducebat enim illos ad hunc finem digna necessitas; et horum quae acciderant commemorationem amittebant, ut quae deerant tormentis repleret punitio:"
+    },
+    {
+      "id": "wis.19.5",
+      "type": "verse",
+      "num": 5,
+      "text": "et populus quidem tuus mirabiliter transiret, illi autem novam mortem invenirent."
+    },
+    {
+      "id": "wis.19.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Omnis enim creatura ad suum genus ab initio refigurabatur, deserviens tuis praeceptis, ut pueri tui custodirentur illaesi."
+    },
+    {
+      "id": "wis.19.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Nam nubes castra eorum obumbrabat, et ex aqua quae ante erat, terra arida apparuit, et in mari Rubro via sine impedimento, et campus germinans de profundo nimio:"
+    },
+    {
+      "id": "wis.19.8",
+      "type": "verse",
+      "num": 8,
+      "text": "per quem omnis natio transivit quae tegebatur tua manu, videntes tua mirabilia et monstra."
+    },
+    {
+      "id": "wis.19.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Tamquam enim equi depaverunt escam, et tamquam agni exsultaverunt, magnificantes te, Domine, qui liberasti illos."
+    },
+    {
+      "id": "wis.19.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Memores enim erant adhuc eorum quae in incolatu illorum facta fuerant: quemadmodum pro natione animalium eduxit terra muscas, et pro piscibus eructavit fluvius multitudinem ranarum."
+    },
+    {
+      "id": "wis.19.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Novissime autem viderunt novam creaturam avium, cum, adducti concupiscentia, postulaverunt escas epulationis."
+    },
+    {
+      "id": "wis.19.12",
+      "type": "verse",
+      "num": 12,
+      "text": "In allocutione enim desiderii ascendit illis de mari ortygometra: et vexationes peccatoribus supervenerunt, non sine illis quae ante facta erant argumentis per vim fulminum: juste enim patiebantur secundum suas nequitias."
+    },
+    {
+      "id": "wis.19.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Etenim detestabiliorem inhospitalitatem instituerunt: alii quidem ignotos non recipiebant advenas; alii autem bonos hospites in servitutem redigebant."
+    },
+    {
+      "id": "wis.19.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et non solum haec, sed et alius quidam respectus illorum erat, quoniam inviti recipiebant extraneos."
+    },
+    {
+      "id": "wis.19.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Qui autem cum laetitia receperunt hos qui eisdem usi erant justitiis, saevissimis afflixerunt doloribus."
+    },
+    {
+      "id": "wis.19.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Percussi sunt autem caecitate: sicut illi in foribus justi, cum subitaneis cooperti essent tenebris, unusquisque transitum ostii sui quaerebat."
+    },
+    {
+      "id": "wis.19.17",
+      "type": "verse",
+      "num": 17,
+      "text": "In se enim elementa dum convertuntur, sicut in organo qualitatis sonus immutatur, et omnia suum sonum custodiunt: unde aestimari ex ipso visu certo potest."
+    },
+    {
+      "id": "wis.19.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Agrestia enim in aquatica convertebantur, et quaecumque erant natantia, in terram transibant."
+    },
+    {
+      "id": "wis.19.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ignis in aqua valebat supra suam virtutem, et aqua extinguentis naturae obliviscebatur."
+    },
+    {
+      "id": "wis.19.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Flammae e contrario corruptibilium animalium non vexaverunt carnes coambulantium, nec dissolvebant illam, quae facile dissolvebatur sicut glacies, bonam escam. In omnibus enim magnificasti populum tuum, Domine, et honorasti, et non despexisti, in omni tempore et in omni loco assistens eis."
+    }
+  ]
+}

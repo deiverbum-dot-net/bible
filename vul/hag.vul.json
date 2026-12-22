@@ -1,0 +1,250 @@
+{
+  "docId": "hag",
+  "version": "vul",
+  "source": {
+    "name": "Biblia Sacra Vulgatae editionis Sixti V et Clementis VIII (Clementine Vulgate, 1592)",
+    "module": "SWORD VulgClementine 2.0.1 (Clementine Vulgate Project)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+    "license": "public domain"
+  },
+  "units": [
+    {
+      "id": "hag.1",
+      "type": "chapter",
+      "text": "Chapitre 1"
+    },
+    {
+      "id": "hag.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "In anno secundo Darii regis, in mense sexto, in die una mensis, factum est verbum Domini in manu Aggaei prophetae, ad Zorobabel, filium Salathiel, ducem Juda, et ad Jesum, filium Josedec, sacerdotem magnum, dicens:"
+    },
+    {
+      "id": "hag.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Haec ait Dominus exercituum, dicens: Populus iste dicit: Nondum venit tempus domus Domini aedificandae."
+    },
+    {
+      "id": "hag.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Et factum est verbum Domini in manu Aggaei prophetae, dicens:"
+    },
+    {
+      "id": "hag.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Numquid tempus vobis est ut habitetis in domibus laqueatis, et domus ista deserta?"
+    },
+    {
+      "id": "hag.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et nunc haec dicit Dominus exercituum: Ponite corda vestra super vias vestras."
+    },
+    {
+      "id": "hag.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Seminastis multum, et intulistis parum; comedistis, et non estis satiati; bibistis, et non estis inebriati; operuistis vos, et non estis calefacti; et qui mercedes congregavit, misit eas in sacculum pertusum."
+    },
+    {
+      "id": "hag.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Haec dicit Dominus exercituum: Ponite corda vestra super vias vestras;"
+    },
+    {
+      "id": "hag.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "ascendite in montem, portate ligna, et aedificate domum: et acceptabilis mihi erit, et glorificabor, dicit Dominus."
+    },
+    {
+      "id": "hag.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Respexistis ad amplius, et ecce factum est minus; et intulistis in domum, et exsufflavi illud: quam ob causam? dicit Dominus exercituum: quia domus mea deserta est, et vos festinatis unusquisque in domum suam."
+    },
+    {
+      "id": "hag.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Propter hoc super vos prohibiti sunt caeli ne darent rorem, et terra prohibita est ne daret germen suum:"
+    },
+    {
+      "id": "hag.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "et vocavi siccitatem super terram, et super montes, et super triticum, et super vinum, et super oleum, et quaecumque profert humus, et super homines, et super jumenta, et super omnem laborem manuum."
+    },
+    {
+      "id": "hag.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Et audivit Zorobabel, filius Salathiel, et Jesus, filius Josedec, sacerdos magnus, et omnes reliquiae populi, vocem Domini Dei sui, et verba Aggaei prophetae, sicut misit eum Dominus Deus eorum ad eos, et timuit populus a facie Domini."
+    },
+    {
+      "id": "hag.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et dixit Aggaeus, nuntius Domini de nuntiis Domini, populo dicens: Ego vobiscum sum, dicit Dominus."
+    },
+    {
+      "id": "hag.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et suscitavit Dominus spiritum Zorobabel, filii Salathiel, ducis Juda, et spiritum Jesu, filii Josedec, sacerdotis magni, et spiritum reliquorum de omni populo: et ingressi sunt, et faciebant opus in domo Domini exercituum, Dei sui."
+    },
+    {
+      "id": "hag.2",
+      "type": "chapter",
+      "text": "Chapitre 2"
+    },
+    {
+      "id": "hag.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "In die vigesima et quarta mensis, in sexto mense, in anno secundo Darii regis."
+    },
+    {
+      "id": "hag.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "In septimo mense, vigesima et prima mensis, factum est verbum Domini in manu Aggaei prophetae, dicens:"
+    },
+    {
+      "id": "hag.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Loquere ad Zorobabel, filium Salathiel, ducem Juda, et ad Jesum, filium Josedec, sacerdotem magnum, et ad reliquos populi, dicens:"
+    },
+    {
+      "id": "hag.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Quis in vobis est derelictus, qui vidit domum istam in gloria sua prima? et quid vos videtis hanc nunc? numquid non ita est, quasi non sit in oculis vestris?"
+    },
+    {
+      "id": "hag.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Et nunc confortare, Zorobabel, dicit Dominus; et confortare, Jesu, fili Josedec, sacerdos magne; et confortare, omnis populus terrae, dicit Dominus exercituum: et facite (quoniam ego vobiscum sum, dicit Dominus exercituum)"
+    },
+    {
+      "id": "hag.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "verbum quod pepigi vobiscum cum egrederemini de terra Aegypti: et spiritus meus erit in medio vestrum: nolite timere."
+    },
+    {
+      "id": "hag.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quia haec dicit Dominus exercituum: Adhuc unum modicum est, et ego commovebo caelum, et terram, et mare, et aridam."
+    },
+    {
+      "id": "hag.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Et movebo omnes gentes, et veniet desideratus cunctis gentibus: et implebo domum istam gloria, dicit Dominus exercituum."
+    },
+    {
+      "id": "hag.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Meum est argentum, et meum est aurum, dicit Dominus exercituum."
+    },
+    {
+      "id": "hag.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Magna erit gloria domus istius novissimae plus quam primae, dicit Dominus exercituum: et in loco isto dabo pacem, dicit Dominus exercituum."
+    },
+    {
+      "id": "hag.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "In vigesima et quarta noni mensis, in anno secundo Darii regis, factum est verbum Domini ad Aggaeum prophetam, dicens:"
+    },
+    {
+      "id": "hag.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Haec dicit Dominus exercituum: Interroga sacerdotes legem, dicens:"
+    },
+    {
+      "id": "hag.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Si tulerit homo carnem sanctificatam in ora vestimenti sui, et tetigerit de summitate ejus panem, aut pulmentum, aut vinum, aut oleum, aut omnem cibum, numquid sanctificabitur? Respondentes autem sacerdotes, dixerunt: Non."
+    },
+    {
+      "id": "hag.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Et dixit Aggaeus: Si tetigerit pollutus in anima ex omnibus his, numquid contaminabitur? Et responderunt sacerdotes, et dixerunt: Contaminabitur."
+    },
+    {
+      "id": "hag.2.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Et respondit Aggaeus, et dixit: Sic populus iste, et sic gens ista ante faciem meam, dicit Dominus, et sic omne opus manuum eorum: et omnia quae obtulerunt ibi, contaminata erunt."
+    },
+    {
+      "id": "hag.2.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Et nunc ponite corda vestra a die hac et supra, antequam poneretur lapis super lapidem in templo Domini."
+    },
+    {
+      "id": "hag.2.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Cum accederetis ad acervum viginti modiorum, et fierent decem; et intraretis ad torcular, ut exprimeretis quinquaginta lagenas, et fiebant viginti."
+    },
+    {
+      "id": "hag.2.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Percussi vos vento urente, et aurugine, et grandine omnia opera manuum vestrarum: et non fuit in vobis qui reverteretur ad me, dicit Dominus."
+    },
+    {
+      "id": "hag.2.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ponite corda vestra ex die ista, et in futurum, a die vigesima et quarta noni mensis: a die qua fundamenta jacta sunt templi Domini, ponite super cor vestrum."
+    },
+    {
+      "id": "hag.2.20",
+      "type": "verse",
+      "num": 20,
+      "text": "Numquid jam semen in germine est, et adhuc vinea, et ficus, et malogranatum, et lignum olivae non floruit? ex die ista benedicam."
+    },
+    {
+      "id": "hag.2.21",
+      "type": "verse",
+      "num": 21,
+      "text": "Et factum est verbum Domini secundo ad Aggaeum in vigesima et quarta mensis, dicens:"
+    },
+    {
+      "id": "hag.2.22",
+      "type": "verse",
+      "num": 22,
+      "text": "Loquere ad Zorobabel ducem Juda, dicens: Ego movebo caelum pariter et terram,"
+    },
+    {
+      "id": "hag.2.23",
+      "type": "verse",
+      "num": 23,
+      "text": "et subvertam solium regnorum, et conteram fortitudinem regni gentium: et subvertam quadrigam et ascensorem ejus, et descendent equi, et ascensores eorum, vir in gladio fratris sui."
+    },
+    {
+      "id": "hag.2.24",
+      "type": "verse",
+      "num": 24,
+      "text": "In die illa, dicit Dominus exercituum, assumam te, Zorobabel, fili Salathiel, serve meus, dicit Dominus: et ponam te quasi signaculum, quia te elegi, dicit Dominus exercituum."
+    }
+  ]
+}

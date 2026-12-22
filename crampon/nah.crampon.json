@@ -1,0 +1,495 @@
+{
+  "docId": "nah",
+  "version": "crampon",
+  "source": {
+    "name": "La Bible Augustin Crampon, 1923",
+    "module": "SWORD FreCrampon 3.4 (2026-08-27)",
+    "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=FreCrampon",
+    "text": "https://fr.wikisource.org/wiki/Bible_Crampon_1923",
+    "license": "domaine public"
+  },
+  "units": [
+    {
+      "id": "nah.1",
+      "type": "chapter",
+      "label": "1",
+      "text": "Chapitre 1"
+    },
+    {
+      "type": "heading",
+      "text": "Chap. i, 1 : Titre."
+    },
+    {
+      "type": "heading",
+      "text": "1. Chap. i, 2-ii, 1 : Colère et jugement de Yahweh contre Ninive. — Dieu vengeur (i, 2, 3a), Yahweh monte contre Ninive (i, 3b-6), en précipite la destruction (i, 8-12, 14), et réalise le salut de son peuple (i, 7, 13 ; ii, 1)."
+    },
+    {
+      "id": "nah.1.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Oracle sur Ninive. Livre de la Vision de Nahum d’Elqosch."
+    },
+    {
+      "id": "nah.1.2",
+      "type": "verse",
+      "num": 2,
+      "text": "C’est un Dieu jaloux et vengeur que Yahweh ;\nvengeur est Yahweh et connaissant le courroux ;\nYahweh se venge de ses adversaires,\net garde rancune à ses ennemis."
+    },
+    {
+      "id": "nah.1.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Yahweh est patient et grand en force,\net il n’accorde pas l’impunité.\nYahweh marche dans la tempête et dans l’ouragan,\net la nuée est la poussière de ses pieds."
+    },
+    {
+      "id": "nah.1.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Il menace la mer et il la dessèche,\net il fait tarir tous les fleuves.\nBasan et le Carmel sont flétris,\nflétrie est la végétation du Liban."
+    },
+    {
+      "id": "nah.1.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Les montagnes tremblent devant lui,\net les collines se fondent ;\nla terre se soulève devant sa face,\nle monde et tous ceux qui l’habitent."
+    },
+    {
+      "id": "nah.1.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Devant sa fureur qui subsistera,\nqui tiendra contre l’ardeur de sa colère ?\nSon courroux se répand comme le feu,\net les rochers se brisent devant lui."
+    },
+    {
+      "id": "nah.1.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Yahweh est bon ;\nil est un refuge au jour de la détresse[fn:1],\net il connaît ceux qui se confient en lui.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "I, 7. <em>La colère de Dieu n’est pas une force aveugle</em> ; elle épargne ses serviteurs. LXX, Yahweh est pour ceux qui espèrent en lui, au jour de la détresse."
+        }
+      ]
+    },
+    {
+      "id": "nah.1.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Par un flot débordant il détruira entièrement ce lieu[fn:1],\net il poursuivra ses ennemis jusque dans les ténèbres.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>Un flot d’ennemis</em> : comp. <a class=\"xr\" href=\"/bible/isa-8-7\">Is. viii, 7</a> ; <a class=\"xr\" href=\"/bible/dan-11-10\">Dan. xi, 10, 40</a>. — <em>Ce lieu</em>, litt. son lieu, le lieu de Ninive, pour Ninive elle-même."
+        }
+      ]
+    },
+    {
+      "id": "nah.1.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Quelles sont vos pensées sur Yahweh ?\nIl consommera la ruine ;\nla détresse ne surgira pas deux fois.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Quelles sont, ô Juifs, vos pensées sur Yahveh ?</em> Douteriez-vous qu’il puisse détruire le puissant empire d’Assyrie ? Ou bien : Que pensez-vous, ô Assyriens, au sujet de Yahweh ? Douteriez-vous qu’il puisse détruire votre empire ? Ou encore : Quelles sont vos pensées contre Yahweh ?"
+        }
+      ]
+    },
+    {
+      "id": "nah.1.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Car, entrelacés comme des épines,\net comme ivres de leur vin,\nils[fn:1] seront consumés comme de la paille toute sèche.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "10. Les Assyriens, fussent-ils inabordables comme des épines entrelacées (m. à m., <em>entrelacées jusqu’à former des buissons d’épines</em>), arrogants comme un homme ivre, seront consumés par le feu de la colère divine."
+        }
+      ]
+    },
+    {
+      "id": "nah.1.11",
+      "type": "verse",
+      "num": 11,
+      "text": "De toi[fn:1] est sorti celui qui médite le mal contre Yahweh,\ncelui qui forme des desseins criminels.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>De toi</em>, de Ninive."
+        }
+      ]
+    },
+    {
+      "id": "nah.1.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Ainsi parte Yahweh :\nBien qu’ils soient intacts et nombreux,\nils seront moissonnés et disparaîtront.\nJe t’ai humiliée et je ne t’humilierai plus.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Je t’ai humiliée, ô Ninive, et si complètement détruite, que je n’aurai pas à recommencer</em>. Comme il a été dit, la détresse ne surgira pas deux fois."
+        }
+      ]
+    },
+    {
+      "id": "nah.1.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Et maintenant, ô Juda, je briserai son joug de dessus toi,\net je romprai tes liens."
+    },
+    {
+      "id": "nah.1.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Quant à toi, voici ce qu’a ordonné Yahweh :\nIl n’y aura plus de postérité de ton nom ;\nje détruirai de la maison de ton Dieu\nles images taillées et celles de fonte ;\nje prépare ton sépulcre, parce que tu as été léger."
+    },
+    {
+      "id": "nah.2",
+      "type": "chapter",
+      "label": "2",
+      "text": "Chapitre 2"
+    },
+    {
+      "type": "heading",
+      "text": "2. Chap, ii, 2-14 : La destruction de Ninive. — Invasion de l’ennemi (ii, 2-5). Impuissance des défenseurs, prise de la ville (ii, 6-9). Pillage, dévastation (ii, 10-14)."
+    },
+    {
+      "id": "nah.2.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Voici sur les montagnes[fn:1]\nles pieds d’un messager de bonnes nouvelles,\nqui annonce la paix.\nCélèbre tes fêtes, ô Juda,\naccomplis tes vœux !\nCar il ne passera plus chez toi ;\nle méchant[fn:2] est entièrement détruit.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "II, 1 de l’hébreu correspond à i, 15 de la Vulg. ; de la sorte, la Vulg. est, dans tout le chap. ii, en retard d’un vers. sur l’hébreu."
+        },
+        {
+          "n": 2,
+          "label": "2",
+          "text": "1. <em>Le méchant</em>, litt., Bélial."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.2",
+      "type": "verse",
+      "num": 2,
+      "text": "Un destructeur[fn:1] s’avance contre toi ;\ngarde la forteresse, surveille le chemin, affermis tes reins,\nramasse toute ta force !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "2. <em>Un destructeur</em> (litt. quelqu’un qui disperse) les Mèdes."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Car Yahweh rétablit la gloire de Jacob,\nainsi que la gloire d’Israël,\nparce que des pillards les ont pillés,\net ont détruit leurs ceps.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "3. Le vers. 3 se rattache assez étroitement aux pensées développées, chap. i, 7, 12 ; ii, 1."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.4",
+      "type": "verse",
+      "num": 4,
+      "text": "Le bouclier de ses guerriers est teint en rouge,\nses hommes d’armes sont vêtus d’écarlate ;\ndans le feu des aciers ses chars apparaissent,\nau jour où il prépare la bataille,\net les lances s’agitent[fn:1].",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "4. <em>Les lances</em>. Le mot ainsi interprété signifie d’ordinaire cyprès. Il ressemble beaucoup au mot rendu par cavaliers dans les LXX. — <em>S’agitent</em>, ou s’élancent en tourbillon."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Dans les rues les chars s’élancent avec furie ;\nils se précipitent sur les places.\nLeur aspect est celui des flammes,\ndes éclairs qui courent."
+    },
+    {
+      "id": "nah.2.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Il se souvient de ses nobles ;\neux trébuchent dans leur marche.\nIls se précipitent vers les murs ;\non se prépare à la défense.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "6. Informé de ce qui se passe, le roi de Ninive se souvient de ses nobles et vaillants hommes, capitaines et soldats. LXX, <em>ses princes se souviennent (s’avisent) et fuient en plein jour</em>. — <em>On se prépare à la défense</em> ; m. à m., le protecteur est établi."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Les portes[fn:1] des fleuves s’ouvrent,\net le palais s’effondre.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "7. <em>Les portes</em> situées aux bords des canaux et des fossés de fortification semblent s’ouvrir d’elles-mêmes à l’ennemi, tant l’énergie des Assyriens est paralysée."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.8",
+      "type": "verse",
+      "num": 8,
+      "text": "C’en est fait, elle est mise à nu, elle est emmenée,\net ses servantes poussent des gémissements,\npareils aux plaintes des colombes ;\nelles se frappent la poitrine.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. Il s’agit ou bien de la reine et de ses suivantes, ou bien de Ninive, représentée sous l’image d’une reine, dépouillée de ses riches vêtements et emmenée captive."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.9",
+      "type": "verse",
+      "num": 9,
+      "text": "Ninive est comme un bassin d’eau depuis son origine…[fn:1]\nIls s’enfuient !… Arrêtez ! Arrêtez !…\nPas un ne se retourne !",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Depuis son origine</em>. Traduction incertaine d’un texte douteux. LXX,Ninive, ses eaux sont comme un réservoir d’eau."
+        }
+      ]
+    },
+    {
+      "id": "nah.2.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Pillez l’argent, pillez l’or !\nCar il n’y a pas de fin à ses richesses,\nà l’amas de tous ses objets précieux."
+    },
+    {
+      "id": "nah.2.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Vidée, pillée, mise à sec !\nLes cœurs défaillent, les genoux tremblent ;\ntous les reins sont dans l’angoisse,\ntous les visages sont livides."
+    },
+    {
+      "id": "nah.2.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Où est-il[fn:1], le repaire des lions,\nqui était un lieu de pâture pour les jeunes lions,\noù se retiraient le lion, la lionne et le lionceau,\nsans que personne les effrayât ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "12. <em>Où est-il</em> : se peut-il que, sur cet emplacement désolé, ait résidé un peuple puissant et belliqueux, qui ravageait le monde entier ?"
+        }
+      ]
+    },
+    {
+      "id": "nah.2.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Le lion ravissait ce qu’il fallait à ses petits,\nil étranglait pour ses lionnes,\nil remplissait de proie ses cavernes,\net ses antres de dépouilles."
+    },
+    {
+      "id": "nah.2.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Me voici contre toi ! — oracle de Yahweh des armées ;\nje vais réduire tes chars en fumée ;\nl’épée dévorera tes jeunes lions ;\nj’arracherai du pays ta proie[fn:1],\net l’on n’entendra plus la voix de tes messagers.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>J’arracherai du pays ta proie</em>. Ou bien : Je supprimerai du pays tes rapines."
+        }
+      ]
+    },
+    {
+      "id": "nah.3",
+      "type": "chapter",
+      "label": "3",
+      "text": "Chapitre 3"
+    },
+    {
+      "type": "heading",
+      "text": "3. Chap. iii, 1-19 : Malheur à la ville coupable. — Crimes de Ninive (iii, 1-7) ; elle partagera le sort de Thèbes (iii, 8-11). Impuissance devant l’ennemi (iii, 12-19)."
+    },
+    {
+      "id": "nah.3.1",
+      "type": "verse",
+      "num": 1,
+      "text": "Malheur à la ville de sang,\ntoute pleine de fraude, de violence,\net qui ne cesse pas ses rapines !"
+    },
+    {
+      "id": "nah.3.2",
+      "type": "verse",
+      "num": 2,
+      "text": "On entend le bruit du fouet,\nle bruit du fracas des roues,\nle galop des chevaux,\nles chariots qui bondissent !"
+    },
+    {
+      "id": "nah.3.3",
+      "type": "verse",
+      "num": 3,
+      "text": "Cavaliers qui s’élancent,\népée flamboyante, lance fulgurante !\nMultitude de blessés, masse de morts,\ndes cadavres à l’infini…\nOn trébuche sur leurs cadavres."
+    },
+    {
+      "id": "nah.3.4",
+      "type": "verse",
+      "num": 4,
+      "text": "C’est à cause des nombreuses prostitutions[fn:1] de la prostituée,\npleine d’attraits, habile aux enchantements,\nqui vendait les nations par ses prostitutions,\net les peuples par ses enchantements.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "III, 4. <em>Prostitution</em> : cette image désigne ici l’espèce de fascination que Ninive exerçait sur les peuples voisins, les attirant à elle par le prestige de sa puissance et par sa politique astucieuse, puis les asservissant sans pitié et les traitant comme des esclaves. — <em>Qui vendait</em>, selon le sens ordinaire du mot mâkar. Mais la même racine, en arabe, signifie tromper, sens qui conviendrait peut-être mieux au contexte."
+        }
+      ]
+    },
+    {
+      "id": "nah.3.5",
+      "type": "verse",
+      "num": 5,
+      "text": "Me voici contre toi ! — oracle de Yahweh des armées ;\nje vais relever les pans de ta robe jusque sur ton visage,\nje montrerai aux nations ta nudité,\net ta honte aux royaumes.[fn:1]",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "5. <em>Je vais</em>, ô prostituée, te traiter en prostituée, t’humilier devant toutes les nations de la terre. — <em>Jusque sur ton visage</em>, ou peut-être, plus simplement : devant toi."
+        }
+      ]
+    },
+    {
+      "id": "nah.3.6",
+      "type": "verse",
+      "num": 6,
+      "text": "Je jetterai sur toi des ordures et je t’avilirai,\net je te donnerai en spectacle."
+    },
+    {
+      "id": "nah.3.7",
+      "type": "verse",
+      "num": 7,
+      "text": "Quiconque te verra, fuira loin de toi,\net dira : « Ninive est détruite ! »\nQui la plaindra ?\nOù te chercherai-je des consolateurs ?"
+    },
+    {
+      "id": "nah.3.8",
+      "type": "verse",
+      "num": 8,
+      "text": "Vaux-tu mieux que No-Amon[fn:1],\nqui était assise sur les fleuves,\nque les eaux environnaient,\nqui avait la mer pour rempart,\net dont la mer était la muraille ?",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "8. <em>No-Amon</em>, cap. de la Haute Égypte. — <em>Les fleuves</em>, le Nil et ses canaux. — <em>La mer</em> ; les grands fleuves sont souvent appelés mer, par ex. l’Euphrate <a class=\"xr\" href=\"/bible/isa-27-1\">Is. xxvii, 1</a> ; <a class=\"xr\" href=\"/bible/jer-51-36\">Jér. li, 36</a> ; le Nil, <a class=\"xr\" href=\"/bible/isa-19-5\">Is. xix, 5</a> ; etc."
+        }
+      ]
+    },
+    {
+      "id": "nah.3.9",
+      "type": "verse",
+      "num": 9,
+      "text": "L’Éthiopie était sa force, ainsi que l’Égypte,\net ils étaient innombrables ;\nPhut[fn:1] et les Libyens étaient tes auxiliaires.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "9. <em>Phut</em>, les habitants de la côte septentrionale de l’Afrique jusqu’à la Mauritanie. — Les Libyens proprement dits. — <em>Tes auxiliaires</em> ; LXX, ses auxiliaires."
+        }
+      ]
+    },
+    {
+      "id": "nah.3.10",
+      "type": "verse",
+      "num": 10,
+      "text": "Pourtant, elle est allée en exil, elle a été captive ;\nses petits enfants aussi ont été écrasés,\nà l’angle de toutes les rues ;\non a jeté le sort sur ses nobles,\net tous ses grands ont été chargés de chaînes."
+    },
+    {
+      "id": "nah.3.11",
+      "type": "verse",
+      "num": 11,
+      "text": "Toi aussi, tu seras enivrée et tu disparaîtras[fn:1] ;\ntoi aussi, tu chercheras un refuge devant l’ennemi.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "11. <em>Tu disparaîtras</em>. D’autres : tu seras objet de dédain."
+        }
+      ]
+    },
+    {
+      "id": "nah.3.12",
+      "type": "verse",
+      "num": 12,
+      "text": "Toutes tes places fortes\nsont des figuiers aux figues mûres ;\non secoue, et elles tombent\ndans la bouche de qui veut les manger."
+    },
+    {
+      "id": "nah.3.13",
+      "type": "verse",
+      "num": 13,
+      "text": "Voici que ton peuple est comme des femmes au milieu de toi ;\ndevant tes ennemis s’ouvriront toutes grandes\nles portes de ton pays ;\nle feu dévore tes verrous."
+    },
+    {
+      "id": "nah.3.14",
+      "type": "verse",
+      "num": 14,
+      "text": "Puise-toi de l’eau en vue du siège,\nrestaure tes forts,\npétris l’argile[fn:1] et foule la terre glaise,\nsaisis le moule à briques.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "14. <em>Pétris l’argile</em>, afin de réparer les murailles avec des briques, soit séchées au soleil, soit cuites au four."
+        }
+      ]
+    },
+    {
+      "id": "nah.3.15",
+      "type": "verse",
+      "num": 15,
+      "text": "Là le feu te dévorera,\nl’épée t’exterminera,\nelle te dévorera comme le yéléq,\nquand tu serais nombreux comme le yéléq,\nnombreux comme la sauterelle."
+    },
+    {
+      "id": "nah.3.16",
+      "type": "verse",
+      "num": 16,
+      "text": "Tu as multiplié tes marchands[fn:1],\nplus que les étoiles du ciel ;\nle yéléq ouvre ses ailes et s’envole.",
+      "footnotes": [
+        {
+          "n": 1,
+          "label": "1",
+          "text": "16. <em>Tes marchands</em> etc. ; mais ils ne seront pas pour toi une force : dès que l’ennemi paraîtra, ils prendront la fuite avec la rapidité de la sauterelle. — <em>Le yéléq</em>, une espèce de sauterelle, ou encore un des états de la sauterelle au cours de ses métamorphoses. — <em>Ouvre ses ailes</em>. D’autres : se répand, fait invasion ; ou encore, se dépouille ou mue."
+        }
+      ]
+    },
+    {
+      "id": "nah.3.17",
+      "type": "verse",
+      "num": 17,
+      "text": "Tes gardes sont comme le yéléq\net tes chefs comme un amas de sauterelles ;\nelles se posent sur les haies en un jour froid ;\ndès que le soleil paraît, elles fuient,\net l’on ne connaît plus leur séjour ; où sont-elles ?"
+    },
+    {
+      "id": "nah.3.18",
+      "type": "verse",
+      "num": 18,
+      "text": "Tes pasteurs sont endormis, roi d’Assyrie ;\ntes vaillants hommes sont couchés,\nton peuple est dispersé sur les montagnes,\net il n’y a personne qui les rassemble."
+    },
+    {
+      "id": "nah.3.19",
+      "type": "verse",
+      "num": 19,
+      "text": "Ta blessure est sans remède,\nta plaie est grave ;\ntous ceux qui entendront raconter ton sort\nbattront des mains à ton sujet ;\ncar sur qui ta méchanceté n’a-t-elle pas passé sans trêve ?"
+    }
+  ]
+}
